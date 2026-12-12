@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- V5: dunkles Design nach der Vorlage (Hintergrund #121116, Flächen #323136, Akzent Cyan #00C8FC) -->
+    <style name="Theme.PdfReader" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/xo_accent</item>
+        <item name="colorOnPrimary">#00262F</item>
+        <item name="colorPrimaryContainer">#00495C</item>
+        <item name="colorOnPrimaryContainer">#C4F1FF</item>
+        <item name="colorSecondary">@color/xo_accent</item>
+        <item name="colorOnSecondary">#00262F</item>
+        <item name="colorSecondaryContainer">@color/xo_sel</item>
+        <item name="colorOnSecondaryContainer">@color/xo_text</item>
+        <item name="colorTertiary">@color/xo_accent</item>
+        <item name="android:colorBackground">@color/xo_bg</item>
+        <item name="colorSurface">@color/xo_bg</item>
+        <item name="colorOnSurface">@color/xo_text</item>
+        <item name="colorOnBackground">@color/xo_text</item>
+        <item name="colorSurfaceVariant">@color/xo_surface</item>
+        <item name="colorOnSurfaceVariant">@color/xo_text2</item>
+        <item name="colorSurfaceContainerLowest">#0C0B0F</item>
+        <item name="colorSurfaceContainerLow">#1C1B20</item>
+        <item name="colorSurfaceContainer">#26252A</item>
+        <item name="colorSurfaceContainerHigh">@color/xo_surface</item>
+        <item name="colorSurfaceContainerHighest">#3A393E</item>
+        <item name="colorOutline">#6A6B70</item>
+        <item name="colorOutlineVariant">@color/xo_sel</item>
+        <item name="colorControlNormal">@color/xo_text</item>
+        <item name="colorControlActivated">@color/xo_accent</item>
+        <item name="android:textColorPrimary">@color/xo_text</item>
+        <item name="android:textColorSecondary">@color/xo_text2</item>
+        <item name="android:statusBarColor">@color/xo_bg</item>
+        <item name="android:navigationBarColor">@color/xo_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PdfReader.BottomSheet</item>
+        <item name="preferenceTheme">@style/PdfReader.PreferenceTheme</item>
+        <item name="toolbarStyle">@style/PdfReader.Toolbar</item>
+        <item name="android:textAppearanceListItem">@style/PdfReader.ListItem</item>
+        <item name="android:textAppearanceListItemSecondary">@style/PdfReader.ListItemSecondary</item>
+    </style>
+
+    <style name="PdfReader.TitleText" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/xo_text</item>
+    </style>
+
+    <style name="PdfReader.TabText" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <style name="PdfReader.ListItem" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/xo_text</item>
+    </style>
+
+    <style name="PdfReader.ListItemSecondary" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/xo_text2</item>
+    </style>
+
+    <style name="PdfReader.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/xo_bg</item>
+        <item name="titleTextColor">@color/xo_text</item>
+        <item name="subtitleTextColor">@color/xo_text2</item>
+    </style>
+
+    <style name="ThemeOverlay.PdfReader.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/PdfReader.BottomSheet</item>
+        <item name="android:navigationBarColor">@color/xo_surface</item>
+    </style>
+
+    <style name="PdfReader.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/xo_surface</item>
+    </style>
+
+    <style name="PdfReader.PreferenceTheme" parent="PreferenceThemeOverlay">
+        <item name="android:textColorPrimary">@color/xo_text</item>
+        <item name="android:textColorSecondary">@color/xo_text2</item>
+    </style>
+</resources>

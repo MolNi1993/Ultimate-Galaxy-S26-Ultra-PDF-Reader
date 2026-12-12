@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#00C8FC</color>
+    <color name="brand_dark">#121116</color>
+    <color name="accent">#00C8FC</color>
+    <color name="icon_bg">#0E4A5C</color>
+    <color name="xo_bg">#121116</color>
+    <color name="xo_surface">#323136</color>
+    <color name="xo_sel">#414045</color>
+    <color name="xo_text">#F3F3F3</color>
+    <color name="xo_text2">#979797</color>
+    <color name="xo_accent">#00C8FC</color>
+</resources>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- V5: Inhalt des Blatts hinter „⋮“ (Gruppen werden durch Trennlinien abgesetzt).
+     V20: ausgeblendete Punkte sind hier gestrichen (Funktion bleibt über andere Wege, Tastatur und menuAction erreichbar);
+     Werkzeugleiste ein-/ausblenden, Werkzeugleisten anpassen, Tastaturkürzel und Thema stehen jetzt in den App-Einstellungen. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/g_main">
+        <item android:id="@+id/action_share" android:title="Teilen" />
+        <!-- V23 (PDF 9): direkt unter „Teilen“; V24: umbenannt -->
+        <item android:id="@+id/action_share_gpt" android:title="Zu KI mit Übersetzungsbefehl" />
+        <!-- V24 (Punkt 3): nur die Datei an einen neuen ChatGPT-Chat, ohne Text -->
+        <item android:id="@+id/action_share_gpt_plain" android:title="Mit KI teilen" />
+        <!-- V44 (1a): nur den Vorlagetext in die Zwischenablage, keine App -->
+        <item android:id="@+id/action_ai_copy" android:title="Nur KI-Vorlagetext kopieren" />
+        <!-- V46: KI-Assistent (Mistral) – Fragen, Zusammenfassen als Notiz, Gliederung automatisch -->
+        <item android:id="@+id/action_ki_menu" android:title="KI-Assistent">
+            <menu>
+                <item android:id="@+id/action_ki_ask" android:title="Fragen an das Dokument" />
+                <item android:id="@+id/action_ki_summary" android:title="Aktuelles Kapitel zusammenfassen" />
+                <item android:id="@+id/action_ki_summary_all" android:title="Kapitel zusammenfassen …" />
+                <item android:id="@+id/action_ki_outline" android:title="Gliederung automatisch erstellen …" />
+                <item android:id="@+id/action_ki_settings" android:title="Einstellungen KI-Assistent …" />
+            </menu>
+        </item>
+        <!-- V44 (2): „Markierungen als PDF exportieren“ steht jetzt unter „Exportieren“ -->
+        <item android:id="@+id/action_file_menu" android:title="Exportieren">
+            <menu>
+                <item android:id="@+id/action_export" android:title="Markierungen als PDF exportieren" />
+                <item android:id="@+id/action_save_copy" android:title="Identische Kopie" />
+                <item android:id="@+id/action_flatten" android:title="Abgeflachte Kopie" />
+                <item android:id="@+id/action_copy_reduced" android:title="Kopie mit reduzierter Dateigröße" />
+                <item android:id="@+id/action_copy_cropped" android:title="Dauerhaft beschnittene Kopie" />
+                <item android:id="@+id/action_copy_password" android:title="Passwortgeschützte Kopie" />
+                <item android:id="@+id/action_open_with" android:title="In anderer App öffnen" />
+                <item android:id="@+id/action_new_pdf" android:title="Neue leere PDF …" />
+                <!-- V33 (Punkt 3) -->
+                <item android:id="@+id/action_export_attachments" android:title="Anhänge exportieren" />
+                <!-- V23 (PDF 7): Unterpunkt von „Exportieren“; V31 (JPEG 4): ans Ende der Liste -->
+                <item android:id="@+id/action_export_annotated" android:title="Exportiere annotierte Seiten" />
+            </menu>
+        </item>
+        <item android:id="@+id/action_print" android:title="Drucken" />
+        <!-- V39 (Video 6): Sicheres PDF – schützen, Passwort entfernen -->
+        <item android:id="@+id/action_secure" android:title="Sicheres PDF" />
+    </group>
+    <group android:id="@+id/g_doc">
+        <item android:id="@+id/action_pages_menu" android:visible="false" android:title="Seiten bearbeiten">
+            <menu>
+                <item android:id="@+id/action_organize" android:title="Seiten organisieren (verschieben, drehen, löschen, zuschneiden …)" />
+                <item android:id="@+id/action_insert_pages" android:title="Seiten einfügen (leer, aus PDF, aus Bild) …" />
+                <item android:id="@+id/action_extract" android:title="Seiten extrahieren (neue PDF) …" />
+                <item android:id="@+id/action_split" android:title="PDF aufteilen …" />
+                <item android:id="@+id/action_merge" android:title="Mit anderen PDFs zusammenführen …" />
+                <item android:id="@+id/action_labels" android:title="Seitenbeschriftungen ändern …" />
+                <item android:id="@+id/action_edit_outline" android:title="Gliederung bearbeiten …" />
+            </menu>
+        </item>
+        <item android:id="@+id/action_forms_menu" android:visible="false" android:title="Ausfüllen, Unterschreiben, Redigieren">
+            <menu>
+                <item android:id="@+id/action_signatures" android:title="Unterschriften verwalten …" />
+                <item android:id="@+id/action_stamps" android:title="Stempel verwalten …" />
+                <item android:id="@+id/action_form_next" android:title="Formular ausfüllen (nächstes Feld)" />
+                <item android:id="@+id/action_flatten_forms" android:title="Formularfelder fixieren (flatten) …" />
+                <item android:id="@+id/action_redact_apply" android:title="Schwärzungen dauerhaft anwenden …" />
+            </menu>
+        </item>
+        <item android:id="@+id/action_view" android:title="Anzeigeeinstellungen" />
+        <item android:id="@+id/action_home_shortcut" android:visible="false" android:title="Zum Startbildschirm hinzufügen" />
+        <item android:id="@+id/action_goto" android:visible="false" android:title="Gehe zu Seite …" />
+        <item android:id="@+id/action_outline" android:visible="false" android:title="Lesezeichen, Gliederung, Anmerkungen" />
+        <item android:id="@+id/action_bookmark" android:visible="false" android:title="Lesezeichen für diese Seite setzen …" />
+        <item android:id="@+id/action_marks" android:visible="false" android:title="Anmerkungsliste mit Filtern" />
+        <item android:id="@+id/action_thumbs" android:visible="false" android:title="Seitenübersicht" />
+        <item android:id="@+id/action_search" android:visible="false" android:title="Suchen" />
+        <item android:id="@+id/action_tts" android:visible="false" android:title="Vorlesen" />
+        <item android:id="@+id/action_layers" android:title="Ebenen (OCG)" />
+        <item android:id="@+id/action_fullscreen" android:visible="false" android:title="Vollbild" />
+    </group>
+    <group android:id="@+id/g_edit">
+        <!-- V23 (PDF 8): „Wiederholen“ und „Jetzt in die PDF speichern“ hier gestrichen (Funktionen bleiben: Leiste, Tastatur) -->
+        <item android:id="@+id/action_redo" android:visible="false" android:title="Wiederholen" />
+        <item android:id="@+id/action_undo_struct" android:title="Seitenänderung rückgängig" android:visible="false" />
+        <item android:id="@+id/action_paste" android:title="Anmerkung einfügen" />
+        <item android:id="@+id/action_save" android:visible="false" android:title="Jetzt in die PDF speichern" />
+        <item android:id="@+id/action_clear_all" android:visible="false" android:title="Alle Anmerkungen entfernen …" />
+        <item android:id="@+id/action_tool" android:visible="false" android:title="Werkzeugleiste ein-/ausblenden" />
+        <item android:id="@+id/action_toolbars" android:visible="false" android:title="Werkzeugleisten anpassen …" />
+        <item android:id="@+id/action_pen" android:title="S-Pen markiert automatisch" android:checkable="true" />
+        <item android:id="@+id/action_shortcuts" android:visible="false" android:title="Tastaturkürzel" />
+    </group>
+    <group android:id="@+id/g_app">
+        <item android:id="@+id/action_settings" android:title="App-Einstellungen" />
+        <item android:id="@+id/action_theme" android:visible="false" android:title="Thema ändern" />
+        <item android:id="@+id/action_open_tab" android:visible="false" android:title="Weitere PDF öffnen (neuer Tab)" />
+        <item android:id="@+id/action_close_tab" android:visible="false" android:title="Diesen Tab schließen" />
+        <item android:id="@+id/action_files" android:visible="false" android:title="Dateibrowser" />
+        <!-- V23 (PDF 8): Debug-Protokoll steht jetzt in den App-Einstellungen -->
+        <item android:id="@+id/action_log" android:visible="false" android:title="Debug-Protokoll" />
+        <item android:id="@+id/action_exit" android:title="Beenden" />
+    </group>
+</menu>

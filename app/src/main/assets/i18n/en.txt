@@ -1,0 +1,2285 @@
+Show all annotations
+Hide all annotations
+Apply filter
+Apply filter to annotation list only
+Audio page {1}
+Audio page {1}{2}
+Attachment
+Recording page {1}
+Page {1}
+JavaScript removed
+Embedded files removed (not allowed in PDF/A-2)
+{1} attachment/audio annotation(s) removed (not allowed in PDF/A)
+Fonts not embedded (strictly not PDF/A compliant): {1}{2}
+No highlights to export.
+Highlights
+Highlights – {1}
+Source: {1}.pdf · exported on {2} · {3} 
+Highlight
+ in {1} sections
+Note: 
+{1}_highlights
+Highlights from {1}.pdf – {2} passages
+Boxes
+Box characters
+Frame
+Line
+Underscores
+Dotted line
+Field
+Field{1}
+Signature
+Checkbox
+Radio button
+Selection
+Text field
+Form fields are still present after flattening.
+German
+French
+English
+Luxembourgish
+Document language
+3 sentences
+Bullet points
+Detailed
+{1} pages ({2} removed, {3} duplicated, {4} inserted, {5} rotated, {6} cropped)
+(untitled)
+Signature image missing
+{1} characters, {2} images, {3} inline images, {4} annotations, {5} form objects on {6} pages
+Missing XObject: {1}
+Highlighter (freehand)
+(answer hidden)
+Freehand
+Rectangle
+Ellipse
+Arrow
+Polyline
+Cloud
+Note
+Insert-text mark
+Area highlight
+Image
+Stamp
+Redaction
+Audio
+Text link
+Audio button
+Running (always on).
+Off – nothing is logged. Existing logs remain viewable.
+Runs automatically until {1} (24 hours after first installation).
+Automatic mode expired (24 hours after first installation) – nothing is logged. Choose “Always on” for troubleshooting.
+DjVu support is not available on this device.
+Not a readable DjVu file ({1})
+The DjVu file contains no pages.
+Page {1} of the DjVu file could not be read.
+Wrong password.
+The PDF is password-protected.
+Reading file …
+The file is not a readable PDF ({1}).
+The PDF was changed externally and reloaded.
+Highlights imported from the file (changed externally).
+Document not open
+{1} – done.
+{1} – not possible.
+Pages deleted
+“{1}” undone.
+Redact
+Selection flattened
+Selection has no embeddable appearance
+Reading mode preparation canceled
+Preparing reading mode … page {1} of {2}
+Not enough memory for reading mode – the PDF is open in page view only.
+Reading mode incomplete: text from {1} page(s) is missing ({2}).
+Rec. p.{1}
+File not readable: {1}
+File could not be replaced atomically.
+Path
+Path: {1}
+URI ({1})
+no write permission
+Documents
+Images
+All files
+Name A–Z
+Name Z–A
+Newest first
+Oldest first
+Largest first
+{1} (copy){2}
+{1} (copy {2}){3}
+Automatic (best available model)
+Mistral Large (best quality)
+Mistral Medium (balanced)
+Mistral Small (fastest)
+AI
+No Gemini key entered.
+No Mistral key entered.
+Quota used up
+too many requests
+Error {1}
+No AI key entered.
+No AI provider responded ({1}). {2}
+Canceled
+{1} rejects the request for all models ({2}
+). Check your key and plan.
+Unexpected response from the AI
+Empty response from the AI
+No internet connection.
+Timed out while sending.
+Connection failed: {1}
+No response from the AI ({1}).
+{1} rejects the request ({2}
+{1}: free quota used up or no credit (402)
+{1}: too many requests or quota exhausted – please wait a moment
+The text is too long for one request.
+{1} rejected the request ({2}
+{1} reports error {2}
+Timed out – the AI is not responding.
+Checkmark
+Cross
+APPROVED
+AS IS
+COMPLETED
+CONFIDENTIAL
+DEPARTMENTAL
+DRAFT
+EXPERIMENTAL
+EXPIRED
+FINAL
+FOR COMMENT
+FOR PUBLIC RELEASE
+FOR INFORMATION ONLY
+NOT APPROVED
+NOT FOR PUBLIC RELEASE
+PRELIMINARY RESULTS
+SOLD
+TOP SECRET
+VOID
+SIGN HERE
+WITNESS
+INITIAL HERE
+_Highlights
+Yellow
+Green
+Light blue
+Pink
+Orange
+Red
+Purple
+Black
+White
+Dark blue
+Red (pen)
+Dark green
+Gray
+Yellow (highlighter)
+App storage (default)
+Folder not reachable – using app storage
+Folder: {1}
+Folder
+App storage
+Cannot create file
+not writable
+Portuguese
+Italian
+Spanish
+Dutch
+No text
+no Luxembourgish
+no key
+No provider available
+Google Translate
+No response
+Empty response
+Access denied (check key)
+Free quota used up
+Too many requests or quota exhausted
+DeepL monthly quota used up
+Cancel
+Done
+The order applies to the document’s attachments; attachments on pages stay in place. Changes are saved only when you tap “Done”.
+Edit attachments
+{1} selected
+Add
+Sort
+None
+All
+Delete
+Move up
+Move down
+Rename
+Description
+File could not be read.
+Name (A–Z)
+Name (Z–A)
+Size (smallest first)
+Size (largest first)
+Type (extension)
+Remove attachment?
+Remove {1} attachments?
+Nothing is deleted until you tap “Done”.
+Remove
+Discard changes?
+Keep editing
+Discard
+Attachments edited
+{1} deleted
+{1} added
+Attachments saved
+Undo
+Selection {1}
+Drag to move
+Attachment not readable: {1}
+“{1}” can’t be played here – try “Open with …”.
+Open “{1}” with
+No app found to open “{1}” – “Export” saves the file.
+Play
+Open with …
+Export …
+Go to page {1}
+Delete …
+▶  {1} audio files for this page
+Audio for page {1}
+one audio file
+one attachment
+{1} audio files
+{1} attachments, {2} of them audio
+{1} attachments
+This PDF contains {1}.
+Show
+Export attachments
+This PDF contains no attachments.
+Export attachments ({1})
+Export
+Delete attachment?
+Delete {1} from this PDF? You can undo with the arrow as long as the file is open.
+Attachment deleted
+{1} attachments deleted
+Attachment deleted.
+{1} attachments deleted.
+ in “{1}”
+Attachment saved{1}.
+{1} attachments saved{2}.
+Not all attachments exported
+Saved: {1}{2}\nFailed: {3}
+No recording without microphone permission.
+Record
+Insert
+Recording bar
+Stop recording
+Microphone not available.
+Audio recording
+Custom color
+Brightness
+Before 
+   New 
+Apply
+Back
+All pages
+Enter page range (e.g. 1-5,10,12)
+Page range
+PDF/A always covers the whole document.
+Resolution:
+Resolution {1} dpi
+Offline on the device. {1}
+Text, headings, emphasis and images are kept; complex layouts are simplified.
+One sheet per page; text lines are split into columns at large gaps; numbers stay numbers.
+One slide per page with the page image (including annotations).
+One image per page including annotations; multiple pages go into a folder.
+PDF/A-2b with sRGB color profile; JavaScript, attachments and audio annotations are removed.
+A single HTML file with text, headings, links and images.
+CONVERT ({1})
+Convert ({1})
+{1}: preparing text …
+{1}: converting …
+{1} failed
+Nothing was produced (empty file).
+{1}: “{2}” saved
+Saving failed
+“{1}” can’t be written.
+No document
+The text is still being prepared – please try again in a moment.
+{1} page(s){2}
+, {1} image(s)
+{1} sheet(s), {2} rows
+{1} slide(s)
+{1}×{2} pixels
+PDF/A-2b – 
+{1}: {2} pages …
+Cannot create file {1}
+{1} images
+{1}: {2} images saved ({3})
+Page {1} could not be rendered.
+Removed from favorite colors
+Custom color (color wheel)
+Scale 1 : …  (1 = original size, 100 = plan at 1:100 scale)
+Unit
+Stroke width
+Saved for {1}: {2}%
+No opacity saved for {1} yet.
+Border color
+Color
+Opacity (adjustable per color)
+Opacity
+Save opacity for this color
+{1}: preset saved ({2}%)
+Saved opacity per color (tap = use, ✕ = remove). Applies to new highlights and when recoloring.
+Background
+Fill
+Font color
+Font size
+Font
++ Add font
+Font could not be imported (TTF/OTF expected).
+Font “{1}” added
+Templates (tap = use, long-press = delete)
+Template {1}
+Save current style as template
+Name, e.g. “Red fineliner”
+Save template
+Save
+{1}: {2}% – saved; applies to new highlights and when recoloring
+✓ Stylus tool
+Set as stylus tool
+Default tool: {1}
+Delete template “{1}”?
+Eraser size
+{1} – style
+Apply this style to the “{1}” tool
+Applied
+Replace with
+Text to insert
+Replacement text on the redacted area (optional)
+Hidden answer
+Comment on {1}
+Enter answer – appears when the box is tapped
+Write a note here …
+Write some text here …
+Left
+Top
+Width
+Height
+Dimensions in millimeters, measured from the top left corner of the page (page {1}: {2}).
+Keep aspect ratio
+Move (step 0.5 mm; long-press = 5 mm)
+{1} – position
+Close
+Replace “{1}” with …
+Insert text (after “{1}”)
+Replace-text mark set
+Insert-text mark set
+Edit note
+(area on page {1})
+Stroke
+Strokes
+Annotations ({1})
+Select all visible
+Deselect
+Select multiple
+Remove all annotations …
+Delete {1} annotation(s)?
+Tap entries to select
+All types
+All colors
+All authors
+ · Comment: {1}
+No annotations.
+Remove all {1} annotations?
+Removes all highlights, drawings, shapes, text boxes and notes in this document (including from the PDF). Can be restored with “Undo” as long as the document is open.
+Remove all
+{1} annotations removed
+View
+Reading mode (reflow)
+Page view
+No text layer – reading mode not possible.
+Pages
+Single page
+Two pages
+Two pages + cover
+Page turning
+Continuous
+Page by page
+Direction
+Vertical
+Horizontal
+Right-to-left reading direction (RTL)
+Fit
+Whole page
+Keep zoom when changing pages
+Zoom
+Tap the edge to turn the page
+Layers ({1}) …
+Show images
+General
+Keep screen on
+Open new documents in page view
+Full screen
+Go to page …
+Preparing thumbnails …
+Page preview not available.
+Page overview ({1})
+Pages with annotations
+Pages with bookmarks
+Filter pages
+Bookmark for page {1}
+Bookmark added: {1}
+This PDF has no layers.
+Show layers
+Updating layers …
+No results.
+{1} results
+Highlight and stylus
+Highlight mode (text)
+Handles (pre-highlight)
+Stroke (instant)
+Handles: tap the stylus = pre-highlight a word (2× = sentence), stroke = range; then drag the blue handles. Scrolling with your finger ends the selection automatically.
+Highlighter tool
+Highlighter
+Underl.
+Strike.
+Squiggly
+Stylus
+Stylus highlights/draws automatically (finger scrolls)
+Keep last selected tool (instead of a fixed default)
+Stylus tool (page view)
+Tool stays active (continuous annotation mode)
+Draw with your finger when a tool is selected (then scroll with two fingers)
+Snap lines/arrows in 15° steps
+Long-press with finger = select text (otherwise: highlight)
+Ignore palm while the stylus is nearby
+Hold the stylus button and move over an annotation = delete.
+Hold the stylus button = scroll with the stylus.
+Stylus button: no function (Settings).
+“{1}” was opened without write permission. Your annotations are saved in the app and will be written to the PDF once access is granted.\n\n• “Confirm file”: tap the same file once in the file picker (recommended).\n• “All files”: for a clearly matched local file, the app can save directly.
+PDF can’t be overwritten
+Confirm file
+Later
+Flatten selection?
+The selected items will be permanently embedded in the PDF pages.
+Flatten
+Selection could not be flattened.
+No annotations to flatten.
+Flatten annotations
+Creates a new PDF in which all annotations are burned into the page content – they look the same but can no longer be edited or deleted. The open file remains unchanged.
+Create new PDF
+Creating PDF …
+{1} annotations burned in
+Open
+Flatten failed
+Open PDF
+No annotations to export.
+File name
+Heading “Summary of Annotations”
+Header per annotation (“#1 Highlight”)
+Group by page number (“Page 3”)
+Layout
+Export organized by sections instead …
+Export failed
+Export annotations
+AI app
+The export collects highlighted text – please save drawings/shapes using “Flatten”.
+No highlights to export yet.
+Location: fixed export folder (Settings)
+Location: next to the original PDF
+ – not possible, location will be requested
+Location will be requested after “Export”.
+Export highlights as PDF
+No color selected.
+Export folder not available – please choose a location.
+“{1}.pdf” created: {2} {3}
+passage
+passages
+ from {1} sections
+Page
+Search …
+Search sidebar
+Bookmark for the current page
+Bookmarks
+Outline
+Annotations
+Attachments
+Close search
+Search list
+Reading attachments …
+Edit
+No results
+running
+Attachment options
+No bookmarks yet.
+Rename this bookmark
+Delete this bookmark
+Delete all bookmarks in the document
+Rename bookmark
+Delete all bookmarks in the document?
+Bookmark options
+This PDF has no outline.
+Chapter color
+Summarize (AI)
+Ask about this chapter (AI)
+This PDF has no outline.\n\n
+Create automatically
+Sort annotations
+Page position
+Filter annotations
+This document contains no annotations.
+Delete this annotation
+Delete all annotations on the page
+Delete all annotations in the document
+Filter annotations
+Types
+Reset
+Preparing text …
+Searching for form fields …
+Detect form fields
+No writing lines, underscores, empty frames or boxes found. Scanned forms (image only) can’t be detected this way – add fields with the tools in this toolbar instead.
+☐ Checkbox
+▭ Text field (multiline)
+▭ Text field
+{1} form fields detected
+Create
+Couldn’t create fields.
+{1} form fields created – tap to fill in, long-press to move
+Saved signature
+Additional signature
+Manage
+Create
+No signatures saved yet.
+Delete signature
+Delete signature?
+Create signature
+My signatures
+Enter name
+Preview of imported signature
+DELETE
+Blue
+Color {1}
+Type signature
+Font
+Image as signature
+Couldn’t read the image.
+Save signature
+Please sign, type or choose an image first.
+No custom stamps yet – tap “+”.
+Delete stamp?
+STANDARD
+CUSTOM
+New stamp
+Edit custom stamps under “Custom”.
+Enter stamp text
+Date
+Time
+Left arrow
+Right arrow
+Light red
+Purple
+New custom stamp
+Edit stamp
+Please enter stamp text.
+Fill in field {1}
+Switch to input card
+Text directly on the page
+Mistral API key
+Gemini API key
+The AI assistant uses Mistral and, if Mistral declines (e.g. free quota used up), Google Gemini. Both keys are free and need no credit card: Mistral at console.mistral.ai → “API Keys”, Gemini at aistudio.google.com → “Get API key”. One key is enough.
+Enter AI key
+Get key …
+Open Mistral console
+Open Google AI Studio
+Paste key
+AI key
+The API key for the selected provider is missing (Settings › AI assistant).
+{1} – {2} is responding.
+AI assistant (Mistral, Gemini)
+For this feature, the app sends text from the PDF to Mistral or (if Mistral declines) to Google Gemini – text only, never the file. On the free Mistral plan, Mistral may use requests to improve its models by default (can be turned off in the Mistral console under “Privacy”); on the free Gemini plan, Google may use inputs to improve its products, and humans may read them.\n\nSettings › AI assistant: provider, key, model, language, length.
+Got it
+Send to AI?
+The required text from the PDF will be sent to Mistral or Gemini.
+Send
+This PDF contains no text (e.g. a scan without text recognition). The AI assistant needs the text of the PDF.
+No text was found in this PDF.
+AI (
+AI summary: {1}\n\n
+AI summary\n\n
+Summarize
+Current page ({1})
+Entire document
+Create outline automatically …
+No chapter at this location
+No text belongs to this outline entry.
+Please highlight a longer text.
+Highlighted text · 
+Summary
+Insert note
+More …
+AI is summarizing …
+Done · 
+Error: {1}
+Note inserted on page {1}
+Regenerate
+Copy
+Send to ChatGPT
+Send to Claude
+Send to Gemini
+Copied
+Summarize chapters
+No outline
+To summarize all chapters, the PDF needs an outline. Create it automatically?
+Create outline
+One sticky note is created at the start of each outline entry’s section. All notes can be removed with a single “Undo”.
+Level {1} ({2} {3})
+entry
+entries
+Length
+Start
+Chapter 1 of {1} …
+Summarizing chapters
+Chapter {1} of {2}: {3}
+Canceled: {1} – {2} of {3} notes inserted
+Canceled – {1} of {2} notes inserted
+{1} {2} inserted
+notes
+Create outline automatically
+This PDF contains no text (e.g. a scan without text recognition).
+Detection
+On device only – fast, nothing is sent
+Refine with AI (Mistral/Gemini) – more accurate; only the detected heading lines are sent
+Levels
+Existing outline ({1} {2})
+Only fill gaps (pages without an outline entry)
+Replace
+Append
+The result appears as a draft in the outline editor. Review it, edit if needed, then tap “Done”.
+Detecting headings …
+No headings were detected (no larger or bold type, no numbering). You can add entries manually in the outline editor with “Add”.
+{1} {2} detected (without AI)
+entry
+entries
+AI is sorting {1} possible headings …
+{1} {2} (sorted with AI)
+The AI response was unusable – result without AI ({1} entries)
+AI unavailable ({1}) – result without AI ({2} entries)
+Chapter: {1}
+Highlighted text
+Ask the document
+Sent to {1} – the text is also in the clipboard.
+{1} app not found – the text is in the clipboard.
+Send to
+Ask about the document …
+Change height
+Ask document
+More
+Delete this document’s history
+AI assistant settings …
+Save as note
+Question: {1}\n\n
+Answer (AI): 
+Note saved on page {1}
+Ask a question about the content. The answer cites pages ([S. 12]) – tap to jump there.
+What is this about?
+Summarize the key points.
+Which terms are explained?
+AI is reading along …
+Canceled.
+Website: {1} · Page in PDF: {2} (applies to new text links)
+Link to a website
+Link to a page in the PDF
+The highlighted text appears in this color. Text links already set keep their color (changeable via their quick menu › Color).
+Link colors
+→ Page {1}
+Website templates for links
+No templates yet. In the link dialog, you can save the entered address with ▾ Templates › “Save as template”.
+New template …
+Edit …
+Name (e.g. school website)
+New template
+Edit template
+Choose log
+Share log
+Saved in Download/{1}/
+Log
+Note: 
+No log available.
+File options
+Recent
+Favorites
+Processed
+Open tabs
+Internal storage{1}
+{1} annotations
+No recent documents to show
+Nothing found.
++ List
+This list is empty. Add files via ⋮ → “Add to favorites” (long-press a list to rename/delete).
+The file browser requires the app to have “All files access”.\n\nMenu ⋮ → “All files access …” (or “Open PDF” below for individual files).
+Search “{1}” in {2} …
+Internal storage
+{1} results for “{2}”
+No file found.
+This folder is empty.
+Files created by the app appear here (export, merge, split, extract, copies, new PDFs).
+1 item
+{1} items
+List view
+Grid view
+Options
+Open with
+No suitable app found
+Share
+_copy.pdf
+Copy
+Copy saved
+Copy failed
+Print …
+Save copy as …
+Rename …
+Duplicate
+Move …
+New folder here …
+Favorites lists …
+Add to favorites
+Show in folder
+Remove from “Recent”
+Remove from this list
+Remove from “Processed”
+Properties
+Duplicated: {1}
+Can’t duplicate
+Moved to {1}
+Can’t move
+Renamed
+Can’t rename (name already in use?)
+New folder
+New folder in “{1}”
+Folder “{1}” created
+Couldn’t create folder
+Delete {1} item(s)?
+\n\nFolders are deleted with their contents. This can’t be undone.
+↑ Parent folder
+Here
+Added to “{1}”
+Favorites lists
+New list …
+List name
+New favorites list
+Clear
+Name: {1}
+Size: {1}
+Modified: {1}
+Pages: {1}
+Source: {1}
+{1} selected  
+Merge
+Move
+{1} moved
+{1} duplicated
+★ Favorite
+Merged.pdf
+Merged
+“{1}” created
+Merge failed: {1}
+Grid
+List
+Clear list
+Remove all entries from the recent documents list?
+View & comment
+Sign\nPDF
+Convert to PDF
+Merge\npages
+Extract pages
+Edit pages
+Split PDF
+Fill in form
+Embed annotations
+Number pages
+Edit outline
+Secure PDF
+Print
+Metadata
+Auto outline
+Ask document (AI)
+Summarize\nchapters (AI)
+New blank PDF
+Picked for you
+Toolbox
+Tap a tool, then choose the PDF.
+Files
+Sign
+Image → PDF
+Open or create PDF
+From images (Convert to PDF)
+Merge PDFs
+Please choose at least two PDFs.
+Images.pdf
+From {1} image(s)
+“{1}” created with {2} page(s)
+Conversion failed: {1}
+File type
+Preview size
+Small
+Medium
+Large
+Portrait
+Landscape
+Create …
+New.pdf
+Newly created
+The app crashed last time
+A crash report was saved. Tap “Share” to forward it.
+Share crash report
+Save to Downloads
+Attachment file not found.
+Merge files
+Drag & drop to sort files
+MERGE ({1})
+Title
+Author
+Subject
+Keywords
+Creator (application)
+Produced with (PDF producer)
+Created on
+Modified on
+Date “{1}”
+Clearing a field deletes the entry. Enter dates as DD.MM.YYYY hh:mm:ss.
+Entry name
+Value
+Value of {1}
+More entries
++ Add entry
+Remove XMP metadata ({1} bytes – some apps show this instead of the fields above)
+No XMP metadata present
+PDF version {1} · {2} page
+ · encrypted
+ · not encrypted
+Clear all
+Clear all metadata?
+Title, author, subject, keywords, application and date information, additional entries and XMP metadata will be removed from the file.
+Metadata cleared
+Date “{1}” not recognized (DD.MM.YYYY hh:mm:ss).
+Metadata changed
+{1} not possible (write permission?).
+Comment
+Help
+Key
+Paragraph
+New paragraph
+Star
+Circle
+All pages rotated
+Crop pages automatically
+Crop pages manually
+Remove all page crops
+Crop removed
+Analyzing pages …
+Page preview missing
+No croppable page margins found.
+Pages cropped automatically
+Automatic crop failed.
+Crop pages
+Previous page
+Next page
+Crop
+Pages cropped
+Crop ({1})
+Current page
+Even pages
+Odd pages
+Apply crop to
+Preparing pages …
+Please tap pages to select them first.
+1 page deleted
+{1} pages deleted
+Pages organized
+Cropping is available for pages of this document.
+Rotate counterclockwise
+Rotate 180°
+Move forward
+Move backward
+Crop …
+Extract (new PDF) …
+Change page labels …
+Select all
+ (copy)
+{1}_pages_{2}{3}.pdf
+Tap “Done” first, then change labels.
+Extract pages …
+Split PDF …
+Delete pages from chapter …
+Exit editing
+Redo
+Rotate clockwise
+At least one page must remain.
+More commands
+, selected
+Add pages
+Add new page
+From image
+From another document
+Margins: left %.0f mm, top %.0f mm, right %.0f mm, bottom %.0f mm
+Crop permanently (also sets the media box – content outside it will no longer be shown in any app)
+Drag the margins with your finger. Applies to all selected pages. Without “permanently”, only the visible area (CropBox) is set and can be reset later.
+Remove crop
+Count
+Position (current page {1})
+Before the page
+After the page
+At the beginning
+At the end
+Blank pages
+Like current page
+{1} page(s) inserted
+Insert blank
+From other files
+From PDF …
+From image …
+Insert pages
+Pages from “{1}” ({2} pages)
+Invalid input
+Pages (1–{1}), ranges with a hyphen, several separated by commas:
+Save as new PDF
+Invalid page range.
+{1}_pages_{2}.pdf
+Extracted
+Extraction failed: {1}
+Pages per file
+Every N pages
+By ranges
+By chapters ({1})
+Ranges (separated by ;)
+The parts will be saved as “{1}_Part_1.pdf” … 
+at the default location ({1}).
+in a folder of your choice.
+Split PDF ({1} pages)
+Split
+Choose folder and split
+Part_{1}
+Chapter_{1}
+No valid parts.
+Split
+{1} part files created.
+Split failed: {1}
+ (open)
++ Add PDFs
+Change the order with ▲. Outlines and form fields are preserved.
+Merge …
+Choose at least two files.
+Merged
+Page number
+prefix only
+Preview: 
+from page
+Prefix (e.g. A-)
+Start number
+Range {1}
+ (from page 1)
+from page · start number · prefix
+Remove range
+Example: pages 1–4 in Roman numerals (i–iv), from page 5 Arabic starting at 1. The labels appear in the page display, “Go to” and in other PDF apps.
++ Another range
+Page labels
+Page labels changed
+Remove (1, 2, 3 …)
+Page labels removed
+Assigning pages …
+Tap outline entries. Sub-entries are deleted too.
+No whole page affected
+Delete {1} {2} ({3})
+ · remove {1} {2}
+outline entry
+outline entries
+\n{1} – another chapter also appears there.
+Page {1} remains
+Pages {1} remain
+Delete pages from chapter
+Outline entries removed
+1 page deleted from chapter
+{1} pages deleted from chapter
+Outline has changed
+Collapse all outline entries
+Expand all outline entries
+Sort by page number
+Move
+Sum-\nmarize
+{1} – review, then tap “Done”.
+No text belongs to the selected entries.
+Saving …
+Move {1}
+Page number (1–{1})
+Add entry
+Edit entry
+Enter title
+Enter a page number from 1 to {1}
+The outline is already sorted by page number.
+Outline sorted by page number and saved.
+Top level
+No sub-entries
+Move entry to
+Delete selected outline entries and their sub-entries?
+Pages can’t be assigned right now – the outline was changed in the meantime.
+No whole pages are assigned to these entries.
+All pages belong to them – at least one page must remain.
+Assigned pages: {1} ({2} {3}).
+ {1} kept when deleting – another chapter also appears there; {2} included in the export.
+Also delete pages
+Export and delete chapter
+Export chapter
+Delete entry
+Delete entries
+Outline was changed in the meantime
+Close the editor and reopen the current outline.
+Chapter exported, 
+Couldn’t delete pages
+The outline entries were removed in the editor; “Done” saves only the outline.
+Chapter {1}
+Chapter exported
+Nothing was deleted.\n\n{1}
+Chapter exported: {1}.pdf
+{1} chapters exported
+{1} – outline and pages remain unchanged.
+Couldn’t create files in the selected folder. Nothing was deleted.
+Outline saved
+Couldn’t save outline
+Your changes are still available in the editor.
+Placeholders: {seite} = page number, {nr} = running number, {nr2} = two digits (05), {ueberschrift} = page heading
+Page + number (as before, e.g. “Page 13”)
+Page {seite}
+Running number (e.g. “05. ”)
+Chapter + number (e.g. “Chapter 5”)
+Chapter {nr}
+Page heading
+Custom templates for outline entries
+No custom templates yet.\n\n{1}
+e.g. Lesson {nr} – {ueberschrift}
+Page view: {1}{2} → {3}{4}
+Finger
+Stylus: scroll with selected highlight (page view)
+More
+File can’t be matched clearly
+Open the PDF you want via “Open PDF” or save a copy. Your edits are kept in this session.
+Highlight deleted
+No PDF specified.
+Opening DjVu file …
+Converting DjVu to PDF (one time only) … page {1} of {2}
+DjVu: {1} page(s) unreadable ({2}{3}) – notice page inserted.
+Not enough memory for this DjVu file.
+Can’t open DjVu file
+Opening file …
+Not enough memory to open this PDF.
+Can’t open PDF
+Tools: tap “View ▾” at the top and choose a toolbar
+Not enough memory to open “{1}”.
+Tab stays open
+“{1}” needs write access to save the changes in the PDF.
+“{1}” couldn’t be saved completely.
+Write access
+Try again
+Page view not available.
+ · app only
+ · ⚠ no write permission
+ · ⚠ not saved
+Page {1} of {2} · {3} {4}{5}
+Annotation
+Explanation: tap an icon – shows the tool’s function and settings
+“{1}”: page view tools – tap to switch there.
+Undo: {1}
+Text recognized – you can now select and highlight it.
+DONE
+Undo point
+Redo point
+Scroll/select (no tool)
+All tools at a glance
+{1} – Explanation
+APPLY
+Apply redactions
+Apply all pending redactions
+{1} (page view)
+Edit toolbar
+Highlight mode and stylus settings
+Image: tap a spot or drag a frame
+Stamp: tap a spot or drag a frame
+Signature: tap a spot or drag a frame
+Signature field: drag a frame
+Smart pen: over text → text highlight, otherwise freehand
+Callout: drag from the arrow tip to the text box, or tap
+{1}: drag a frame or tap a spot
+{1}: tap a spot
+Distance: draw a line (scale {1})
+{1}: tap points, double-tap to finish
+Redact: swipe over text, then choose Redact
+Vocabulary highlighter: note = base form of the word (French)
+Quote highlighter: note = highlighted text, unchanged
+Phrase highlighter: note = highlighted text, own color
+Insert text: tap a spot and type right away (card via ↖)
+Insert text: tap a spot
+Insert text directly: tap a spot and start typing – tapping elsewhere saves
+Hidden answer: drag a box, then enter the answer
+Area redaction: drag a rectangle – APPLY redacts permanently
+Link: drag a rectangle, then choose a website or page
+Attachment: tap a spot and choose a file
+Record audio: tap a spot
+Audio button: tap a spot or drag a frame, then choose audio
+Text field: drag a frame or tap a spot – tap a field to edit
+{1} active – tap again to deselect
+Show in one row
+Show in two rows
+Customize toolbars …
+Annotation copied
+Stylus highlights/draws automatically
+Stylus scrolls (choose a tool in the toolbar)
+Saved in the PDF
+Same as system
+Light
+Dark
+Sepia
+Change theme
+No app found
+Stylus: turn pages
+Stylus: highlight
+Next stylus stroke selects text
+Selection ended
+Nothing selected
+Annotation: {1}
+Phrase – only single words are converted to their base form.
+No base form found
+{1} annotation(s) deleted
+Font {1} sp
+Redaction marked. To make it permanent: ⋮ → Form, signature, redact → apply
+Apply now
+Erased: {1}
+Delete {1} annotations?
+Redact
+Style
+Replacement text
+Edit link
+Open link
+Choose audio
+Caption
+Edit date
+Edit answer
+Edit text
+Open note
+Copied · menu ⋮ → “Paste annotation”
+Position
+Previous annotation
+Next annotation
+Read aloud
+Search
+Translate
+Type: {1}
+Sentence
+Web search
+Copy highlighted text
+No text layer – search not possible.
+No text layer to read aloud.
+Read aloud not possible
+In Android settings → Accessibility → Text-to-speech output, install an offline voice for the selected language.
+Saving failed: {1}
+The PDF’s text is prepared once for this – a few seconds for large PDFs.
+The PDF’s text could not be prepared.
+Preparing reading mode …
+No browser found
+Convert note to base form
+Convert note to highlighted text
+Pages (thumbnails, edit)
+Reading mode on/off
+Bookmark this page
+Bookmarks, outline, annotations
+Page scrollbar
+Drag to scroll · tap for full screen
+Section: {1}
+Deselect tool
+{1}: style
+{1}: preset {2}
+Change signature
+Change stamp
+Current style
+Style – {1}
+Reading mode (text reflows)
+Bookmark removed
+One-row toolbar
+Two-row toolbar
+Edit toolbars …
+Remove from favorites
+Tabs
+Add tab  +
+Press and hold, then drag to reorder
+Close tab
+View mode
+Single
+Double
+Reading
+Cover
+Vertical scrolling
+Color mode
+Actions
+More display settings …
+Original
+Fitted
+Thumbnail
+Percent
+Right
+Bottom
+Move toolbar
+Reverse order
+Finger: long-press at offset {1} – highlight
+Touch: {1}{2} → {3} (x={4}, y={5}, pressure {6})
+ + stylus button
+Stylus: scroll with highlight selected (reading mode)
+Stylus: stroke {1}→{2} ({3} movements)
+Stylus: canceled (system)
+Stylus eraser
+Mouse
+Tool {1}
+Search term
+Search options
+MARK FOR REDACTION
+Match case
+Whole words only
+Match {1}
+No results found
+1 result found
+{1} results found
+{1} {2} marked for redaction – APPLY redacts permanently
+Match
+Matches
+Default folder not available – please choose a location.
+Not possible next to the original PDF – please choose a location.
+Folder “{1}”
+fixed folder (not chosen yet)
+next to the original PDF
+asked each time
+No pages scanned.
+No camera app available.
+The scanned pages could not be read.
+Scan {1}
+Rotate left
+Rotate right
+Scanned page
+Previous page
+SAVE
+All scanned pages discarded.
+Scanned page inserted
+{1} scanned pages inserted
+Insertion not possible.
+{1} (from page {2})
+Change password
+Remove password
+Create protected copy
+Protect PDF (set password)
+Secure PDF – this PDF is protected
+Password
+Confirm password
+The PDF can then only be opened with this password (also in other programs). AES-256 encryption. A forgotten password cannot be recovered.
+Protect PDF
+Protect
+At least 4 characters
+Passwords do not match
+Password changed
+PDF protected
+PDF protected with a password (AES-256).
+Protection not possible.
+Remove password?
+The PDF will be saved without a password and can then be opened by anyone.
+Password removed
+Password removed.
+Removal not possible.
+Wrong password
+Protected PDF
+“{1}” is protected with a password.
+Highlight
+Underline
+Strikethrough
+Squiggly underline
+Insert text
+Search in document
+Ask AI
+Text commands
+Toolbar tools
+Selection menu, page view
+Selection menu, reading mode
+Extended menu, page view
+Extended menu, reading mode
+Reset to default
+Discard changes
+Menu buttons
+These commands appear after tapping “⋮” in the selection menu (commands already in the selection menu above are not repeated). Press, hold and drag to change the order, add commands, or drag them out to remove them.
+Press, hold and drag to change the order, add commands, or drag them out to remove them. The first three appear at the top next to “⋮”.
+Underline
+Strikethrough
+Settings
+No setting found.
+1 existing reading-mode version moved to the folder
+{1} existing reading-mode versions moved to the folder
+No history available.
+History of {1} {2} cleared.
+document
+documents
+Not set
+No reading-mode data available
+1 reading-mode version deleted
+{1} reading-mode versions deleted
+Reading-mode data is stored in app storage again
+Version {1} ({2}) · works offline (internet only for “Translate”, Wiktionary and the AI assistant) · reads PDF and DjVu · highlights are real PDF annotations (Highlight/Underline/StrikeOut) with note = highlighted text and are visible in other PDF programs. Handle mode or stroke mode.
+Granted – “Open with” from the file manager saves directly to the file; export “next to the original PDF” is possible.
+Not granted. Recommended if you open PDFs via “Open with” – otherwise you may have to confirm the file once.
+No folder chosen
+Custom: {1}
+Create, edit or delete custom templates
+1 custom template
+{1} custom templates
+✓ signed
+✍ Signature
+List (no options)
+Dropdown (no options)
+Send to AI app (with prompt)
+Send to AI app (without prompt)
+Copy AI prompt only
+No prompt text set – Settings › Sharing settings.
+AI prompt
+AI prompt copied.
+No templates yet
+1 template
+{1} templates
+No text – the button copies nothing
+No text – file only
+{1} (default)
+Leave empty = file only, no text
+Text copied to the clipboard
+Text for the new AI chat (empty = no text)
+When you tap “{1}”, this is only copied to the clipboard – no app opens.
+When you tap “{1}”, this is placed in the input field of the new chat (and is also on the clipboard).
+Choose template …
+Save as template …
+Text for “{1}”
+Choose template
+No templates yet. Enter text and tap “Save as template …”.
+Manage …
+Empty text – nothing to save.
+Save as template
+Template name (the same name replaces the old template):
+This name belongs to a built-in template.
+Template “{1}” saved.
+Templates for “Copy AI prompt only”
+Templates
+No templates yet.
+(no text)
+Template text
+Continue …
+Free
+There are no embedded images on these pages.
+Freeform
+Snip
+Drag a frame around the area
+Draw an outline around the area
+Tap an outlined image.
+The image could not be read.
+Saving not possible.
+{1} saved: Pictures/PDF Reader ({2}×{3})
+Share image
+no output stream
+Answer
+Edit hidden answer
+(no answer stored)
+No text selected.
+No browser found.
+AI prompt
+Passed to {1}.
+{1} app not found – please choose it in the share menu.
+ The text is on the clipboard.
+No app installed that accepts highlighted text.
+No app selected ({1} available)
+{1} could not open the text.
+Choose apps to show in the selection menu (⋮). The highlighted text is passed to the app and opened there.
+Manage apps
+Write directly on the page
+CANCEL
+Color – palette, favorites, recently used colors, or color wheel with hex input
+Border color – color of the line or frame
+Opacity in % – tap the value to type it in
+Stroke – line width in pt
+Pressure – stroke width follows the pressure of the stylus
+Fill color – inside area (also “no color”)
+Stroke style – solid, dashed or cloud edge
+Stroke style – solid or dashed
+Line start and line end – none, open or closed arrow, reversed arrow, crossbar, circle, diamond, square, slash
+Presets – four saved styles in the bottom toolbar; tapping switches, and every style change is saved in the active preset
+Text color (Aa)
+Background color of the box (also “no color”)
+Text size in pt
+Font – Sans, Serif, Mono or custom font (TTF/OTF)
+Alignment – left, center, right, and top, middle, bottom
+Extended text format – bold, italic, underlined
+Open style: long-press the icon in the toolbar, or tap “Style” in the annotation’s quick menu.
+ (frame)
+ (default: yellow, turquoise, green, red)
+Field name and options – when creating; can be changed later via the field’s quick menu
+Colors text in the background – like a highlighter on paper.
+Drag the stylus over the text (with a finger: long-press and drag). Works in reading mode and page view and follows the characters, even in justified text. Tapping a highlight opens its menu (Copy, Read aloud, Search, Note, Type, Delete …).
+Handles at the start and end of a selected highlight enlarge or shrink it.
+Highlighter for vocabulary (French): the highlight’s note is the base form of the word (e.g. “frugaux” → “frugal”).
+Drag over a word or phrase like the highlighter. The base form is saved automatically as the note – optionally looked up online in Wiktionary.
+Color – fixed (default yellow); can only be changed under Settings › Annotations › “Language-learning highlighters (vocabulary, quote, phrase)”
+Look up base form online – switch on or off there as well
+“Convert note to highlighted text” in a highlight’s menu turns it into a quote highlight.
+Highlighter that writes the highlighted text unchanged into the note.
+Drag over the text like the highlighter; the text is saved unchanged as the note.
+Color – fixed (default orange); can only be changed under Settings › Annotations › “Language-learning highlighters (vocabulary, quote, phrase)”
+“Convert note to base form” in a highlight’s menu turns it into a vocabulary highlight.
+Highlighter for phrases: as with the quote highlighter, the note is the highlighted text, unchanged; its own color distinguishes phrases from single words.
+Drag over the phrase like the highlighter; the text is saved unchanged as the note.
+Color – fixed (default light blue); can only be changed under Settings › Annotations › “Language-learning highlighters (vocabulary, quote, phrase)”
+Underlines text.
+Drag the stylus over the text – in reading mode and page view.
+A highlight’s type (highlighter, underline, strikethrough, squiggly underline) is changed in its style sheet.
+Strikes through text.
+A highlight’s type is changed in its style sheet.
+Places a squiggly underline under text – e.g. for errors or questions.
+Highlighter that also works on scans without a text layer.
+In page view, drag over the line. If there is a text layer, the text is highlighted; otherwise the tool highlights the dark strip of the line under the stroke (image analysis).
+Pen and highlighter in one: a stroke over text becomes a text highlight, elsewhere it stays a freehand stroke.
+In page view, just write or swipe over text – the tool decides by itself.
+INK tab: {1}; {2}; Opacity; Pressure; Presets
+TEXT HIGHLIGHT tab: Type (highlighter, underline, strikethrough, squiggly underline), Color, Opacity
+Write and draw freehand.
+In page view, write with the stylus; the finger scrolls (with the setting “Draw with finger” the finger draws too, and you scroll with two fingers). Strokes made in quick succession are merged into one annotation.
+ (default: red, green, blue, black)
+Wide, semi-transparent freehand stroke – like a highlighter, but independent of the text (e.g. for images or scans).
+In page view, paint over the desired spot.
+Deletes annotations by passing over them.
+Pass over freehand strokes, shapes or highlights – also in reading mode (highlights). One erasing stroke counts as one undo step.
+Stroke – size of the eraser circle
+Erase ink only – protects highlights and shapes
+Ink eraser mode – Pixel (only the parts passed over) or Stroke (whole strokes)
+Presets – four eraser sizes
+Depending on the setting, the stylus also erases with the button held down (Settings › Stylus › “Hold stylus button”).
+Draws a rectangle.
+In page view, drag diagonally. Then move, resize or comment on it.
+Hidden answer: a colored box that shows the stored answer only when tapped – no keyboard and no new window.
+Drag a box and enter the answer. Later, a tap on the box is enough; tapping beside it, turning the page or Back closes the answer again. The pencil in the answer card opens “Edit answer”.
+Color – border and fill of the box
+In the PDF, the hidden answer is a rectangle with a note (subject “Spoiler”); other programs show the answer as a note.
+Draws an ellipse or a circle.
+Drag in page view; then move or resize it.
+Draws a straight line.
+In page view, drag from start to end. With “Smart snapping” it snaps in 15° steps.
+Draws an arrow.
+In page view, drag from start to tip; with “Smart snapping” it snaps in 15° steps.
+Draws a closed polygon.
+Tap point by point. The toolbar then shows “DONE | ↶ ↷”: ↶ undoes the last point, ↷ restores it. DONE, a double tap or tapping the first point closes the shape.
+Draws an open polyline made of several segments.
+Tap point by point; DONE or a double tap finishes. ↶ undoes the last point.
+Cloud shape to emphasize an area (e.g. corrections in plans).
+Tap point by point around the area; DONE or a double tap closes the cloud.
+Text in a box with a border.
+Drag a frame or tap a spot, then enter the text in the card (↙ in the card: keep writing directly on the page). The box grows with the text.
+Callout: text box with a leader line and arrow pointing to a spot.
+Drag from the arrow tip to the text box (or tap) and enter the text. The arrow tip and bend can be moved afterward.
+Sticky note: a small icon on the page with a comment behind it.
+Tap a spot and enter the comment. Tapping the icon shows or edits the note.
+Icon – Comment, Note, Help, Insert, Key, Paragraph, New paragraph, Star, Checkmark, Cross, Circle, Arrow
+Insert mark (^): marks a spot in the text where something should be added; the text to add is attached as a comment.
+In page view, tap between two letters – the mark snaps to the text position – and enter the text to insert.
+“Replace” in the selection menu combines strikethrough and an insert mark with new text.
+Write free text on the page without a border.
+Tap a spot (or drag a frame) and enter the text in the card. ↙ at the bottom left of the card writes directly on the page instead and remembers this mode; ↖ next to the text switches back to the card.
+Write text directly on the page – also under Settings › Annotations
+Like “Insert text”, but always directly on the page – without an input card.
+Tap a spot and start typing; font, size and color are as on the page. Tapping elsewhere, Back or switching tools saves; empty text is discarded. ↖ next to the text opens the card for this text.
+The remembered mode of “Insert text” is not affected by this.
+Single-line text with fixed character spacing – for box fields (comb fields) such as postal code or customer number.
+Tap a spot and enter the text; the field grows with the text. Adjust the spacing so that each character sits in one box.
+Character spacing in pt
+Places a date using a calendar.
+Tap a spot and choose the date in the calendar (OK). “Edit date” in the quick menu opens the calendar again.
+Date format – e.g. 11/16/2026, November 16, 2026, 2026-11-16 (changing it rewrites the date)
+Places a checkmark ✓ – for filling in forms.
+Tap a spot – also with the finger.
+Places a cross ✗ – for filling in forms.
+Places a dot ● – for filling in forms.
+Inserts an image from your files onto the page.
+Tap a spot or drag a frame and choose an image. Then move it and scale it proportionally at the corners.
+Places a stamp such as APPROVED, CONFIDENTIAL, DRAFT, REJECTED or SIGN HERE – or a custom one.
+Tap a spot or drag a frame. On the “Stamp” page, choose under STANDARD or CUSTOM; “+” creates a custom stamp (text, date, time, shape, color).
+Places your handwritten signature (visual only, not a digital certificate signature).
+Tap a spot or drag a frame and choose a saved signature – or “Create”: draw, type or use an image, and save it if you like. “Manage” deletes saved signatures.
+Creates an empty signature field (form field). Tapping the field later places a signature.
+In page view, drag a frame.
+Text redaction: permanently removes text from the PDF.
+Drag over the text – the areas are only marked at first (red outline). Only “APPLY” at the front of the “Redact” toolbar (or “Redact” in the quick menu) permanently removes text and pixels after confirmation.
+Fill color of the redaction
+Delete replacement text and marking – in the preview of a marked area
+Once applied, redaction cannot be undone.
+Creates a fillable form text field (AcroForm) – also fillable in other programs.
+Drag a frame or tap a spot – the field is created immediately (name set automatically) and shows the quick menu: Style, Properties (name, multiline), Delete. Later, tap the field and type directly into it; tapping elsewhere saves, “Continue” on the keyboard jumps to the next field. To edit an existing field, tap it with the tool active.
+Font – Sans (Helvetica), Serif (Times) or Mono (Courier), so every program displays the field the same way
+Creates a checkbox (form field).
+Tap a spot (finger or stylus) – the box is created immediately without asking for a name and is selected: dragging inside moves it, dragging an edge resizes it. Later: a tap checks it, a long-press selects it (move, size, Properties with the name, Delete).
+Creates a radio button. Fields with the same group name form a group in which only one can be selected.
+Tap a spot – the field is created immediately in the most recently used group (initially “Radio button”). To change the group name: long-press › Properties.
+Creates a list field – as a dropdown (one row with ▾) or a list (all options visible one below the other, directly tappable).
+Drag a frame or tap a spot – the list is created immediately, without asking for a name and without options. Options, name and “As list instead of dropdown”: long-press › Properties (tapping an empty list offers this too).
+Measures a distance; the measured value appears as a label on the line.
+In page view, drag from start to end.
+Unit (mm, cm, m, in, ft, pt) and scale 1 : x – also under Settings › Annotations › Measure
+Measures the perimeter or the length of a polyline.
+Tap points; a double tap or DONE ends the measurement.
+Unit and scale 1 : x
+Measures an area.
+Tap the corner points; a double tap or DONE closes the area and shows the value.
+Selects several annotations at once.
+In page view, drag a rectangle around the annotations. The toolbar then offers Delete, Flatten and Done.
+Like multi-select, but with a freehand outline.
+Draw freely around the desired annotations; then Delete, Flatten or Done.
+Area redaction: mark a rectangular area – text, images, scans – for redaction.
+In page view, drag a rectangle; it appears with a red dashed outline. Tap the marking: REDACT, Style, Replacement text, Delete. “APPLY” at the front of the toolbar permanently redacts all markings.
+ (black, white, gray, red)
+Page redaction: mark entire pages for redaction.
+Tap the tool. In the dialog, choose “Mark current page” or “Mark a specific page range” (from – to) and MARK FOR REDACTION. The pages get a red frame; “APPLY” redacts them permanently.
+Fill color – as with area redaction
+Redaction by search: find all occurrences of a word, name or number and mark them for redaction.
+Tap the tool and enter the search term. Check the matches (with chapter, page and text excerpt) individually or with “Select all”, then MARK FOR REDACTION. “APPLY” redacts permanently.
+⋮ next to the search field – match case, whole words only
+Fill color – as with text redaction
+Link: a rectangle on the page that opens a website or jumps to a page in this PDF.
+Drag a rectangle, then choose “Link to a website” (address, also from templates) or “Link to a page in this PDF” (page number) and OK. Tapping a link asks “Open web page?” or jumps to the page. To edit or delete: tap the link with the link tool active.
+Frame color
+Stroke – frame width in pt (0 = no visible frame)
+Website templates – saved addresses in the link dialog (▾ Templates) and under Settings › Annotations › “Website templates for links”
+Text link: link existing text on the page to a website or a page in this PDF – the text turns blue (website) or purple (page).
+Drag the stylus over the text (a tap = one word), then choose “Link to a website” or “Link to a page in this PDF”. Tapping follows the link; a long-press selects it (Edit link, Open, Color, Delete). When the stylus hovers over the text, the target appears small and slightly transparent (long addresses shortened).
+Colors – Settings › Annotations › “Link colors” (default blue and purple)
+Color of a single link – quick menu › Color
+Website templates – as with the link tool
+In the PDF, a normal link over the text lines; other programs follow it too.
+Camera: scan paper pages and insert them after the current page.
+Tapping opens the document scanner (Google Play services): hold the page in the frame – “Auto capture” triggers by itself, “Manual” with the shutter button. Then crop, rotate, filter, clean up; add more pages with +. “Continue” shows the pages for review (Rotate left, Rotate right, Delete), “SAVE” inserts them.
+No settings – image quality as delivered by the scanner (JPEG)
+Without Play services, the camera app opens for a single photo. Undo via the arrow.
+Snapshot as JPEG: save an area of the screen as an image.
+Choose the mode at the bottom: Rectangle (drag a frame), Free (draw an outline, everything outside turns white) or Images (embedded images on the visible pages are outlined – tapping saves the image at its original resolution). Saved to Pictures/PDF Reader, with “Share” in the notice.
+Mode – Rectangle, Free or Images (bottom toolbar)
+Rectangle and Free save at screen resolution, as you see it (with annotations).
+Detect form fields: makes a non-fillable form fillable.
+Tapping searches all pages for lines to write on, underscores (____), dotted rows and small boxes, and suggests text fields and checkboxes. The list shows each find; “Create” creates the selected fields.
+None – afterward the fields can be moved, resized and renamed like any others
+Detection works offline, based on the page’s drawing; scanned forms (image only) contain no lines to detect.
+PDF to Word: text and paragraphs as an editable Word document (.docx).
+PDF to PowerPoint: each page as a slide (.pptx).
+PDF to Excel: text in rows and columns (.xlsx), one sheet per page.
+PDF to JPG: pages as images (.jpg).
+PDF to PNG: pages as images (.png).
+PDF to PDF/A: archive version (PDF/A-2b) with color profile and labeling.
+PDF to HTML: text and images as a web page (.html).
+Tap, choose pages (a page range like “1-3,5” or tap thumbnails) and “CONVERT”. Choose a destination; multiple images go into a ZIP file. Everything happens offline on the device.
+Resolution (96, 150, 300 dpi)
+No others
+Text, headings and images are carried over; complex layouts (columns, table borders) are simplified.
+The slides show the pages as images – they are editable as images, not as text.
+The file is strictly compliant only if all fonts are embedded – otherwise the app tells you.
+Record audio: record a voice note with the microphone and place it on the page as a speaker.
+Tap a spot (allow the microphone the first time). The recording bar appears at the bottom: ● records, ■ stops, ▶ plays, ✓ inserts, ✕ discards. Tapping the speaker: Play, Export, Style, Delete.
+In the PDF as a sound annotation (16-bit, 22.05 kHz) – other PDF programs such as Acrobat play it; the app also lists it under “Attachments”.
+Attachment: embed any file (PDF, image, audio …) on the page as a paper clip.
+Tap a spot and choose the file. Tapping the paper clip: Open or Play, Export, Style, Delete. All attachments are also listed in the “Attachments” tab.
+Audio button: a button (▶ with a caption) that plays audio when tapped – an audio attachment of this PDF or an audio file from the device.
+Tap a spot or drag a frame, then choose the audio. Tapping the button plays (tap again to stop). A long-press selects it: move, resize at the edge, “Choose audio”, “Caption”, Style, Delete.
+In the PDF, a link with button appearance; a file from the device is embedded at the button (then also listed under “Attachments”). Other apps show the button but do not play anything.
+Select.
+Tap an annotation.
+Page view only – in reading mode, tapping switches there.
+In reading mode and page view.
+\nToolbars: {1}, All.
+HOW TO USE
+SETTINGS
+No style settings of its own.
+Open style: long-press the icon in a toolbar.
+TIP
+WHERE
+All tools at a glance ›
+Tools at a glance
+Tap to see how the tool works and its settings. Close with Back.
+Group {1}
+Edit favorites
+Edit {1}
+Edit {1}
+Toolbar tools
+Press, hold and drag the tool here
+Press, hold and drag the tool to change the order
+Delete toolbar
+Smart
+Highlighter
+Character spacing
+Signature field
+Multi-select
+List field
+Sticky note
+Form
+Base form
+Eraser
+insert
+Ctrl + F
+F3 / Ctrl + G
+Next match (Shift = previous)
+Ctrl + Z
+Ctrl + Y / Ctrl + Shift + Z
+Ctrl + S
+Ctrl + P
+Ctrl + O
+Open PDF in new tab
+Ctrl + W
+Ctrl + Tab
+Next tab (Shift = previous)
+Ctrl + Plus / Minus / 0
+Zoom / Reset (page view)
+Page Up / Page Down / Space
+Page back / forward
+Home / End
+Start / End
+Ctrl + L
+Go to page
+Ctrl + M
+Reading mode ↔ page view
+Ctrl + B
+Add bookmark
+Ctrl + E
+Toolbar on/off
+Esc
+Deselect / put tool away
+Del
+Delete selected annotation
+Ctrl + C / Ctrl + V
+Copy selection / Insert annotation
+Highlighter, underline, strikethrough, squiggly
+Pen, marker, eraser
+Rectangle, ellipse, line, arrow
+Text, note, image
+Ctrl + /
+This overview
+Keyboard shortcuts
+Customize toolbars
+Tap a toolbar to edit it (tools on/off, order). “Favorites” is your personal toolbar. At the top of the toolbar you can switch between toolbars.
+Single row
+Two rows
+Display
+Use
+Toolbars
++ Custom toolbar
+Name, e.g. Study
+New toolbar
+Vocabulary highlighter
+Quote highlighter
+Phrase highlighter
+Smart highlighter
+Smart pen
+Freehand highlighter
+Hidden answer (spoiler)
+Callout
+Insert text directly
+Spaced text
+Area redaction
+Page redaction
+Redact by search
+Record audio
+Camera
+Snip as JPEG
+PDF to Word
+PDF to PowerPoint
+PDF to Excel
+PDF to JPG
+PDF to PNG
+PDF to PDF/A
+PDF to HTML
+Form text field
+Distance
+Perimeter
+Area
+Lasso select
+Select
+Fineliner black
+Ballpoint pen blue
+Felt-tip pen red
+Marker yellow
+Marker green
+Yellow (classic)
+Translation
+As note (original = translation)
+Translation not possible – {1}.
+no connection
+\n(Fallback – {1})
+Mark current page: {1}
+Mark a specific page range
+First page
+Last page
+Mark redaction
+Enter a page range from 1 to {1} (from ≤ to).
+{1} marked for redaction – APPLY redacts permanently
+{1} pages
+Address
+Link to a page in this PDF
+Page number (1 - {1})
+▾ Templates
+Please enter an address.
+Enter a page number from 1 to {1}.
+Save address as template …
+Manage templates …
+Open web page
+Do you want to open the page at {1}?
+{1} created
+{1} “{2}” created – tap to fill in
+Fill in
+Text size (pt)
+Serif (Times)
+Mono (Courier)
+Text color
+Style: {1}
+Field style changed
+Group name
+Field name
+Group name (same name = same group)
+Multiline
+One option per line
+As list instead of dropdown
+List: all options are shown one below the other in the field and are tapped directly.\nDropdown: a single row with ▾ – the options appear only when you tap it.
+List field changed
+Field changed
+Form field
+Field “{1}” deleted
+Link color
+Clear history
+Please enter a page from 1 to {1}
+Audio file from device …
+Audio button: choose audio
+This PDF has no audio attachments yet – choose an audio file from the device.
+Choose file …
+The audio file could not be read.
+The linked audio was not found – long-press the button → “Choose audio”.
+Button label
+Nothing to undo.
+Signature field created
+{1} created – drag to move, drag the edge to resize
+Choose stamp
+Manage stamps
+Custom stamps (long-press: edit, duplicate, delete)
+Built-in stamps (long-press: duplicate)
++ New stamp
+Duplicate (edit as custom stamp)
+CHECKED
+Text, e.g. APPROVED
+Second line (optional)
+Stamp text
+Second line
+Placeholders: {datum}, {zeit}, {autor} (author from settings)
+Color wheel …
+Choose signature
+No saved signatures yet.
+Draw
+Type
+Font (add your own handwriting fonts as TTF/OTF via the style sheet of the text field):
+Choose image file
+Please sign first or choose an image.
+This list field has no options yet. Enter options? (Later: long-press the field → “Properties”.)
+Enter options
+Custom value …
+Next ›
+This document has no fillable fields.
+No form fields found.
+Flatten form fields?
+The {1} form fields will be embedded in the pages with their current values and can no longer be filled in afterward. The change is written to the PDF (Undo via ⋮ is possible while the file is open).
+Flatten
+Form flattened
+No redactions marked. Use the “Redact” tool, or select text → “Redact”.
+Apply redaction?
+Apply {1} redactions permanently?
+Text, pixels and annotations under the areas will be permanently removed from the PDF and the areas filled (with replacement text if set). This cannot be undone; app backups of this file with the old content will be deleted.\n\nTip: use “Save copy as …” first if you want to keep the original.
+Apply
+Redacted: {1} characters, {2} image(s), {3} annotation(s)
+The redaction could not be applied securely.
+Share PDF
+{1}_copy.pdf
+Copy saved: {1}
+Creating {1} …
+No snip
+{1} saved: {2}
+Annotated pages
+No pages with annotations found.
+{1} page(s)
+High (150 dpi, good quality)
+Medium (110 dpi)
+Strong (72 dpi, smallest file)
+Copy with reduced file size
+Reduced-size copy
+{1} image(s) downsized
+Cropped copy
+no page was cropped
+{1} page(s) cropped
+Repeat password
+The copy can only be opened with this password. The original remains unchanged.
+Password-protected copy
+protected
+The home screen does not support shortcuts.
+The shortcut could not be created.
+Saved
+INK
+TEXT HIGHLIGHT
+Type
+Border color
+Background color
+Fill color
+Text size
+Pressure
++ Add font …
+Horizontal alignment
+Center
+Vertical alignment
+Icon selection
+Erase ink only
+Pixel
+Ink eraser mode
+Stroke style
+Solid
+Dashed
+Line start
+Line end
+Date format
+Rich text format
+Bold
+Italic
+Underlined
+Font style
+More settings
+Preset {1}
+Presets
+None
+Open arrow
+Closed arrow
+Open arrow (reversed)
+Closed arrow (reversed)
+Bar
+Diamond
+Square
+Slash
+No color
+Add current color to favorites
+Hex color value
+Toolbar on/off, keyboard shortcuts, full screen, screen lock, save location for new files, reading mode data
+Single-row toolbar
+Tools in one row (off: two rows).
+Full screen mode
+Open documents in full screen; toolbars appear after a tap.
+Keep screen on
+The screen stays on while you read.
+Remember last page
+Open documents at the last position you read.
+Feature tips
+Show short usage hints and confirmations at the bottom.
+Toolbars and controls
+Show/hide toolbar
+On: the reader shows the toolbar. Off: only “View”. In the reader you can also toggle it via the toolbar name at the top.
+Scrollbar in reading mode
+Also show the round scroll handle on the right edge in reading mode (default up to V22).
+Overview for a connected keyboard (in the reader also with Ctrl + /).
+Save location for new files
+Default location
+Choose folder
+Applies to copies, extracted and split pages, merged and new PDFs, “Export annotated pages” and images as PDF. The highlight export has its own location (Annotations › Highlight export).
+All files access
+Prepare reading mode
+Folder for reading mode data
+Store reading mode data in app storage again
+Data already saved in the folder stays there.
+Preparation reads the text of all pages and runs in the background – page view stays usable meanwhile. The result is saved: the next time you open the same PDF (even after restarting the app), reading mode is available instantly. PDFs up to 30 pages are always prepared right when opened.
+Delete reading mode data
+Reading mode will be rebuilt from the PDF the next time you use it (app storage and chosen folder).
+Backup copy before first save
+The original PDF is copied to app storage once per session (the last 15 are kept).
+About
+Customization
+Toolbars, selection menus and extended menus (⋮) in page view and reading mode
+Toolbars
+Edit and reorder toolbars, create custom toolbars, single or two rows.
+Reverse toolbar order
+On: hand icon at the far right, move handle (6 dots) at the far left, with the tools in between in reverse order. Can also be toggled via the move handle’s menu.
+Menus in page view
+Customize page view selection menu …
+Buttons of the menu shown when text is selected: long-press and drag to reorder, add, remove.
+Customize page view extended menu …
+Commands behind “⋮” in the selection menu: long-press and drag to reorder, add, remove.
+Menus in reading mode
+Customize reading mode selection menu …
+Buttons of the menu shown when text is selected in reading mode: long-press and drag to reorder, add, remove.
+Customize reading mode extended menu …
+Commands behind “⋮” in the reading mode selection menu.
+Page view mode, page turning, “Attachments” tab, reading mode, background
+Page view mode
+Turn page on touch
+In page-by-page display with toolbars visible, a tap at the edge turns the page. By default, tapping toggles full screen.
+Smooth freehand strokes
+Display freehand drawings with smooth curves (off: exact points).
+Always show “Attachments” tab
+Off: the “Attachments” tab (next to Bookmarks, Outline, Annotations) appears only for PDFs with attachments.
+Notify about attachments on open
+On: when you open a PDF with attachments, “This PDF contains … View” briefly appears at the bottom. Off (default): no notice; the attachments are in the “Attachments” tab.
+Reading mode
+Font size (sp) – you can also pinch to zoom
+Line spacing (%)
+Page margin (dp)
+Justified text
+Images of the PDF in place within the text. Tap: full screen with zoom (thumbnails: expand).
+Image size
+Image size in percent (for “Adjustable in percent”)
+Tab bar
+Show tab bar
+When enabled, the tab bar appears in the viewer. Otherwise, tabs can be reached via the numbered box at the top right.
+Editing, author, measuring, export
+Continuous editing
+The tool stays active after an annotation. Off: back to “Page turning”.
+Auto-select annotations
+Newly created shapes are selected so you can adjust style and size right away.
+Website templates for links …
+Saved addresses for the link tool (in the link dialog under ▾ Templates): add, edit, delete.
+Link colors …
+Text color of text links: website (default blue) and page in the PDF (default purple).
+Type text directly on the page
+“Insert text” and “Edit text” without an input card: type the text in place, tap elsewhere to save. Switch with ↙ in the card, with ↖ on the page. The “Insert text directly” tool always types directly.
+Copy annotation text
+For selected highlights, copy the annotation text to the clipboard instead of the highlighted text (off: highlighted text).
+Copy annotated text to note
+The highlight’s text is automatically placed in the annotation’s note.
+Smart snapping
+Lines and arrows snap in 15° steps; shapes snap to text lines and page edges.
+Align form fields to text lines
+When moved, a form field snaps between two pieces of text on the same line (line height, distance to the text before and after); a red line shows the line.
+Opacity of new highlighters (%)
+Annotation author
+Save to PDF file automatically
+Writes changes to the PDF, also when closing a tab and when the app goes to the background. Off: changes stay in the app. You can save manually via the menu.
+Language-learning highlighters (vocabulary, quote, phrase)
+Three highlighters for language learning. Vocabulary highlighter: the note becomes the base form of the highlighted word (French, e.g. s'étale → s'étaler). Quote highlighter: the note is the highlighted text, unchanged. Phrase highlighter: like the quote highlighter, with its own color for phrases. Each tool has a fixed color that can only be changed here.
+Vocabulary highlighter color
+Quote highlighter color
+Phrase highlighter color
+Note of the other text tools
+Look up base form online
+Vocabulary highlighter and “Convert note to base form”: look up words the offline dictionary doesn’t know in the French Wiktionary (only the word is sent).
+Offline dictionary for French (about 250,000 word forms): “Lemmatization Lists” by Michal Boleslav Měchura (ODbL) and simplemma (MIT).
+Measure
+Scale 1 : …
+1 = original size, 100 = plan at 1:100 scale
+Annotation export layout
+Title line at the top of the first page of the export.
+Number and type of the annotation with a divider line above the text.
+Off: no page headings, annotations numbered continuously.
+Highlight export
+Save location for “Export highlights”
+Choose export folder
+File name suffix
+Default text for new outline entries, custom templates, expanding, outline when merging
+Default text when creating outline entries
+Custom templates …
+Keep expanded
+After you tap a child entry, its parent stays expanded the next time you open the outline. Off: the outline opens collapsed again.
+Colors: each top-level outline entry has its own color (dark in the outline). Its child entries share the same base color, getting lighter with each further level – in the outline and as the page number in the page overview.
+Outline behavior when merging
+Outline of the merged PDF
+With the options that use top-level entries, each entry jumps to the start of its file; the file’s own outline appears below as child entries.
+Stylus as pen, finger, highlight mode, default stylus tool
+Stylus as pen
+The stylus highlights and draws without holding a button – also in reading mode. The finger scrolls and zooms.
+Draw with finger
+When a tool is selected, the finger also draws/highlights (scrolling then uses two fingers).
+Default stylus tool
+Stylus tool
+Hold stylus button
+Press stylus button briefly
+Press briefly while the stylus hovers over the screen. If Air Command opens instead on Samsung devices, turn off opening Air Command with the button in the Samsung settings under “S Pen”.
+Palm rejection
+Finger touches are ignored while the stylus is on the screen.
+Highlight mode
+Magnifier when dragging handles
+Shows the text under the stylus/finger enlarged.
+Highlight with finger
+Long-press and drag also highlights.
+Snap to word boundaries
+Partially covered words are highlighted completely.
+Include punctuation
+Periods, question/exclamation marks and quotation marks directly at the edge are highlighted too.
+Merge overlapping highlights
+Same color: combine into one highlight. Different color: recolor the covered part.
+Finger long-press
+Sharing settings
+Target app (ChatGPT, Claude, Gemini) and texts for “Send to AI app (with prompt)”, “Send to AI app (without prompt)” and “Copy AI prompt only”, templates, apps for selected text
+AI app
+“Send to AI app (with prompt)” goes to
+“Send to AI app (without prompt)” goes to
+Texts
+Text for “Send to AI app (with prompt)”
+Text for “Send to AI app (without prompt)”
+The text appears in the input field of the new chat in the chosen app (ChatGPT, Claude or Gemini) and is also on the clipboard – if an app doesn’t accept it, just paste it. Empty = file only, no text. Templates are available in both texts.
+Send selected text to apps
+Manage apps …
+The chosen apps (e.g. “Ask ChatGPT”, “Ask Claude”, “Ask Gemini”, DeepL) appear in the selection menu under “⋮”. Tapping passes the selected text to the app, which opens it directly.
+Text for “Copy AI prompt only”
+The button only copies this text to the clipboard – no app opens and no file is shared. The templates here apply only to this button.
+Target language, provider (DeepL, Mistral, Google Translate)
+Target language
+Provider
+DeepL API key
+For DeepL only: free key at deepl.com/pro-api (DeepL API Free).
+Free, no credit card: console.mistral.ai → create an account, confirm your phone number by SMS → “API Keys” → create a key and paste it here.
+Order: chosen provider, then Mistral, then Google Translate. If a key is missing or a quota is used up, the next one takes over automatically. Mistral translates with AI (usually more natural than Google); on the free plan, Mistral may use the texts to improve its models (can be turned off in your Mistral account). Luxembourgish is always translated by Google.
+Translating requires an internet connection. Only the selected text is transmitted, never the PDF.
+AI assistant
+Questions about the document, summarize as note, automatic outline – provider (Mistral, Gemini), key, model, language
+Same key as for “Translate”. Free, no credit card: console.mistral.ai → create an account, confirm your phone number by SMS → “API Keys” → create a key and paste it here.
+Mistral model
+Free, no credit card: aistudio.google.com → sign in with a Google account → “Get API key” → create a key and paste it here. Gemini answers when Mistral declines (e.g. free quota used up, error 402).
+Gemini model
+Language of answers and summaries
+Confirm before every send
+Otherwise just a notice the first time.
+Summarize as note
+Custom extra instruction
+Added to every summary, e.g. “Also list the most important vocabulary with translations.”
+Access: ⋮ › AI assistant, in the outline (long-press an entry, or “Summarize” in the outline editor) or in the selection menu for selected text. The note (purple sticky note) is placed at the start of the section and appears in the annotation list and the annotation export.
+Refine with AI
+Off: headings are detected on the device only (font size, bold, numbering) – nothing is sent. On: Mistral sorts the detected heading lines.
+Clear question history for all documents
+Privacy
+Only text from the PDF is sent (when asking, the chosen range, or the relevant passages for large documents), never the file. On the free Mistral plan, Mistral may by default use requests to improve its models; this can be turned off in the Mistral console under “Privacy”. On the free Gemini plan, Google may use inputs to improve its products; humans may also read them. Both free plans have quotas (Mistral: error 402 when the monthly quota is used up). Claude or ChatGPT subscriptions can’t be used here (their APIs are billed separately); for that there is “Hand over to ChatGPT/Claude”.
+Read-aloud language
+Debug log
+Logging on/off, view logs (troubleshooting)
+Logging
+View logs …
+View, copy or share the app’s activity (troubleshooting)
+Search files (name)
+Clear search term
+Previous match
+Next match
+Match list
+Show/hide toolbars (full screen)
+Tap points
+Pause/Resume
+1.0×
+Stop reading aloud
+Stop playback
+Search settings
+Colors
+Organize by sections (title + link, bookmarks)
+Each section on a new page
+Color bars at the edge
+Include my own notes
+Show source page number
+No annotations yet.\n\nDrag the stylus across the text to highlight it – or long-press a word with your finger.
+Highlighter ▾
+More highlight actions
+Note (highlighted text – freely editable)
+Handles
+Stylus tool
+Stylus highlights automatically (finger scrolls)
+Finger: long-press and drag to highlight
+Older logs
+Grid/List
+Sort …
+Filter by file type …
+Preview size …
+New folder …
+New blank PDF …
+Convert images to PDF …
+Merge PDFs …
+All files access …
+App settings
+Exit
+Filter
+With annotations
+Without annotations
+Summarize current chapter
+Summarize chapter …
+Identical copy
+Flattened copy
+Permanently cropped copy
+Open in another app
+Export annotated pages
+Organize pages (move, rotate, delete, crop …)
+Insert pages (blank, from PDF, from image) …
+Extract pages (new PDF) …
+Merge with other PDFs …
+Edit outline …
+Fill, sign, redact
+Manage signatures …
+Manage stamps …
+Fill in form (next field)
+Flatten form fields …
+Apply redactions permanently …
+Display settings
+Add to home screen
+Bookmark this page …
+Annotation list with filters
+Page overview
+Layers (OCG)
+Undo page change
+Paste annotation
+Save to PDF now
+Stylus highlights automatically
+Open another PDF (new tab)
+Close this tab
+File browser
+Eraser (delete highlights)
+Scroll
+Select text (selection menu)
+Web search (Google)
+No special function
+Eraser on/off
+Stylus: Browse ↔ Highlight
+Underline selection
+Strike through selection
+Search the web for selection (Google)
+Translate selection
+No function
+Automatic: Mistral, Gemini if declined
+Mistral only
+Google Gemini only
+Automatic (current Flash, otherwise Flash-Lite)
+Gemini 3.8 Flash
+Gemini 3.6 Flash
+Gemini 3.5 Flash-Lite
+Automatic (best model the plan allows)
+1 level
+2 levels
+3 levels
+DeepL (free API key required)
+Mistral AI (free key, no credit card)
+Google Translate (free, no key)
+Keep unchanged
+Don’t keep any outline (delete existing)
+One top-level entry per file with the file name, its outline below
+As above, with a number before it (“01. File name”)
+As above, number only (“01”, “02” …)
+Original (share of page width as in the PDF)
+Fitted (column width)
+Expandable thumbnail preview (tap to expand)
+Adjustable in percent of original size
+Sans serif
+Serif
+Ask every time
+Fixed folder
+Next to the original PDF (requires “All files access”)
+Handles: pre-select, then enlarge/shrink the range with handles
+Stroke: dragging the stylus across text highlights immediately (as in V1)
+Select text (copy, highlight, read aloud …)
+Highlight immediately (as in V1)
+Vocabulary highlighter
+Quote highlighter
+Smart highlighter (also scans)
+Pen (freehand)
+Polygon
+Luxembourgish (if engine available)
+Keep last selected tool
+Fixed tool (below)
+Automatic: only 24 hours after first install
+Always on
+Off
+Highlighted text (previous mode)
+Base form of the word (as “Convert note to base form”)
+On first switch to reading mode
+Right when the file is opened (as up to V32)
+Annotate
+Fill & Sign
+Prepare form
+Pens
+Convert
+Explanation
+Sans
+Serif
+Mono
+Sans bold
+Sans italic
+Serif italic
+Pen
+Dot
+Chinese
+Hindi
+Arabic
+Bengali
+Russian
+Urdu
+language not supported
+Two views of every PDF
+In reading mode the text flows like in an e-book – font size, line spacing and colors are yours to choose. Page view shows the original pages. The button at the top switches between the two at any time, and you keep your place.
+Highlight – even in reading mode
+Draw a stylus across the text to highlight it at once; your finger keeps scrolling. No stylus? Long-press a word and choose “Highlight”. The highlighted text is saved automatically as the note of the annotation. All highlights are real PDF annotations that other PDF apps display too.
+Tools for the page
+Page view offers toolbars for annotating, drawing, filling in and signing, preparing forms, measuring, redacting and converting. The “Explanation” tab in the toolbar menu describes every tool, and every toolbar can be edited.
+Pages, outline, files
+Move, rotate, delete, crop and insert pages; merge or split PDFs. The outline (the PDF's bookmarks) can be edited or created automatically. The toolbox on the start screen collects the file tools.
+Translation and AI – only if you want
+The app works offline. Only “Translate” and the AI assistant send text to the internet – never the file. The AI assistant needs your own free API key from Mistral or Google Gemini (Settings › AI assistant).
+Skip
+Next
+Get started
+Choose your language
+Set up
+I use a stylus
+On: the stylus highlights and draws, the finger scrolls. Off: the finger draws with the selected tool; scroll with two fingers.
+Language-learning tools
+Highlighters for vocabulary, quotes and phrases, plus boxes with a hidden answer.
+Send PDF to AI apps
+Menu items that hand the open PDF to ChatGPT, Claude or Gemini together with a saved prompt.
+You can change all of this later in Settings.
+Getting started
+Open a PDF: on the start screen via “Files”, “Recent” or the plus button – or from another app with “Open with”.
+The button at the top of the toolbar switches between reading mode and page view.
+Tap the middle of the document to hide the toolbars and show them again (full screen).
+The ⋮ menu at the top right contains Share, Export, Print, Edit pages and Settings.
+The text is re-flowed. Pinch with two fingers to change the font size; more options are under “View”.
+Images of the PDF appear in their place in the text; tap one to see it full screen.
+PDFs without a text layer (scans) open in page view. Text recognition (OCR) is not included.
+With the stylus: draw across the text. With a finger: long-press, adjust the selection, tap “Highlight”.
+Highlight mode “Handles”: tap a word, then drag the handles. Highlight mode “Stroke”: the stylus stroke highlights at once.
+Tap a highlight to open its menu: color, type, note, copy, translate, delete.
+The list of all annotations is in the sidebar; you can filter and export it there.
+Toolbars: Annotate, Draw, Fill & Sign, Prepare form, Insert, Measure, Pens, Redact, Convert, Favorites, All.
+Tap a tool twice (or long-press it) to open its style: color, opacity, stroke width and four presets.
+“Edit toolbar” at the end of every toolbar adds, removes or reorders tools; you can also create your own toolbars.
+The “Explanation” tab shows what each tool does, how to use it and its settings.
+Forms and signature
+Tap existing form fields to fill them in. “Prepare form” creates new fields or detects writing lines and boxes.
+Draw, type or import signatures and reuse them; add stamps, dates, checkmarks and crosses.
+Mark text, areas, whole pages or search results for redaction. Only “APPLY” removes the content from the PDF for good.
+Pages and outline
+Page overview (grid icon): move, rotate, delete, duplicate, insert, crop and extract pages.
+Edit outline: add, rename, move and color entries; export chapters or delete them together with their pages.
+Toolbox on the start screen: merge and split PDFs, convert images to PDF, change metadata, set password protection.
+Convert and export
+PDF to Word, PowerPoint, Excel, JPG, PNG, PDF/A and HTML – all on the device.
+“Export highlights as PDF” collects all highlighted passages in a PDF of their own.
+View, play and export the PDF's attachments; DjVu files are converted when opened.
+Translation and AI assistant
+Select text and tap “Translate”. Target language and provider are in Settings.
+AI assistant: ask the document questions and get answers with page references, save summaries as notes, create the outline automatically.
+Only text is sent, never the file. The AI assistant needs your own API key (Settings › AI assistant).
+Add-on modules and language
+The language-learning tools and “Send PDF to AI apps” can be switched on and off under Settings › Customization › Add-on modules.
+The interface language is under Settings › General.
+If something does not work
+Cannot save: the file was opened without write permission – choose “Confirm file” or allow “All files access”.
+The debug log (Settings › Debug log) records what the app does if you want it to, and can be shared.
+Help and feature overview
+{1} · Version {2}
+Show introduction
+Change language
+The app will restart so that all texts appear in the new language. Open changes are saved.
+Restart
+Here is an overview of my annotations as a PDF. Summarize the most important points and group them by topic.
+Translate the annotations in this PDF into English and return the result to me.
+Interface language
+What the app can do and where to find it – arranged by area.
+See the short introduction from the first start again.
+Add-on modules
+Highlighters for vocabulary, quotes and phrases, “Convert note to base form” and the “Hidden answer (spoiler)” tool (a box with a hidden answer). When switched off, they appear in no toolbar and no menu; existing annotations are kept.
+The menu items “Send to AI app (with prompt)”, “Send to AI app (without prompt)” and “Copy AI prompt only” and the “AI app” button in the annotation export. They hand the open PDF to ChatGPT, Claude or Gemini together with a saved text.
+Open-source licenses
+Camera: photograph paper pages and insert them after the current page.
+Tap to open the camera app for one photo. The page then appears for review (Rotate left, Rotate right, Delete); “SAVE” inserts it. Tap the tool again for further pages.
+No settings – image quality as delivered by the camera app (JPEG)
+Undo with the arrow.

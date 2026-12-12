@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- V48: app_name, open_label und open_label_djvu kommen aus edition.properties (app/build.gradle.kts). -->
+</resources>

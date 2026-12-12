@@ -1,0 +1,2285 @@
+Mostrar todas las anotaciones
+Ocultar todas las anotaciones
+Aplicar filtro
+Aplicar filtro solo a la lista de anotaciones
+Audio de la página {1}
+Audio de la página {1}{2}
+Adjunto
+Grabación de la página {1}
+Página {1}
+JavaScript eliminado
+Archivos incrustados eliminados (no permitidos en PDF/A-2)
+{1} anotación(es) de adjunto/audio eliminada(s) (no permitidas en PDF/A)
+Fuentes no incrustadas (en rigor, no conformes con PDF/A): {1}{2}
+No hay resaltados para exportar.
+Resaltados
+Resaltados – {1}
+Origen: {1}.pdf · exportado el {2} · {3} 
+Resaltado
+ en {1} secciones
+Nota: 
+{1}_resaltados
+Resaltados de {1}.pdf – {2} pasajes
+Casillas
+Caracteres de casilla
+Marco
+Línea
+Guiones bajos
+Línea de puntos
+Campo
+Campo{1}
+Firma
+Casilla de verificación
+Botón de opción
+Selección
+Campo de texto
+Los campos de formulario siguen existiendo tras el acoplamiento.
+Alemán
+Francés
+Inglés
+Luxemburgués
+Idioma del documento
+3 frases
+Viñetas
+Detallado
+{1} páginas ({2} eliminadas, {3} duplicadas, {4} insertadas, {5} giradas, {6} recortadas)
+(sin título)
+Falta la imagen de la firma
+{1} caracteres, {2} imágenes, {3} imágenes en línea, {4} anotaciones, {5} objetos de formulario en {6} páginas
+XObject ausente: {1}
+Resaltador (a mano alzada)
+(respuesta oculta)
+A mano alzada
+Rectángulo
+Elipse
+Flecha
+Polilínea
+Nube
+Nota
+Marca de inserción
+Resaltado de área
+Imagen
+Sello
+Censura
+Audio
+Enlace de texto
+Botón de audio
+En ejecución (siempre activado).
+Desactivado: no se registra nada. Los registros existentes siguen disponibles.
+Se ejecuta automáticamente hasta {1} (24 horas después de la primera instalación).
+El modo automático ha expirado (24 horas después de la primera instalación): no se registra nada. Para depurar, elige “Siempre activado”.
+La compatibilidad con DjVu no está disponible en este dispositivo.
+No es un archivo DjVu legible ({1})
+El archivo DjVu no contiene páginas.
+No se pudo leer la página {1} del archivo DjVu.
+Contraseña incorrecta.
+El PDF está protegido con contraseña.
+Leyendo archivo …
+El archivo no es un PDF legible ({1}).
+El PDF se modificó externamente y se volvió a cargar.
+Resaltados importados del archivo (modificado externamente).
+Documento no abierto
+{1}: hecho.
+{1}: no es posible.
+Páginas eliminadas
+“{1}” deshecho.
+Censurar
+Selección acoplada
+La selección no tiene apariencia acoplable
+Preparación del modo de lectura cancelada
+Preparando el modo de lectura … página {1} de {2}
+No hay memoria suficiente para el modo de lectura: el PDF solo se ha abierto en la vista de página.
+Modo de lectura incompleto: falta el texto de {1} página(s) ({2}).
+Grab. p.{1}
+Archivo no legible: {1}
+No se pudo reemplazar el archivo de forma atómica.
+Ruta
+Ruta: {1}
+URI ({1})
+sin permiso de escritura
+Documentos
+Imágenes
+Todos los archivos
+Nombre A–Z
+Nombre Z–A
+Más recientes primero
+Más antiguos primero
+Más grandes primero
+{1} (copia){2}
+{1} (copia {2}){3}
+Automático (mejor modelo disponible)
+Mistral Large (mejor calidad)
+Mistral Medium (equilibrado)
+Mistral Small (el más rápido)
+IA
+No se ha introducido ninguna clave de Gemini.
+No se ha introducido ninguna clave de Mistral.
+Cuota agotada
+demasiadas solicitudes
+Error {1}
+No se ha introducido ninguna clave de IA.
+Ningún proveedor de IA ha respondido ({1}). {2}
+Cancelado
+{1} rechaza la solicitud para todos los modelos ({2}
+). Comprueba la clave y el plan.
+Respuesta inesperada de la IA
+Respuesta vacía de la IA
+Sin conexión a Internet.
+Tiempo de espera agotado al enviar.
+Error de conexión: {1}
+Sin respuesta de la IA ({1}).
+{1} rechaza la solicitud ({2}
+{1}: cuota gratuita agotada o sin saldo (402)
+{1}: demasiadas solicitudes o cuota agotada; espera un momento
+El texto es demasiado largo para una solicitud.
+{1} ha rechazado la solicitud ({2}
+{1} informa del error {2}
+Tiempo de espera agotado: la IA no responde.
+Marca de verificación
+Cruz
+APROBADO
+SIN CAMBIOS
+COMPLETADO
+CONFIDENCIAL
+DEPARTAMENTAL
+BORRADOR
+EXPERIMENTAL
+CADUCADO
+FINAL
+PARA COMENTARIOS
+PARA PUBLICACIÓN PÚBLICA
+SOLO INFORMATIVO
+NO APROBADO
+NO PARA PUBLICACIÓN PÚBLICA
+RESULTADOS PRELIMINARES
+VENDIDO
+ALTO SECRETO
+NULO
+FIRMAR AQUÍ
+TESTIGO
+RUBRICAR AQUÍ
+_Resaltados
+Amarillo
+Verde
+Azul claro
+Rosa
+Naranja
+Rojo
+Morado
+Negro
+Blanco
+Azul oscuro
+Rojo (lápiz)
+Verde oscuro
+Gris
+Amarillo (resaltador)
+Almacenamiento de la app (predeterminado)
+Carpeta no accesible: se usa el almacenamiento de la app
+Carpeta: {1}
+Carpeta
+Almacenamiento de la app
+No se puede crear el archivo
+no se puede escribir
+Portugués
+Italiano
+Español
+Neerlandés
+Sin texto
+sin luxemburgués
+sin clave
+Ningún proveedor disponible
+Google Traductor
+Sin respuesta
+Respuesta vacía
+Acceso denegado (comprueba la clave)
+Cuota gratuita agotada
+Demasiadas solicitudes o cuota agotada
+Cuota mensual de DeepL agotada
+Cancelar
+Listo
+El orden se aplica a los adjuntos del documento; los adjuntos de las páginas permanecen en su sitio. Los cambios solo se guardan al pulsar “Listo”.
+Editar adjuntos
+{1} seleccionados
+Añadir
+Ordenar
+Ninguno
+Todos
+Eliminar
+Subir
+Bajar
+Cambiar nombre
+Descripción
+No se pudo leer el archivo.
+Nombre (A–Z)
+Nombre (Z–A)
+Tamaño (menor primero)
+Tamaño (mayor primero)
+Tipo (extensión)
+¿Quitar adjunto?
+¿Quitar {1} adjuntos?
+No se elimina nada hasta pulsar “Listo”.
+Quitar
+¿Descartar los cambios?
+Seguir editando
+Descartar
+Adjuntos editados
+{1} eliminado
+{1} añadido
+Adjuntos guardados
+Deshacer
+Selección {1}
+Arrastra para mover
+Adjunto no legible: {1}
+“{1}” no se puede reproducir aquí; prueba con “Abrir con …”.
+Abrir “{1}” con
+No se encontró ninguna app para abrir “{1}”; “Exportar” guarda el archivo.
+Reproducir
+Abrir con …
+Exportar …
+Ir a la página {1}
+Eliminar …
+▶  {1} archivos de audio de esta página
+Audio de la página {1}
+un archivo de audio
+un adjunto
+{1} archivos de audio
+{1} adjuntos, {2} de ellos de audio
+{1} adjuntos
+Este PDF contiene {1}.
+Mostrar
+Exportar adjuntos
+Este PDF no contiene adjuntos.
+Exportar adjuntos ({1})
+Exportar
+¿Eliminar adjunto?
+¿Eliminar {1} de este PDF? Puedes deshacerlo con la flecha mientras el archivo esté abierto.
+Adjunto eliminado
+{1} adjuntos eliminados
+Adjunto eliminado.
+{1} adjuntos eliminados.
+ en “{1}”
+Adjunto guardado{1}.
+{1} adjuntos guardados{2}.
+No se exportaron todos los adjuntos
+Guardados: {1}{2}\nFallidos: {3}
+Sin permiso de micrófono no hay grabación.
+Grabar
+Insertar
+Barra de grabación
+Detener grabación
+Micrófono no disponible.
+Grabación de audio
+Color personalizado
+Brillo
+Antes 
+   Nuevo 
+Aplicar
+Atrás
+Todas las páginas
+Introduce el intervalo de páginas (p. ej., 1-5,10,12)
+Intervalo de páginas
+PDF/A siempre abarca todo el documento.
+Resolución:
+Resolución {1} dpi
+Sin conexión, en el dispositivo. {1}
+Se conservan el texto, los títulos, los énfasis y las imágenes; los diseños complejos se simplifican.
+Una hoja por página; las líneas de texto se dividen en columnas en los espacios grandes; los números siguen siendo números.
+Una diapositiva por página con la imagen de la página (incluidas las anotaciones).
+Una imagen por página con las anotaciones; si hay varias páginas, se guardan en una carpeta.
+PDF/A-2b con perfil de color sRGB; se eliminan JavaScript, adjuntos y anotaciones de audio.
+Un único archivo HTML con texto, títulos, enlaces e imágenes.
+CONVERTIR ({1})
+Convertir ({1})
+{1}: preparando el texto …
+{1}: convirtiendo …
+{1} ha fallado
+No se ha generado nada (archivo vacío).
+{1}: “{2}” guardado
+Error al guardar
+No se puede escribir en “{1}”.
+Ningún documento
+El texto aún se está preparando; vuelve a intentarlo en un momento.
+{1} página(s){2}
+, {1} imagen(es)
+{1} hoja(s), {2} filas
+{1} diapositiva(s)
+{1}×{2} píxeles
+PDF/A-2b – 
+{1}: {2} páginas …
+No se puede crear el archivo {1}
+{1} imágenes
+{1}: {2} imágenes guardadas ({3})
+No se pudo renderizar la página {1}.
+Quitado de los colores favoritos
+Color personalizado (rueda de color)
+Escala 1 : …  (1 = tamaño original, 100 = plano a escala 1:100)
+Unidad
+Grosor de trazo
+Guardado para {1}: {2} %
+Aún no hay opacidad guardada para {1}.
+Color del borde
+Color
+Opacidad (ajustable por color)
+Opacidad
+Guardar opacidad para este color
+{1}: ajuste preestablecido guardado ({2} %)
+Opacidad guardada por color (tocar = usar, ✕ = quitar). Se aplica a los resaltados nuevos y al cambiar de color.
+Fondo
+Relleno
+Color de fuente
+Tamaño de fuente
+Fuente
++ Añadir fuente
+No se pudo importar la fuente (se espera TTF/OTF).
+Fuente “{1}” añadida
+Plantillas (tocar = usar, mantener pulsado = eliminar)
+Plantilla {1}
+Guardar el estilo actual como plantilla
+Nombre, p. ej., “Rotulador rojo”
+Guardar plantilla
+Guardar
+{1}: {2} % guardado; se aplica a los resaltados nuevos y al cambiar de color
+✓ Herramienta del lápiz óptico
+Establecer como herramienta del lápiz óptico
+Herramienta predeterminada: {1}
+¿Eliminar la plantilla “{1}”?
+Tamaño del borrador
+{1} – estilo
+Aplicar este estilo a la herramienta “{1}”
+Aplicado
+Reemplazar por
+Texto que insertar
+Texto de sustitución en el área censurada (opcional)
+Respuesta oculta
+Comentario sobre {1}
+Introduce la respuesta; aparece al tocar la casilla
+Escribe una nota aquí …
+Escribe aquí algo de texto …
+Izquierda
+Arriba
+Ancho
+Alto
+Medidas en milímetros, desde la esquina superior izquierda de la página (página {1}: {2}).
+Mantener la proporción
+Mover (paso de 0,5 mm; mantener pulsado = 5 mm)
+{1} – posición
+Cerrar
+Reemplazar “{1}” por …
+Insertar texto (después de “{1}”)
+Marca de reemplazo establecida
+Marca de inserción establecida
+Editar nota
+(área de la página {1})
+Trazo
+Trazos
+Anotaciones ({1})
+Seleccionar todo lo visible
+Anular selección
+Seleccionar varios
+Quitar todas las anotaciones …
+¿Eliminar {1} anotación(es)?
+Toca las entradas para seleccionarlas
+Todos los tipos
+Todos los colores
+Todos los autores
+ · Comentario: {1}
+No hay anotaciones.
+¿Quitar las {1} anotaciones?
+Quita todos los resaltados, dibujos, formas, cuadros de texto y notas de este documento (también del PDF). Se puede recuperar con “Deshacer” mientras el documento esté abierto.
+Quitar todas
+{1} anotaciones quitadas
+Vista
+Modo de lectura (reflujo)
+Vista de página
+Sin capa de texto: el modo de lectura no es posible.
+Páginas
+Página única
+Dos páginas
+Dos páginas + portada
+Paso de página
+Continuo
+Página a página
+Dirección
+Vertical
+Horizontal
+Dirección de lectura de derecha a izquierda (RTL)
+Ajuste
+Página completa
+Mantener el zoom al cambiar de página
+Zoom
+Tocar el borde cambia de página
+Capas ({1}) …
+Mostrar imágenes
+General
+Mantener la pantalla encendida
+Abrir los documentos nuevos en la vista de página
+Pantalla completa
+Ir a la página …
+Preparando las miniaturas …
+Vista previa de la página no disponible.
+Resumen de páginas ({1})
+Páginas con anotaciones
+Páginas con marcadores
+Filtrar páginas
+Marcador de la página {1}
+Marcador añadido: {1}
+Este PDF no tiene capas.
+Mostrar capas
+Actualizando capas …
+Sin resultados.
+{1} resultados
+Resaltar y lápiz óptico
+Modo de resaltado (texto)
+Asas (preselección)
+Trazo (inmediato)
+Asas: tocar con el lápiz óptico = preseleccionar una palabra (2× = frase), trazo = intervalo; después, arrastra las asas azules. Desplazarse con el dedo finaliza la selección automáticamente.
+Herramienta de resaltador
+Resaltador
+Subray.
+Tachado
+Ondulado
+Lápiz óptico
+El lápiz óptico resalta/dibuja automáticamente (el dedo desplaza)
+Conservar la última herramienta elegida (en lugar de una predeterminada fija)
+Herramienta del lápiz óptico (vista de página)
+La herramienta permanece activa (modo de anotación continuo)
+Dibujar con el dedo cuando hay una herramienta seleccionada (desplazar entonces con dos dedos)
+Ajustar líneas/flechas en pasos de 15°
+Mantener pulsado con el dedo = seleccionar texto (si no: resaltar)
+Ignorar la palma mientras el lápiz óptico esté cerca
+Mantén pulsado el botón del lápiz óptico y pasa sobre una anotación = eliminar.
+Mantén pulsado el botón del lápiz óptico = desplazarse con el lápiz óptico.
+Botón del lápiz óptico: sin función (Ajustes).
+“{1}” se abrió sin permiso de escritura. Tus anotaciones están guardadas en la app y se escribirán en el PDF en cuanto haya acceso.\n\n• “Confirmar archivo”: toca una vez el mismo archivo en el selector de archivos (recomendado).\n• “Todos los archivos”: si el archivo local está claramente identificado, la app puede guardar directamente.
+No se puede sobrescribir el PDF
+Confirmar archivo
+Más tarde
+¿Acoplar la selección?
+Los elementos seleccionados se acoplarán de forma permanente a las páginas del PDF.
+Acoplar
+No se pudo acoplar la selección.
+No hay anotaciones que acoplar.
+Acoplar anotaciones
+Crea un PDF nuevo en el que todas las anotaciones quedan acopladas al contenido de la página: se ven igual, pero ya no se pueden editar ni eliminar. El archivo abierto no se modifica.
+Crear PDF nuevo
+Creando PDF …
+{1} anotaciones acopladas
+Abrir
+Error al acoplar
+Abrir PDF
+No hay anotaciones que exportar.
+Nombre de archivo
+Encabezado “Summary of Annotations”
+Cabecera por anotación (“#1 Highlight”)
+Agrupar por número de página (“Page 3”)
+Diseño
+Exportar organizado por secciones …
+Error al exportar
+Exportar anotaciones
+App de IA
+La exportación recopila el texto resaltado; guarda los dibujos y formas con “Acoplar”.
+Aún no hay resaltados que exportar.
+Ubicación: carpeta de exportación fija (Ajustes)
+Ubicación: junto al PDF original
+ – no es posible, se solicitará la ubicación
+La ubicación se solicitará tras “Exportar”.
+Exportar resaltados como PDF
+Ningún color seleccionado.
+Carpeta de exportación no disponible; elige una ubicación.
+“{1}.pdf” creado: {2} {3}
+pasaje
+pasajes
+ de {1} secciones
+Página
+Buscar …
+Buscar en la barra lateral
+Marcador de la página actual
+Marcadores
+Esquema
+Anotaciones
+Adjuntos
+Cerrar búsqueda
+Buscar en la lista
+Leyendo adjuntos …
+Editar
+Sin resultados
+en curso
+Opciones del adjunto
+Aún no hay marcadores.
+Cambiar el nombre de este marcador
+Eliminar este marcador
+Eliminar todos los marcadores del documento
+Cambiar nombre del marcador
+¿Eliminar todos los marcadores del documento?
+Opciones del marcador
+Este PDF no tiene esquema.
+Color del capítulo
+Resumir (IA)
+Preguntar sobre este capítulo (IA)
+Este PDF no tiene esquema.\n\n
+Crear automáticamente
+Ordenar anotaciones
+Posición en la página
+Filtrar anotaciones
+Este documento no contiene anotaciones.
+Eliminar esta anotación
+Eliminar todas las anotaciones de la página
+Eliminar todas las anotaciones del documento
+Filtrar anotaciones
+Tipos
+Restablecer
+Preparando el texto …
+Buscando campos de formulario …
+Detectar campos de formulario
+No se encontraron líneas de escritura, guiones bajos, marcos vacíos ni casillas. Los formularios escaneados (solo imagen) no se pueden detectar así; crea los campos con las herramientas de esta barra.
+☐ Casilla
+▭ Campo de texto (varias líneas)
+▭ Campo de texto
+{1} campos de formulario detectados
+Crear
+No se pudieron crear los campos.
+{1} campos de formulario creados: toca para rellenar, mantén pulsado para mover
+Firma guardada
+Firma adicional
+Administrar
+Crear
+Aún no hay firmas guardadas.
+Eliminar firma
+¿Eliminar la firma?
+Crear firma
+Mis firmas
+Introduce el nombre
+Vista previa de la firma importada
+ELIMINAR
+Azul
+Color {1}
+Escribir firma
+Fuente
+Imagen como firma
+No se pudo leer la imagen.
+Guardar firma
+Firma, escribe o elige una imagen primero.
+Aún no hay sellos propios: toca “+”.
+¿Eliminar el sello?
+ESTÁNDAR
+PERSONALIZADO
+Sello nuevo
+Edita los sellos propios en “Personalizado”.
+Introduce el texto del sello
+Fecha
+Hora
+Flecha izquierda
+Flecha derecha
+Rojo claro
+Violeta
+Sello personalizado nuevo
+Editar sello
+Introduce un texto para el sello.
+Rellenar el campo {1}
+Cambiar a la tarjeta de entrada
+Texto directamente en la página
+Clave de API de Mistral
+Clave de API de Gemini
+El asistente de IA usa Mistral y, si Mistral rechaza la solicitud (p. ej., por cuota gratuita agotada), Google Gemini. Ambas claves son gratuitas y no requieren tarjeta de crédito: Mistral en console.mistral.ai → “API Keys”, Gemini en aistudio.google.com → “Get API key”. Basta con una clave.
+Introducir clave de IA
+Obtener clave …
+Abrir la consola de Mistral
+Abrir Google AI Studio
+Pegar clave
+Clave de IA
+Falta la clave del proveedor seleccionado (Ajustes › Asistente de IA).
+{1}: responde {2}.
+Asistente de IA (Mistral, Gemini)
+Para esta función, la app envía texto del PDF a Mistral o, si Mistral rechaza la solicitud, a Google Gemini: solo texto, nunca el archivo. En el plan gratuito de Mistral, Mistral puede usar las solicitudes por defecto para mejorar sus modelos (se puede desactivar en la consola de Mistral, en “Privacy”); en el plan gratuito de Gemini, Google puede usar los datos introducidos para mejorar sus productos, y también personas pueden leerlos.\n\nAjustes › Asistente de IA: proveedor, clave, modelo, idioma, longitud.
+Entendido
+¿Enviar a la IA?
+El texto necesario del PDF se enviará a Mistral o Gemini.
+Enviar
+Este PDF no contiene texto (p. ej., un escaneo sin reconocimiento de texto). El asistente de IA necesita el texto del PDF.
+No se encontró texto en este PDF.
+IA (
+Resumen de IA: {1}\n\n
+Resumen de IA\n\n
+Resumir
+Página actual ({1})
+Documento completo
+Crear esquema automáticamente …
+No hay ningún capítulo en este punto
+Este punto del esquema no tiene texto.
+Resalta un texto más largo.
+Texto resaltado · 
+Resumen
+Insertar nota
+Más …
+La IA está resumiendo …
+Listo · 
+Error: {1}
+Nota insertada en la página {1}
+Generar de nuevo
+Copiar
+Enviar a ChatGPT
+Enviar a Claude
+Enviar a Gemini
+Copiado
+Resumir capítulos
+Sin esquema
+Para resumir todos los capítulos, el PDF necesita un esquema. ¿Crearlo automáticamente?
+Crear esquema
+Por cada punto del esquema se crea una nota adhesiva al inicio de la sección. Todas las notas se pueden quitar con un solo “Deshacer”.
+Nivel {1} ({2} {3})
+punto
+puntos
+Longitud
+Iniciar
+Capítulo 1 de {1} …
+Resumiendo capítulos
+Capítulo {1} de {2}: {3}
+Cancelado: {1} – {2} de {3} notas insertadas
+Cancelado – {1} de {2} notas insertadas
+{1} {2} insertadas
+notas
+Crear esquema automáticamente
+Este PDF no contiene texto (p. ej., un escaneo sin reconocimiento de texto).
+Detección
+Solo en el dispositivo: rápido, no se envía nada
+Refinar con IA (Mistral/Gemini): más preciso; solo se envían las líneas de título detectadas
+Niveles
+Esquema existente ({1} {2})
+Rellenar solo huecos (páginas sin punto de esquema)
+Reemplazar
+Añadir al final
+El resultado aparece como borrador en el editor de esquemas. Revísalo, edítalo si hace falta y pulsa “Listo”.
+Detectando títulos …
+No se detectó ningún título (sin letra más grande o en negrita, sin numeración). Puedes añadir entradas manualmente en el editor de esquemas con “Añadir”.
+{1} {2} detectadas (sin IA)
+entrada
+entradas
+La IA está ordenando {1} posibles títulos …
+{1} {2} (ordenadas con IA)
+La respuesta de la IA no se pudo usar: resultado sin IA ({1} entradas)
+IA no disponible ({1}): resultado sin IA ({2} entradas)
+Capítulo: {1}
+Texto resaltado
+Preguntar al documento
+Enviado a {1}: el texto también está en el portapapeles.
+No se encontró la app {1}: el texto está en el portapapeles.
+Enviar a
+Pregunta sobre el documento …
+Cambiar altura
+Preguntar al documento
+Más
+Eliminar el historial de este documento
+Ajustes del asistente de IA …
+Guardar como nota
+Pregunta: {1}\n\n
+Respuesta (IA): 
+Nota guardada en la página {1}
+Haz una pregunta sobre el contenido. La respuesta indica las páginas ([S. 12]); toca para ir a ellas.
+¿De qué trata esto?
+Resume los puntos más importantes.
+¿Qué términos se explican?
+La IA está leyendo …
+Cancelado.
+Sitio web: {1} · Página del PDF: {2} (se aplica a los enlaces de texto nuevos)
+Enlace a un sitio web
+Enlace a una página del PDF
+El texto resaltado aparece en este color. Los enlaces de texto ya creados conservan su color (se puede cambiar desde su menú rápido › Color).
+Colores de enlace
+→ Página {1}
+Plantillas de sitios web para enlaces
+Aún no hay plantillas. En el cuadro de enlace, puedes guardar la dirección introducida con ▾ Plantillas › “Guardar como plantilla”.
+Plantilla nueva …
+Cambiar …
+Nombre (p. ej., sitio web del colegio)
+Plantilla nueva
+Cambiar plantilla
+Elegir registro
+Compartir registro
+Guardado en Download/{1}/
+Registro
+Aviso: 
+No hay ningún registro.
+Opciones de archivo
+Recientes
+Favoritos
+Procesados
+Pestañas abiertas
+Almacenamiento interno{1}
+{1} anotaciones
+No hay documentos recientes que mostrar
+No se encontró nada.
++ Lista
+Esta lista está vacía. Añade archivos con ⋮ → “Añadir a favoritos” (mantén pulsada una lista para cambiarle el nombre o eliminarla).
+Para el explorador de archivos, la app necesita “Acceso a todos los archivos”.\n\nMenú ⋮ → “Acceso a todos los archivos …” (o “Abrir PDF”, abajo, para archivos individuales).
+Buscar “{1}” en {2} …
+Almacenamiento interno
+{1} resultados para “{2}”
+No se encontró ningún archivo.
+Esta carpeta está vacía.
+Aquí aparecen los archivos creados por la app (exportación, combinación, división, extracción, copias, PDF nuevos).
+1 elemento
+{1} elementos
+Vista de lista
+Vista de cuadrícula
+Opciones
+Abrir con
+No se encontró ninguna app adecuada
+Compartir
+_copia.pdf
+Copia
+Copia guardada
+Error al copiar
+Imprimir …
+Guardar copia como …
+Cambiar nombre …
+Duplicar
+Mover …
+Nueva carpeta aquí …
+Listas de favoritos …
+Añadir a favoritos
+Mostrar en la carpeta
+Quitar de “Recientes”
+Quitar de esta lista
+Quitar de “Procesados”
+Propiedades
+Duplicado: {1}
+No se puede duplicar
+Movido a {1}
+No se puede mover
+Nombre cambiado
+No se puede cambiar el nombre (¿ya está en uso?)
+Nueva carpeta
+Nueva carpeta en “{1}”
+Carpeta “{1}” creada
+No se pudo crear la carpeta
+¿Eliminar {1} elemento(s)?
+\n\nLas carpetas se eliminan con su contenido. No se puede deshacer.
+↑ Carpeta superior
+Aquí
+Añadido a “{1}”
+Listas de favoritos
+Lista nueva …
+Nombre de la lista
+Lista de favoritos nueva
+Vaciar
+Nombre: {1}
+Tamaño: {1}
+Modificado: {1}
+Páginas: {1}
+Origen: {1}
+{1} seleccionados  
+Combinar
+Mover
+{1} movidos
+{1} duplicados
+★ Favorito
+Combinado.pdf
+Combinado
+“{1}” creado
+Error al combinar: {1}
+Cuadrícula
+Lista
+Borrar lista
+¿Quitar todas las entradas de la lista de documentos recientes?
+Ver y comentar
+Firmar\nPDF
+Convertir a PDF
+Combinar\npáginas
+Extraer páginas
+Editar páginas
+Dividir PDF
+Rellenar formulario
+Acoplar anotaciones
+Numerar páginas
+Editar esquema
+PDF seguro
+Imprimir
+Metadatos
+Esquema automático
+Preguntar al documento (IA)
+Resumir\ncapítulos (IA)
+PDF vacío nuevo
+Seleccionados para ti
+Caja de herramientas
+Toca una herramienta y elige el PDF.
+Archivos
+Firmar
+Imagen → PDF
+Abrir o crear PDF
+Desde imágenes (Convertir a PDF)
+Combinar PDF
+Elige al menos dos PDF.
+Imagenes.pdf
+Desde {1} imagen(es)
+“{1}” creado con {2} página(s)
+Error de conversión: {1}
+Tipo de archivo
+Tamaño de vista previa
+Pequeño
+Mediano
+Grande
+Vertical
+Horizontal
+Crear …
+Nuevo.pdf
+Recién creado
+La app se cerró inesperadamente la última vez
+Se guardó un informe de errores. Toca “Compartir” para reenviarlo.
+Compartir informe de errores
+Guardar en Descargas
+No se encontró el archivo del adjunto.
+Combinar archivos
+Arrastra y suelta para ordenar los archivos
+COMBINAR ({1})
+Título
+Autor
+Asunto
+Palabras clave
+Creador (aplicación)
+Producido con (generador de PDF)
+Creado el
+Modificado el
+Fecha “{1}”
+Si vacías un campo, se elimina la entrada. Introduce las fechas como DD.MM.AAAA hh:mm:ss.
+Nombre de la entrada
+Valor
+Valor de {1}
+Más entradas
++ Añadir entrada
+Quitar metadatos XMP ({1} bytes; algunas apps muestran estos en lugar de los campos anteriores)
+No hay metadatos XMP
+Versión de PDF {1} · {2} página
+ · cifrado
+ · sin cifrar
+Borrar todo
+¿Borrar todos los metadatos?
+Se quitarán del archivo el título, el autor, el asunto, las palabras clave, los datos de aplicación y fecha, las entradas adicionales y los metadatos XMP.
+Metadatos borrados
+Fecha “{1}” no reconocida (DD.MM.AAAA hh:mm:ss).
+Metadatos modificados
+{1} no es posible (¿permiso de escritura?).
+Comentario
+Ayuda
+Llave
+Párrafo
+Párrafo nuevo
+Estrella
+Círculo
+Todas las páginas giradas
+Recortar páginas automáticamente
+Recortar páginas manualmente
+Quitar todos los recortes de página
+Recorte quitado
+Analizando páginas …
+Falta la vista previa de la página
+No se encontraron márgenes de página recortables.
+Páginas recortadas automáticamente
+Error en el recorte automático.
+Recortar páginas
+Página anterior
+Página siguiente
+Recortar
+Páginas recortadas
+Recortar ({1})
+Página actual
+Páginas pares
+Páginas impares
+Aplicar el recorte a
+Preparando páginas …
+Toca primero las páginas para seleccionarlas.
+1 página eliminada
+{1} páginas eliminadas
+Páginas organizadas
+El recorte está disponible para las páginas de este documento.
+Girar en sentido antihorario
+Girar 180°
+Mover hacia delante
+Mover hacia atrás
+Recortar …
+Extraer (PDF nuevo) …
+Cambiar etiquetas de página …
+Seleccionar todo
+ (copia)
+{1}_paginas_{2}{3}.pdf
+Pulsa primero “Listo” y después cambia las etiquetas.
+Extraer páginas …
+Dividir PDF …
+Eliminar páginas del capítulo …
+Salir de la edición
+Rehacer
+Girar en sentido horario
+Debe quedar al menos una página.
+Más comandos
+, seleccionada
+Añadir páginas
+Añadir página nueva
+Desde imagen
+Desde otro documento
+Márgenes: izquierdo %.0f mm, superior %.0f mm, derecho %.0f mm, inferior %.0f mm
+Recortar de forma permanente (también establece el cuadro de medios: el contenido fuera de él ya no se mostrará en ninguna app)
+Arrastra los márgenes con el dedo. Se aplica a todas las páginas seleccionadas. Sin “de forma permanente”, solo se establece el área visible (CropBox), que se puede restablecer más tarde.
+Quitar recorte
+Cantidad
+Posición (página actual {1})
+Antes de la página
+Después de la página
+Al principio
+Al final
+Páginas en blanco
+Como la página actual
+{1} página(s) insertada(s)
+Insertar en blanco
+Desde otros archivos
+Desde PDF …
+Desde imagen …
+Insertar páginas
+Páginas de “{1}” ({2} páginas)
+Entrada no válida
+Páginas (1–{1}), intervalos con guion, varios separados por comas:
+Guardar como PDF nuevo
+Intervalo de páginas no válido.
+{1}_paginas_{2}.pdf
+Extraído
+Error al extraer: {1}
+Páginas por archivo
+Cada N páginas
+Por intervalos
+Por capítulos ({1})
+Intervalos (separados por ;)
+Las partes se guardarán como “{1}_parte_1.pdf” … 
+en la ubicación predeterminada ({1}).
+en una carpeta de tu elección.
+Dividir PDF ({1} páginas)
+Dividir
+Elegir carpeta y dividir
+Parte_{1}
+Capitulo_{1}
+No hay partes válidas.
+Dividido
+{1} archivos de partes creados.
+Error al dividir: {1}
+ (abierto)
++ Añadir PDF
+Cambia el orden con ▲. Se conservan los esquemas y los campos de formulario.
+Combinar …
+Elige al menos dos archivos.
+Combinado
+Número de página
+solo prefijo
+Vista previa: 
+desde la página
+Prefijo (p. ej., A-)
+Número inicial
+Intervalo {1}
+ (desde la página 1)
+desde la página · número inicial · prefijo
+Quitar intervalo
+Ejemplo: páginas 1–4 en números romanos (i–iv), desde la página 5 en arábigos a partir de 1. Las etiquetas aparecen en el indicador de página, en “Ir a” y en otras apps de PDF.
++ Otro intervalo
+Etiquetas de página
+Etiquetas de página modificadas
+Quitar (1, 2, 3 …)
+Etiquetas de página quitadas
+Asignando páginas …
+Toca los puntos del esquema. Los subpuntos también se eliminan.
+No se ve afectada ninguna página completa
+Eliminar {1} {2} ({3})
+ · quitar {1} {2}
+punto del esquema
+puntos del esquema
+\n{1}: allí también aparece otro capítulo.
+La página {1} se conserva
+Las páginas {1} se conservan
+Eliminar páginas del capítulo
+Puntos del esquema quitados
+1 página eliminada del capítulo
+{1} páginas eliminadas del capítulo
+El esquema ha cambiado
+Contraer todos los puntos del esquema
+Expandir todos los puntos del esquema
+Ordenar por número de página
+Mover
+Resu-\nmir
+{1}: revisa y pulsa “Listo”.
+Los puntos seleccionados no tienen texto.
+Guardando …
+Mover {1}
+Número de página (1–{1})
+Añadir entrada
+Editar entrada
+Introduce el título
+Introduce un número de página de 1 a {1}
+El esquema ya está ordenado por número de página.
+Esquema ordenado por número de página y guardado.
+Nivel superior
+Sin subentradas
+Mover entrada a
+¿Eliminar los puntos del esquema seleccionados y sus subpuntos?
+Ahora no se pueden asignar páginas: el esquema se modificó entretanto.
+No hay páginas completas asignadas a estos puntos.
+Todas las páginas les pertenecen; debe quedar al menos una página.
+Páginas asignadas: {1} ({2} {3}).
+ {1} se conservan al eliminar (allí también aparece otro capítulo); en la exportación se incluyen {2}.
+Eliminar también las páginas
+Exportar y eliminar capítulo
+Exportar capítulo
+Eliminar entrada
+Eliminar entradas
+El esquema se modificó entretanto
+Cierra el editor y vuelve a abrir el esquema actual.
+Capítulo exportado, 
+No se pudieron eliminar las páginas
+Los puntos del esquema se han quitado en el editor; “Listo” solo guarda el esquema.
+Capítulo {1}
+Capítulo exportado
+No se eliminó nada.\n\n{1}
+Capítulo exportado: {1}.pdf
+{1} capítulos exportados
+{1}: el esquema y las páginas no cambian.
+No se pudieron crear archivos en la carpeta seleccionada. No se eliminó nada.
+Esquema guardado
+No se pudo guardar el esquema
+Tus cambios siguen disponibles en el editor.
+Marcadores de posición: {seite} = número de página, {nr} = número correlativo, {nr2} = dos dígitos (05), {ueberschrift} = título de la página
+Página + número (como hasta ahora, p. ej., “Página 13”)
+Página {seite}
+Número correlativo (p. ej., “05. ”)
+Capítulo + número (p. ej., “Capítulo 5”)
+Capítulo {nr}
+Título de la página
+Plantillas propias para puntos del esquema
+Aún no hay plantillas propias.\n\n{1}
+p. ej., Lección {nr} – {ueberschrift}
+Vista de página: {1}{2} → {3}{4}
+Dedo
+Lápiz óptico: desplazar con el resaltado seleccionado (vista de página)
+Más
+No se puede identificar el archivo con claridad
+Abre el PDF deseado con “Abrir PDF” o guarda una copia. Las ediciones se conservan durante esta sesión.
+Resaltado eliminado
+No se ha indicado ningún PDF.
+Abriendo archivo DjVu …
+Convirtiendo DjVu a PDF (solo una vez) … página {1} de {2}
+DjVu: {1} página(s) ilegible(s) ({2}{3}); se insertó una página de aviso.
+No hay memoria suficiente para este archivo DjVu.
+No se puede abrir el archivo DjVu
+Abriendo archivo …
+No hay memoria suficiente para abrir este PDF.
+No se puede abrir el PDF
+Herramientas: toca “Vista ▾” en la parte superior y elige una barra de herramientas
+No hay memoria suficiente para abrir “{1}”.
+La pestaña sigue abierta
+“{1}” necesita permiso de escritura para guardar los cambios en el PDF.
+“{1}” no se pudo guardar por completo.
+Acceso de escritura
+Reintentar
+Vista de página no disponible.
+ · solo app
+ · ⚠ sin permiso de escritura
+ · ⚠ no guardado
+Página {1} de {2} · {3} {4}{5}
+Anotación
+Explicación: toca un icono para ver la función y los ajustes de la herramienta
+“{1}”: herramientas de la vista de página; toca para cambiar a ella.
+Deshacer: {1}
+Texto reconocido: ya se puede seleccionar y resaltar.
+LISTO
+Deshacer punto
+Rehacer punto
+Desplazar/seleccionar (sin herramienta)
+Vista general de todas las herramientas
+{1} – Explicación
+APLICAR
+Aplicar censuras
+Aplicar todas las censuras pendientes
+{1} (vista de página)
+Editar barra de herramientas
+Modo de resaltado y ajustes del lápiz óptico
+Imagen: toca un punto o arrastra un marco
+Sello: toca un punto o arrastra un marco
+Firma: toca un punto o arrastra un marco
+Campo de firma: arrastra un marco
+Lápiz inteligente: sobre texto → resaltado de texto; si no, a mano alzada
+Llamada: arrastra desde la punta de la flecha hasta el cuadro de texto, o toca
+{1}: arrastra para dibujar un marco o toca un punto
+{1}: toca un punto
+Distancia: dibuja una línea (escala {1})
+{1}: toca los puntos; toca dos veces para terminar
+Censurar: desliza sobre el texto y elige Censurar
+Resaltador de vocabulario: nota = forma base de la palabra (francés)
+Resaltador de citas: nota = texto resaltado, sin cambios
+Resaltador de expresiones: nota = texto resaltado, con color propio
+Insertar texto: toca un punto y escribe directamente (tarjeta mediante ↖)
+Insertar texto: toca un punto
+Insertar texto directamente: toca un punto y empieza a escribir; tocar en otro lugar guarda
+Solución oculta: dibuja un recuadro y escribe la solución
+Censura de área: dibuja un rectángulo; APLICAR censura de forma definitiva
+Enlace: dibuja un rectángulo y elige un sitio web o una página
+Adjunto: toca un punto y elige un archivo
+Grabar audio: toca un punto
+Botón de audio: toca un punto o dibuja un marco y elige el audio
+Campo de texto: dibuja un marco o toca un punto; toca el campo para editarlo
+{1} activo: toca de nuevo para anular la selección
+Mostrar en una fila
+Mostrar en dos filas
+Personalizar barras de herramientas …
+Anotación copiada
+El lápiz óptico resalta o dibuja automáticamente
+El lápiz óptico desplaza (elige la herramienta en la barra)
+Guardado en el PDF
+Igual que el sistema
+Claro
+Oscuro
+Sepia
+Cambiar tema
+No se encontró ninguna app
+Lápiz óptico: pasar página
+Lápiz óptico: resaltar
+El siguiente trazo del lápiz óptico selecciona texto
+Selección finalizada
+Nada seleccionado
+Anotación: {1}
+Grupo de palabras: solo las palabras sueltas se convierten a su forma base.
+No se encontró la forma base
+{1} anotación(es) eliminada(s)
+Fuente {1} sp
+Censura pendiente. Para aplicarla de forma definitiva: ⋮ → Formulario, firma, censura → aplicar
+Aplicar ahora
+Borrado: {1}
+¿Eliminar {1} anotaciones?
+Censurar
+Estilo
+Texto de sustitución
+Editar enlace
+Abrir enlace
+Elegir audio
+Etiqueta
+Editar fecha
+Editar solución
+Editar texto
+Abrir nota
+Copiado · menú ⋮ → “Pegar anotación”
+Posición
+Anotación anterior
+Anotación siguiente
+Leer en voz alta
+Buscar
+Traducir
+Tipo: {1}
+Frase
+Búsqueda web
+Copiar texto resaltado
+Sin capa de texto: no es posible buscar.
+Sin capa de texto para leer en voz alta.
+No se puede leer en voz alta
+En Ajustes de Android → Accesibilidad → Salida de texto a voz, instala una voz local para el idioma elegido.
+Error al guardar: {1}
+Para ello, el texto del PDF se prepara una sola vez; en PDF grandes tarda unos segundos.
+No se pudo preparar el texto del PDF.
+Preparando el modo de lectura …
+No se encontró ningún navegador
+Convertir nota a forma base
+Convertir nota a texto resaltado
+Páginas (miniaturas, editar)
+Activar/desactivar modo de lectura
+Marcador de esta página
+Marcadores, esquema, anotaciones
+Barra de desplazamiento de páginas
+Arrastra para desplazarte · toca para pantalla completa
+Recorte: {1}
+Deseleccionar herramienta
+{1}: estilo
+{1}: ajuste preestablecido {2}
+Cambiar firma
+Cambiar sello
+Estilo actual
+Estilo – {1}
+Modo de lectura (el texto se reajusta)
+Marcador eliminado
+Barra de herramientas de una fila
+Barra de herramientas de dos filas
+Editar barras de herramientas …
+Quitar de favoritos
+Pestañas
+Añadir pestaña  +
+Mantén pulsado y arrastra para reordenar
+Cerrar pestaña
+Modo de vista
+Individual
+Doble
+Lectura
+Portada
+Desplazamiento vertical
+Modo de color
+Acciones
+Más ajustes de visualización …
+Original
+Personalizado
+Miniatura
+Porcentaje
+Derecha
+Abajo
+Mover barra de herramientas
+Invertir orden
+Dedo: pulsación larga en el desplazamiento {1} – resaltar
+Toque: {1}{2} → {3} (x={4}, y={5}, presión {6})
+ + botón del lápiz óptico
+Lápiz óptico: desplazar con el resaltado seleccionado (modo de lectura)
+Lápiz óptico: trazo {1}→{2} ({3} movimientos)
+Lápiz óptico: cancelado (sistema)
+Borrador del lápiz óptico
+Ratón
+Herramienta {1}
+Término de búsqueda
+Opciones de búsqueda
+MARCAR PARA CENSURAR
+Distinguir mayúsculas y minúsculas
+Solo palabras completas
+Coincidencia {1}
+No se encontraron resultados
+1 resultado encontrado
+{1} resultados encontrados
+{1} {2} pendientes de censura: APLICAR censura de forma definitiva
+Coincidencia
+Coincidencias
+Carpeta predeterminada no disponible: elige una ubicación.
+No es posible junto al PDF original: elige una ubicación.
+Carpeta “{1}”
+carpeta fija (aún no elegida)
+junto al PDF original
+se preguntará cada vez
+No se escaneó ninguna página.
+No hay ninguna app de cámara disponible.
+No se pudieron leer las páginas escaneadas.
+Escanea {1}
+Girar a la izquierda
+Girar a la derecha
+Página escaneada
+Página anterior
+GUARDAR
+Se descartaron todas las páginas escaneadas.
+Página escaneada insertada
+{1} páginas escaneadas insertadas
+No se puede insertar.
+{1} (desde la página {2})
+Cambiar contraseña
+Quitar contraseña
+Crear copia protegida
+Proteger PDF (establecer contraseña)
+PDF seguro: este PDF está protegido
+Contraseña
+Confirmar contraseña
+Después, el PDF solo se podrá abrir con esta contraseña (también en otros programas). Cifrado AES-256. Una contraseña olvidada no se puede recuperar.
+Proteger PDF
+Proteger
+Mínimo 4 caracteres
+Las contraseñas no coinciden
+Contraseña cambiada
+PDF protegido
+PDF protegido con contraseña (AES-256).
+No se puede proteger.
+¿Quitar la contraseña?
+El PDF se guardará sin contraseña y cualquiera podrá abrirlo.
+Contraseña quitada
+Contraseña quitada.
+No se puede quitar.
+Contraseña incorrecta
+PDF protegido
+“{1}” está protegido con una contraseña.
+Resaltar
+Subrayar
+Tachar
+Línea ondulada
+Insertar texto
+Buscar en el documento
+Preguntar a la IA
+Comandos de texto
+Herramientas de la barra de herramientas
+Menú de selección de la vista de página
+Menú de selección del modo de lectura
+Menú ampliado de la vista de página
+Menú ampliado del modo de lectura
+Restablecer valores predeterminados
+Descartar cambios
+Botones del menú
+Estos comandos aparecen al tocar “⋮” en el menú de selección (los comandos que ya están arriba en el menú de selección no se repiten). Mantén pulsado y arrastra: cambiar el orden, añadir o sacar para quitar.
+Mantén pulsado y arrastra: cambiar el orden, añadir o sacar para quitar. Los tres primeros aparecen arriba, junto a “⋮”.
+Subrayado
+Tachado
+Ajustes
+No se encontró ningún ajuste.
+1 versión existente del modo de lectura movida a la carpeta
+{1} versiones existentes del modo de lectura movidas a la carpeta
+No hay historial.
+Historial de {1} {2} eliminado.
+documento
+documentos
+Sin establecer
+No hay datos del modo de lectura
+1 versión del modo de lectura eliminada
+{1} versiones del modo de lectura eliminadas
+Los datos del modo de lectura se volverán a guardar en el almacenamiento de la app
+Versión {1} ({2}) · funciona sin conexión (Internet solo para “Traducir”, Wiktionary y el asistente de IA) · lee PDF y DjVu · los resaltados son anotaciones PDF reales (Highlight/Underline/StrikeOut) con nota = texto resaltado y se ven en otros programas de PDF. Modo de resaltado: asas o trazo.
+Concedido: “Abrir con” desde el administrador de archivos guarda directamente en el archivo; es posible exportar “junto al PDF original”.
+No concedido. Recomendado si abres PDF con “Abrir con”; de lo contrario, puede que haya que confirmar el archivo una vez.
+Ninguna carpeta elegida
+Propias: {1}
+Crear, modificar o eliminar plantillas propias
+1 plantilla propia
+{1} plantillas propias
+✓ firmado
+✍ Firma
+Lista (sin opciones)
+Desplegable (sin opciones)
+Enviar a app de IA (con instrucción)
+Enviar a app de IA (sin instrucción)
+Copiar solo la instrucción de IA
+No se ha definido ninguna instrucción: Ajustes › Ajustes para compartir.
+Instrucción de IA
+Instrucción de IA copiada.
+Aún no hay plantillas
+1 plantilla
+{1} plantillas
+Sin texto: el botón no copia nada
+Sin texto: solo el archivo
+{1} (predeterminado)
+Dejar vacío = solo el archivo, sin texto
+Texto que se copia al portapapeles
+Texto para el nuevo chat de IA (vacío = sin texto)
+Al tocar “{1}” solo se copia al portapapeles; no se abre ninguna app.
+Al tocar “{1}” se pasa al campo de entrada del nuevo chat (y además queda en el portapapeles).
+Elegir plantilla …
+Guardar como plantilla …
+Texto para “{1}”
+Elegir plantilla
+Aún no hay plantillas. Escribe un texto y toca “Guardar como plantilla …”.
+Administrar …
+Texto vacío: nada que guardar.
+Guardar como plantilla
+Nombre de la plantilla (si el nombre ya existe, sustituye a la plantilla anterior):
+Este nombre pertenece a una plantilla incluida.
+Plantilla “{1}” guardada.
+Plantillas para “Copiar solo la instrucción de IA”
+Plantillas
+Aún no hay plantillas.
+(sin texto)
+Texto de la plantilla
+Continuar …
+Libre
+En estas páginas no hay imágenes incrustadas.
+Forma libre
+Recorte
+Dibuja un marco alrededor del área
+Dibuja un contorno alrededor del área
+Toca una imagen con borde.
+No se pudo leer la imagen.
+No se puede guardar.
+{1} guardado: Imágenes/PDF Reader ({2}×{3})
+Compartir imagen
+sin flujo de salida
+Solución
+Editar solución oculta
+(sin solución guardada)
+Ningún texto seleccionado.
+No se encontró ningún navegador.
+Instrucción de IA
+Enviado a {1}.
+No se encontró la app {1}: elige una en el menú Compartir.
+ El texto está en el portapapeles.
+No hay ninguna app instalada que acepte texto resaltado.
+Ninguna app seleccionada ({1} disponibles)
+{1} no pudo abrir el texto.
+Elige las apps que se mostrarán en el menú de selección (⋮). El texto resaltado se pasa a la app y se abre en ella.
+Administrar apps
+Escribir directamente en la página
+CANCELAR
+Color: paleta, favoritos, colores usados recientemente o rueda de color con entrada hexadecimal
+Color del borde: color de la línea o del marco
+Opacidad en %: toca el valor para escribirlo
+Trazo: grosor de línea en pt
+Presión: el grosor del trazo sigue la presión del lápiz óptico
+Color de relleno: superficie interior (también “sin color”)
+Estilo de trazo: continuo, discontinuo o borde de nube
+Estilo de trazo: continuo o discontinuo
+Inicio y fin de línea: ninguno, flecha abierta o cerrada, flecha invertida, barra transversal, círculo, rombo, cuadrado, barra oblicua
+Ajustes preestablecidos: cuatro estilos guardados en la barra inferior; al tocar uno se cambia a él y cada cambio de estilo se guarda en el ajuste activo
+Color del texto (Aa)
+Color de fondo del recuadro (también “sin color”)
+Tamaño del texto en pt
+Fuente: Sans, Serif, Mono o una fuente propia (TTF/OTF)
+Alineación: izquierda, centro, derecha, y arriba, centro, abajo
+Formato de texto ampliado: negrita, cursiva, subrayado
+Abrir el estilo: mantén pulsado el icono en la barra o toca “Estilo” en el menú rápido de la anotación.
+ (marco)
+ (predeterminado: amarillo, turquesa, verde, rojo)
+Nombre del campo y opciones: al crearlo; después se pueden cambiar desde el menú rápido del campo
+Colorea el fondo del texto, como un marcador fluorescente sobre papel.
+Arrastra el lápiz óptico sobre el texto (con el dedo: mantén pulsado y arrastra). Funciona en el modo de lectura y en la vista de página y sigue los caracteres, incluso en texto justificado. Al tocar un resaltado se abre su menú (Copiar, Leer en voz alta, Buscar, Nota, Tipo, Eliminar …).
+Las asas al inicio y al final de un resaltado seleccionado permiten ampliarlo o reducirlo.
+Resaltador de vocabulario (francés): la nota del resaltado es la forma base de la palabra (p. ej., “frugaux” → “frugal”).
+Arrastra el resaltador sobre una palabra o una expresión. La forma base se guarda automáticamente como nota; si lo deseas, se busca en línea en Wiktionary.
+Color: fijo (predeterminado amarillo); solo se puede cambiar en Ajustes › Anotaciones › “Resaltadores para aprender idiomas (vocabulario, cita, expresión)”
+Buscar la forma base en línea: se activa o desactiva en el mismo lugar
+“Convertir nota a texto resaltado” en el menú de un resaltado lo convierte en un resaltado de cita.
+Resaltador que escribe el texto resaltado, sin cambios, en la nota.
+Arrastra el resaltador sobre el texto; el texto se guarda sin cambios como nota.
+Color: fijo (predeterminado naranja); solo se puede cambiar en Ajustes › Anotaciones › “Resaltadores para aprender idiomas (vocabulario, cita, expresión)”
+“Convertir nota a forma base” en el menú de un resaltado lo convierte en un resaltado de vocabulario.
+Resaltador de expresiones: como en el resaltador de citas, la nota es el texto resaltado, sin cambios; el color propio distingue las expresiones de las palabras sueltas.
+Arrastra el resaltador sobre la expresión; el texto se guarda sin cambios como nota.
+Color: fijo (predeterminado azul claro); solo se puede cambiar en Ajustes › Anotaciones › “Resaltadores para aprender idiomas (vocabulario, cita, expresión)”
+Subraya texto.
+Arrastra el lápiz óptico sobre el texto, en el modo de lectura y en la vista de página.
+El tipo de un resaltado (resaltador, subrayar, tachar, línea ondulada) se cambia en su hoja de estilo.
+Tacha texto.
+El tipo de un resaltado se cambia en su hoja de estilo.
+Pone una línea ondulada bajo el texto, p. ej., para errores o dudas.
+Resaltador que también funciona en escaneos sin capa de texto.
+En la vista de página, arrastra sobre la línea. Si hay capa de texto, se resalta el texto; si no, la herramienta resalta la franja oscura de la línea bajo el trazo (análisis de imagen).
+Lápiz y resaltador en uno: un trazo sobre texto se convierte en resaltado de texto; en cualquier otro lugar sigue siendo un trazo a mano alzada.
+En la vista de página, escribe o desliza sobre el texto sin más: la herramienta decide por sí misma.
+Pestaña TINTA: {1}; {2}; opacidad; presión; ajustes preestablecidos
+Pestaña RESALTADO DE TEXTO: tipo (resaltador, subrayar, tachar, línea ondulada), color, opacidad
+Escribe y dibuja a mano alzada.
+En la vista de página, escribe con el lápiz óptico; el dedo desplaza (con el ajuste “Dibujar con el dedo” también dibuja el dedo y se desplaza con dos dedos). Los trazos consecutivos en poco tiempo se combinan en una sola anotación.
+ (predeterminado: rojo, verde, azul, negro)
+Trazo a mano alzada ancho y semitransparente, como un marcador fluorescente pero independiente del texto (p. ej., para imágenes o escaneos).
+En la vista de página, pinta sobre el lugar deseado.
+Elimina anotaciones al pasar sobre ellas.
+Pasa sobre trazos a mano alzada, formas o resaltados, también en el modo de lectura (resaltados). Un borrado cuenta como un paso de deshacer.
+Trazo: tamaño del círculo del borrador
+Borrar solo tinta: protege resaltados y formas
+Modo de borrador de tinta: píxel (solo las partes sobre las que se pasa) o trazo (trazos completos)
+Ajustes preestablecidos: cuatro tamaños de borrador
+Según el ajuste, el lápiz óptico también borra con el botón pulsado (Ajustes › Lápiz óptico › “Mantener pulsado el botón del lápiz óptico”).
+Dibuja un rectángulo.
+En la vista de página, arrastra en diagonal. Después puedes moverlo, cambiar su tamaño o comentarlo.
+Solución oculta: un recuadro de color que solo muestra la solución guardada al tocarlo, sin teclado y sin ventana nueva.
+Dibuja un recuadro y escribe la solución. Después basta con tocar el recuadro; tocar fuera, pasar de página o Atrás vuelve a ocultar la solución. El lápiz de la tarjeta de solución abre “Editar solución”.
+Color: borde y relleno del recuadro
+En el PDF, la solución oculta es un rectángulo con nota (asunto “Spoiler”); otros programas muestran la solución como nota.
+Dibuja una elipse o un círculo.
+En la vista de página, arrastra; después puedes moverlo o cambiar su tamaño.
+Dibuja una línea recta.
+En la vista de página, arrastra del inicio al final. Con “Ajuste inteligente” se ajusta en pasos de 15°.
+Dibuja una flecha.
+En la vista de página, arrastra del inicio a la punta; con “Ajuste inteligente” se ajusta en pasos de 15°.
+Dibuja un polígono cerrado.
+Toca punto por punto. La barra muestra entonces “LISTO | ↶ ↷”: ↶ deshace el último punto y ↷ lo restaura. LISTO, tocar dos veces o tocar el primer punto cierra la forma.
+Dibuja una línea abierta de varios tramos.
+Toca punto por punto; LISTO o tocar dos veces termina. ↶ deshace el último punto.
+Forma de nube para destacar un área (p. ej., correcciones en planos).
+Toca punto por punto alrededor del área; LISTO o tocar dos veces cierra la nube.
+Texto en un recuadro con borde.
+Dibuja un marco o toca un punto y escribe el texto en la tarjeta (↙ en la tarjeta: seguir escribiendo directamente en la página). El recuadro crece con el texto.
+Llamada: recuadro de texto con línea guía y flecha que señala un punto.
+Arrastra de la punta de la flecha al recuadro de texto (o toca) y escribe el texto. Después se pueden mover la punta de la flecha y el codo.
+Nota adhesiva: icono pequeño en la página con un comentario asociado.
+Toca un punto y escribe el comentario. Al tocar el icono se muestra o se edita la nota.
+Icono: comentario, nota, ayuda, insertar, llave, párrafo, nuevo párrafo, estrella, marca de verificación, cruz, círculo, flecha
+Marca de inserción (^): señala un punto del texto donde debe añadirse algo; el texto que se va a añadir figura como comentario.
+En la vista de página, toca entre dos letras (la marca se ajusta al punto del texto) y escribe el texto que se va a insertar.
+“Reemplazar” en el menú de selección combina tachado y marca de inserción con texto nuevo.
+Escribe texto libre sin marco en la página.
+Toca un punto (o dibuja un marco) y escribe el texto en la tarjeta. ↙ abajo a la izquierda de la tarjeta escribe directamente en la página y recuerda este modo; ↖ junto al texto vuelve a la tarjeta.
+Escribir texto directamente en la página; también en Ajustes › Anotaciones
+Como “Insertar texto”, pero siempre directamente en la página, sin tarjeta de entrada.
+Toca un punto y empieza a escribir; la fuente, el tamaño y el color son los de la página. Tocar en otro lugar, Atrás o cambiar de herramienta guarda; un texto vacío se descarta. ↖ junto al texto abre la tarjeta para ese texto.
+El modo recordado de “Insertar texto” no se ve afectado.
+Texto de una línea con espaciado fijo entre caracteres, para campos de casillas (campos de peine) como el código postal o el número de cliente.
+Toca un punto y escribe el texto; el campo crece con el texto. Ajusta el espaciado para que cada carácter quede en una casilla.
+Espaciado entre caracteres en pt
+Inserta una fecha mediante un calendario.
+Toca un punto y elige la fecha en el calendario (OK). “Editar fecha” en el menú rápido vuelve a abrir el calendario.
+Formato de fecha: p. ej., 16.11.2026, 16 de noviembre de 2026, 2026-11-16 (al cambiarlo se reescribe la fecha)
+Inserta una marca de verificación ✓ para rellenar formularios.
+Toca un punto, también con el dedo.
+Inserta una cruz ✗ para rellenar formularios.
+Inserta un punto ● para rellenar formularios.
+Inserta en la página una imagen de tus archivos.
+Toca un punto o dibuja un marco y elige una imagen. Después muévela y escálala proporcionalmente desde las esquinas.
+Inserta un sello como APROBADO, CONFIDENCIAL, BORRADOR, RECHAZADO o FIRMAR AQUÍ, o uno propio.
+Toca un punto o dibuja un marco. En la página “Sello”, elige entre PREDETERMINADOS o PERSONALIZADOS; “+” crea un sello propio (texto, fecha, hora, forma, color).
+Inserta tu firma manuscrita (visual, no una firma con certificado digital).
+Toca un punto o dibuja un marco y elige una firma guardada, o “Crear”: dibujar, escribir o usar una imagen y, si lo deseas, guardar. “Administrar” elimina las firmas guardadas.
+Crea un campo de firma vacío (campo de formulario). Al tocar el campo se inserta después una firma.
+En la vista de página, dibuja un marco.
+Censura de texto: elimina texto de forma permanente del PDF.
+Arrastra sobre el texto; las áreas solo quedan pendientes al principio (contorno rojo). Solo “APLICAR”, al inicio de la barra “Censurar” (o “Censurar” en el menú rápido), elimina de forma definitiva texto y píxeles tras la confirmación.
+Color de relleno de la censura
+Eliminar texto de sustitución y censura pendiente: en la vista previa de un área pendiente
+Una vez aplicada, la censura no se puede deshacer.
+Crea un campo de texto de formulario rellenable (AcroForm), también rellenable en otros programas.
+Dibuja un marco o toca un punto: el campo se crea al instante (nombre automático) y muestra el menú rápido: estilo, propiedades (nombre, varias líneas), eliminar. Después toca el campo y escribe directamente en él; tocar en otro lugar guarda y “Continuar” en el teclado salta al campo siguiente. Para editar un campo existente, tócalo con la herramienta activa.
+Fuente: Sans (Helvetica), Serif (Times) o Mono (Courier), para que todos los programas muestren el campo igual
+Crea una casilla de verificación (campo de formulario).
+Toca un punto (dedo o lápiz óptico): la casilla se crea al instante sin pedir un nombre y queda seleccionada: arrastrar por dentro la mueve y arrastrar un borde cambia el tamaño. Después: tocar la marca, mantener pulsado la selecciona (mover, tamaño, propiedades con el nombre, eliminar).
+Crea un botón de opción. Los campos con el mismo nombre de grupo forman un grupo del que solo se puede elegir uno.
+Toca un punto: el campo se crea al instante en el último grupo usado (al principio “Botón de opción”). Para cambiar el nombre del grupo: mantén pulsado › Propiedades.
+Crea una lista de selección, como desplegable (una línea con ▾) o como lista (todas las opciones visibles una debajo de otra, para tocarlas directamente).
+Dibuja un marco o toca un punto: la lista se crea al instante, sin pedir un nombre y sin opciones. Opciones, nombre y “Como lista en lugar de desplegable”: mantén pulsado › Propiedades (al tocar una lista vacía también se ofrece).
+Mide una distancia; el valor medido aparece como etiqueta en la línea.
+En la vista de página, arrastra del inicio al final.
+Unidad (mm, cm, m, in, ft, pt) y escala 1 : x; también en Ajustes › Anotaciones › Medir
+Mide el perímetro o la longitud de una línea quebrada.
+Toca los puntos; tocar dos veces o LISTO termina la medición.
+Unidad y escala 1 : x
+Mide un área.
+Toca los vértices; tocar dos veces o LISTO cierra el área y muestra el valor.
+Selecciona varias anotaciones a la vez.
+En la vista de página, dibuja un rectángulo alrededor de las anotaciones. La barra ofrece entonces Eliminar, Acoplar y Listo.
+Como la selección múltiple, pero con contorno libre.
+Rodea libremente las anotaciones deseadas; después Eliminar, Acoplar o Listo.
+Censura de área: marca un área rectangular (texto, imágenes, escaneos) para censurarla.
+En la vista de página, dibuja un rectángulo; aparece con línea roja discontinua. Al tocar la marca pendiente: CENSURAR, estilo, texto de sustitución, eliminar. “APLICAR”, al inicio de la barra, censura de forma definitiva todo lo pendiente.
+ (negro, blanco, gris, rojo)
+Censura de página: marca páginas enteras para censurarlas.
+Toca la herramienta. En el cuadro de diálogo, elige “Marcar la página actual” o “Marcar un intervalo de páginas” (de – a) y MARCAR PARA CENSURAR. Las páginas reciben un marco rojo; “APLICAR” las censura de forma definitiva.
+Color de relleno: igual que en la censura de área
+Censura por búsqueda: busca todas las coincidencias de una palabra, un nombre o un número y las marca para censurarlas.
+Toca la herramienta y escribe el término de búsqueda. Marca las coincidencias (con capítulo, página y fragmento de texto) una a una o con “Seleccionar todo” y toca MARCAR PARA CENSURAR. “APLICAR” censura de forma definitiva.
+⋮ junto al campo de búsqueda: distinguir mayúsculas y minúsculas, solo palabras completas
+Color de relleno: igual que en la censura de texto
+Enlace: rectángulo en la página que abre un sitio web o salta a una página de este PDF.
+Dibuja un rectángulo y elige “Enlace a un sitio web” (dirección, también desde las plantillas) o “Enlace a una página de este PDF” (número de página) y toca OK. Al tocar un enlace se pregunta “¿Abrir página web?” o se salta a la página. Para editarlo o eliminarlo, toca el enlace con la herramienta de enlace activa.
+Color del marco
+Trazo: grosor del marco en pt (0 = sin marco visible)
+Plantillas de sitios web: direcciones guardadas en el cuadro de diálogo de enlaces (▾ Plantillas) y en Ajustes › Anotaciones › “Plantillas de sitios web para enlaces”
+Enlace de texto: vincula texto existente de la página con un sitio web o una página de este PDF; el texto se vuelve azul (sitio web) o morado (página).
+Arrastra el lápiz óptico sobre el texto (tocar = una palabra) y elige “Enlace a un sitio web” o “Enlace a una página de este PDF”. Al tocar se sigue el enlace; mantener pulsado lo selecciona (editar enlace, abrir, color, eliminar). Si el lápiz óptico se mantiene sobre el texto, el destino aparece pequeño y semitransparente (las direcciones largas se acortan).
+Colores: Ajustes › Anotaciones › “Colores de enlace” (predeterminados azul y morado)
+Color de un enlace concreto: menú rápido › Color
+Plantillas de sitios web: igual que en la herramienta de enlace
+En el PDF es un enlace normal sobre las líneas de texto; otros programas también lo siguen.
+Cámara: escanea páginas de papel y las inserta tras la página actual.
+Al tocar se abre el escáner de documentos (Servicios de Google Play): sitúa la página en el marco; “Captura automática” dispara sola y “Manual” con el disparador. Después recorta, gira, filtros, limpiar; más páginas con +. “Continuar” muestra las páginas para revisarlas (Girar a la izquierda, Girar a la derecha, Eliminar) y “GUARDAR” las inserta.
+Sin ajustes: calidad de imagen tal como la entrega el escáner (JPEG)
+Sin Servicios de Play se abre la app de cámara para una sola foto. Se puede deshacer con la flecha.
+Recorte como JPEG: guarda un área de la pantalla como imagen.
+Elige el modo abajo: Rectángulo (dibuja un marco), Libre (dibuja un contorno; lo de fuera se vuelve blanco) o Imágenes (se enmarcan las imágenes incrustadas de las páginas visibles; al tocar una se guarda en su resolución original). Se guarda en Imágenes/PDF Reader, con “Compartir” en el aviso.
+Modo: Rectángulo, Libre o Imágenes (barra inferior)
+Rectángulo y Libre se guardan con la resolución de pantalla, tal como se ven (con anotaciones).
+Detectar campos de formulario: convierte un formulario no rellenable en rellenable.
+Al tocar se buscan en todas las páginas líneas para escribir, guiones bajos (____), series de puntos y casillas pequeñas, y se proponen campos de texto y casillas de verificación. La lista muestra cada hallazgo; “Crear” crea los campos elegidos.
+Ninguno: después los campos se pueden mover, cambiar de tamaño y renombrar como los demás
+La detección se hace sin Internet a partir del dibujo de la página; los formularios escaneados (solo imagen) no contienen líneas que detectar.
+PDF a Word: texto y párrafos como documento de Word editable (.docx).
+PDF a PowerPoint: cada página como diapositiva (.pptx).
+PDF a Excel: texto en filas y columnas (.xlsx), una hoja por página.
+PDF a JPG: páginas como imágenes (.jpg).
+PDF a PNG: páginas como imágenes (.png).
+PDF a PDF/A: versión de archivo (PDF/A-2b) con perfil de color e identificación.
+PDF a HTML: texto e imágenes como página web (.html).
+Toca, elige las páginas (intervalo como “1-3,5” o toca las miniaturas) y “CONVERTIR”. Elige el destino; varias imágenes se guardan en un archivo ZIP. Todo se hace sin conexión en el dispositivo.
+Resolución (96, 150, 300 dpi)
+Ninguno más
+Se conservan el texto, los títulos y las imágenes; los diseños complejos (columnas, bordes de tabla) se simplifican.
+Las diapositivas muestran las páginas como imagen: se pueden editar como imagen, no como texto.
+El archivo solo es estrictamente conforme si todas las fuentes están incrustadas; de lo contrario, la app lo indica.
+Grabar audio: graba una nota de voz con el micrófono y la coloca en la página como altavoz.
+Toca un punto (la primera vez, permite el micrófono). Abajo aparece la barra de grabación: ● graba, ■ termina, ▶ reproduce, ✓ inserta, ✕ descarta. Al tocar el altavoz: Reproducir, Exportar, Estilo, Eliminar.
+En el PDF es una anotación de sonido (16 bits, 22,05 kHz); otros programas de PDF como Acrobat la reproducen; la app también la lista en “Adjuntos”.
+Adjunto: incrusta en la página cualquier archivo (PDF, imagen, audio …) como un clip.
+Toca un punto y elige el archivo. Al tocar el clip: Abrir o Reproducir, Exportar, Estilo, Eliminar. Todos los adjuntos también aparecen en la pestaña “Adjuntos”.
+Botón de audio: un botón (▶ con etiqueta) que reproduce un audio al tocarlo, ya sea un adjunto de audio de este PDF o un archivo de audio del dispositivo.
+Toca un punto o dibuja un marco y elige el audio. Al tocar el botón se reproduce (tocar de nuevo lo detiene). Mantener pulsado lo selecciona: mover, cambiar el tamaño desde el borde, “Elegir audio”, “Etiqueta”, estilo, eliminar.
+En el PDF es un enlace con aspecto de botón; un archivo del dispositivo se incrusta en el botón (aparece también en “Adjuntos”). Otras apps muestran el botón pero no reproducen nada.
+Seleccionar.
+Toca una anotación.
+Solo en la vista de página; en el modo de lectura, al tocar se cambia a ella.
+En el modo de lectura y en la vista de página.
+\nBarras: {1}, Todas.
+CÓMO SE USA
+AJUSTES
+Sin ajustes de estilo propios.
+Abrir el estilo: en una barra, mantén pulsado el icono.
+CONSEJO
+DÓNDE
+Resumen de todas las herramientas ›
+Resumen de herramientas
+Toca para ver el manejo y los ajustes de la herramienta. Cierra con Atrás.
+Grupo {1}
+Editar favoritos
+Editar {1}
+Editar {1}
+Herramientas de la barra
+Mantén pulsada la herramienta y arrástrala hasta aquí
+Mantén pulsada la herramienta y arrástrala para cambiar el orden
+Eliminar barra
+Inteligente
+Resaltador
+Espaciado entre caracteres
+Campo de firma
+Selección múltiple
+Lista de selección
+Nota adhesiva
+Formulario
+Forma base
+Borrador
+insertar
+Ctrl + F
+F3 / Ctrl + G
+Resultado siguiente (Mayús = anterior)
+Ctrl + Z
+Ctrl + Y / Ctrl + Mayús + Z
+Ctrl + S
+Ctrl + P
+Ctrl + O
+Abrir PDF en una pestaña nueva
+Ctrl + W
+Ctrl + Tab
+Pestaña siguiente (Mayús = anterior)
+Ctrl + Más / Menos / 0
+Zoom / Restablecer (vista de página)
+Re Pág / Av Pág / Barra espaciadora
+Página anterior / siguiente
+Inicio / Fin
+Principio / final
+Ctrl + L
+Ir a la página
+Ctrl + M
+Modo de lectura ↔ Vista de página
+Ctrl + B
+Añadir marcador
+Ctrl + E
+Mostrar/ocultar barra de herramientas
+Esc
+Anular selección / soltar herramienta
+Supr
+Eliminar la anotación seleccionada
+Ctrl + C / Ctrl + V
+Copiar selección / pegar anotación
+Resaltador, subrayar, tachar, línea ondulada
+Lápiz, resaltador, borrador
+Rectángulo, elipse, línea, flecha
+Texto, nota, imagen
+Ctrl + /
+Este resumen
+Atajos de teclado
+Personalizar barras de herramientas
+Toca una barra para editarla (herramientas activadas/desactivadas, orden). “Favoritos” es tu barra personal. Arriba, en la barra de herramientas, puedes cambiar de barra.
+Una fila
+Dos filas
+Visualización
+Usar
+Barras
++ Barra de herramientas propia
+Nombre, p. ej., Estudio
+Nueva barra de herramientas
+Resaltador de vocabulario
+Resaltador de citas
+Resaltador de expresiones
+Resaltador inteligente
+Lápiz inteligente
+Resaltador a mano alzada
+Solución oculta (spoiler)
+Llamada
+Insertar texto directamente
+Texto con espaciado
+Censura de área
+Censura de página
+Censura por búsqueda
+Grabar audio
+Cámara
+Recorte como JPEG
+PDF a Word
+PDF a PowerPoint
+PDF a Excel
+PDF a JPG
+PDF a PNG
+PDF a PDF/A
+PDF a HTML
+Campo de texto de formulario
+Distancia
+Perímetro
+Área
+Selección con lazo
+Seleccionar
+Rotulador fino negro
+Bolígrafo azul
+Rotulador rojo
+Resaltador amarillo
+Resaltador verde
+Amarillo (clásico)
+Traducción
+Como nota (original = traducción)
+No se puede traducir: {1}.
+sin conexión
+\n(alternativa – {1})
+Marcar la página actual: {1}
+Marcar un intervalo de páginas
+Primera página
+Última página
+Marcar para censurar
+Indica un intervalo de páginas de 1 a {1} (de ≤ a).
+{1} pendientes de censura: APLICAR censura de forma definitiva
+{1} páginas
+Dirección
+Enlace a una página de este PDF
+Número de página (1 - {1})
+▾ Plantillas
+Introduce una dirección.
+Indica un número de página de 1 a {1}.
+Guardar dirección como plantilla …
+Administrar plantillas …
+Abrir página web
+¿Quieres abrir la página {1}?
+{1} creado
+{1} “{2}” creado: toca para rellenar
+Rellenar
+Tamaño del texto (pt)
+Serif (Times)
+Mono (Courier)
+Color del texto
+Estilo: {1}
+Estilo del campo modificado
+Nombre del grupo
+Nombre del campo
+Nombre del grupo (mismo nombre = mismo grupo)
+Varias líneas
+Una opción por línea
+Como lista en lugar de desplegable
+Lista: todas las opciones aparecen una debajo de otra en el campo y se tocan directamente.\nDesplegable: una línea con ▾; las opciones aparecen solo al tocar.
+Lista de selección modificada
+Campo modificado
+Campo de formulario
+Campo “{1}” eliminado
+Color del enlace
+Borrar historial
+Introduce una página de 1 a {1}
+Archivo de audio del dispositivo …
+Botón de audio: elegir audio
+Este PDF aún no tiene adjuntos de audio: elige un archivo de audio del dispositivo.
+Elegir archivo …
+No se pudo leer el archivo de audio.
+No se encontró el audio vinculado: mantén pulsado el botón → “Elegir audio”.
+Etiqueta del botón
+Nada que deshacer.
+Campo de firma creado
+{1} creado: arrastrar lo mueve y arrastrar el borde cambia el tamaño
+Elegir sello
+Administrar sellos
+Sellos propios (mantén pulsado: editar, duplicar, eliminar)
+Sellos predefinidos (mantén pulsado: duplicar)
++ Sello nuevo
+Duplicar (editar como sello propio)
+REVISADO
+Texto, p. ej., APROBADO
+Segunda línea (opcional)
+Texto del sello
+Segunda línea
+Marcadores de posición: {datum}, {zeit}, {autor} (el autor se toma de los ajustes)
+Rueda de color …
+Elegir firma
+Aún no hay firmas guardadas.
+Dibujar
+Escribir
+Fuente (añade tus propias fuentes manuscritas como TTF/OTF desde la hoja de estilo del campo de texto):
+Elegir archivo de imagen
+Primero firma o elige una imagen.
+Esta lista de selección aún no tiene opciones. ¿Añadir opciones? (Más tarde: mantén pulsado el campo → “Propiedades”.)
+Añadir opciones
+Valor propio …
+Continuar ›
+Este documento no tiene campos rellenables.
+No hay campos de formulario.
+¿Acoplar los campos de formulario?
+Los {1} campos de formulario se acoplarán a las páginas con sus valores actuales y después ya no se podrán rellenar. El cambio se escribe en el PDF (se puede deshacer desde ⋮ mientras el archivo esté abierto).
+Acoplar
+Formulario acoplado
+No hay censuras pendientes. Usa la herramienta “Censurar” o selecciona texto → “Censurar”.
+¿Aplicar la censura?
+¿Aplicar {1} censuras de forma permanente?
+El texto, los píxeles y las anotaciones bajo las áreas se eliminarán definitivamente del PDF y las áreas se rellenarán (si procede, con texto de sustitución). Esto no se puede deshacer; las copias de seguridad de la app de este archivo con el contenido anterior se eliminarán.\n\nConsejo: antes, usa “Guardar copia como …” si quieres conservar el original.
+Aplicar
+Censurado: {1} caracteres, {2} imagen(es), {3} anotación(es)
+No se pudo aplicar la censura de forma segura.
+Compartir PDF
+{1}_copia.pdf
+Copia guardada: {1}
+Creando {1} …
+Sin captura
+{1} guardado: {2}
+Páginas anotadas
+No se encontró ninguna página con anotaciones.
+{1} página(s)
+Alta (150 dpi, buena calidad)
+Media (110 dpi)
+Fuerte (72 dpi, archivo más pequeño)
+Copia con tamaño de archivo reducido
+Copia de tamaño reducido
+{1} imagen(es) reducida(s)
+Copia recortada
+ninguna página estaba recortada
+{1} página(s) recortada(s)
+Repetir contraseña
+La copia solo se puede abrir con esta contraseña. El original no se modifica.
+Copia protegida con contraseña
+protegido
+La pantalla de inicio no admite accesos directos.
+No se pudo crear el acceso directo.
+Guardado
+TINTA
+RESALTADO DE TEXTO
+Tipo
+Color del borde
+Color de fondo
+Color de relleno
+Tamaño del texto
+Presión
++ Añadir fuente …
+Alineación horizontal
+Centro
+Alineación vertical
+Selección de icono
+Borrar solo tinta
+Píxel
+Modo de borrador de tinta
+Estilo de trazo
+Continuo
+Discontinuo
+Inicio de línea
+Fin de línea
+Formato de fecha
+Formato de texto ampliado
+Negrita
+Cursiva
+Subrayado
+Estilo de fuente
+Más ajustes
+Ajuste preestablecido {1}
+Ajustes preestablecidos
+Ninguno
+Flecha abierta
+Flecha cerrada
+Flecha abierta (invertida)
+Flecha cerrada (invertida)
+Barra transversal
+Rombo
+Cuadrado
+Barra oblicua
+Sin color
+Añadir color actual a favoritos
+Valor de color hexadecimal
+Mostrar/ocultar barra de herramientas, atajos de teclado, pantalla completa, bloqueo de suspensión, ubicación de archivos nuevos, datos del modo de lectura
+Barra de herramientas de una fila
+Herramientas en una sola fila (desactivado: dos filas).
+Modo de pantalla completa
+Abrir los documentos en pantalla completa; las barras aparecen al tocar.
+Bloqueo de suspensión de pantalla
+La pantalla permanece encendida mientras lees.
+Recordar la última página
+Abrir los documentos en el último punto leído.
+Consejos de uso
+Mostrar abajo breves indicaciones y confirmaciones.
+Barras de herramientas y manejo
+Mostrar/ocultar barra de herramientas
+Activado: el lector muestra la barra de herramientas. Desactivado: solo “Vista”. En el lector también se puede cambiar con el nombre de la barra, arriba.
+Barra de desplazamiento en el modo de lectura
+Mostrar también en el modo de lectura el control de desplazamiento redondo del borde derecho (predeterminado hasta V22).
+Resumen para un teclado conectado (en el lector, también con Ctrl + /).
+Ubicación de archivos nuevos
+Ubicación predeterminada
+Elegir carpeta
+Se aplica a copias, páginas extraídas y divididas, PDF combinados y nuevos, “Exportar páginas anotadas” e imágenes como PDF. La exportación de resaltados tiene su propia ubicación (Anotaciones › Exportación de resaltados).
+Acceso a todos los archivos
+Preparar modo de lectura
+Carpeta de datos del modo de lectura
+Volver a guardar los datos del modo de lectura en el almacenamiento de la app
+Los datos ya guardados en la carpeta permanecen allí.
+La preparación lee el texto de todas las páginas y se ejecuta en segundo plano; mientras tanto, la vista de página se puede usar. El resultado se conserva: la próxima vez que abras el mismo PDF (incluso tras reiniciar la app), el modo de lectura estará disponible al instante. Los PDF de hasta 30 páginas se preparan siempre al abrirlos.
+Eliminar datos del modo de lectura
+El modo de lectura se volverá a generar a partir del PDF la próxima vez que se use (almacenamiento de la app y carpeta elegida).
+Copia de seguridad antes del primer guardado
+El PDF original se copia una vez por sesión en el almacenamiento de la app (se conservan las últimas 15).
+Información
+Personalización
+Barras de herramientas, menús de selección y menús ampliados (⋮) en la vista de página y el modo de lectura
+Barras de herramientas
+Editar y ordenar barras, crear barras propias, de una o dos filas.
+Invertir el orden de la barra de herramientas
+Activado: icono de mano en el extremo derecho, asa de desplazamiento (6 puntos) en el extremo izquierdo y las herramientas entre ambos en orden inverso. También se puede cambiar desde el menú del asa de desplazamiento.
+Menús de la vista de página
+Personalizar menú de selección de la vista de página …
+Botones del menú con texto seleccionado: ordenar, añadir y quitar manteniendo pulsado y arrastrando.
+Personalizar menú ampliado de la vista de página …
+Comandos tras “⋮” en el menú de selección: ordenar, añadir y quitar manteniendo pulsado y arrastrando.
+Menús del modo de lectura
+Personalizar menú de selección del modo de lectura …
+Botones del menú con texto seleccionado en el modo de lectura: ordenar, añadir y quitar manteniendo pulsado y arrastrando.
+Personalizar menú ampliado del modo de lectura …
+Comandos tras “⋮” en el menú de selección del modo de lectura.
+Modo de la vista de página, pasar página, pestaña “Adjuntos”, modo de lectura, fondo
+Modo de la vista de página
+Pasar de página al tocar
+En la vista página a página con las barras visibles, tocar en el borde pasa de página. De forma predeterminada, tocar activa o desactiva la pantalla completa.
+Suavizado de trazos a mano alzada
+Mostrar los dibujos a mano alzada con redondeo suave (desactivado: puntos de control exactos).
+Mostrar siempre la pestaña “Adjuntos”
+Desactivado: la pestaña “Adjuntos” (junto a Marcadores, Esquema, Anotaciones) solo aparece en PDF con adjuntos.
+Avisar de los adjuntos al abrir
+Activado: al abrir un PDF con adjuntos aparece brevemente abajo “Este PDF contiene … Ver”. Desactivado (predeterminado): sin aviso; los adjuntos están en la pestaña “Adjuntos”.
+Modo de lectura
+Tamaño de fuente (sp): también con zoom de dos dedos
+Interlineado (%)
+Margen de página (dp)
+Texto justificado
+Imágenes del PDF en su lugar dentro del texto. Tocar: pantalla completa con zoom (miniaturas: expandir).
+Tamaño de imagen
+Tamaño de imagen en porcentaje (con “Ajustable en porcentaje”)
+Barra de pestañas
+Mostrar barra de pestañas
+Si está activada, la barra de pestañas aparece en el visor. Si no, se accede a las pestañas con el recuadro con el número, arriba a la derecha.
+Edición, autor, medir, exportar
+Edición continua
+Tras una anotación, la herramienta sigue activa. Desactivado: vuelve a “Paso de página”.
+Seleccionar anotaciones automáticamente
+Las formas recién creadas se seleccionan para poder ajustar de inmediato su estilo y tamaño.
+Plantillas de sitios web para enlaces …
+Direcciones guardadas para la herramienta de enlace (en el cuadro de diálogo de enlaces, en ▾ Plantillas): crear, modificar, eliminar.
+Colores de enlaces …
+Color del texto de los enlaces de texto: sitio web (predeterminado azul) y página del PDF (predeterminado morado).
+Escribir texto directamente en la página
+“Insertar texto” y “Editar texto” sin tarjeta de entrada: escribe el texto en el lugar; tocar en otro sitio guarda. Se puede alternar con ↙ en la tarjeta y con ↖ en la página. La herramienta “Insertar texto directamente” siempre escribe directamente.
+Copiar texto de la anotación
+Con resaltados seleccionados, copiar al portapapeles el texto de la anotación en lugar del texto resaltado (desactivado: texto resaltado).
+Copiar texto anotado en la nota
+El texto del resaltado se incluye automáticamente en la nota de la anotación.
+Ajuste inteligente
+Las líneas y flechas se ajustan en pasos de 15°; las formas, a las líneas de texto y a los márgenes de página.
+Alinear campos de formulario con las líneas de texto
+Al moverlo, un campo de formulario se ajusta entre dos partes de texto de la misma línea (altura de la línea, distancia al texto anterior o posterior); una línea roja indica la línea.
+Opacidad de los resaltadores nuevos (%)
+Autor de las anotaciones
+Guardar automáticamente en el archivo PDF
+Escribe los cambios en el PDF, también al cerrar una pestaña y al pasar a segundo plano. Desactivado: los cambios permanecen en la app. Se puede guardar manualmente desde el menú.
+Resaltadores para aprender idiomas (vocabulario, cita, expresión)
+Tres resaltadores para aprender idiomas. Resaltador de vocabulario: la nota pasa a ser la forma base de la palabra resaltada (francés, p. ej., s'étale → s'étaler). Resaltador de citas: la nota es el texto resaltado, sin cambios. Resaltador de expresiones: como el resaltador de citas, con un color propio para las expresiones. Cada herramienta tiene un color fijo que solo se cambia aquí.
+Color del resaltador de vocabulario
+Color del resaltador de citas
+Color del resaltador de expresiones
+Nota de las demás herramientas de texto
+Buscar la forma base en línea
+Resaltador de vocabulario y “Convertir nota a forma base”: busca en el Wiktionary francés las palabras que el diccionario sin conexión no conoce (solo se envía la palabra).
+Diccionario sin conexión de francés (unas 250 000 formas de palabras): “Lemmatization Lists” de Michal Boleslav Měchura (ODbL) y simplemma (MIT).
+Medir
+Escala 1 : …
+1 = tamaño original, 100 = plano a escala 1:100
+Diseño de la exportación de anotaciones
+Línea de título en la parte superior de la primera página de la exportación.
+Número y tipo de anotación con línea separadora sobre el texto.
+Desactivado: sin encabezados de página y anotaciones numeradas de forma continua.
+Exportación de resaltados
+Ubicación para “Exportar resaltados”
+Elegir carpeta de exportación
+Sufijo del nombre de archivo
+Texto predeterminado de los nuevos puntos del esquema, plantillas propias, expansión, esquema al combinar
+Texto predeterminado al crear el esquema
+Plantillas propias …
+Mantener expandido
+Tras tocar un subpunto, su punto superior permanece expandido la próxima vez que se abra el esquema. Desactivado: el esquema se abre de nuevo contraído.
+Colores: cada punto de primer nivel del esquema tiene un color propio (oscuro en el esquema). Sus subpuntos tienen el mismo color base, cada vez más claro con cada subpunto adicional, en el esquema y como número de página en el resumen de páginas.
+Comportamiento del esquema al combinar
+Esquema del PDF combinado
+En las opciones con puntos de primer nivel, cada punto salta al inicio de su archivo; el esquema del archivo queda debajo como subpuntos.
+Lápiz óptico como lápiz, dedo, modo de resaltado, herramienta predeterminada del lápiz óptico
+Lápiz óptico como lápiz
+El lápiz óptico resalta y dibuja sin mantener pulsado ningún botón, también en el modo de lectura. El dedo desplaza y hace zoom.
+Dibujar con el dedo
+Si hay una herramienta elegida, el dedo también dibuja o resalta (entonces se desplaza con dos dedos).
+Herramienta predeterminada del lápiz óptico
+Herramienta del lápiz óptico
+Mantener pulsado el botón del lápiz óptico
+Pulsar brevemente el botón del lápiz óptico
+Púlsalo brevemente mientras el lápiz óptico flota sobre la pantalla. Si en dispositivos Samsung se abre Air Command, desactiva en los ajustes de Samsung, en “S Pen”, la apertura de Air Command con el botón.
+Ignorar la palma de la mano
+Se ignoran los toques de los dedos mientras el lápiz óptico está apoyado.
+Modo de resaltado
+Lupa al arrastrar las asas
+Muestra ampliado el texto situado bajo el lápiz óptico o el dedo.
+Resaltar con el dedo
+Mantener pulsado y arrastrar también resalta.
+Ajustar a los límites de palabra
+Las palabras cortadas se resaltan por completo.
+Incluir signos de puntuación
+El punto, los signos de interrogación y exclamación y las comillas situados justo en el borde también se resaltan.
+Combinar resaltados superpuestos
+Mismo color: se unen en un solo resaltado. Otro color: se cambia el color de la parte cubierta.
+Pulsación larga con el dedo
+Ajustes para compartir
+App de destino (ChatGPT, Claude, Gemini) y textos para “Enviar a app de IA (con instrucción)”, “Enviar a app de IA (sin instrucción)” y “Copiar solo la instrucción de IA”, plantillas, apps para texto resaltado
+App de IA
+“Enviar a app de IA (con instrucción)” se envía a
+“Enviar a app de IA (sin instrucción)” se envía a
+Textos
+Texto para “Enviar a app de IA (con instrucción)”
+Texto para “Enviar a app de IA (sin instrucción)”
+El texto aparece en el campo de entrada del nuevo chat de la app elegida (ChatGPT, Claude o Gemini) y además queda en el portapapeles; si una app no lo toma, basta con pegarlo. Vacío = solo el archivo, sin texto. En ambos textos se pueden elegir plantillas.
+Enviar texto resaltado a apps
+Administrar apps …
+Las apps elegidas (p. ej., “Preguntar a ChatGPT”, “Preguntar a Claude”, “Preguntar a Gemini”, DeepL) aparecen en el menú de selección, en “⋮”. Al tocar, el texto resaltado se pasa a la app, que lo abre directamente.
+Texto para “Copiar solo la instrucción de IA”
+El botón solo copia este texto al portapapeles: no se abre ninguna app ni se comparte ningún archivo. Las plantillas de aquí solo valen para este botón.
+Idioma de destino, proveedor (DeepL, Mistral, Traductor de Google)
+Idioma de destino
+Proveedor
+Clave de API de DeepL
+Solo para DeepL: clave gratuita en deepl.com/pro-api (DeepL API Free).
+Gratis y sin tarjeta de crédito: console.mistral.ai → crea una cuenta, confirma el número de teléfono por SMS → “API Keys” → crea una clave y pégala aquí.
+Orden: el proveedor elegido, después Mistral y después Traductor de Google. Si falta una clave o se agota una cuota, el siguiente toma el relevo automáticamente. Mistral traduce con IA (normalmente más natural que Google); en el plan gratuito, Mistral puede usar los textos para mejorar sus modelos (se puede desactivar en la cuenta de Mistral). El luxemburgués siempre lo traduce Google.
+Traducir requiere conexión a Internet. Solo se transmite el texto seleccionado, nunca el PDF.
+Asistente de IA
+Preguntas sobre el documento, resumir como nota, esquema automático: proveedor (Mistral, Gemini), clave, modelo, idioma
+La misma clave que en “Traducir”. Gratis y sin tarjeta de crédito: console.mistral.ai → crea una cuenta, confirma el número de teléfono por SMS → “API Keys” → crea una clave y pégala aquí.
+Modelo de Mistral
+Gratis y sin tarjeta de crédito: aistudio.google.com → inicia sesión con una cuenta de Google → “Get API key” → crea una clave y pégala aquí. Gemini responde cuando Mistral rechaza la solicitud (p. ej., cuota gratuita agotada, error 402).
+Modelo de Gemini
+Idioma de las respuestas y los resúmenes
+Confirmar antes de cada envío
+Si no, solo un aviso la primera vez.
+Resumir como nota
+Instrucción adicional propia
+Se añade a cada resumen, p. ej., “Indica además el vocabulario más importante con traducción.”
+Acceso: ⋮ › Asistente de IA, en el esquema (mantén pulsada la entrada o “Resumir” en el editor del esquema) o en el menú de selección para texto resaltado. La nota (nota adhesiva violeta) aparece al principio de la sección y figura en la lista de anotaciones y en la exportación de anotaciones.
+Refinar con IA
+Desactivado: los títulos se detectan solo en el dispositivo (tamaño de fuente, negrita, numeración); no se envía nada. Activado: Mistral ordena las líneas de título detectadas.
+Borrar el historial de preguntas de todos los documentos
+Privacidad
+Solo se envía texto del PDF (al preguntar, el área elegida o, en documentos grandes, los fragmentos adecuados), nunca el archivo. En el plan gratuito de Mistral, esta puede usar las solicitudes de forma predeterminada para mejorar sus modelos; se puede desactivar en la consola de Mistral, en “Privacy”. En el plan gratuito de Gemini, Google puede usar los datos introducidos para mejorar sus productos; también personas pueden leerlos. Ambos planes gratuitos tienen cuotas (Mistral: error 402 cuando se agota la cuota mensual). Las suscripciones a Claude o ChatGPT no se pueden usar aquí (sus interfaces se facturan por separado); para eso existe “Pasar a ChatGPT/Claude”.
+Idioma de la salida de voz
+Registro de depuración
+Activar/desactivar registro, ver registros (búsqueda de errores)
+Registro
+Ver registros …
+Ver, copiar o compartir el funcionamiento de la app (búsqueda de errores)
+Buscar archivos (nombre)
+Borrar término de búsqueda
+Resultado anterior
+Resultado siguiente
+Lista de resultados
+Mostrar/ocultar barras (pantalla completa)
+Toca los puntos
+Pausar/Continuar
+1,0×
+Detener lectura en voz alta
+Detener reproducción
+Buscar en los ajustes
+Colores
+Estructurar por secciones (título + enlace, marcadores)
+Cada sección en una página nueva
+Barra de color en el margen
+Incluir notas propias
+Indicar el número de página de origen
+Aún no hay anotaciones.\n\nArrastra el lápiz óptico sobre el texto para resaltarlo o mantén pulsada una palabra con el dedo.
+Resaltador ▾
+Más acciones de resaltado
+Nota (texto resaltado: se puede editar libremente)
+Asas
+Herramienta del lápiz óptico
+El lápiz óptico resalta automáticamente (el dedo desplaza)
+Dedo: mantener pulsado y arrastrar resalta
+Registros anteriores
+Cuadrícula/Lista
+Ordenar …
+Filtrar por tipo de archivo …
+Tamaño de vista previa …
+Carpeta nueva …
+PDF vacío nuevo …
+Convertir imágenes a PDF …
+Combinar PDF …
+Acceso a todos los archivos …
+Ajustes de la app
+Salir
+Filtro
+Con anotaciones
+Sin anotaciones
+Resumir el capítulo actual
+Resumir capítulo …
+Copia idéntica
+Copia acoplada
+Copia recortada de forma permanente
+Abrir en otra app
+Exportar páginas anotadas
+Organizar páginas (mover, girar, eliminar, recortar …)
+Insertar páginas (en blanco, de un PDF, de una imagen) …
+Extraer páginas (nuevo PDF) …
+Combinar con otros PDF …
+Editar esquema …
+Rellenar, firmar, censurar
+Administrar firmas …
+Administrar sellos …
+Rellenar formulario (campo siguiente)
+Acoplar campos de formulario …
+Aplicar censuras de forma permanente …
+Ajustes de visualización
+Añadir a la pantalla de inicio
+Añadir marcador en esta página …
+Lista de anotaciones con filtros
+Resumen de páginas
+Capas (OCG)
+Deshacer cambio de página
+Pegar anotación
+Guardar ahora en el PDF
+El lápiz óptico resalta automáticamente
+Abrir otro PDF (pestaña nueva)
+Cerrar esta pestaña
+Explorador de archivos
+Borrador (eliminar resaltados)
+Desplazar
+Seleccionar texto (menú de selección)
+Búsqueda web (Google)
+Sin función especial
+Activar/desactivar borrador
+Lápiz óptico: pasar página ↔ resaltar
+Subrayar selección
+Tachar selección
+Buscar la selección en la web (Google)
+Traducir selección
+Sin función
+Automático: Mistral y, si lo rechaza, Gemini
+Solo Mistral
+Solo Google Gemini
+Automático (Flash actual; si no, Flash-Lite)
+Gemini 3.8 Flash
+Gemini 3.6 Flash
+Gemini 3.5 Flash-Lite
+Automático (el mejor modelo que permita el plan)
+1 nivel
+2 niveles
+3 niveles
+DeepL (requiere clave de API gratuita)
+Mistral IA (clave gratuita, sin tarjeta de crédito)
+Traductor de Google (gratis, sin clave)
+Conservar sin cambios
+No conservar esquema (eliminar el existente)
+Un punto de primer nivel por archivo con el nombre del archivo y debajo su esquema
+Como arriba, con número delante (“01. Nombre de archivo”)
+Como arriba, solo el número (“01”, “02” …)
+Original (proporción del ancho de página como en el PDF)
+Ajustado (ancho de columna)
+Vista previa en miniatura expandible (al tocar se despliega)
+Ajustable en porcentaje del tamaño original
+Sin serifas
+Con serifas
+Preguntar cada vez
+Carpeta fija
+Junto al PDF original (requiere “Acceso a todos los archivos”)
+Asas: preseleccionar y luego ampliar o reducir el área con las asas
+Trazo: arrastrar el lápiz óptico sobre el texto lo resalta al instante (como en V1)
+Seleccionar texto (Copiar, Resaltar, Leer en voz alta …)
+Resaltar al instante (como en V1)
+Resaltador de vocabulario
+Resaltador de citas
+Resaltador inteligente (también escaneos)
+Lápiz (a mano alzada)
+Polígono
+Luxemburgués (si el motor está disponible)
+Mantener la última herramienta elegida
+Herramienta fija (abajo)
+Automático: solo durante 24 horas tras la primera instalación
+Siempre activado
+Desactivado
+Texto resaltado (modo anterior)
+Forma base de la palabra (como “Convertir nota a forma base”)
+En el primer cambio al modo de lectura
+Al abrir el archivo (como hasta V32)
+Anotar
+Rellenar y firmar
+Preparar formulario
+Lápices
+Convertir
+Explicación
+Sans
+Serif
+Mono
+Sans negrita
+Sans cursiva
+Serif cursiva
+Lápiz
+Punto
+Chino
+Hindi
+Árabe
+Bengalí
+Ruso
+Urdu
+Idioma no compatible
+Dos vistas para cada PDF
+En el modo de lectura el texto se reajusta como en un libro electrónico: el tamaño de fuente, el interlineado y los colores se eligen libremente. La vista de página muestra las páginas originales. Con el botón de la parte superior puedes cambiar de una a otra en cualquier momento; la posición se conserva.
+Resaltar, también en el modo de lectura
+Pasar un lápiz óptico sobre el texto lo resalta al instante; el dedo sigue desplazando. Sin lápiz óptico: mantén pulsada una palabra y elige “Resaltar”. El texto resaltado se guarda automáticamente como nota de la anotación. Todos los resaltados son anotaciones PDF reales que también muestran otros programas de PDF.
+Herramientas para la página
+En la vista de página hay barras de herramientas para anotar, dibujar, rellenar y firmar, preparar formularios, medir, censurar y convertir. La pestaña “Explicación” del menú de la barra describe cada herramienta, y todas las barras se pueden editar.
+Páginas, esquema, archivos
+Las páginas se pueden mover, girar, eliminar, recortar e insertar, y los PDF se pueden combinar o dividir. El esquema (los marcadores del PDF) se puede editar o crear automáticamente. La caja de herramientas de la pantalla de inicio reúne las herramientas de archivos.
+Traducción e IA: solo si lo quieres
+La app funciona sin conexión. Solo “Traducir” y el asistente de IA envían texto a Internet, nunca el archivo. El asistente de IA necesita una clave propia y gratuita de Mistral o Google Gemini (Ajustes › Asistente de IA).
+Omitir
+Siguiente
+Empezar
+Elegir idioma
+Configurar
+Uso un lápiz óptico
+Activado: el lápiz óptico resalta y dibuja, y el dedo desplaza. Desactivado: el dedo dibuja con la herramienta elegida; para desplazarse se usan dos dedos.
+Herramientas para aprender idiomas
+Resaltadores para vocabulario, citas y expresiones, y recuadros con respuesta oculta.
+Enviar PDF a apps de IA
+Elementos de menú que entregan el PDF abierto a ChatGPT, Claude o Gemini junto con una instrucción guardada.
+Todo se puede cambiar más tarde en Ajustes.
+Primeros pasos
+Abrir un PDF: en la pantalla de inicio, mediante “Archivos”, “Recientes” o el botón con el signo más, o desde otra app con “Abrir con”.
+El botón de la parte superior de la barra de herramientas cambia entre el modo de lectura y la vista de página.
+Tocar el centro del documento oculta las barras de herramientas y las vuelve a mostrar (pantalla completa).
+El menú ⋮ de la parte superior derecha contiene Compartir, Exportar, Imprimir, Editar páginas y Ajustes.
+El texto se reajusta. Con dos dedos se cambia el tamaño de fuente; hay más opciones en “Vista”.
+Las imágenes del PDF aparecen en su lugar dentro del texto; al tocarlas se ven a pantalla completa.
+Los PDF sin capa de texto (escaneados) se abren en la vista de página. No se incluye reconocimiento de texto (OCR).
+Con el lápiz óptico: pasa sobre el texto. Con el dedo: mantén pulsado, ajusta la selección y toca “Resaltar”.
+Modo de resaltado “Asas”: toca una palabra y arrastra las asas. Modo de resaltado “Trazo”: el trazo del lápiz óptico resalta al instante.
+Al tocar un resaltado se abre su menú: color, tipo, nota, copiar, traducir, eliminar.
+La lista de todas las anotaciones está en la barra lateral; allí se puede filtrar y exportar.
+Barras: Anotar, Dibujar, Rellenar y firmar, Preparar formulario, Insertar, Medir, Lápices, Censurar, Convertir, Favoritos, Todos.
+Tocar una herramienta dos veces (o mantenerla pulsada) abre su estilo: color, opacidad, grosor de trazo y cuatro ajustes preestablecidos.
+“Editar barra de herramientas”, al final de cada barra, añade, quita u ordena herramientas; también puedes crear tus propias barras.
+La pestaña “Explicación” muestra de cada herramienta su función, su uso y sus ajustes.
+Formularios y firma
+Toca los campos de formulario existentes para rellenarlos. “Preparar formulario” crea campos nuevos o detecta líneas de escritura y casillas.
+Dibuja, escribe o importa como imagen las firmas y reutilízalas; añade sellos, fechas, marcas de verificación y cruces.
+Marca texto, áreas, páginas enteras o resultados de búsqueda para censurarlos. Solo “APLICAR” elimina el contenido del PDF de forma definitiva.
+Páginas y esquema
+Resumen de páginas (icono de cuadrícula): mover, girar, eliminar, duplicar, insertar, recortar y extraer páginas.
+Editar el esquema: crear, renombrar, mover y colorear puntos; exportar capítulos o eliminarlos junto con sus páginas.
+Caja de herramientas de la pantalla de inicio: combinar y dividir PDF, convertir imágenes en PDF, cambiar metadatos, establecer protección con contraseña.
+Convertir y exportar
+PDF a Word, PowerPoint, Excel, JPG, PNG, PDF/A y HTML, todo en el dispositivo.
+“Exportar resaltados como PDF” reúne todos los pasajes resaltados en un PDF aparte.
+Ver, reproducir y exportar los adjuntos del PDF; los archivos DjVu se convierten al abrirlos.
+Traducir y asistente de IA
+Selecciona texto y toca “Traducir”. El idioma de destino y el proveedor están en Ajustes.
+Asistente de IA: hacer preguntas al documento y obtener respuestas con referencias de página, guardar resúmenes como nota, crear el esquema automáticamente.
+Solo se envía texto, nunca el archivo. El asistente de IA necesita una clave propia (Ajustes › Asistente de IA).
+Módulos adicionales e idioma
+Las herramientas para aprender idiomas y “Enviar PDF a apps de IA” se pueden activar y desactivar en Ajustes › Personalización › Módulos adicionales.
+El idioma de la interfaz está en Ajustes › General.
+Si algo no funciona
+No se puede guardar: el archivo se abrió sin permiso de escritura. Elige “Confirmar archivo” o permite el “Acceso a todos los archivos”.
+El registro de depuración (Ajustes › Registro de depuración) registra, si lo deseas, lo que hace la app y se puede compartir.
+Ayuda y resumen de funciones
+{1} · Versión {2}
+Mostrar introducción
+Cambiar idioma
+La app se reiniciará para que todos los textos aparezcan en el nuevo idioma. Los cambios pendientes se han guardado.
+Reiniciar
+Aquí tienes un resumen de mis anotaciones en PDF. Resume los puntos más importantes y agrúpalos por temas.
+Traduce al español las anotaciones de este PDF y devuélveme el resultado.
+Idioma de la interfaz
+Qué puede hacer la app y dónde encontrarlo, ordenado por áreas.
+Volver a ver la breve introducción del primer inicio.
+Módulos adicionales
+Resaltadores para vocabulario, citas y expresiones, “Convertir nota a forma base” y la herramienta “Solución oculta (spoiler)” (recuadro con respuesta oculta). Si se desactivan, no aparecen en ninguna barra ni menú; las anotaciones existentes se conservan.
+Los elementos de menú “Enviar a app de IA (con instrucción)”, “Enviar a app de IA (sin instrucción)” y “Copiar solo la instrucción de IA”, y el botón “App de IA” de la exportación de anotaciones. Entregan el PDF abierto a ChatGPT, Claude o Gemini junto con un texto guardado.
+Licencias de código abierto
+Cámara: fotografía páginas de papel y las inserta tras la página actual.
+Al tocar se abre la app de cámara para una foto. Después aparece la página para revisarla (Girar a la izquierda, Girar a la derecha, Eliminar) y “GUARDAR” la inserta. Para más páginas, vuelve a tocar la herramienta.
+Sin ajustes: calidad de imagen tal como la entrega la app de cámara (JPEG)
+Se puede deshacer con la flecha.

@@ -1,0 +1,2285 @@
+Afficher toutes les annotations
+Masquer toutes les annotations
+Appliquer le filtre
+Appliquer le filtre à la liste des annotations uniquement
+Audio page {1}
+Audio page {1}{2}
+Pièce jointe
+Enregistrement page {1}
+Page {1}
+JavaScript supprimé
+Fichiers incorporés supprimés (non autorisés dans PDF/A-2)
+{1} annotation(s) de pièce jointe/audio supprimée(s) (non autorisées dans PDF/A)
+Polices non incorporées (strictement non conformes à PDF/A) : {1}{2}
+Aucun surlignage à exporter.
+Surlignages
+Surlignages – {1}
+Source : {1}.pdf · exporté le {2} · {3} 
+Surlignage
+ en {1} sections
+Note : 
+{1}_surlignages
+Surlignages de {1}.pdf – {2} passages
+Cases
+Caractères de case
+Cadre
+Ligne
+Traits de soulignement
+Ligne pointillée
+Champ
+Champ{1}
+Signature
+Case à cocher
+Bouton radio
+Sélection
+Champ de texte
+Les champs de formulaire sont toujours présents après l'aplatissement.
+Allemand
+Français
+Anglais
+Luxembourgeois
+Langue du document
+3 phrases
+Points clés
+Détaillé
+{1} pages ({2} supprimées, {3} dupliquées, {4} insérées, {5} pivotées, {6} rognées)
+(sans titre)
+Image de la signature manquante
+{1} caractères, {2} images, {3} images en ligne, {4} annotations, {5} objets de formulaire sur {6} pages
+XObject manquant : {1}
+Surligneur (main levée)
+(réponse masquée)
+Main levée
+Rectangle
+Ellipse
+Flèche
+Polyligne
+Nuage
+Note
+Marque d'insertion
+Surlignage de zone
+Image
+Tampon
+Caviardage
+Audio
+Lien texte
+Bouton audio
+Actif (toujours activé).
+Désactivé – rien n'est enregistré. Les journaux existants restent consultables.
+S'exécute automatiquement jusqu'au {1} (24 heures après la première installation).
+Mode automatique expiré (24 heures après la première installation) – rien n'est enregistré. Pour le dépannage, choisissez «Toujours activé».
+La prise en charge de DjVu n'est pas disponible sur cet appareil.
+Fichier DjVu illisible ({1})
+Le fichier DjVu ne contient aucune page.
+La page {1} du fichier DjVu n'a pas pu être lue.
+Mot de passe incorrect.
+Le PDF est protégé par un mot de passe.
+Lecture du fichier …
+Le fichier n'est pas un PDF lisible ({1}).
+Le PDF a été modifié en dehors de l'application et rechargé.
+Surlignages repris du fichier (modifié en dehors de l'application).
+Document non ouvert
+{1} – terminé.
+{1} – impossible.
+Pages supprimées
+«{1}» annulé.
+Caviarder
+Sélection aplatie
+Sélection sans apparence intégrable
+Préparation du mode lecture annulée
+Préparation du mode lecture … page {1} sur {2}
+Mémoire insuffisante pour le mode lecture – le PDF est ouvert uniquement en vue page.
+Mode lecture incomplet : le texte de {1} page(s) est manquant ({2}).
+Enreg. p.{1}
+Fichier illisible : {1}
+Le fichier n'a pas pu être remplacé de façon atomique.
+Chemin
+Chemin : {1}
+URI ({1})
+pas d'autorisation d'écriture
+Documents
+Images
+Tous les fichiers
+Nom A–Z
+Nom Z–A
+Plus récents d'abord
+Plus anciens d'abord
+Plus volumineux d'abord
+{1} (copie){2}
+{1} (copie {2}){3}
+Automatique (meilleur modèle disponible)
+Mistral Large (meilleure qualité)
+Mistral Medium (équilibré)
+Mistral Small (le plus rapide)
+IA
+Aucune clé API Gemini saisie.
+Aucune clé API Mistral saisie.
+Quota épuisé
+trop de requêtes
+Erreur {1}
+Aucune clé API saisie.
+Aucun fournisseur d'IA n'a répondu ({1}). {2}
+Annulé
+{1} refuse la requête pour tous les modèles ({2}
+). Vérifiez votre clé API et votre forfait.
+Réponse inattendue de l'IA
+Réponse vide de l'IA
+Aucune connexion Internet.
+Délai dépassé lors de l'envoi.
+Échec de la connexion : {1}
+Aucune réponse de l'IA ({1}).
+{1} refuse la requête ({2}
+{1} : quota gratuit épuisé ou crédit insuffisant (402)
+{1} : trop de requêtes ou quota épuisé – veuillez patienter un instant
+Le texte est trop long pour une seule requête.
+{1} a refusé la requête ({2}
+{1} signale l'erreur {2}
+Délai dépassé – l'IA ne répond pas.
+Coche
+Croix
+APPROUVÉ
+TEL QUEL
+TERMINÉ
+CONFIDENTIEL
+DÉPARTEMENTAL
+BROUILLON
+EXPÉRIMENTAL
+EXPIRÉ
+FINAL
+POUR COMMENTAIRES
+POUR PUBLICATION
+POUR INFORMATION UNIQUEMENT
+NON APPROUVÉ
+NON DESTINÉ À LA PUBLICATION
+RÉSULTATS PRÉLIMINAIRES
+VENDU
+TOP SECRET
+NUL
+SIGNER ICI
+VU
+PARAPHER ICI
+_Surlignages
+Jaune
+Vert
+Bleu clair
+Rose
+Orange
+Rouge
+Violet
+Noir
+Blanc
+Bleu foncé
+Rouge (stylo)
+Vert foncé
+Gris
+Jaune (surligneur)
+Stockage de l'application (par défaut)
+Dossier inaccessible – le stockage de l'application est utilisé
+Dossier : {1}
+Dossier
+Stockage de l'application
+Impossible de créer le fichier
+non accessible en écriture
+Portugais
+Italien
+Espagnol
+Néerlandais
+Aucun texte
+pas de luxembourgeois
+pas de clé
+Aucun fournisseur disponible
+Google Traduction
+Aucune réponse
+Réponse vide
+Accès refusé (vérifiez la clé)
+Quota gratuit épuisé
+Trop de requêtes ou quota épuisé
+Quota mensuel de DeepL épuisé
+Annuler
+Terminé
+L'ordre s'applique aux pièces jointes du document ; les pièces jointes placées sur des pages restent à leur place. Les modifications ne sont enregistrées qu'avec «Terminé».
+Modifier les pièces jointes
+{1} sélectionné(s)
+Ajouter
+Trier
+Aucune
+Toutes
+Supprimer
+Monter
+Descendre
+Renommer
+Description
+Le fichier n'a pas pu être lu.
+Nom (A–Z)
+Nom (Z–A)
+Taille (plus petite d'abord)
+Taille (plus grande d'abord)
+Type (extension)
+Retirer la pièce jointe ?
+Retirer {1} pièces jointes ?
+Rien n'est supprimé avant que vous touchiez «Terminé».
+Retirer
+Abandonner les modifications ?
+Continuer à modifier
+Abandonner
+Pièces jointes modifiées
+{1} supprimé(s)
+{1} ajouté(s)
+Pièces jointes enregistrées
+Annuler
+Sélection {1}
+Faites glisser pour déplacer
+Pièce jointe illisible : {1}
+«{1}» ne peut pas être lu ici – essayez «Ouvrir avec …».
+Ouvrir «{1}» avec
+Aucune application trouvée pour ouvrir «{1}» – «Exporter» enregistre le fichier.
+Lire
+Ouvrir avec …
+Exporter …
+Aller à la page {1}
+Supprimer …
+▶  {1} fichiers audio pour cette page
+Audio de la page {1}
+un fichier audio
+une pièce jointe
+{1} fichiers audio
+{1} pièces jointes, dont {2} audio
+{1} pièces jointes
+Ce PDF contient {1}.
+Afficher
+Exporter les pièces jointes
+Ce PDF ne contient aucune pièce jointe.
+Exporter les pièces jointes ({1})
+Exporter
+Supprimer la pièce jointe ?
+Supprimer {1} de ce PDF ? Vous pouvez annuler avec la flèche tant que le fichier est ouvert.
+Pièce jointe supprimée
+{1} pièces jointes supprimées
+Pièce jointe supprimée.
+{1} pièces jointes supprimées.
+ dans «{1}»
+Pièce jointe enregistrée{1}.
+{1} pièces jointes enregistrées{2}.
+Toutes les pièces jointes n'ont pas été exportées
+Enregistré : {1}{2}\nÉchec : {3}
+Pas d'enregistrement sans autorisation d'accès au microphone.
+Enregistrer
+Insérer
+Barre d'enregistrement
+Arrêter l'enregistrement
+Microphone non disponible.
+Enregistrement audio
+Couleur personnalisée
+Luminosité
+Avant 
+   Nouveau 
+Appliquer
+Retour
+Toutes les pages
+Saisissez une plage de pages (p. ex. 1-5,10,12)
+Plage de pages
+PDF/A couvre toujours l'ensemble du document.
+Résolution :
+Résolution : {1} dpi
+Hors ligne sur l'appareil. {1}
+Le texte, les titres, les mises en valeur et les images sont conservés ; les mises en page complexes sont simplifiées.
+Une feuille par page ; les lignes de texte sont réparties en colonnes aux grands espaces, les nombres restent des nombres.
+Une diapositive par page avec l'image de la page (annotations comprises).
+Une image par page, annotations comprises ; plusieurs pages sont placées dans un dossier.
+PDF/A-2b avec profil de couleur sRGB ; JavaScript, pièces jointes et annotations audio sont supprimés.
+Un seul fichier HTML avec texte, titres, liens et images.
+CONVERTIR ({1})
+Convertir ({1})
+{1} : préparation du texte …
+{1} : conversion …
+{1} : échec
+Rien n'a été produit (fichier vide).
+{1} : «{2}» enregistré
+Échec de l'enregistrement
+Impossible d'écrire «{1}».
+Aucun document
+Le texte est encore en préparation – veuillez réessayer dans un instant.
+{1} page(s){2}
+, {1} image(s)
+{1} feuille(s), {2} lignes
+{1} diapositive(s)
+{1}×{2} pixels
+PDF/A-2b – 
+{1} : {2} pages …
+Impossible de créer le fichier {1}
+{1} images
+{1} : {2} images enregistrées ({3})
+La page {1} n'a pas pu être affichée.
+Retirée des couleurs favorites
+Couleur personnalisée (roue chromatique)
+Échelle 1 : …  (1 = taille réelle, 100 = plan à l'échelle 1:100)
+Unité
+Épaisseur du trait
+Enregistré pour {1} : {2} %
+Aucune opacité n'est encore enregistrée pour {1}.
+Couleur de bordure
+Couleur
+Opacité (réglable par couleur)
+Opacité
+Enregistrer l'opacité pour cette couleur
+{1} : {2} % enregistré comme préréglage
+Opacité enregistrée par couleur (toucher = utiliser, ✕ = retirer). S'applique aux nouveaux surlignages et au changement de couleur.
+Arrière-plan
+Remplissage
+Couleur du texte
+Taille de police
+Police
++ Ajouter une police
+La police n'a pas pu être importée (TTF/OTF attendu).
+Police «{1}» ajoutée
+Modèles (toucher = utiliser, appui long = supprimer)
+Modèle {1}
+Enregistrer le style actuel comme modèle
+Nom, p. ex. «Fineliner rouge»
+Enregistrer le modèle
+Enregistrer
+{1} : {2} % enregistré – s'applique aux nouveaux surlignages et au changement de couleur
+✓ Outil du stylet
+Définir comme outil du stylet
+Outil par défaut : {1}
+Supprimer le modèle «{1}» ?
+Taille de la gomme
+{1} – style
+Appliquer ce style à l'outil «{1}»
+Appliqué
+Remplacer par
+Texte à insérer
+Texte de remplacement sur la zone caviardée (facultatif)
+Réponse masquée
+Commentaire sur {1}
+Saisissez la réponse – elle apparaît lorsque vous touchez la case
+Écrivez une note ici …
+Écrivez un peu de texte ici …
+Gauche
+Haut
+Largeur
+Hauteur
+Dimensions en millimètres, mesurées depuis le coin supérieur gauche de la page (page {1} : {2}).
+Conserver les proportions
+Déplacer (pas de 0,5 mm ; appui long = 5 mm)
+{1} – position
+Fermer
+Remplacer «{1}» par …
+Insérer du texte (après «{1}»)
+Marque de remplacement placée
+Marque d'insertion placée
+Modifier la note
+(zone sur la page {1})
+Trait
+Traits
+Annotations ({1})
+Sélectionner tous les éléments visibles
+Désélectionner
+Sélectionner plusieurs éléments
+Supprimer toutes les annotations …
+Supprimer {1} annotation(s) ?
+Touchez des entrées pour les sélectionner
+Tous les types
+Toutes les couleurs
+Tous les auteurs
+ · Commentaire : {1}
+Aucune annotation.
+Supprimer les {1} annotations ?
+Supprime tous les surlignages, dessins, formes, zones de texte et notes de ce document (y compris dans le PDF). Peut être restauré avec «Annuler» tant que le document est ouvert.
+Tout supprimer
+{1} annotations supprimées
+Affichage
+Mode lecture (reflow)
+Vue page
+Aucune couche de texte – mode lecture impossible.
+Pages
+Page simple
+Double page
+Double + couverture
+Tourner les pages
+Continu
+Page par page
+Sens
+Vertical
+Horizontal
+Sens de lecture de droite à gauche (RTL)
+Ajuster
+Page entière
+Conserver le zoom lors du changement de page
+Zoom
+Toucher le bord tourne la page
+Calques ({1}) …
+Afficher les images
+Général
+Garder l'écran allumé
+Ouvrir les nouveaux documents en vue page
+Plein écran
+Aller à la page …
+Préparation des miniatures …
+Aperçu de la page indisponible.
+Aperçu des pages ({1})
+Pages avec annotations
+Pages avec signets
+Filtrer les pages
+Signet pour la page {1}
+Signet ajouté : {1}
+Ce PDF ne comporte aucun calque.
+Afficher les calques
+Mise à jour des calques …
+Aucun résultat.
+{1} résultats
+Surlignage et stylet
+Mode surlignage (texte)
+Poignées (présélection)
+Trait (immédiat)
+Poignées : toucher avec le stylet = présélectionner un mot (2× = phrase), trait = zone ; faites ensuite glisser les poignées bleues. Faire défiler avec le doigt termine automatiquement la sélection.
+Outil surligneur
+Surligneur
+Souligner
+Barrer
+Ondulé
+Stylet
+Le stylet surligne/dessine automatiquement (le doigt fait défiler)
+Conserver le dernier outil choisi (au lieu d'un outil par défaut fixe)
+Outil du stylet (vue page)
+L'outil reste actif (mode d'annotation continu)
+Dessiner avec le doigt lorsqu'un outil est choisi (faire alors défiler avec deux doigts)
+Aimanter les lignes/flèches par pas de 15°
+Appui long du doigt = sélectionner le texte (sinon : surligner)
+Ignorer la paume tant que le stylet est à proximité
+Maintenez le bouton du stylet enfoncé et passez sur une annotation = supprimer.
+Maintenez le bouton du stylet enfoncé = faire défiler avec le stylet.
+Bouton du stylet : aucune fonction (Paramètres).
+«{1}» a été ouvert sans droit d'écriture. Vos annotations sont sauvegardées dans l'application et seront écrites dans le PDF dès que l'accès sera possible.\n\n• «Confirmer le fichier» : touchez une fois le même fichier dans le sélecteur de fichiers (recommandé).\n• «Tous les fichiers» : pour un fichier local clairement identifié, l'application peut enregistrer directement.
+Le PDF ne peut pas être écrasé
+Confirmer le fichier
+Plus tard
+Aplatir la sélection ?
+Les éléments sélectionnés seront intégrés de façon permanente aux pages du PDF.
+Aplatir
+La sélection n'a pas pu être aplatie.
+Aucune annotation à aplatir.
+Aplatir les annotations
+Crée un nouveau PDF dans lequel toutes les annotations sont intégrées au contenu de la page – elles ont le même aspect, mais ne peuvent plus être modifiées ni supprimées. Le fichier ouvert reste inchangé.
+Créer un nouveau PDF
+Création du PDF …
+{1} annotations intégrées
+Ouvrir
+Échec de l'aplatissement
+Ouvrir un PDF
+Aucune annotation à exporter.
+Nom du fichier
+Titre «Summary of Annotations»
+En-tête par annotation («#1 Highlight»)
+Regrouper par numéro de page («Page 3»)
+Mise en forme
+Exporter plutôt par sections …
+Échec de l'exportation
+Exporter les annotations
+Application d'IA
+L'exportation rassemble le texte surligné – pour les dessins/formes, utilisez «Aplatir».
+Aucun surlignage à exporter pour l'instant.
+Emplacement : dossier d'exportation fixe (Paramètres)
+Emplacement : à côté du PDF d'origine
+ – impossible, l'emplacement sera demandé
+L'emplacement sera demandé après «Exporter».
+Exporter les surlignages en PDF
+Aucune couleur sélectionnée.
+Dossier d'exportation indisponible – veuillez choisir un emplacement.
+«{1}.pdf» créé : {2} {3}
+passage
+passages
+ de {1} sections
+Page
+Rechercher …
+Rechercher dans le panneau latéral
+Signet pour la page actuelle
+Signets
+Plan
+Annotations
+Pièces jointes
+Fermer la recherche
+Rechercher dans la liste
+Lecture des pièces jointes …
+Modifier
+Aucun résultat
+en cours
+Options de la pièce jointe
+Aucun signet pour l'instant.
+Renommer ce signet
+Supprimer ce signet
+Supprimer tous les signets du document
+Renommer le signet
+Supprimer tous les signets du document ?
+Options du signet
+Ce PDF n'a pas de plan.
+Couleur du chapitre
+Résumer (IA)
+Questions sur ce chapitre (IA)
+Ce PDF n'a pas de plan.\n\n
+Créer automatiquement
+Trier les annotations
+Position sur la page
+Filtrer les annotations
+Ce document ne contient aucune annotation.
+Supprimer cette annotation
+Supprimer toutes les annotations de la page
+Supprimer toutes les annotations du document
+Filtre d'annotations
+Types
+Réinitialiser
+Préparation du texte …
+Recherche des champs de formulaire …
+Détecter les champs de formulaire
+Aucune ligne d'écriture, aucun trait de soulignement, cadre vide ou case trouvé. Les formulaires numérisés (image seule) ne peuvent pas être détectés ainsi – créez alors les champs avec les outils de cette barre.
+☐ Case à cocher
+▭ Champ de texte (multiligne)
+▭ Champ de texte
+{1} champs de formulaire détectés
+Créer
+Les champs n'ont pas pu être créés.
+{1} champs de formulaire créés – touchez pour remplir, appui long pour déplacer
+Signature enregistrée
+Signature supplémentaire
+Gérer
+Créer
+Aucune signature enregistrée pour l'instant.
+Supprimer la signature
+Supprimer la signature ?
+Créer une signature
+Mes signatures
+Saisir le nom
+Aperçu de la signature importée
+SUPPRIMER
+Bleu
+Couleur {1}
+Saisir la signature
+Police
+Image comme signature
+L'image n'a pas pu être lue.
+Enregistrer la signature
+Veuillez d'abord signer, saisir du texte ou choisir une image.
+Aucun tampon personnalisé pour l'instant – touchez «+».
+Supprimer le tampon ?
+STANDARD
+PERSONNALISÉ
+Nouveau tampon
+Modifiez les tampons personnalisés sous «Personnalisé».
+Saisir le texte du tampon
+Date
+Heure
+Flèche gauche
+Flèche droite
+Rouge clair
+Violet
+Nouveau tampon personnalisé
+Modifier le tampon
+Veuillez saisir un texte pour le tampon.
+Remplir le champ {1}
+Passer à la carte de saisie
+Texte directement sur la page
+Clé API Mistral
+Clé API Gemini
+L'assistant IA utilise Mistral et, si Mistral refuse (p. ex. quota gratuit épuisé), Google Gemini. Les deux clés sont gratuites et sans carte bancaire : Mistral sur console.mistral.ai → «API Keys», Gemini sur aistudio.google.com → «Get API key». Une seule clé suffit.
+Saisir la clé API
+Obtenir une clé API …
+Ouvrir la console Mistral
+Ouvrir Google AI Studio
+Coller la clé
+Clé API
+La clé API du fournisseur choisi est manquante (Paramètres › Assistant IA).
+{1} – {2} répond.
+Assistant IA (Mistral, Gemini)
+Pour cette fonction, l'application envoie du texte du PDF à Mistral ou (si Mistral refuse) à Google Gemini – uniquement du texte, jamais le fichier. Avec l'offre gratuite de Mistral, Mistral peut utiliser les requêtes pour améliorer ses modèles par défaut (désactivable dans la console Mistral sous «Privacy») ; avec l'offre gratuite de Gemini, Google peut utiliser les saisies pour améliorer ses produits, et des personnes peuvent les lire.\n\nParamètres › Assistant IA : fournisseur, clé, modèle, langue, longueur.
+Compris
+Envoyer à l'IA ?
+Le texte nécessaire du PDF sera envoyé à Mistral ou à Gemini.
+Envoyer
+Ce PDF ne contient pas de texte (p. ex. un scan sans reconnaissance de texte). L'assistant IA a besoin du texte du PDF.
+Aucun texte n'a été trouvé dans ce PDF.
+IA (
+Résumé IA : {1}\n\n
+Résumé IA\n\n
+Résumer
+Page actuelle ({1})
+Document entier
+Créer le plan automatiquement …
+Aucun chapitre à cet endroit
+Aucun texte n'appartient à cette entrée du plan.
+Veuillez surligner un texte plus long.
+Texte surligné · 
+Résumé
+Insérer une note
+Plus …
+L'IA rédige le résumé …
+Terminé · 
+Erreur : {1}
+Note insérée à la page {1}
+Régénérer
+Copier
+Envoyer à ChatGPT
+Envoyer à Claude
+Envoyer à Gemini
+Copié
+Résumer les chapitres
+Aucun plan
+Pour résumer tous les chapitres, le PDF a besoin d'un plan. Le créer automatiquement ?
+Créer le plan
+Une note adhésive est créée au début de la section de chaque entrée du plan. Toutes les notes peuvent être retirées en un seul «Annuler».
+Niveau {1} ({2} {3})
+entrée
+entrées
+Longueur
+Démarrer
+Chapitre 1 sur {1} …
+Résumé des chapitres en cours
+Chapitre {1} sur {2} : {3}
+Annulé : {1} – {2} notes sur {3} insérées
+Annulé – {1} notes sur {2} insérées
+{1} {2} insérées
+notes
+Créer le plan automatiquement
+Ce PDF ne contient pas de texte (p. ex. un scan sans reconnaissance de texte).
+Détection
+Uniquement sur l'appareil – rapide, rien n'est envoyé
+Affiner avec l'IA (Mistral/Gemini) – plus précis ; seules les lignes de titre détectées sont envoyées
+Niveaux
+Plan existant ({1} {2})
+Combler uniquement les lacunes (pages sans entrée de plan)
+Remplacer
+Ajouter à la suite
+Le résultat apparaît comme brouillon dans l'éditeur de plan. Vérifiez-le, modifiez-le si nécessaire, puis touchez «Terminé».
+Détection des titres …
+Aucun titre n'a été détecté (pas de police plus grande ou en gras, pas de numérotation). Vous pouvez ajouter des entrées manuellement dans l'éditeur de plan avec «Ajouter».
+{1} {2} détectées (sans IA)
+entrée
+entrées
+L'IA classe {1} titres possibles …
+{1} {2} (classées avec l'IA)
+La réponse de l'IA était inutilisable – résultat sans IA ({1} entrées)
+IA inaccessible ({1}) – résultat sans IA ({2} entrées)
+Chapitre : {1}
+Texte surligné
+Interroger le document
+Envoyé à {1} – le texte se trouve aussi dans le presse-papiers.
+Application {1} introuvable – le texte se trouve dans le presse-papiers.
+Envoyer à
+Question sur le document …
+Modifier la hauteur
+Interroger le document
+Plus
+Supprimer l'historique de ce document
+Paramètres de l'assistant IA …
+Enregistrer comme note
+Question : {1}\n\n
+Réponse (IA) : 
+Note enregistrée à la page {1}
+Posez une question sur le contenu. La réponse cite les pages ([S. 12]) – touchez pour y accéder.
+De quoi s'agit-il ?
+Résumez les points essentiels.
+Quels termes sont expliqués ?
+L'IA lit en même temps …
+Annulé.
+Site web : {1} · Page du PDF : {2} (s'applique aux nouveaux liens texte)
+Lien vers un site web
+Lien vers une page du PDF
+Le texte surligné apparaît dans cette couleur. Les liens texte déjà créés conservent leur couleur (modifiable via leur menu rapide › Couleur).
+Couleurs des liens
+→ Page {1}
+Modèles de sites web pour les liens
+Aucun modèle pour l'instant. Dans la boîte de dialogue du lien, vous pouvez enregistrer l'adresse saisie avec ▾ Modèles › «Enregistrer comme modèle».
+Nouveau modèle …
+Modifier …
+Nom (p. ex. site de l'école)
+Nouveau modèle
+Modifier le modèle
+Choisir le journal
+Partager le journal
+Enregistré dans Download/{1}/
+Journal
+Remarque : 
+Aucun journal disponible.
+Options du fichier
+Récents
+Favoris
+Traités
+Onglets ouverts
+Stockage interne{1}
+{1} annotations
+Aucun document récent à afficher
+Rien trouvé.
++ Liste
+Cette liste est vide. Ajoutez des fichiers via ⋮ → «Ajouter aux favoris» (appui long sur une liste = renommer/supprimer).
+Pour le navigateur de fichiers, l'application a besoin de l'«Accès à tous les fichiers».\n\nMenu ⋮ → «Accès à tous les fichiers …» (ou «Ouvrir un PDF» ci-dessous pour des fichiers individuels).
+Recherche de «{1}» dans {2} …
+Stockage interne
+{1} résultats pour «{2}»
+Aucun fichier trouvé.
+Ce dossier est vide.
+Les fichiers créés par l'application apparaissent ici (exportation, fusion, division, extraction, copies, nouveaux PDF).
+1 élément
+{1} éléments
+Affichage en liste
+Affichage en grille
+Options
+Ouvrir avec
+Aucune application appropriée trouvée
+Partager
+_copie.pdf
+Copie
+Copie enregistrée
+Échec de la copie
+Imprimer …
+Enregistrer une copie sous …
+Renommer …
+Dupliquer
+Déplacer …
+Nouveau dossier ici …
+Listes de favoris …
+Ajouter aux favoris
+Afficher dans le dossier
+Retirer de «Récents»
+Retirer de cette liste
+Retirer de «Traités»
+Propriétés
+Dupliqué : {1}
+Duplication impossible
+Déplacé vers {1}
+Déplacement impossible
+Renommé
+Renommage impossible (nom déjà utilisé ?)
+Nouveau dossier
+Nouveau dossier dans «{1}»
+Dossier «{1}» créé
+Le dossier n'a pas pu être créé
+Supprimer {1} élément(s) ?
+\n\nLes dossiers sont supprimés avec leur contenu. Cette action est irréversible.
+↑ Dossier parent
+Ici
+Ajouté à «{1}»
+Listes de favoris
+Nouvelle liste …
+Nom de la liste
+Nouvelle liste de favoris
+Vider
+Nom : {1}
+Taille : {1}
+Modifié : {1}
+Pages : {1}
+Source : {1}
+{1} sélectionné(s)  
+Fusionner
+Déplacer
+{1} déplacé(s)
+{1} dupliqué(s)
+★ Favori
+Fusionne.pdf
+Fusionné
+«{1}» créé
+Échec de la fusion : {1}
+Grille
+Liste
+Vider la liste
+Retirer toutes les entrées de la liste des documents récents ?
+Afficher et commenter
+Signer\nun PDF
+Convertir en PDF
+Fusionner\nles pages
+Extraire des pages
+Modifier les pages
+Diviser un PDF
+Remplir un formulaire
+Intégrer les annotations
+Numéroter les pages
+Modifier le plan
+PDF sécurisé
+Imprimer
+Métadonnées
+Plan automatique
+Interroger le document (IA)
+Résumer\nles chapitres (IA)
+Nouveau PDF vide
+Sélectionné pour vous
+Boîte à outils
+Touchez un outil, puis choisissez le PDF.
+Fichiers
+Signer
+Image → PDF
+Ouvrir ou créer un PDF
+À partir d'images (Convertir en PDF)
+Fusionner des PDF
+Veuillez choisir au moins deux PDF.
+Images.pdf
+À partir de {1} image(s)
+«{1}» créé avec {2} page(s)
+Échec de la conversion : {1}
+Type de fichier
+Taille des aperçus
+Petite
+Moyenne
+Grande
+Portrait
+Paysage
+Créer …
+Nouveau.pdf
+Récemment créés
+L'application a planté la dernière fois
+Un rapport de plantage a été enregistré. Touchez «Partager» pour le transmettre.
+Partager le rapport de plantage
+Enregistrer dans Téléchargements
+Fichier de la pièce jointe introuvable.
+Fusionner des fichiers
+Faites glisser et déposez pour trier les fichiers
+FUSIONNER ({1})
+Titre
+Auteur
+Sujet
+Mots-clés
+Créateur (application)
+Produit avec (générateur PDF)
+Créé le
+Modifié le
+Date «{1}»
+Un champ vidé supprime l'entrée. Dates au format JJ.MM.AAAA hh:mm:ss.
+Nom de l'entrée
+Valeur
+Valeur de {1}
+Autres entrées
++ Ajouter une entrée
+Supprimer les métadonnées XMP ({1} octets – certaines applications les affichent à la place des champs ci-dessus)
+Aucune métadonnée XMP
+Version PDF {1} · {2} page
+ · chiffré
+ · non chiffré
+Tout effacer
+Effacer toutes les métadonnées ?
+Le titre, l'auteur, le sujet, les mots-clés, les informations d'application et de date, les autres entrées et les métadonnées XMP seront supprimés du fichier.
+Métadonnées effacées
+Date «{1}» non reconnue (JJ.MM.AAAA hh:mm:ss).
+Métadonnées modifiées
+{1} impossible (droit d'écriture ?).
+Commentaire
+Aide
+Clé
+Paragraphe
+Nouveau paragraphe
+Étoile
+Cercle
+Toutes les pages pivotées
+Rogner automatiquement les pages
+Rogner manuellement les pages
+Supprimer tous les rognages de pages
+Rognage supprimé
+Analyse des pages …
+Aperçu de la page manquant
+Aucune marge de page à rogner trouvée.
+Pages rognées automatiquement
+Échec du rognage automatique.
+Rogner les pages
+Page précédente
+Page suivante
+Rogner
+Pages rognées
+Rogner ({1})
+Page actuelle
+Pages paires
+Pages impaires
+Appliquer le rognage à
+Préparation des pages …
+Veuillez d'abord toucher des pages pour les sélectionner.
+1 page supprimée
+{1} pages supprimées
+Pages organisées
+Le rognage est possible pour les pages de ce document.
+Pivoter dans le sens antihoraire
+Pivoter de 180°
+Avancer
+Reculer
+Rogner …
+Extraire (nouveau PDF) …
+Modifier les étiquettes de page …
+Tout sélectionner
+ (copie)
+{1}_pages_{2}{3}.pdf
+Touchez d'abord «Terminé», puis modifiez les étiquettes.
+Extraire des pages …
+Diviser le PDF …
+Supprimer les pages d'un chapitre …
+Quitter la modification
+Rétablir
+Pivoter dans le sens horaire
+Au moins une page doit rester.
+Autres commandes
+, sélectionné
+Ajouter des pages
+Ajouter une nouvelle page
+À partir d'une image
+À partir d'un autre document
+Marges : gauche %.0f mm, haut %.0f mm, droite %.0f mm, bas %.0f mm
+Rogner de façon permanente (définit aussi la MediaBox – le contenu extérieur ne sera plus affiché dans aucune application)
+Faites glisser les marges avec le doigt. S'applique à toutes les pages sélectionnées. Sans «permanente», seule la zone visible (CropBox) est définie et peut être rétablie plus tard.
+Supprimer le rognage
+Nombre
+Position (page actuelle {1})
+Avant la page
+Après la page
+Au début
+À la fin
+Pages vides
+Comme la page actuelle
+{1} page(s) insérée(s)
+Insérer des pages vides
+À partir d'autres fichiers
+À partir d'un PDF …
+À partir d'une image …
+Insérer des pages
+Pages de «{1}» ({2} pages)
+Saisie non valide
+Pages (1–{1}), plages avec un trait d'union, plusieurs séparées par des virgules :
+Enregistrer comme nouveau PDF
+Plage de pages non valide.
+{1}_pages_{2}.pdf
+Extrait
+Échec de l'extraction : {1}
+Pages par fichier
+Toutes les N pages
+Par plages
+Par chapitres ({1})
+Plages (séparées par ;)
+Les parties seront nommées «{1}_Partie_1.pdf» … 
+et enregistrées à l'emplacement par défaut ({1}).
+et enregistrées dans un dossier de votre choix.
+Diviser le PDF ({1} pages)
+Diviser
+Choisir le dossier et diviser
+Partie_{1}
+Chapitre_{1}
+Aucune partie valide.
+Divisé
+{1} fichiers de parties créés.
+Échec de la division : {1}
+ (ouvert)
++ Ajouter des PDF
+Modifiez l'ordre avec ▲. Les plans et les champs de formulaire sont conservés.
+Fusionner …
+Choisissez au moins deux fichiers.
+Fusionne
+Numéro de page
+préfixe uniquement
+Aperçu : 
+à partir de la page
+Préfixe (p. ex. A-)
+Numéro de départ
+Plage {1}
+ (à partir de la page 1)
+à partir de la page · numéro de départ · préfixe
+Supprimer la plage
+Exemple : pages 1–4 en chiffres romains (i–iv), à partir de la page 5 en chiffres arabes à partir de 1. Les étiquettes apparaissent dans l'indicateur de page, «Aller à la page» et dans d'autres applications PDF.
++ Autre plage
+Étiquettes de page
+Étiquettes de page modifiées
+Supprimer (1, 2, 3 …)
+Étiquettes de page supprimées
+Attribution des pages …
+Touchez des entrées du plan. Les sous-entrées sont supprimées aussi.
+Aucune page entière concernée
+Supprimer {1} {2} ({3})
+ · retirer {1} {2}
+entrée du plan
+entrées du plan
+\n{1} – un autre chapitre s'y trouve aussi.
+La page {1} reste
+Les pages {1} restent
+Supprimer les pages d'un chapitre
+Entrées du plan supprimées
+1 page du chapitre supprimée
+{1} pages du chapitre supprimées
+Le plan a changé
+Réduire toutes les entrées du plan
+Développer toutes les entrées du plan
+Trier par numéro de page
+Déplacer
+Ré-\nsumer
+{1} – vérifiez, puis touchez «Terminé».
+Aucun texte n'appartient aux entrées sélectionnées.
+Enregistrement …
+Déplacer {1}
+Numéro de page (1–{1})
+Ajouter une entrée
+Modifier l'entrée
+Saisir le titre
+Saisissez un numéro de page de 1 à {1}
+Le plan est déjà trié par numéro de page.
+Plan trié par numéro de page et enregistré.
+Niveau supérieur
+Aucune sous-entrée
+Déplacer l'entrée vers
+Supprimer les entrées du plan sélectionnées et leurs sous-entrées ?
+Les pages ne peuvent pas être attribuées pour le moment – le plan a été modifié entre-temps.
+Aucune page entière n'est attribuée à ces entrées.
+Toutes les pages en font partie – au moins une page doit rester.
+Pages attribuées : {1} ({2} {3}).
+ {1} conservée(s) lors de la suppression – un autre chapitre s'y trouve aussi ; lors de l'exportation, {2} incluse(s).
+Supprimer aussi les pages
+Exporter et supprimer le chapitre
+Exporter le chapitre
+Supprimer l'entrée
+Supprimer les entrées
+Le plan a été modifié entre-temps
+Fermez l'éditeur et rouvrez le plan actuel.
+Chapitre exporté, 
+Les pages n'ont pas pu être supprimées
+Les entrées du plan sont retirées dans l'éditeur ; «Terminé» n'enregistre que le plan.
+Chapitre {1}
+Chapitre exporté
+Rien n'a été supprimé.\n\n{1}
+Chapitre exporté : {1}.pdf
+{1} chapitres exportés
+{1} – le plan et les pages restent inchangés.
+Impossible de créer des fichiers dans le dossier choisi. Rien n'a été supprimé.
+Plan enregistré
+Le plan n'a pas pu être enregistré
+Vos modifications restent disponibles dans l'éditeur.
+Variables : {seite} = numéro de page, {nr} = numéro courant, {nr2} = sur deux chiffres (05), {ueberschrift} = titre de la page
+Page + numéro (comme avant, p. ex. «Page 13»)
+Page {seite}
+Numéro courant (p. ex. «05.»)
+Chapitre + numéro (p. ex. «Chapitre 5»)
+Chapitre {nr}
+Titre de la page
+Modèles personnalisés pour les entrées du plan
+Aucun modèle personnalisé pour l'instant.\n\n{1}
+p. ex. Leçon {nr} – {ueberschrift}
+Vue page : {1}{2} → {3}{4}
+Doigt
+Stylet : faire défiler avec le surlignage sélectionné (vue page)
+Autres
+Fichier non identifié avec certitude
+Ouvrez le PDF souhaité via «Ouvrir un PDF» ou enregistrez une copie. Vos modifications sont conservées pendant cette session.
+Surlignage supprimé
+Aucun PDF indiqué.
+Ouverture du fichier DjVu …
+Conversion unique du DjVu en PDF … page {1} sur {2}
+DjVu : {1} page(s) illisible(s) ({2}{3}) – page d'avertissement insérée.
+Mémoire insuffisante pour ce fichier DjVu.
+Impossible d'ouvrir le fichier DjVu
+Ouverture du fichier …
+Mémoire insuffisante pour ouvrir ce PDF.
+Impossible d'ouvrir le PDF
+Outils : touchez «Affichage ▾» en haut et choisissez une barre d'outils
+Mémoire insuffisante pour ouvrir «{1}».
+L'onglet reste ouvert
+«{1}» nécessite une autorisation d'écriture pour enregistrer les modifications dans le PDF.
+«{1}» n'a pas pu être entièrement enregistré.
+Accès en écriture
+Réessayer
+Vue page indisponible.
+ · appli uniquement
+ · ⚠ pas de droit d'écriture
+ · ⚠ non enregistré
+Page {1} sur {2} · {3} {4}{5}
+Annotation
+Explication : touchez une icône – affiche la fonction et les paramètres de l'outil
+«{1}» : outils de la vue page – touchez pour y passer.
+Annuler : {1}
+Texte reconnu – vous pouvez maintenant le sélectionner et le surligner.
+TERMINÉ
+Annuler le point
+Rétablir le point
+Tourner les pages/sélectionner (aucun outil)
+Aperçu de tous les outils
+{1} – Explication
+APPLIQUER
+Appliquer les caviardages
+Appliquer tous les caviardages en attente
+{1} (vue page)
+Modifier la barre d'outils
+Mode surlignage et paramètres du stylet
+Image : touchez un endroit ou tracez un cadre
+Tampon : touchez un endroit ou tracez un cadre
+Signature : touchez un endroit ou tracez un cadre
+Champ de signature : tracez un cadre
+Stylo intelligent : sur du texte → surlignage de texte, sinon main levée
+Légende : faites glisser de la pointe de la flèche vers la zone de texte, ou touchez
+{1} : tracez un cadre ou touchez un endroit
+{1} : touchez un endroit
+Distance : tracez une ligne (échelle {1})
+{1} : touchez les points, double-touchez pour terminer
+Caviarder : balayez le texte, puis choisissez Caviarder
+Surligneur de vocabulaire : note = forme de base du mot (français)
+Surligneur de citations : note = texte surligné, inchangé
+Surligneur d'expressions : note = texte surligné, couleur propre
+Insérer du texte : touchez un endroit et écrivez directement (carte via ↖)
+Insérer du texte : touchez un endroit
+Insérer du texte directement : touchez un endroit et écrivez – toucher ailleurs enregistre
+Solution masquée : tracez un cadre, puis saisissez la solution
+Caviardage de zone : tracez un rectangle – APPLIQUER caviarde définitivement
+Lien : tracez un rectangle, puis choisissez un site web ou une page
+Pièce jointe : touchez un endroit et choisissez un fichier
+Enregistrer un audio : touchez un endroit
+Bouton audio : touchez un endroit ou tracez un cadre, puis choisissez un audio
+Champ de texte : tracez un cadre ou touchez un endroit – touchez un champ pour le modifier
+{1} actif – touchez à nouveau pour désélectionner
+Afficher sur une ligne
+Afficher sur deux lignes
+Personnaliser les barres d'outils …
+Annotation copiée
+Le stylet surligne/dessine automatiquement
+Le stylet fait défiler (choisissez un outil dans la barre)
+Enregistré dans le PDF
+Comme le système
+Clair
+Sombre
+Sépia
+Changer de thème
+Aucune application trouvée
+Stylet : tourner les pages
+Stylet : surligner
+Le prochain trait de stylet sélectionne du texte
+Sélection terminée
+Rien de sélectionné
+Annotation : {1}
+Groupe de mots – seuls les mots isolés sont ramenés à la forme de base.
+Aucune forme de base trouvée
+{1} annotation(s) supprimée(s)
+Police {1} sp
+Caviardage prévu. Pour le rendre définitif : ⋮ → Formulaire, signature, caviarder → appliquer
+Appliquer maintenant
+Effacé : {1}
+Supprimer {1} annotations ?
+Caviarder
+Style
+Texte de remplacement
+Modifier le lien
+Ouvrir le lien
+Choisir un audio
+Libellé
+Modifier la date
+Modifier la solution
+Modifier le texte
+Ouvrir la note
+Copié · menu ⋮ → «Coller l'annotation»
+Position
+Annotation précédente
+Annotation suivante
+Lecture à voix haute
+Rechercher
+Traduire
+Type : {1}
+Phrase
+Recherche web
+Copier le texte surligné
+Aucune couche de texte – recherche impossible.
+Aucune couche de texte à lire à voix haute.
+Lecture à voix haute impossible
+Dans Paramètres Android → Accessibilité → Sortie de synthèse vocale, installez une voix locale pour la langue choisie.
+Échec de l'enregistrement : {1}
+Le texte du PDF est préparé une seule fois pour cela – quelques secondes pour les gros PDF.
+Impossible de préparer le texte du PDF.
+Préparation du mode lecture …
+Aucun navigateur trouvé
+Convertir la note en forme de base
+Convertir la note en texte surligné
+Pages (miniatures, modifier)
+Mode lecture activé/désactivé
+Signet pour cette page
+Signets, plan, annotations
+Barre de défilement des pages
+Faites glisser pour défiler · Touchez pour le plein écran
+Section : {1}
+Désélectionner l'outil
+{1} : style
+{1} : préréglage {2}
+Changer de signature
+Changer de tampon
+Style actuel
+Style – {1}
+Mode lecture (le texte se réorganise)
+Signet supprimé
+Barre d'outils sur une ligne
+Barre d'outils sur deux lignes
+Modifier les barres d'outils …
+Retirer des favoris
+Onglets
+Ajouter un onglet  +
+Appuyez longuement, puis faites glisser pour réorganiser
+Fermer l'onglet
+Mode d'affichage
+Simple
+Double
+Lecture
+Couverture
+Défilement vertical
+Mode couleur
+Actions
+Plus de paramètres d'affichage …
+Original
+Ajusté
+Miniature
+Pourcentage
+À droite
+En bas
+Déplacer la barre d'outils
+Inverser l'ordre
+Doigt : appui long au décalage {1} – surligner
+Toucher : {1}{2} → {3} (x={4}, y={5}, pression {6})
+ + bouton du stylet
+Stylet : faire défiler avec le surlignage sélectionné (mode lecture)
+Stylet : trait {1}→{2} ({3} mouvements)
+Stylet : annulé (système)
+Gomme du stylet
+Souris
+Outil {1}
+Terme recherché
+Options de recherche
+MARQUER POUR CAVIARDAGE
+Respecter la casse
+Mots entiers uniquement
+Résultat {1}
+Aucun résultat trouvé
+1 résultat trouvé
+{1} résultats trouvés
+{1} {2} prévu(s) pour le caviardage – APPLIQUER caviarde définitivement
+occurrence
+occurrences
+Dossier par défaut indisponible – veuillez choisir un emplacement.
+Impossible à côté du PDF d'origine – veuillez choisir un emplacement.
+Dossier «{1}»
+dossier fixe (pas encore choisi)
+à côté du PDF d'origine
+demandé à chaque fois
+Aucune page numérisée.
+Aucune application d'appareil photo disponible.
+Impossible de lire les pages numérisées.
+Numérisez {1}
+Pivoter à gauche
+Pivoter à droite
+Page numérisée
+Page précédente
+ENREGISTRER
+Toutes les pages numérisées ont été supprimées.
+Page numérisée insérée
+{1} pages numérisées insérées
+Insertion impossible.
+{1} (à partir de la page {2})
+Modifier le mot de passe
+Supprimer le mot de passe
+Créer une copie protégée
+Protéger le PDF (définir un mot de passe)
+PDF sécurisé – ce PDF est protégé
+Mot de passe
+Confirmer le mot de passe
+Le PDF ne pourra ensuite plus être ouvert qu'avec ce mot de passe (y compris dans d'autres programmes). Chiffrement AES-256. Un mot de passe oublié ne peut pas être récupéré.
+Protéger le PDF
+Protéger
+Au moins 4 caractères
+Les mots de passe ne correspondent pas
+Mot de passe modifié
+PDF protégé
+PDF protégé par un mot de passe (AES-256).
+Protection impossible.
+Supprimer le mot de passe ?
+Le PDF sera enregistré sans mot de passe et pourra alors être ouvert par tout le monde.
+Mot de passe supprimé
+Mot de passe supprimé.
+Suppression impossible.
+Mot de passe incorrect
+PDF protégé
+«{1}» est protégé par un mot de passe.
+Surligner
+Souligner
+Barrer
+Soulignement ondulé
+Insérer du texte
+Rechercher dans le document
+Demander à l'IA
+Commandes de texte
+Outils de la barre d'outils
+Menu de sélection, vue page
+Menu de sélection, mode lecture
+Menu étendu, vue page
+Menu étendu, mode lecture
+Rétablir les valeurs par défaut
+Annuler les modifications
+Boutons du menu
+Ces commandes apparaissent après avoir touché «⋮» dans le menu de sélection (les commandes déjà présentes en haut du menu de sélection ne sont pas répétées). Appuyez longuement et faites glisser pour changer l'ordre, ajouter des commandes ou les faire sortir pour les retirer.
+Appuyez longuement et faites glisser pour changer l'ordre, ajouter des commandes ou les faire sortir pour les retirer. Les trois premières apparaissent en haut à côté de «⋮».
+Soulignement
+Barré
+Paramètres
+Aucun paramètre trouvé.
+1 version du mode lecture existante déplacée dans le dossier
+{1} versions du mode lecture existantes déplacées dans le dossier
+Aucun historique.
+Historique de {1} {2} effacé.
+document
+documents
+Non défini
+Aucune donnée du mode lecture
+1 version du mode lecture supprimée
+{1} versions du mode lecture supprimées
+Les données du mode lecture sont de nouveau stockées dans le stockage de l'application
+Version {1} ({2}) · fonctionne hors ligne (internet uniquement pour «Traduire», Wiktionary et l'assistant IA) · lit PDF et DjVu · les surlignages sont de vraies annotations PDF (Highlight/Underline/StrikeOut) avec note = texte surligné et sont visibles dans d'autres programmes PDF. Mode poignées ou mode trait.
+Accordé – «Ouvrir avec» depuis le gestionnaire de fichiers enregistre directement dans le fichier ; l'export «à côté du PDF d'origine» est possible.
+Non accordé. Recommandé si vous ouvrez des PDF via «Ouvrir avec» – sinon il faudra peut-être confirmer le fichier une fois.
+Aucun dossier choisi
+Personnalisé : {1}
+Créer, modifier ou supprimer des modèles personnalisés
+1 modèle personnalisé
+{1} modèles personnalisés
+✓ signé
+✍ Signature
+Liste (aucune option)
+Liste déroulante (aucune option)
+Envoyer à l'application d'IA (avec consigne)
+Envoyer à l'application d'IA (sans consigne)
+Copier uniquement la consigne IA
+Aucune consigne définie – Paramètres › Paramètres de partage.
+Consigne IA
+Consigne IA copiée.
+Aucun modèle pour l'instant
+1 modèle
+{1} modèles
+Aucun texte – le bouton ne copie rien
+Aucun texte – fichier uniquement
+{1} (par défaut)
+Laisser vide = fichier uniquement, sans texte
+Texte copié dans le presse-papiers
+Texte pour le nouveau chat IA (vide = aucun texte)
+En touchant «{1}», ce texte est uniquement copié dans le presse-papiers – aucune application ne s'ouvre.
+En touchant «{1}», ce texte est placé dans le champ de saisie du nouveau chat (et se trouve aussi dans le presse-papiers).
+Choisir un modèle …
+Enregistrer comme modèle …
+Texte pour «{1}»
+Choisir un modèle
+Aucun modèle pour l'instant. Saisissez un texte et touchez «Enregistrer comme modèle …».
+Gérer …
+Texte vide – rien à enregistrer.
+Enregistrer comme modèle
+Nom du modèle (un nom identique remplace l'ancien modèle) :
+Ce nom appartient à un modèle fourni.
+Modèle «{1}» enregistré.
+Modèles pour «Copier uniquement la consigne IA»
+Modèles
+Aucun modèle pour l'instant.
+(aucun texte)
+Texte du modèle
+Continuer …
+Libre
+Aucune image intégrée sur ces pages.
+Forme libre
+Capture
+Tracez un cadre autour de la zone
+Dessinez un contour autour de la zone
+Touchez une image encadrée.
+Impossible de lire l'image.
+Enregistrement impossible.
+{1} enregistré : Images/PDF Reader ({2}×{3})
+Partager l'image
+aucun flux de sortie
+Solution
+Modifier la solution masquée
+(aucune solution enregistrée)
+Aucun texte sélectionné.
+Aucun navigateur trouvé.
+Consigne IA
+Transmis à {1}.
+Application {1} introuvable – veuillez la choisir dans le menu de partage.
+ Le texte se trouve dans le presse-papiers.
+Aucune application installée n'accepte le texte surligné.
+Aucune application sélectionnée ({1} disponible(s))
+{1} n'a pas pu ouvrir le texte.
+Choisissez les applications à afficher dans le menu de sélection (⋮). Le texte surligné leur est transmis et s'y ouvre.
+Gérer les applications
+Écrire directement sur la page
+ANNULER
+Couleur – palette, favoris, couleurs récentes ou cercle chromatique avec saisie hexadécimale
+Couleur du bord – couleur de la ligne ou du cadre
+Opacité en % – touchez la valeur pour la saisir
+Trait – épaisseur de ligne en pt
+Pression – l'épaisseur du trait suit la pression du stylet
+Couleur de remplissage – intérieur (aussi «aucune couleur»)
+Style de trait – continu, pointillé ou bord en nuage
+Style de trait – continu ou pointillé
+Début et fin de ligne – aucun, flèche ouverte ou fermée, flèche inversée, barre transversale, cercle, losange, carré, barre oblique
+Préréglages – quatre styles enregistrés dans la barre du bas ; toucher permet de changer, et chaque modification de style est enregistrée dans le préréglage actif
+Couleur du texte (Aa)
+Couleur d'arrière-plan de la zone (aussi «aucune couleur»)
+Taille du texte en pt
+Police – Sans, Serif, Mono ou police personnalisée (TTF/OTF)
+Alignement – gauche, centre, droite ainsi que haut, milieu, bas
+Format de texte étendu – gras, italique, souligné
+Ouvrir le style : appuyez longuement sur l'icône dans la barre ou touchez «Style» dans le menu rapide de l'annotation.
+ (cadre)
+ (par défaut : jaune, turquoise, vert, rouge)
+Nom du champ et options – à la création ; modifiables ensuite via le menu rapide du champ
+Colore le fond du texte – comme un surligneur sur papier.
+Faites glisser le stylet sur le texte (avec le doigt : appui long puis glissement). Fonctionne en mode lecture et en vue page et suit les caractères, même dans un texte justifié. Toucher un surlignage ouvre son menu (Copier, Lecture à voix haute, Rechercher, Note, Type, Supprimer …).
+Les poignées au début et à la fin d'un surlignage sélectionné l'agrandissent ou le réduisent.
+Surligneur pour le vocabulaire (français) : la note du surlignage est la forme de base du mot (p. ex. «frugaux» → «frugal»).
+Faites glisser sur un mot ou une expression comme avec le surligneur. La forme de base est enregistrée automatiquement comme note – au besoin recherchée en ligne dans Wiktionary.
+Couleur – fixe (jaune par défaut) ; modifiable uniquement dans Paramètres › Annotations › «Surligneurs d'apprentissage des langues (vocabulaire, citation, expression)»
+Rechercher la forme de base en ligne – à activer ou désactiver au même endroit
+«Convertir la note en texte surligné» dans le menu d'un surlignage en fait un surlignage de citation.
+Surligneur qui écrit le texte surligné, inchangé, dans la note.
+Faites glisser sur le texte comme avec le surligneur ; le texte est enregistré tel quel comme note.
+Couleur – fixe (orange par défaut) ; modifiable uniquement dans Paramètres › Annotations › «Surligneurs d'apprentissage des langues (vocabulaire, citation, expression)»
+«Convertir la note en forme de base» dans le menu d'un surlignage en fait un surlignage de vocabulaire.
+Surligneur pour les expressions : comme pour le surligneur de citations, la note est le texte surligné, inchangé ; sa couleur propre distingue les expressions des mots isolés.
+Faites glisser sur l'expression comme avec le surligneur ; le texte est enregistré tel quel comme note.
+Couleur – fixe (bleu clair par défaut) ; modifiable uniquement dans Paramètres › Annotations › «Surligneurs d'apprentissage des langues (vocabulaire, citation, expression)»
+Souligne le texte.
+Faites glisser le stylet sur le texte – en mode lecture et en vue page.
+Le type d'un surlignage (surligneur, soulignement, barré, soulignement ondulé) se modifie dans sa feuille de style.
+Barre le texte.
+Le type d'un surlignage se modifie dans sa feuille de style.
+Place un soulignement ondulé sous le texte – p. ex. pour les erreurs ou les questions.
+Surligneur qui fonctionne aussi sur les scans sans couche de texte.
+En vue page, faites glisser sur la ligne. S'il existe une couche de texte, le texte est surligné ; sinon l'outil surligne la bande sombre de la ligne sous le trait (analyse d'image).
+Stylo et surligneur en un : un trait sur du texte devient un surlignage de texte, ailleurs il reste un trait à main levée.
+En vue page, écrivez simplement ou balayez le texte – l'outil décide lui-même.
+Onglet ENCRE : {1} ; {2} ; Opacité ; Pression ; Préréglages
+Onglet SURLIGNAGE DU TEXTE : Type (surligneur, soulignement, barré, soulignement ondulé), Couleur, Opacité
+Écrire et dessiner à main levée.
+En vue page, écrivez avec le stylet ; le doigt fait défiler (avec le réglage «Dessiner avec le doigt», le doigt dessine aussi et on fait défiler avec deux doigts). Les traits faits à la suite rapidement sont regroupés en une seule annotation.
+ (par défaut : rouge, vert, bleu, noir)
+Trait à main levée large et semi-transparent – comme un surligneur, mais indépendant du texte (p. ex. pour les images ou les scans).
+En vue page, passez sur l'endroit souhaité.
+Supprime des annotations en passant dessus.
+Passez sur des traits à main levée, des formes ou des surlignages – aussi en mode lecture (surlignages). Un passage de gomme compte pour une étape d'annulation.
+Trait – taille du cercle de la gomme
+Effacer uniquement l'encre – protège les surlignages et les formes
+Mode gomme d'encre – Pixel (seulement les parties effleurées) ou Trait (traits entiers)
+Préréglages – quatre tailles de gomme
+Selon le réglage, le stylet efface aussi avec le bouton enfoncé (Paramètres › Stylet › «Maintenir le bouton du stylet»).
+Dessine un rectangle.
+En vue page, tracez en diagonale. Ensuite, déplacez-le, redimensionnez-le ou commentez-le.
+Solution masquée : une case colorée qui ne montre la solution enregistrée qu'au toucher – sans clavier ni nouvelle fenêtre.
+Tracez une case et saisissez la solution. Ensuite, il suffit de toucher la case ; toucher à côté, changer de page ou Retour referme la solution. Le crayon dans la carte de solution ouvre «Modifier la solution».
+Couleur – bord et remplissage de la case
+Dans le PDF, la solution masquée est un rectangle avec une note (objet «Spoiler») ; d'autres programmes affichent la solution comme une note.
+Dessine une ellipse ou un cercle.
+Tracez en vue page ; ensuite, déplacez-le ou redimensionnez-le.
+Dessine une ligne droite.
+En vue page, tracez du début à la fin. Avec «Magnétisme intelligent», elle s'aligne par pas de 15°.
+Dessine une flèche.
+En vue page, tracez du début vers la pointe ; avec «Magnétisme intelligent», elle s'aligne par pas de 15°.
+Dessine un polygone fermé.
+Touchez point par point. La barre affiche alors «TERMINÉ | ↶ ↷» : ↶ annule le dernier point, ↷ le rétablit. TERMINÉ, un double toucher ou un toucher sur le premier point ferme la forme.
+Dessine une ligne brisée ouverte composée de plusieurs segments.
+Touchez point par point ; TERMINÉ ou un double toucher termine. ↶ annule le dernier point.
+Forme de nuage pour mettre en évidence une zone (p. ex. corrections sur des plans).
+Touchez point par point autour de la zone ; TERMINÉ ou un double toucher ferme le nuage.
+Texte dans une zone avec cadre.
+Tracez un cadre ou touchez un endroit, puis saisissez le texte dans la carte (↙ dans la carte : continuer à écrire directement sur la page). La zone s'agrandit avec le texte.
+Légende : zone de texte avec ligne de repère et flèche pointant vers un endroit.
+Tracez de la pointe de la flèche vers la zone de texte (ou touchez) et saisissez le texte. La pointe de la flèche et le coude peuvent ensuite être déplacés.
+Note adhésive : petite icône sur la page avec un commentaire associé.
+Touchez un endroit et saisissez le commentaire. Toucher l'icône affiche ou modifie la note.
+Icône – Commentaire, Note, Aide, Insertion, Clé, Paragraphe, Nouveau paragraphe, Étoile, Coche, Croix, Cercle, Flèche
+Signe d'insertion (^) : marque un endroit du texte où quelque chose doit être ajouté ; le texte à ajouter figure en commentaire.
+En vue page, touchez entre deux lettres – le signe s'aligne sur l'emplacement du texte – et saisissez le texte à insérer.
+«Remplacer» dans le menu de sélection combine barré et signe d'insertion avec un nouveau texte.
+Écrire du texte libre sur la page sans cadre.
+Touchez un endroit (ou tracez un cadre) et saisissez le texte dans la carte. ↙ en bas à gauche de la carte écrit à la place directement sur la page et mémorise ce mode ; ↖ à côté du texte revient à la carte.
+Écrire le texte directement sur la page – aussi dans Paramètres › Annotations
+Comme «Insérer du texte», mais toujours directement sur la page – sans carte de saisie.
+Touchez un endroit et commencez à écrire ; police, taille et couleur sont les mêmes que sur la page. Toucher ailleurs, Retour ou un changement d'outil enregistre ; un texte vide est supprimé. ↖ à côté du texte ouvre la carte pour ce texte.
+Le mode mémorisé de «Insérer du texte» n'est pas modifié par cela.
+Texte sur une ligne avec espacement fixe des caractères – pour les champs à cases (champs en peigne) comme le code postal ou le numéro de client.
+Touchez un endroit et saisissez le texte ; le champ s'agrandit avec le texte. Réglez l'espacement pour que chaque caractère se trouve dans une case.
+Espacement des caractères en pt
+Insère une date à l'aide d'un calendrier.
+Touchez un endroit et choisissez la date dans le calendrier (OK). «Modifier la date» dans le menu rapide rouvre le calendrier.
+Format de date – p. ex. 16/11/2026, 16 novembre 2026, 2026-11-16 (le changement réécrit la date)
+Place une coche ✓ – pour remplir des formulaires.
+Touchez un endroit – aussi avec le doigt.
+Place une croix ✗ – pour remplir des formulaires.
+Place un point ● – pour remplir des formulaires.
+Insère sur la page une image provenant de vos fichiers.
+Touchez un endroit ou tracez un cadre et choisissez une image. Ensuite, déplacez-la et redimensionnez-la proportionnellement aux coins.
+Place un tampon comme APPROUVÉ, CONFIDENTIEL, BROUILLON, REFUSÉ ou SIGNER ICI – ou un tampon personnalisé.
+Touchez un endroit ou tracez un cadre. Dans la page «Tampon», choisissez sous STANDARD ou PERSONNALISÉ ; «+» crée un tampon personnalisé (texte, date, heure, forme, couleur).
+Place votre signature manuscrite (visuelle, pas une signature par certificat numérique).
+Touchez un endroit ou tracez un cadre et choisissez une signature enregistrée – ou «Créer» : dessiner, saisir ou utiliser une image, et l'enregistrer si vous le souhaitez. «Gérer» supprime les signatures enregistrées.
+Crée un champ de signature vide (champ de formulaire). Toucher le champ permet ensuite d'y insérer une signature.
+En vue page, tracez un cadre.
+Caviardage de texte : supprime définitivement du texte du PDF.
+Faites glisser sur le texte – les zones sont d'abord seulement prévues (contour rouge). Seul «APPLIQUER» au début de la barre «Caviarder» (ou «Caviarder» dans le menu rapide) supprime définitivement le texte et les pixels après confirmation.
+Couleur de remplissage du caviardage
+Supprimer le texte de remplacement et le marquage – dans l'aperçu d'une zone prévue
+Une fois appliqué, le caviardage est irréversible.
+Crée un champ de texte de formulaire à remplir (AcroForm) – remplissable aussi dans d'autres programmes.
+Tracez un cadre ou touchez un endroit – le champ est créé immédiatement (nom automatique) et affiche le menu rapide : Style, Propriétés (nom, multiligne), Supprimer. Ensuite, touchez le champ et écrivez directement dedans ; toucher ailleurs enregistre, «Continuer» sur le clavier passe au champ suivant. Pour modifier un champ existant : touchez-le avec l'outil actif.
+Police – Sans (Helvetica), Serif (Times) ou Mono (Courier), pour que chaque programme affiche le champ de la même façon
+Crée une case à cocher (champ de formulaire).
+Touchez un endroit (doigt ou stylet) – la case est créée immédiatement sans demande de nom et est sélectionnée : glisser à l'intérieur la déplace, glisser sur un bord la redimensionne. Ensuite : toucher la coche, un appui long la sélectionne (déplacer, taille, Propriétés avec le nom, Supprimer).
+Crée un bouton radio. Les champs ayant le même nom de groupe forment un groupe dans lequel un seul peut être sélectionné.
+Touchez un endroit – le champ est créé immédiatement dans le dernier groupe utilisé (au départ «Bouton radio»). Pour changer le nom du groupe : appui long › Propriétés.
+Crée une liste de choix – sous forme de liste déroulante (une ligne avec ▾) ou de liste (toutes les options visibles les unes sous les autres, directement touchables).
+Tracez un cadre ou touchez un endroit – la liste est créée immédiatement, sans demande de nom et sans options. Options, nom et «En liste au lieu de liste déroulante» : appui long › Propriétés (toucher une liste vide le propose aussi).
+Mesure une distance ; la valeur mesurée apparaît comme étiquette sur la ligne.
+En vue page, tracez du début à la fin.
+Unité (mm, cm, m, in, ft, pt) et échelle 1 : x – aussi dans Paramètres › Annotations › Mesurer
+Mesure le périmètre ou la longueur d'une ligne brisée.
+Touchez les points ; un double toucher ou TERMINÉ termine la mesure.
+Unité et échelle 1 : x
+Mesure une surface.
+Touchez les sommets ; un double toucher ou TERMINÉ ferme la surface et affiche la valeur.
+Sélectionne plusieurs annotations à la fois.
+En vue page, tracez un rectangle autour des annotations. La barre propose alors Supprimer, Aplatir et Terminé.
+Comme la sélection multiple, mais avec un contour à main levée.
+Entourez librement les annotations souhaitées ; ensuite Supprimer, Aplatir ou Terminé.
+Caviardage de zone : marquer une zone rectangulaire – texte, images, scans – pour le caviardage.
+En vue page, tracez un rectangle ; il apparaît avec un contour rouge en pointillés. Toucher le marquage : CAVIARDER, Style, Texte de remplacement, Supprimer. «APPLIQUER» au début de la barre caviarde définitivement tous les marquages.
+ (noir, blanc, gris, rouge)
+Caviardage de page : marquer des pages entières pour le caviardage.
+Touchez l'outil. Dans la boîte de dialogue, choisissez «Marquer la page actuelle» ou «Marquer une plage de pages précise» (de – à) et MARQUER POUR CAVIARDAGE. Les pages reçoivent un cadre rouge ; «APPLIQUER» les caviarde définitivement.
+Couleur de remplissage – comme pour le caviardage de zone
+Caviardage par recherche : trouver toutes les occurrences d'un mot, d'un nom ou d'un nombre et les marquer pour le caviardage.
+Touchez l'outil et saisissez le terme recherché. Cochez les résultats (avec chapitre, page et extrait de texte) un par un ou avec «Tout sélectionner», puis MARQUER POUR CAVIARDAGE. «APPLIQUER» caviarde définitivement.
+⋮ à côté du champ de recherche – respecter la casse, mots entiers uniquement
+Couleur de remplissage – comme pour le caviardage de texte
+Lien : rectangle sur la page qui ouvre un site web ou renvoie à une page de ce PDF.
+Tracez un rectangle, puis choisissez «Lien vers un site web» (adresse, aussi à partir des modèles) ou «Lien vers une page de ce PDF» (numéro de page) et OK. Toucher un lien demande «Ouvrir la page web ?» ou renvoie à la page. Pour modifier ou supprimer : touchez le lien avec l'outil de lien actif.
+Couleur du cadre
+Trait – épaisseur du cadre en pt (0 = aucun cadre visible)
+Modèles de sites web – adresses enregistrées dans la boîte de dialogue de lien (▾ Modèles) et dans Paramètres › Annotations › «Modèles de sites web pour les liens»
+Lien de texte : relier un texte existant de la page à un site web ou à une page de ce PDF – le texte devient bleu (site web) ou violet (page).
+Faites glisser le stylet sur le texte (un toucher = un mot), puis choisissez «Lien vers un site web» ou «Lien vers une page de ce PDF». Toucher suit le lien ; un appui long le sélectionne (Modifier le lien, Ouvrir, Couleur, Supprimer). Lorsque le stylet survole le texte, la destination apparaît en petit et légèrement transparente (adresses longues abrégées).
+Couleurs – Paramètres › Annotations › «Couleurs des liens» (bleu et violet par défaut)
+Couleur d'un lien individuel – menu rapide › Couleur
+Modèles de sites web – comme pour l'outil de lien
+Dans le PDF, un lien normal au-dessus des lignes de texte ; d'autres programmes le suivent aussi.
+Appareil photo : numériser des pages papier et les insérer après la page actuelle.
+Toucher ouvre le scanner de documents (services Google Play) : placez la page dans le cadre – «Capture automatique» se déclenche seule, «Manuelle» avec le déclencheur. Ensuite, recadrez, faites pivoter, filtrez, nettoyez ; ajoutez d'autres pages avec +. «Continuer» affiche les pages pour vérification (Pivoter à gauche, Pivoter à droite, Supprimer), «ENREGISTRER» les insère.
+Aucun réglage – qualité d'image telle que fournie par le scanner (JPEG)
+Sans les services Play, l'application d'appareil photo s'ouvre pour une seule photo. Annuler via la flèche.
+Capture en JPEG : enregistrer une zone de l'écran comme image.
+Choisissez le mode en bas : Rectangle (tracez un cadre), Libre (dessinez un contour, l'extérieur devient blanc) ou Images (les images intégrées des pages visibles sont entourées – toucher enregistre l'image en résolution d'origine). L'enregistrement se fait dans Images/PDF Reader, avec «Partager» dans la notification.
+Mode – Rectangle, Libre ou Images (barre du bas)
+Rectangle et Libre enregistrent à la résolution de l'écran, tel qu'affiché (avec les annotations).
+Détecter les champs de formulaire : rend un formulaire non remplissable remplissable.
+Toucher recherche sur toutes les pages des lignes à remplir, des tirets bas (____), des rangées de points et de petites cases, et propose des champs de texte et des cases à cocher. La liste affiche chaque résultat ; «Créer» crée les champs sélectionnés.
+Aucun – les champs peuvent ensuite être déplacés, redimensionnés et renommés comme les autres
+La détection se fait sans internet d'après le dessin de la page ; les formulaires numérisés (image seule) ne contiennent aucune ligne à détecter.
+PDF vers Word : texte et paragraphes sous forme de document Word modifiable (.docx).
+PDF vers PowerPoint : chaque page comme diapositive (.pptx).
+PDF vers Excel : texte en lignes et colonnes (.xlsx), une feuille par page.
+PDF vers JPG : pages sous forme d'images (.jpg).
+PDF vers PNG : pages sous forme d'images (.png).
+PDF vers PDF/A : version d'archivage (PDF/A-2b) avec profil colorimétrique et marquage.
+PDF vers HTML : texte et images sous forme de page web (.html).
+Touchez, choisissez les pages (une plage de pages comme «1-3,5» ou touchez les miniatures) et «CONVERTIR». Choisissez une destination ; plusieurs images sont placées dans un fichier ZIP. Tout se fait hors ligne sur l'appareil.
+Résolution (96, 150, 300 dpi)
+Aucun autre
+Le texte, les titres et les images sont conservés ; les mises en page complexes (colonnes, bordures de tableau) sont simplifiées.
+Les diapositives affichent les pages sous forme d'image – elles sont modifiables comme image, pas comme texte.
+Le fichier n'est strictement conforme que si toutes les polices sont intégrées – sinon l'application vous le signale.
+Enregistrer un audio : enregistrer une note vocale avec le microphone et la placer sur la page sous forme de haut-parleur.
+Touchez un endroit (autorisez le microphone la première fois). La barre d'enregistrement apparaît en bas : ● enregistre, ■ arrête, ▶ lit, ✓ insère, ✕ supprime. Toucher le haut-parleur : Lire, Exporter, Style, Supprimer.
+Dans le PDF sous forme d'annotation sonore (16 bits, 22,05 kHz) – d'autres programmes PDF comme Acrobat la lisent ; l'application la répertorie aussi sous «Pièces jointes».
+Pièce jointe : intégrer un fichier quelconque (PDF, image, audio …) sur la page sous forme de trombone.
+Touchez un endroit et choisissez le fichier. Toucher le trombone : Ouvrir ou Lire, Exporter, Style, Supprimer. Toutes les pièces jointes figurent aussi dans l'onglet «Pièces jointes».
+Bouton audio : un bouton (▶ avec un libellé) qui lit un audio au toucher – une pièce jointe audio de ce PDF ou un fichier audio de l'appareil.
+Touchez un endroit ou tracez un cadre, puis choisissez l'audio. Toucher le bouton lance la lecture (toucher à nouveau pour arrêter). Un appui long le sélectionne : déplacer, redimensionner sur le bord, «Choisir un audio», «Libellé», Style, Supprimer.
+Dans le PDF, un lien avec l'apparence d'un bouton ; un fichier de l'appareil est intégré au bouton (il figure alors aussi sous «Pièces jointes»). D'autres applications affichent le bouton mais ne lisent rien.
+Sélectionner.
+Touchez une annotation.
+Uniquement en vue page – en mode lecture, toucher y bascule.
+En mode lecture et en vue page.
+\nBarres : {1}, Toutes.
+COMMENT FAIRE
+PARAMÈTRES
+Aucun paramètre de style propre.
+Ouvrir le style : appuyez longuement sur l'icône dans une barre.
+ASTUCE
+OÙ
+Tous les outils en un coup d'œil ›
+Aperçu des outils
+Touchez pour voir le fonctionnement et les paramètres de l'outil. Fermez avec Retour.
+Groupe {1}
+Modifier les favoris
+Modifier {1}
+Modifier {1}
+Outils de la barre
+Maintenez et faites glisser l'outil ici
+Maintenez et faites glisser l'outil pour changer l'ordre
+Supprimer la barre
+Intelligent
+Surligneur
+Espacement des caractères
+Champ de signature
+Sélection multiple
+Liste de choix
+Note adhésive
+Formulaire
+Forme de base
+Gomme
+insérer
+Ctrl + F
+F3 / Ctrl + G
+Résultat suivant (Maj = précédent)
+Ctrl + Z
+Ctrl + Y / Ctrl + Maj + Z
+Ctrl + S
+Ctrl + P
+Ctrl + O
+Ouvrir le PDF dans un nouvel onglet
+Ctrl + W
+Ctrl + Tab
+Onglet suivant (Maj = précédent)
+Ctrl + Plus / Moins / 0
+Zoom / Réinitialiser (vue page)
+Page préc. / Page suiv. / Espace
+Page précédente / suivante
+Début / Fin
+Début / Fin
+Ctrl + L
+Aller à la page
+Ctrl + M
+Mode lecture ↔ vue page
+Ctrl + B
+Ajouter un signet
+Ctrl + E
+Barre d'outils activée/désactivée
+Échap
+Désélectionner / ranger l'outil
+Suppr
+Supprimer l'annotation sélectionnée
+Ctrl + C / Ctrl + V
+Copier la sélection / Coller l'annotation
+Surligneur, soulignement, barré, ondulé
+Stylo, surligneur, gomme
+Rectangle, ellipse, ligne, flèche
+Texte, note, image
+Ctrl + /
+Cet aperçu
+Raccourcis clavier
+Personnaliser les barres d'outils
+Touchez une barre pour la modifier (outils activés/désactivés, ordre). «Favoris» est votre barre personnelle. En haut de la barre d'outils, vous pouvez passer d'une barre à l'autre.
+Une ligne
+Deux lignes
+Affichage
+Utiliser
+Barres
++ Barre d'outils personnalisée
+Nom, p. ex. Apprentissage
+Nouvelle barre d'outils
+Surligneur de vocabulaire
+Surligneur de citations
+Surligneur d'expressions
+Surligneur intelligent
+Stylo intelligent
+Surligneur à main levée
+Solution masquée (spoiler)
+Légende
+Insérer du texte directement
+Texte espacé
+Caviardage de zone
+Caviardage de page
+Caviardage par recherche
+Enregistrer un audio
+Appareil photo
+Capture en JPEG
+PDF vers Word
+PDF vers PowerPoint
+PDF vers Excel
+PDF vers JPG
+PDF vers PNG
+PDF vers PDF/A
+PDF vers HTML
+Champ de texte de formulaire
+Distance
+Périmètre
+Surface
+Sélection au lasso
+Sélectionner
+Feutre fin noir
+Stylo à bille bleu
+Feutre rouge
+Marqueur jaune
+Marqueur vert
+Jaune (classique)
+Traduction
+Comme note (original = traduction)
+Traduction impossible – {1}.
+aucune connexion
+\n(Solution de repli – {1})
+Marquer la page actuelle : {1}
+Marquer une plage de pages précise
+Première page
+Dernière page
+Marquer pour caviardage
+Indiquez une plage de pages de 1 à {1} (début ≤ fin).
+{1} prévu(s) pour le caviardage – APPLIQUER caviarde définitivement
+{1} pages
+Adresse
+Lien vers une page de ce PDF
+Numéro de page (1 - {1})
+▾ Modèles
+Veuillez saisir une adresse.
+Indiquez un numéro de page de 1 à {1}.
+Enregistrer l'adresse comme modèle …
+Gérer les modèles …
+Ouvrir la page web
+Voulez-vous ouvrir la page à l'adresse {1} ?
+{1} créé(e)
+{1} «{2}» créé(e) – touchez pour remplir
+Remplir
+Taille du texte (pt)
+Serif (Times)
+Mono (Courier)
+Couleur du texte
+Style : {1}
+Style du champ modifié
+Nom du groupe
+Nom du champ
+Nom du groupe (même nom = même groupe)
+Multiligne
+Une option par ligne
+En liste au lieu de liste déroulante
+Liste : toutes les options sont affichées les unes sous les autres dans le champ et se touchent directement.\nListe déroulante : une seule ligne avec ▾ – les options n'apparaissent qu'au toucher.
+Liste de choix modifiée
+Champ modifié
+Champ de formulaire
+Champ «{1}» supprimé
+Couleur du lien
+Effacer l'historique
+Veuillez saisir une page de 1 à {1}
+Fichier audio de l'appareil …
+Bouton audio : choisir un audio
+Ce PDF n'a pas encore de pièces jointes audio – choisissez un fichier audio de l'appareil.
+Choisir un fichier …
+Impossible de lire le fichier audio.
+L'audio lié est introuvable – appuyez longuement sur le bouton → «Choisir un audio».
+Libellé du bouton
+Rien à annuler.
+Champ de signature créé
+{1} créé(e) – glissez pour déplacer, glissez le bord pour redimensionner
+Choisir un tampon
+Gérer les tampons
+Tampons personnalisés (appui long : modifier, dupliquer, supprimer)
+Tampons prédéfinis (appui long : dupliquer)
++ Nouveau tampon
+Dupliquer (modifier comme tampon personnalisé)
+VÉRIFIÉ
+Texte, p. ex. APPROUVÉ
+Deuxième ligne (facultatif)
+Texte du tampon
+Deuxième ligne
+Variables : {datum}, {zeit}, {autor} (auteur d'après les paramètres)
+Cercle chromatique …
+Choisir une signature
+Aucune signature enregistrée pour l'instant.
+Dessiner
+Saisir
+Police (ajoutez vos propres polices d'écriture manuscrite en TTF/OTF via la feuille de style du champ de texte) :
+Choisir un fichier image
+Veuillez d'abord signer ou choisir une image.
+Cette liste de choix n'a pas encore d'options. Saisir des options ? (Plus tard : appui long sur le champ → «Propriétés».)
+Saisir des options
+Valeur personnalisée …
+Suivant ›
+Ce document n'a aucun champ remplissable.
+Aucun champ de formulaire.
+Aplatir les champs de formulaire ?
+Les {1} champs de formulaire seront intégrés définitivement aux pages avec leurs valeurs actuelles et ne seront ensuite plus remplissables. La modification est écrite dans le PDF (annulation possible via ⋮ tant que le fichier est ouvert).
+Aplatir
+Formulaire aplati
+Aucun caviardage prévu. Utilisez l'outil «Caviarder» ou sélectionnez du texte → «Caviarder».
+Appliquer le caviardage ?
+Appliquer définitivement {1} caviardages ?
+Le texte, les pixels et les annotations sous les zones seront définitivement supprimés du PDF et les zones remplies (le cas échéant avec un texte de remplacement). Cette action est irréversible ; les sauvegardes de ce fichier dans l'application avec l'ancien contenu seront supprimées.\n\nAstuce : utilisez d'abord «Enregistrer une copie sous …» si vous souhaitez conserver l'original.
+Appliquer
+Caviardé : {1} caractères, {2} image(s), {3} annotation(s)
+Le caviardage n'a pas pu être appliqué de manière sûre.
+Partager le PDF
+{1}_copie.pdf
+Copie enregistrée : {1}
+Création de {1} …
+Aucune capture
+{1} enregistré : {2}
+Pages annotées
+Aucune page avec des annotations trouvée.
+{1} page(s)
+Élevée (150 dpi, bonne qualité)
+Moyenne (110 dpi)
+Forte (72 dpi, fichier le plus petit)
+Copie à taille de fichier réduite
+Copie allégée
+{1} image(s) réduite(s)
+Copie rognée
+aucune page n'était rognée
+{1} page(s) rognée(s)
+Répéter le mot de passe
+La copie ne peut être ouverte qu'avec ce mot de passe. L'original reste inchangé.
+Copie protégée par mot de passe
+protégé
+L'écran d'accueil ne prend pas en charge les raccourcis.
+Impossible de créer le raccourci.
+Enregistré
+ENCRE
+SURLIGNAGE DU TEXTE
+Type
+Couleur du bord
+Couleur d'arrière-plan
+Couleur de remplissage
+Taille du texte
+Pression
++ Ajouter une police …
+Alignement horizontal
+Centre
+Alignement vertical
+Choix de l'icône
+Effacer uniquement l'encre
+Pixel
+Mode gomme d'encre
+Style de trait
+Continu
+Pointillé
+Début de ligne
+Fin de ligne
+Format de date
+Format de texte étendu
+Gras
+Italique
+Souligné
+Style de police
+Autres paramètres
+Préréglage {1}
+Préréglages
+Aucun
+Flèche ouverte
+Flèche fermée
+Flèche ouverte (inversée)
+Flèche fermée (inversée)
+Barre transversale
+Losange
+Carré
+Barre oblique
+Aucune couleur
+Ajouter la couleur actuelle aux favoris
+Valeur de couleur hexadécimale
+Barre d'outils activée/désactivée, raccourcis clavier, plein écran, maintien de l'écran allumé, emplacement des nouveaux fichiers, données du mode lecture
+Barre d'outils sur une ligne
+Outils sur une seule ligne (désactivé : deux lignes).
+Mode plein écran
+Ouvrir les documents en plein écran ; les barres apparaissent après un toucher.
+Écran toujours allumé
+L'écran reste allumé pendant la lecture.
+Mémoriser la dernière page
+Ouvrir les documents à la dernière position lue.
+Astuces d'utilisation
+Afficher en bas de courts conseils d'utilisation et des confirmations.
+Barres d'outils et commandes
+Afficher/masquer la barre d'outils
+Activé : le lecteur affiche la barre d'outils. Désactivé : uniquement «Affichage». Dans le lecteur, vous pouvez aussi basculer via le nom de la barre en haut.
+Barre de défilement en mode lecture
+Afficher aussi la poignée de défilement ronde sur le bord droit en mode lecture (par défaut jusqu'à V22).
+Aperçu pour un clavier connecté (dans le lecteur aussi avec Ctrl + /).
+Emplacement des nouveaux fichiers
+Emplacement par défaut
+Choisir un dossier
+S'applique aux copies, aux pages extraites et séparées, aux PDF fusionnés et nouveaux, à «Exporter les pages annotées» et aux images en PDF. L'export des surlignages a son propre emplacement (Annotations › Export des surlignages).
+Accès à tous les fichiers
+Préparer le mode lecture
+Dossier des données du mode lecture
+Stocker de nouveau les données du mode lecture dans le stockage de l'application
+Les données déjà enregistrées dans le dossier y restent.
+La préparation lit le texte de toutes les pages et s'exécute en arrière-plan – la vue page reste utilisable entre-temps. Le résultat est enregistré : à la prochaine ouverture du même PDF (même après un redémarrage de l'application), le mode lecture est disponible immédiatement. Les PDF jusqu'à 30 pages sont toujours préparés dès l'ouverture.
+Supprimer les données du mode lecture
+Le mode lecture sera recréé à partir du PDF à la prochaine utilisation (stockage de l'application et dossier choisi).
+Copie de sauvegarde avant le premier enregistrement
+Le PDF d'origine est copié une fois par session dans le stockage de l'application (les 15 dernières sont conservées).
+À propos
+Personnalisation
+Barres d'outils, menus de sélection et menus étendus (⋮) en vue page et en mode lecture
+Barres d'outils
+Modifier et trier les barres, créer des barres personnalisées, sur une ou deux lignes.
+Inverser l'ordre de la barre d'outils
+Activé : icône de main tout à droite, poignée de déplacement (6 points) tout à gauche, les outils entre les deux dans l'ordre inverse. Peut aussi être basculé via le menu de la poignée de déplacement.
+Menus en vue page
+Personnaliser le menu de sélection de la vue page …
+Boutons du menu affiché lorsque du texte est sélectionné : appui long et glissement pour trier, ajouter, retirer.
+Personnaliser le menu étendu de la vue page …
+Commandes derrière «⋮» dans le menu de sélection : appui long et glissement pour trier, ajouter, retirer.
+Menus en mode lecture
+Personnaliser le menu de sélection du mode lecture …
+Boutons du menu affiché lorsque du texte est sélectionné en mode lecture : appui long et glissement pour trier, ajouter, retirer.
+Personnaliser le menu étendu du mode lecture …
+Commandes derrière «⋮» dans le menu de sélection du mode lecture.
+Mode de la vue page, tourner les pages, onglet «Pièces jointes», mode lecture, arrière-plan
+Mode de la vue page
+Tourner la page au toucher
+En affichage page par page avec les barres visibles, un toucher sur le bord tourne la page. Par défaut, toucher bascule le plein écran.
+Lissage des traits à main levée
+Afficher les dessins à main levée avec des courbes lissées (désactivé : points exacts).
+Toujours afficher l'onglet «Pièces jointes»
+Désactivé : l'onglet «Pièces jointes» (à côté de Signets, Plan, Annotations) n'apparaît que pour les PDF avec pièces jointes.
+Signaler les pièces jointes à l'ouverture
+Activé : à l'ouverture d'un PDF avec pièces jointes, «Ce PDF contient … Afficher» apparaît brièvement en bas. Désactivé (par défaut) : aucun message ; les pièces jointes se trouvent dans l'onglet «Pièces jointes».
+Mode lecture
+Taille de police (sp) – zoom aussi à deux doigts
+Interligne (%)
+Marge de page (dp)
+Texte justifié
+Images du PDF à leur place dans le texte. Toucher : plein écran avec zoom (miniatures : développer).
+Taille des images
+Taille des images en pourcentage (pour «Réglable en pourcentage»)
+Barre d'onglets
+Afficher la barre d'onglets
+Lorsqu'elle est activée, la barre d'onglets apparaît dans le lecteur. Sinon, les onglets sont accessibles via la case numérotée en haut à droite.
+Édition, auteur, mesure, export
+Édition continue
+L'outil reste actif après une annotation. Désactivé : retour à «Tourner les pages».
+Sélectionner automatiquement les annotations
+Les formes nouvellement créées sont sélectionnées pour que vous puissiez ajuster tout de suite le style et la taille.
+Modèles de sites web pour les liens …
+Adresses enregistrées pour l'outil de lien (dans la boîte de dialogue de lien sous ▾ Modèles) : ajouter, modifier, supprimer.
+Couleurs des liens …
+Couleur du texte des liens de texte : site web (bleu par défaut) et page du PDF (violet par défaut).
+Écrire du texte directement sur la page
+«Insérer du texte» et «Modifier le texte» sans carte de saisie : saisissez le texte sur place, toucher ailleurs enregistre. Bascule avec ↙ dans la carte, avec ↖ sur la page. L'outil «Insérer du texte directement» écrit toujours directement.
+Copier le texte de l'annotation
+Pour les surlignages sélectionnés, copier dans le presse-papiers le texte de l'annotation au lieu du texte surligné (désactivé : texte surligné).
+Copier le texte annoté dans la note
+Le texte du surlignage est automatiquement placé dans la note de l'annotation.
+Magnétisme intelligent
+Les lignes et les flèches s'alignent par pas de 15° ; les formes s'alignent sur les lignes de texte et les bords de page.
+Aligner les champs de formulaire sur les lignes de texte
+Lors du déplacement, un champ de formulaire s'aligne entre deux parties de texte de la même ligne (hauteur de ligne, distance avec le texte précédent et suivant) ; une ligne rouge indique la ligne.
+Opacité des nouveaux surligneurs (%)
+Auteur des annotations
+Enregistrer automatiquement dans le fichier PDF
+Écrit les modifications dans le PDF, y compris à la fermeture d'un onglet et lorsque l'application passe en arrière-plan. Désactivé : les modifications restent dans l'application. L'enregistrement manuel est possible via le menu.
+Surligneurs d'apprentissage des langues (vocabulaire, citation, expression)
+Trois surligneurs pour apprendre les langues. Surligneur de vocabulaire : la note devient la forme de base du mot surligné (français, p. ex. s'étale → s'étaler). Surligneur de citations : la note est le texte surligné, inchangé. Surligneur d'expressions : comme le surligneur de citations, avec sa propre couleur pour les expressions. Chaque outil a une couleur fixe qui ne se modifie qu'ici.
+Couleur du surligneur de vocabulaire
+Couleur du surligneur de citations
+Couleur du surligneur d'expressions
+Note des autres outils de texte
+Rechercher la forme de base en ligne
+Surligneur de vocabulaire et «Convertir la note en forme de base» : rechercher dans le Wiktionary français les mots que le dictionnaire hors ligne ne connaît pas (seul le mot est envoyé).
+Dictionnaire hors ligne pour le français (environ 250 000 formes de mots) : «Lemmatization Lists» de Michal Boleslav Měchura (ODbL) et simplemma (MIT).
+Mesurer
+Échelle 1 : …
+1 = taille d'origine, 100 = plan à l'échelle 1:100
+Mise en page de l'export des annotations
+Ligne de titre en haut de la première page de l'export.
+Numéro et type de l'annotation avec une ligne de séparation au-dessus du texte.
+Désactivé : aucun titre de page, annotations numérotées en continu.
+Export des surlignages
+Emplacement pour «Exporter les surlignages»
+Choisir le dossier d'export
+Suffixe du nom de fichier
+Texte par défaut des nouvelles entrées du plan, modèles personnalisés, développement, plan lors de la fusion
+Texte par défaut lors de la création du plan
+Modèles personnalisés …
+Laisser développé
+Après avoir touché une sous-entrée, son entrée parente reste développée à la prochaine ouverture du plan. Désactivé : le plan s'ouvre de nouveau réduit.
+Couleurs : chaque entrée de premier niveau du plan a sa propre couleur (foncée dans le plan). Ses sous-entrées ont la même couleur de base, de plus en plus claire à chaque niveau – dans le plan et pour le numéro de page dans l'aperçu des pages.
+Comportement du plan lors de la fusion
+Plan du PDF fusionné
+Avec les options qui utilisent des entrées de premier niveau, chaque entrée renvoie au début de son fichier ; le plan du fichier figure en dessous comme sous-entrées.
+Stylet comme stylo, doigt, mode de surlignage, outil de stylet par défaut
+Stylet comme stylo
+Le stylet surligne et dessine sans maintenir de bouton – aussi en mode lecture. Le doigt fait défiler et zoomer.
+Dessiner avec le doigt
+Lorsqu'un outil est sélectionné, le doigt dessine/surligne aussi (le défilement se fait alors à deux doigts).
+Outil de stylet par défaut
+Outil du stylet
+Maintenir le bouton du stylet
+Appuyer brièvement sur le bouton du stylet
+Appuyez brièvement pendant que le stylet survole l'écran. Si Air Command s'ouvre à la place sur les appareils Samsung, désactivez l'ouverture d'Air Command par le bouton dans les paramètres Samsung sous «S Pen».
+Rejet de la paume
+Les contacts du doigt sont ignorés tant que le stylet est posé.
+Mode de surlignage
+Loupe lors du déplacement des poignées
+Affiche le texte sous le stylet/le doigt en grand.
+Surligner avec le doigt
+Un appui long suivi d'un glissement surligne aussi.
+Aligner sur les limites de mots
+Les mots partiellement couverts sont entièrement surlignés.
+Inclure la ponctuation
+Les points, points d'interrogation/d'exclamation et guillemets situés directement en bordure sont aussi surlignés.
+Fusionner les surlignages qui se chevauchent
+Même couleur : regrouper en un seul surlignage. Autre couleur : recolorier la partie recouverte.
+Appui long du doigt
+Paramètres de partage
+Application cible (ChatGPT, Claude, Gemini) et textes pour «Envoyer à l'application d'IA (avec consigne)», «Envoyer à l'application d'IA (sans consigne)» et «Copier uniquement la consigne IA», modèles, applications pour le texte surligné
+Application d'IA
+«Envoyer à l'application d'IA (avec consigne)» va vers
+«Envoyer à l'application d'IA (sans consigne)» va vers
+Textes
+Texte pour «Envoyer à l'application d'IA (avec consigne)»
+Texte pour «Envoyer à l'application d'IA (sans consigne)»
+Le texte apparaît dans le champ de saisie du nouveau chat de l'application choisie (ChatGPT, Claude ou Gemini) et se trouve aussi dans le presse-papiers – si une application ne le reprend pas, collez-le simplement. Vide = fichier uniquement, sans texte. Des modèles sont disponibles pour les deux textes.
+Envoyer le texte surligné aux applications
+Gérer les applications …
+Les applications choisies (p. ex. «Demander à ChatGPT», «Demander à Claude», «Demander à Gemini», DeepL) apparaissent dans le menu de sélection sous «⋮». Toucher transmet le texte surligné à l'application, qui l'ouvre directement.
+Texte pour «Copier uniquement la consigne IA»
+Le bouton copie uniquement ce texte dans le presse-papiers – aucune application ne s'ouvre et aucun fichier n'est partagé. Les modèles ici ne valent que pour ce bouton.
+Langue cible, fournisseur (DeepL, Mistral, Google Traduction)
+Langue cible
+Fournisseur
+Clé API DeepL
+Uniquement pour DeepL : clé gratuite sur deepl.com/pro-api (DeepL API Free).
+Gratuit, sans carte bancaire : console.mistral.ai → créer un compte, confirmer le numéro de téléphone par SMS → «API Keys» → créer une clé et la coller ici.
+Ordre : fournisseur choisi, puis Mistral, puis Google Traduction. Si une clé manque ou si un quota est épuisé, le suivant prend automatiquement le relais. Mistral traduit avec l'IA (souvent plus naturel que Google) ; avec l'offre gratuite, Mistral peut utiliser les textes pour améliorer ses modèles (désactivable dans votre compte Mistral). Le luxembourgeois est toujours traduit par Google.
+La traduction nécessite une connexion internet. Seul le texte sélectionné est transmis, jamais le PDF.
+Assistant IA
+Questions sur le document, résumé en note, plan automatique – fournisseur (Mistral, Gemini), clé, modèle, langue
+Même clé que pour «Traduire». Gratuit, sans carte bancaire : console.mistral.ai → créer un compte, confirmer le numéro de téléphone par SMS → «API Keys» → créer une clé et la coller ici.
+Modèle Mistral
+Gratuit, sans carte bancaire : aistudio.google.com → se connecter avec un compte Google → «Get API key» → créer une clé et la coller ici. Gemini répond lorsque Mistral refuse (p. ex. quota gratuit épuisé, erreur 402).
+Modèle Gemini
+Langue des réponses et des résumés
+Confirmer avant chaque envoi
+Sinon, simple avis la première fois.
+Résumer en note
+Instruction supplémentaire personnalisée
+Ajoutée à chaque résumé, p. ex. «Indiquez aussi le vocabulaire le plus important avec traduction.»
+Accès : ⋮ › Assistant IA, dans le plan (appui long sur une entrée ou «Résumer» dans l'éditeur de plan) ou dans le menu de sélection pour le texte surligné. La note (note adhésive violette) est placée au début de la section et apparaît dans la liste des annotations et dans l'export des annotations.
+Affiner avec l'IA
+Désactivé : les titres sont détectés uniquement sur l'appareil (taille de police, gras, numérotation) – rien n'est envoyé. Activé : Mistral organise les lignes de titre détectées.
+Effacer l'historique des questions de tous les documents
+Confidentialité
+Seul le texte du PDF est envoyé (lors d'une question, la zone choisie ou, pour les gros documents, les passages pertinents), jamais le fichier. Avec l'offre gratuite de Mistral, Mistral peut par défaut utiliser les requêtes pour améliorer ses modèles ; désactivable dans la console Mistral sous «Privacy». Avec l'offre gratuite de Gemini, Google peut utiliser les saisies pour améliorer ses produits ; des personnes peuvent aussi les lire. Les deux offres gratuites ont des quotas (Mistral : erreur 402 lorsque le quota mensuel est épuisé). Les abonnements Claude ou ChatGPT ne peuvent pas être utilisés ici (leurs interfaces sont facturées séparément) ; pour cela, il y a «Transmettre à ChatGPT/Claude».
+Langue de la lecture à voix haute
+Journal de débogage
+Journalisation activée/désactivée, afficher les journaux (dépannage)
+Journalisation
+Afficher les journaux …
+Afficher, copier ou partager le déroulement de l'application (dépannage)
+Rechercher des fichiers (nom)
+Effacer le terme recherché
+Résultat précédent
+Résultat suivant
+Liste des résultats
+Afficher/masquer les barres (plein écran)
+Touchez les points
+Pause/Reprendre
+1,0×
+Arrêter la lecture à voix haute
+Arrêter la lecture
+Rechercher dans les paramètres
+Couleurs
+Organiser par sections (titre + lien, signets)
+Chaque section sur une nouvelle page
+Barres de couleur sur le bord
+Inclure mes propres notes
+Indiquer le numéro de page source
+Aucune annotation pour l'instant.\n\nFaites glisser le stylet sur le texte pour le surligner – ou appuyez longuement sur un mot avec le doigt.
+Surligneur ▾
+Autres actions de surlignage
+Note (texte surligné – librement modifiable)
+Poignées
+Outil du stylet
+Le stylet surligne automatiquement (le doigt fait défiler)
+Doigt : appui long puis glissement pour surligner
+Journaux plus anciens
+Grille/Liste
+Trier …
+Filtrer par type de fichier …
+Taille des aperçus …
+Nouveau dossier …
+Nouveau PDF vide …
+Convertir des images en PDF …
+Fusionner des PDF …
+Accès à tous les fichiers …
+Paramètres de l'application
+Quitter
+Filtre
+Avec annotations
+Sans annotations
+Résumer le chapitre actuel
+Résumer un chapitre …
+Copie identique
+Copie aplatie
+Copie définitivement rognée
+Ouvrir dans une autre application
+Exporter les pages annotées
+Organiser les pages (déplacer, pivoter, supprimer, rogner …)
+Insérer des pages (vierges, depuis un PDF, depuis une image) …
+Extraire des pages (nouveau PDF) …
+Fusionner avec d'autres PDF …
+Modifier le plan …
+Remplir, signer, caviarder
+Gérer les signatures …
+Gérer les tampons …
+Remplir le formulaire (champ suivant)
+Aplatir les champs de formulaire …
+Appliquer définitivement les caviardages …
+Paramètres d'affichage
+Ajouter à l'écran d'accueil
+Ajouter un signet pour cette page …
+Liste des annotations avec filtres
+Aperçu des pages
+Calques (OCG)
+Annuler la modification de page
+Coller l'annotation
+Enregistrer maintenant dans le PDF
+Le stylet surligne automatiquement
+Ouvrir un autre PDF (nouvel onglet)
+Fermer cet onglet
+Navigateur de fichiers
+Gomme (supprimer des surlignages)
+Défilement
+Sélectionner le texte (menu de sélection)
+Recherche web (Google)
+Aucune fonction spéciale
+Gomme activée/désactivée
+Stylet : tourner les pages ↔ surligner
+Souligner la sélection
+Barrer la sélection
+Rechercher la sélection sur le web (Google)
+Traduire la sélection
+Aucune fonction
+Automatique : Mistral, sinon Gemini en cas de refus
+Mistral uniquement
+Google Gemini uniquement
+Automatique (Flash actuel, sinon Flash-Lite)
+Gemini 3.8 Flash
+Gemini 3.6 Flash
+Gemini 3.5 Flash-Lite
+Automatique (meilleur modèle autorisé par l'offre)
+1 niveau
+2 niveaux
+3 niveaux
+DeepL (clé API gratuite requise)
+Mistral IA (clé gratuite, sans carte bancaire)
+Google Traduction (gratuit, sans clé)
+Conserver tel quel
+Ne conserver aucun plan (supprimer l'existant)
+Une entrée de premier niveau par fichier avec le nom du fichier, son plan en dessous
+Comme ci-dessus, avec un numéro devant («01. Nom du fichier»)
+Comme ci-dessus, uniquement le numéro («01», «02» …)
+Original (part de la largeur de page comme dans le PDF)
+Ajusté (largeur de colonne)
+Aperçu miniature extensible (toucher pour développer)
+Réglable en pourcentage de la taille d'origine
+Sans empattement
+Avec empattement
+Demander à chaque fois
+Dossier fixe
+À côté du PDF d'origine (nécessite «Accès à tous les fichiers»)
+Poignées : présélectionner, puis agrandir/réduire la zone avec les poignées
+Trait : faire glisser le stylet sur le texte surligne immédiatement (comme V1)
+Sélectionner le texte (Copier, Surligner, Lecture à voix haute …)
+Surligner immédiatement (comme V1)
+Surligneur de vocabulaire
+Surligneur de citations
+Surligneur intelligent (aussi les scans)
+Stylo (main levée)
+Polygone
+Luxembourgeois (si le moteur est disponible)
+Conserver le dernier outil choisi
+Outil fixe (ci-dessous)
+Automatique : seulement 24 heures après la première installation
+Toujours activé
+Désactivé
+Texte surligné (mode précédent)
+Forme de base du mot (comme «Convertir la note en forme de base»)
+Au premier passage en mode lecture
+Dès l'ouverture du fichier (comme jusqu'à V32)
+Annoter
+Remplir et signer
+Préparer le formulaire
+Stylos
+Convertir
+Explication
+Sans
+Serif
+Mono
+Sans gras
+Sans italique
+Serif italique
+Stylo
+Point
+Chinois
+Hindi
+Arabe
+Bengali
+Russe
+Ourdou
+Langue non prise en charge
+Deux vues pour chaque PDF
+En mode lecture, le texte se réorganise comme dans un livre numérique – taille de police, interligne et couleurs au choix. La vue page affiche les pages d'origine. Le bouton en haut permet de passer de l'une à l'autre à tout moment ; vous restez à la même position.
+Surligner – même en mode lecture
+Faites glisser le stylet sur le texte pour le surligner immédiatement ; le doigt continue de faire défiler. Sans stylet : appuyez longuement sur un mot et choisissez «Surligner». Le texte surligné est enregistré automatiquement comme note de l'annotation. Tous les surlignages sont de véritables annotations PDF, que d'autres applications PDF affichent aussi.
+Des outils pour la page
+La vue page propose des barres d'outils pour annoter, dessiner, remplir et signer, préparer des formulaires, mesurer, caviarder et convertir. L'onglet «Explication» du menu des barres décrit chaque outil ; chaque barre peut être modifiée.
+Pages, plan, fichiers
+Déplacez, pivotez, supprimez, recadrez et insérez des pages ; fusionnez ou divisez des PDF. Le plan (les signets du PDF) peut être modifié ou créé automatiquement. La boîte à outils de l'écran d'accueil regroupe les outils de fichiers.
+Traduction et IA – uniquement à la demande
+L'application fonctionne hors ligne. Seuls «Traduire» et l'assistant IA envoient du texte sur internet – jamais le fichier. L'assistant IA nécessite votre propre clé gratuite de Mistral ou de Google Gemini (Paramètres › Assistant IA).
+Passer
+Suivant
+C'est parti
+Choisir la langue
+Configurer
+J'utilise un stylet
+Activé : le stylet surligne et dessine, le doigt fait défiler. Désactivé : le doigt dessine avec l'outil choisi ; on fait alors défiler avec deux doigts.
+Outils d'apprentissage des langues
+Surligneurs pour le vocabulaire, les citations et les expressions, ainsi que des cases avec solution masquée.
+Envoyer le PDF à des applications d'IA
+Éléments de menu qui transmettent le PDF ouvert à ChatGPT, Claude ou Gemini avec une consigne enregistrée.
+Vous pouvez tout modifier plus tard dans les Paramètres.
+Premiers pas
+Ouvrir un PDF : sur l'écran d'accueil via «Fichiers», «Récents» ou le bouton plus – ou depuis une autre application avec «Ouvrir avec».
+Le bouton en haut de la barre permet de passer du mode lecture à la vue page.
+Un toucher au milieu du document masque les barres et les réaffiche (plein écran).
+Le menu ⋮ en haut à droite contient Partager, Exporter, Imprimer, Modifier les pages et les Paramètres.
+Le texte est remis en page. Deux doigts modifient la taille de police ; d'autres options se trouvent sous «Affichage».
+Les images du PDF apparaissent à leur place dans le texte ; touchez-en une pour l'afficher en plein écran.
+Les PDF sans couche de texte (scans) s'ouvrent en vue page. La reconnaissance de texte (OCR) n'est pas incluse.
+Avec le stylet : faites-le glisser sur le texte. Avec le doigt : appuyez longuement, ajustez la sélection, touchez «Surligner».
+Mode surlignage «Poignées» : touchez un mot, puis faites glisser les poignées. Mode surlignage «Trait» : le trait du stylet surligne immédiatement.
+Toucher un surlignage ouvre son menu : couleur, type, note, copier, traduire, supprimer.
+La liste de toutes les annotations se trouve dans le panneau latéral ; vous pouvez y filtrer et exporter.
+Barres : Annoter, Dessiner, Remplir et signer, Préparer le formulaire, Insérer, Mesurer, Stylos, Caviarder, Convertir, Favoris, Toutes.
+Touchez un outil deux fois (ou appuyez longuement) pour ouvrir son style : couleur, opacité, épaisseur du trait et quatre préréglages.
+«Modifier la barre d'outils» à la fin de chaque barre ajoute, retire ou réordonne des outils ; vous pouvez aussi créer vos propres barres.
+L'onglet «Explication» montre pour chaque outil sa fonction, son utilisation et ses paramètres.
+Formulaires et signature
+Touchez les champs de formulaire existants pour les remplir. «Préparer le formulaire» crée de nouveaux champs ou détecte les lignes d'écriture et les cases.
+Dessinez, saisissez ou importez des signatures et réutilisez-les ; ajoutez des tampons, des dates, des coches et des croix.
+Prévoyez le caviardage de texte, de zones, de pages entières ou de résultats de recherche. Seul «APPLIQUER» supprime définitivement le contenu du PDF.
+Pages et plan
+Aperçu des pages (icône de grille) : déplacer, pivoter, supprimer, dupliquer, insérer, recadrer, extraire des pages.
+Modifier le plan : créer, renommer, déplacer et colorer des entrées ; exporter des chapitres ou les supprimer avec leurs pages.
+Boîte à outils de l'écran d'accueil : fusionner et diviser des PDF, convertir des images en PDF, modifier les métadonnées, définir une protection par mot de passe.
+Convertir et exporter
+PDF vers Word, PowerPoint, Excel, JPG, PNG, PDF/A et HTML – le tout sur l'appareil.
+«Exporter les surlignages en PDF» rassemble tous les passages surlignés dans un PDF distinct.
+Afficher, lire et exporter les pièces jointes du PDF ; les fichiers DjVu sont convertis à l'ouverture.
+Traduction et assistant IA
+Sélectionnez du texte et touchez «Traduire». La langue cible et le fournisseur se trouvent dans les Paramètres.
+Assistant IA : posez des questions au document avec des références de pages, enregistrez des résumés comme notes, créez le plan automatiquement.
+Seul le texte est envoyé, jamais le fichier. L'assistant IA nécessite votre propre clé API (Paramètres › Assistant IA).
+Modules complémentaires et langue
+Les outils d'apprentissage des langues et «Envoyer le PDF à des applications d'IA» peuvent être activés et désactivés sous Paramètres › Personnalisation › Modules complémentaires.
+La langue de l'interface se trouve sous Paramètres › Général.
+En cas de problème
+Enregistrement impossible : le fichier a été ouvert sans droit d'écriture – choisissez «Confirmer le fichier» ou autorisez l'«Accès à tous les fichiers».
+Le journal de débogage (Paramètres › Journal de débogage) enregistre sur demande ce que fait l'application et peut être partagé.
+Aide et aperçu des fonctions
+{1} · Version {2}
+Afficher l'introduction
+Changer de langue
+L'application va redémarrer pour que tous les textes apparaissent dans la nouvelle langue. Les modifications en cours sont enregistrées.
+Redémarrer
+Voici un aperçu de mes annotations sous forme de PDF. Résume les points les plus importants et classe-les par thème.
+Traduis les annotations de ce PDF en français et renvoie-moi le résultat.
+Langue de l'interface
+Ce que l'application peut faire et où le trouver – classé par domaine.
+Revoir l'introduction rapide du premier lancement.
+Modules complémentaires
+Surligneurs pour le vocabulaire, les citations et les expressions, «Convertir la note en forme de base» et l'outil «Solution masquée (spoiler)» (case avec solution masquée). Désactivés, ils n'apparaissent dans aucune barre ni aucun menu ; les annotations existantes sont conservées.
+Les éléments de menu «Envoyer à l'application d'IA (avec consigne)», «Envoyer à l'application d'IA (sans consigne)» et «Copier uniquement la consigne IA», ainsi que le bouton «Application d'IA» dans l'exportation des annotations. Ils transmettent le PDF ouvert à ChatGPT, Claude ou Gemini avec un texte enregistré.
+Licences open source
+Appareil photo : photographier des pages papier et les insérer après la page actuelle.
+Toucher ouvre l'application d'appareil photo pour une photo. La page s'affiche ensuite pour vérification (Pivoter à gauche, Pivoter à droite, Supprimer), «ENREGISTRER» l'insère. Pour d'autres pages, touchez à nouveau l'outil.
+Aucun réglage – qualité d'image telle que fournie par l'application d'appareil photo (JPEG)
+Annuler via la flèche.

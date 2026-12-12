@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- V5: Inhalt des Blatts hinter dem Regler-Symbol oben links. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/gm_view">
+        <item android:id="@+id/action_view" android:title="Raster/Liste" />
+        <item android:id="@+id/action_sort" android:title="Sortieren …" />
+        <item android:id="@+id/action_filter" android:title="Dateityp filtern …" />
+        <item android:id="@+id/action_thumb" android:title="Vorschaugröße …" />
+    </group>
+    <group android:id="@+id/gm_new">
+        <item android:id="@+id/action_new_folder" android:title="Neuer Ordner …" />
+        <item android:id="@+id/action_new_pdf" android:title="Neue leere PDF …" />
+        <item android:id="@+id/action_images_pdf" android:title="Bilder in PDF umwandeln …" />
+        <item android:id="@+id/action_merge" android:title="PDFs zusammenführen …" />
+    </group>
+    <group android:id="@+id/gm_app">
+        <item android:id="@+id/action_access" android:title="Zugriff auf alle Dateien …" />
+        <item android:id="@+id/action_help" android:title="Hilfe und Funktionsübersicht" />
+        <item android:id="@+id/action_settings" android:title="App-Einstellungen" />
+        <item android:id="@+id/action_log" android:title="Debug-Protokoll" />
+        <item android:id="@+id/action_exit" android:title="Beenden" />
+    </group>
+</menu>

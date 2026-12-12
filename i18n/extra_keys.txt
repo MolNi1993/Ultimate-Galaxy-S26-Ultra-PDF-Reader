@@ -1,0 +1,19 @@
+# Texte, die erst zur Laufzeit über tr(variable) nachgeschlagen werden (Namen der Werkzeugleisten, Schriften)
+Annotieren
+Zeichnen
+Ausfüllen und Unterschreiben
+Formular vorbereiten
+Einfügen
+Messen
+Stifte
+Redigieren
+Konvertieren
+Alle
+Favoriten
+Erklärung
+Sans
+Serif
+Mono
+Sans fett
+Sans kursiv
+Serif kursiv

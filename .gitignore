@@ -1,0 +1,18 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+
+# V32: CMake/NDK-Zwischendateien
+.cxx/
+
+# Signaturschlüssel und eigene Dateien (Standardtexte, Prüf-PDFs) gehören nicht in den Quellcode
+signing/
+private/
+*.jks
+*.keystore
+
+__pycache__/

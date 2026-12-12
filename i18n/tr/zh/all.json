@@ -1,0 +1,9142 @@
+{
+"1": {
+"t": "显示所有注释",
+"de": "Alle Anmerkungen anzeigen"
+},
+"2": {
+"t": "隐藏所有注释",
+"de": "Alle Anmerkungen ausblenden"
+},
+"3": {
+"t": "应用筛选",
+"de": "Filter anwenden"
+},
+"4": {
+"t": "仅对注释列表应用筛选",
+"de": "Filter nur auf Anmerkungsliste anwenden"
+},
+"5": {
+"t": "第 {1} 页音频",
+"de": "Ton Seite {1}"
+},
+"6": {
+"t": "第 {1} 页音频{2}",
+"de": "Ton Seite {1}{2}"
+},
+"7": {
+"t": "附件",
+"de": "Anhang"
+},
+"8": {
+"t": "第 {1} 页录音",
+"de": "Aufnahme Seite {1}"
+},
+"9": {
+"t": "第 {1} 页",
+"de": "Seite {1}"
+},
+"10": {
+"t": "已移除 JavaScript",
+"de": "JavaScript entfernt"
+},
+"11": {
+"t": "已移除嵌入文件（PDF/A-2 不允许）",
+"de": "Eingebettete Dateien entfernt (in PDF/A-2 nicht erlaubt)"
+},
+"12": {
+"t": "已移除 {1} 个附件/音频注释（PDF/A 不允许）",
+"de": "{1} Anhang-/Ton-Anmerkung(en) entfernt (in PDF/A nicht erlaubt)"
+},
+"14": {
+"t": "未嵌入的字体（严格来说不符合 PDF/A）：{1}{2}",
+"de": "Nicht eingebettete Schriften (streng genommen nicht PDF/A-konform): {1}{2}"
+},
+"15": {
+"t": "没有可导出的高亮。",
+"de": "Keine Markierungen für den Export."
+},
+"16": {
+"t": "高亮",
+"de": "Markierungen"
+},
+"17": {
+"t": "高亮 – {1}",
+"de": "Markierungen – {1}"
+},
+"18": {
+"t": "来源：{1}.pdf · 导出于 {2} · {3} ",
+"de": "Quelle: {1}.pdf · exportiert am {2} · {3} "
+},
+"19": {
+"t": "高亮",
+"de": "Markierung"
+},
+"20": {
+"t": " 共 {1} 段",
+"de": " in {1} Abschnitten"
+},
+"21": {
+"t": "备注： ",
+"de": "Notiz: "
+},
+"22": {
+"t": "{1}_高亮",
+"de": "{1}_Markierungen"
+},
+"23": {
+"t": "{1}.pdf 中的高亮 – {2} 处",
+"de": "Markierungen aus {1}.pdf – {2} Stellen"
+},
+"24": {
+"t": "方框",
+"de": "Kästchen"
+},
+"25": {
+"t": "方框字符",
+"de": "Kästchenzeichen"
+},
+"26": {
+"t": "边框",
+"de": "Rahmen"
+},
+"27": {
+"t": "直线",
+"de": "Linie"
+},
+"28": {
+"t": "下划线",
+"de": "Unterstriche"
+},
+"29": {
+"t": "点线",
+"de": "Punktreihe"
+},
+"30": {
+"t": "字段",
+"de": "Feld"
+},
+"31": {
+"t": "字段{1}",
+"de": "Feld{1}"
+},
+"32": {
+"t": "签名",
+"de": "Unterschrift"
+},
+"33": {
+"t": "复选框",
+"de": "Kontrollkästchen"
+},
+"34": {
+"t": "单选按钮",
+"de": "Optionsfeld"
+},
+"35": {
+"t": "选择",
+"de": "Auswahl"
+},
+"36": {
+"t": "文本框",
+"de": "Textfeld"
+},
+"39": {
+"t": "拼合后表单字段仍然存在。",
+"de": "Formularfelder sind nach dem Fixieren noch vorhanden."
+},
+"40": {
+"t": "德语",
+"de": "Deutsch"
+},
+"41": {
+"t": "法语",
+"de": "Französisch"
+},
+"42": {
+"t": "英语",
+"de": "Englisch"
+},
+"43": {
+"t": "卢森堡语",
+"de": "Luxemburgisch"
+},
+"44": {
+"t": "文档语言",
+"de": "Sprache des Dokuments"
+},
+"45": {
+"t": "3 句话",
+"de": "3 Sätze"
+},
+"46": {
+"t": "要点",
+"de": "Stichpunkte"
+},
+"47": {
+"t": "详细",
+"de": "Ausführlich"
+},
+"48": {
+"t": "{1} 页（已删除 {2}，已复制 {3}，已插入 {4}，已旋转 {5}，已裁剪 {6}）",
+"de": "{1} Seiten (entfernt {2}, verdoppelt {3}, eingefügt {4}, gedreht {5}, zugeschnitten {6})"
+},
+"49": {
+"t": "（无标题）",
+"de": "(ohne Titel)"
+},
+"50": {
+"t": "缺少签名图像",
+"de": "Bild der Unterschrift fehlt"
+},
+"51": {
+"t": "{1} 个字符、{2} 张图像、{3} 张内嵌图像、{4} 个注释、{5} 个表单对象，共 {6} 页",
+"de": "{1} Zeichen, {2} Bilder, {3} Inline-Bilder, {4} Anmerkungen, {5} Formular-Objekte auf {6} Seiten"
+},
+"52": {
+"t": "缺少 XObject：{1}",
+"de": "Fehlendes XObject: {1}"
+},
+"53": {
+"t": "荧光笔（手绘）",
+"de": "Marker (Freihand)"
+},
+"54": {
+"t": "（答案已隐藏）",
+"de": "(Lösung verborgen)"
+},
+"55": {
+"t": "手绘",
+"de": "Freihand"
+},
+"56": {
+"t": "矩形",
+"de": "Rechteck"
+},
+"57": {
+"t": "椭圆",
+"de": "Ellipse"
+},
+"58": {
+"t": "箭头",
+"de": "Pfeil"
+},
+"59": {
+"t": "折线",
+"de": "Polylinie"
+},
+"60": {
+"t": "云形",
+"de": "Wolke"
+},
+"61": {
+"t": "备注",
+"de": "Notiz"
+},
+"62": {
+"t": "插入标记",
+"de": "Einfügehinweis"
+},
+"63": {
+"t": "区域高亮",
+"de": "Bereichsmarkierung"
+},
+"64": {
+"t": "图像",
+"de": "Bild"
+},
+"65": {
+"t": "图章",
+"de": "Stempel"
+},
+"66": {
+"t": "涂黑",
+"de": "Schwärzung"
+},
+"67": {
+"t": "音频",
+"de": "Audio"
+},
+"68": {
+"t": "文本链接",
+"de": "Text-Link"
+},
+"69": {
+"t": "音频按钮",
+"de": "Audio-Button"
+},
+"70": {
+"t": "运行中（始终开启）。",
+"de": "Läuft (immer an)."
+},
+"71": {
+"t": "已关闭 – 不记录任何内容。已有的日志仍可查看。",
+"de": "Ausgeschaltet – es wird nichts protokolliert. Vorhandene Protokolle bleiben einsehbar."
+},
+"72": {
+"t": "自动运行至 {1}（首次安装后 24 小时）。",
+"de": "Läuft automatisch bis {1} (24 Stunden nach der Erstinstallation)."
+},
+"73": {
+"t": "自动模式已到期（首次安装后 24 小时）– 不记录任何内容。排查问题请选择“始终开启”。",
+"de": "Automatik abgelaufen (24 Stunden nach der Erstinstallation) – es wird nichts protokolliert. Für die Fehlersuche „Immer an“ wählen."
+},
+"74": {
+"t": "此设备不支持 DjVu。",
+"de": "DjVu-Unterstützung ist auf diesem Gerät nicht verfügbar."
+},
+"75": {
+"t": "不是可读取的 DjVu 文件（{1}）",
+"de": "Keine lesbare DjVu-Datei ({1})"
+},
+"76": {
+"t": "该 DjVu 文件不含任何页面。",
+"de": "Die DjVu-Datei enthält keine Seiten."
+},
+"78": {
+"t": "无法读取 DjVu 文件的第 {1} 页。",
+"de": "Seite {1} der DjVu-Datei konnte nicht gelesen werden."
+},
+"79": {
+"t": "密码错误。",
+"de": "Falsches Passwort."
+},
+"80": {
+"t": "此 PDF 受密码保护。",
+"de": "Die PDF ist mit einem Passwort geschützt."
+},
+"81": {
+"t": "正在读取文件 …",
+"de": "Datei wird gelesen …"
+},
+"82": {
+"t": "该文件不是可读取的 PDF（{1}）。",
+"de": "Die Datei ist keine lesbare PDF ({1})."
+},
+"83": {
+"t": "PDF 已在外部被修改，并已重新加载。",
+"de": "Die PDF wurde außerhalb geändert und neu geladen."
+},
+"84": {
+"t": "已从文件导入高亮（在外部被修改）。",
+"de": "Markierungen aus der Datei übernommen (außerhalb geändert)."
+},
+"85": {
+"t": "文档未打开",
+"de": "Dokument nicht geöffnet"
+},
+"86": {
+"t": "{1} – 已完成。",
+"de": "{1} – erledigt."
+},
+"87": {
+"t": "{1} – 无法执行。",
+"de": "{1} – nicht möglich."
+},
+"88": {
+"t": "页面已删除",
+"de": "Seiten gelöscht"
+},
+"89": {
+"t": "已撤销“{1}”。",
+"de": "„{1}“ rückgängig gemacht."
+},
+"90": {
+"t": "涂黑",
+"de": "Schwärzen"
+},
+"91": {
+"t": "所选内容已拼合",
+"de": "Auswahl abgeflacht"
+},
+"92": {
+"t": "所选内容没有可嵌入的外观",
+"de": "Auswahl ohne einbettbare Darstellung"
+},
+"93": {
+"t": "阅读模式准备已取消",
+"de": "Lesemodus-Vorbereitung abgebrochen"
+},
+"94": {
+"t": "正在准备阅读模式 … 第 {1} 页，共 {2} 页",
+"de": "Lesemodus wird vorbereitet … Seite {1} von {2}"
+},
+"95": {
+"t": "内存不足，无法使用阅读模式 – 此 PDF 仅以页面视图打开。",
+"de": "Zu wenig Arbeitsspeicher für den Lesemodus – die PDF ist nur in der Seitenansicht geöffnet."
+},
+"96": {
+"t": "阅读模式不完整：缺少 {1} 页的文本（{2}）。",
+"de": "Lesemodus unvollständig: Text von {1} Seite(n) fehlt ({2})."
+},
+"97": {
+"t": "录音 第{1}页",
+"de": "Aufnahme S.{1}"
+},
+"98": {
+"t": "文件无法读取：{1}",
+"de": "Datei nicht lesbar: {1}"
+},
+"99": {
+"t": "无法原子化替换文件。",
+"de": "Datei konnte nicht atomar ersetzt werden."
+},
+"100": {
+"t": "路径",
+"de": "Pfad"
+},
+"101": {
+"t": "路径：{1}",
+"de": "Pfad: {1}"
+},
+"102": {
+"t": "URI（{1}）",
+"de": "URI ({1})"
+},
+"103": {
+"t": "无写入权限",
+"de": "keine Schreibberechtigung"
+},
+"104": {
+"t": "文档",
+"de": "Dokumente"
+},
+"105": {
+"t": "图片",
+"de": "Bilder"
+},
+"106": {
+"t": "所有文件",
+"de": "Alle Dateien"
+},
+"107": {
+"t": "名称 A–Z",
+"de": "Name A–Z"
+},
+"108": {
+"t": "名称 Z–A",
+"de": "Name Z–A"
+},
+"109": {
+"t": "最新优先",
+"de": "Neueste zuerst"
+},
+"110": {
+"t": "最早优先",
+"de": "Älteste zuerst"
+},
+"111": {
+"t": "最大优先",
+"de": "Größte zuerst"
+},
+"112": {
+"t": "{1}（副本）{2}",
+"de": "{1} (Kopie){2}"
+},
+"113": {
+"t": "{1}（副本 {2}）{3}",
+"de": "{1} (Kopie {2}){3}"
+},
+"114": {
+"t": "自动（最佳可用模型）",
+"de": "Automatisch (bestes verfügbares Modell)"
+},
+"115": {
+"t": "Mistral Large（最佳质量）",
+"de": "Mistral Large (beste Qualität)"
+},
+"116": {
+"t": "Mistral Medium（均衡）",
+"de": "Mistral Medium (ausgewogen)"
+},
+"117": {
+"t": "Mistral Small（最快）",
+"de": "Mistral Small (am schnellsten)"
+},
+"118": {
+"t": "AI",
+"de": "KI"
+},
+"119": {
+"t": "未填写 Gemini 密钥。",
+"de": "Kein Gemini-Schlüssel eingetragen."
+},
+"120": {
+"t": "未填写 Mistral 密钥。",
+"de": "Kein Mistral-Schlüssel eingetragen."
+},
+"121": {
+"t": "配额已用完",
+"de": "Kontingent aufgebraucht"
+},
+"122": {
+"t": "请求过多",
+"de": "zu viele Anfragen"
+},
+"123": {
+"t": "错误 {1}",
+"de": "Fehler {1}"
+},
+"124": {
+"t": "未填写 AI 密钥。",
+"de": "Kein KI-Schlüssel eingetragen."
+},
+"125": {
+"t": "没有 AI 服务商响应（{1}）。{2}",
+"de": "Kein KI-Anbieter hat geantwortet ({1}). {2}"
+},
+"126": {
+"t": "已取消",
+"de": "Abgebrochen"
+},
+"127": {
+"t": "{1} 拒绝了所有模型的请求（{2}",
+"de": "{1} lehnt die Anfrage für alle Modelle ab ({2}"
+},
+"128": {
+"t": "）。请检查密钥和套餐。",
+"de": "). Schlüssel und Tarif prüfen."
+},
+"129": {
+"t": "AI 返回了意外的响应",
+"de": "Unerwartete Antwort der KI"
+},
+"130": {
+"t": "AI 返回了空响应",
+"de": "Leere Antwort der KI"
+},
+"131": {
+"t": "无网络连接。",
+"de": "Keine Internetverbindung."
+},
+"132": {
+"t": "发送超时。",
+"de": "Zeitüberschreitung beim Senden."
+},
+"133": {
+"t": "连接失败：{1}",
+"de": "Verbindung fehlgeschlagen: {1}"
+},
+"134": {
+"t": "AI 没有响应（{1}）。",
+"de": "Keine Antwort der KI ({1})."
+},
+"135": {
+"t": "{1} 拒绝了请求（{2}",
+"de": "{1} lehnt die Anfrage ab ({2}"
+},
+"136": {
+"t": "{1}：免费配额已用完或无余额 (402)",
+"de": "{1}: kostenloses Kontingent aufgebraucht bzw. kein Guthaben (402)"
+},
+"137": {
+"t": "{1}：请求过多或配额已耗尽 – 请稍候",
+"de": "{1}: zu viele Anfragen bzw. Kontingent erschöpft – bitte kurz warten"
+},
+"138": {
+"t": "文本过长，无法一次请求。",
+"de": "Der Text ist zu lang für eine Anfrage."
+},
+"139": {
+"t": "{1} 已拒绝请求（{2}",
+"de": "{1} hat die Anfrage abgelehnt ({2}"
+},
+"140": {
+"t": "{1} 报告错误 {2}",
+"de": "{1} meldet Fehler {2}"
+},
+"141": {
+"t": "超时 – AI 没有响应。",
+"de": "Zeitüberschreitung – die KI antwortet nicht."
+},
+"142": {
+"t": "对勾",
+"de": "Häkchen"
+},
+"143": {
+"t": "叉号",
+"de": "Kreuz"
+},
+"145": {
+"t": "已批准",
+"de": "GENEHMIGT"
+},
+"147": {
+"t": "保持原样",
+"de": "UNVERÄNDERT"
+},
+"149": {
+"t": "已完成",
+"de": "ABGESCHLOSSEN"
+},
+"151": {
+"t": "机密",
+"de": "VERTRAULICH"
+},
+"153": {
+"t": "部门内部",
+"de": "ABTEILUNGS"
+},
+"155": {
+"t": "草稿",
+"de": "ENTWURF"
+},
+"157": {
+"t": "试验性",
+"de": "EXPERIMENTELL"
+},
+"159": {
+"t": "已过期",
+"de": "ABGELAUFEN"
+},
+"161": {
+"t": "最终版",
+"de": "FINAL"
+},
+"163": {
+"t": "供评论",
+"de": "ZUM KOMMENTIEREN"
+},
+"165": {
+"t": "供公开发布",
+"de": "FÜR DIE ÖFFENTLICHE VERÖFFENTLICHUNG"
+},
+"167": {
+"t": "仅供参考",
+"de": "NUR ZUR INFORMATION"
+},
+"169": {
+"t": "未批准",
+"de": "ABGELEHNT"
+},
+"171": {
+"t": "不得公开发布",
+"de": "NICHT FÜR DIE ÖFFENTLICHE VERÖFFENTLICHUNG"
+},
+"173": {
+"t": "初步结果",
+"de": "VORLÄUFIGE ERGEBNISSE"
+},
+"175": {
+"t": "已售出",
+"de": "VERKAUFT"
+},
+"177": {
+"t": "绝密",
+"de": "TOP SECRET"
+},
+"179": {
+"t": "无效",
+"de": "UNGÜLTIG"
+},
+"181": {
+"t": "请在此签名",
+"de": "HIER UNTERSCHREIBEN"
+},
+"183": {
+"t": "见证",
+"de": "GESEHEN"
+},
+"185": {
+"t": "请在此签署缩写",
+"de": "HIER ABZEICHNEN"
+},
+"190": {
+"t": "_高亮",
+"de": "_Markierungen"
+},
+"191": {
+"t": "黄色",
+"de": "Gelb"
+},
+"192": {
+"t": "绿色",
+"de": "Grün"
+},
+"193": {
+"t": "浅蓝色",
+"de": "Hellblau"
+},
+"194": {
+"t": "粉色",
+"de": "Rosa"
+},
+"195": {
+"t": "橙色",
+"de": "Orange"
+},
+"196": {
+"t": "红色",
+"de": "Rot"
+},
+"197": {
+"t": "紫色",
+"de": "Lila"
+},
+"198": {
+"t": "黑色",
+"de": "Schwarz"
+},
+"199": {
+"t": "白色",
+"de": "Weiß"
+},
+"200": {
+"t": "深蓝色",
+"de": "Dunkelblau"
+},
+"201": {
+"t": "红色（钢笔）",
+"de": "Rot (Stift)"
+},
+"202": {
+"t": "深绿色",
+"de": "Dunkelgrün"
+},
+"203": {
+"t": "灰色",
+"de": "Grau"
+},
+"204": {
+"t": "黄色（荧光笔）",
+"de": "Gelb (Marker)"
+},
+"205": {
+"t": "应用存储（默认）",
+"de": "App-Speicher (Standard)"
+},
+"206": {
+"t": "无法访问该文件夹 – 将使用应用存储",
+"de": "Ordner nicht erreichbar – es wird der App-Speicher verwendet"
+},
+"207": {
+"t": "文件夹：{1}",
+"de": "Ordner: {1}"
+},
+"208": {
+"t": "文件夹",
+"de": "Ordner"
+},
+"209": {
+"t": "应用存储",
+"de": "App-Speicher"
+},
+"210": {
+"t": "无法创建文件",
+"de": "Datei nicht anlegbar"
+},
+"211": {
+"t": "不可写入",
+"de": "nicht beschreibbar"
+},
+"212": {
+"t": "葡萄牙语",
+"de": "Portugiesisch"
+},
+"213": {
+"t": "意大利语",
+"de": "Italienisch"
+},
+"214": {
+"t": "西班牙语",
+"de": "Spanisch"
+},
+"215": {
+"t": "荷兰语",
+"de": "Niederländisch"
+},
+"216": {
+"t": "无文本",
+"de": "Kein Text"
+},
+"217": {
+"t": "不支持卢森堡语",
+"de": "kein Luxemburgisch"
+},
+"218": {
+"t": "无密钥",
+"de": "kein Schlüssel"
+},
+"219": {
+"t": "没有可用的服务商",
+"de": "Kein Anbieter verfügbar"
+},
+"220": {
+"t": "谷歌翻译",
+"de": "Google Übersetzer"
+},
+"224": {
+"t": "无响应",
+"de": "Keine Antwort"
+},
+"225": {
+"t": "空响应",
+"de": "Leere Antwort"
+},
+"226": {
+"t": "访问被拒绝（请检查密钥）",
+"de": "Zugriff verweigert (Schlüssel prüfen)"
+},
+"227": {
+"t": "免费配额已用完",
+"de": "Kostenloses Kontingent aufgebraucht"
+},
+"228": {
+"t": "请求过多或配额已耗尽",
+"de": "Zu viele Anfragen bzw. Kontingent erschöpft"
+},
+"229": {
+"t": "DeepL 月度配额已用完",
+"de": "Monatskontingent von DeepL aufgebraucht"
+},
+"230": {
+"t": "取消",
+"de": "Abbrechen"
+},
+"231": {
+"t": "完成",
+"de": "Fertig"
+},
+"232": {
+"t": "顺序适用于文档的附件；页面上的附件保持原位。更改仅在点击“完成”后保存。",
+"de": "Reihenfolge gilt für die Anhänge des Dokuments; Anhänge auf Seiten bleiben an ihrer Stelle. Änderungen werden erst mit „Fertig“ gespeichert."
+},
+"233": {
+"t": "编辑附件",
+"de": "Anhänge bearbeiten"
+},
+"234": {
+"t": "已选 {1} 项",
+"de": "{1} ausgewählt"
+},
+"235": {
+"t": "添加",
+"de": "Hinzufügen"
+},
+"236": {
+"t": "排序",
+"de": "Sortieren"
+},
+"237": {
+"t": "无",
+"de": "Keine"
+},
+"238": {
+"t": "全部",
+"de": "Alle"
+},
+"239": {
+"t": "删除",
+"de": "Löschen"
+},
+"240": {
+"t": "上移",
+"de": "Nach oben"
+},
+"241": {
+"t": "下移",
+"de": "Nach unten"
+},
+"242": {
+"t": "重命名",
+"de": "Umbenennen"
+},
+"243": {
+"t": "描述",
+"de": "Beschreibung"
+},
+"244": {
+"t": "无法读取该文件。",
+"de": "Datei konnte nicht gelesen werden."
+},
+"245": {
+"t": "名称 (A–Z)",
+"de": "Name (A–Z)"
+},
+"246": {
+"t": "名称 (Z–A)",
+"de": "Name (Z–A)"
+},
+"247": {
+"t": "大小（从小到大）",
+"de": "Größe (kleinste zuerst)"
+},
+"248": {
+"t": "大小（从大到小）",
+"de": "Größe (größte zuerst)"
+},
+"249": {
+"t": "类型（扩展名）",
+"de": "Typ (Endung)"
+},
+"250": {
+"t": "移除附件？",
+"de": "Anhang entfernen?"
+},
+"251": {
+"t": "移除 {1} 个附件？",
+"de": "{1} Anhänge entfernen?"
+},
+"252": {
+"t": "点击“完成”后才会删除。",
+"de": "Gelöscht wird erst mit „Fertig“."
+},
+"253": {
+"t": "移除",
+"de": "Entfernen"
+},
+"254": {
+"t": "放弃更改？",
+"de": "Änderungen verwerfen?"
+},
+"255": {
+"t": "继续编辑",
+"de": "Weiter bearbeiten"
+},
+"256": {
+"t": "放弃",
+"de": "Verwerfen"
+},
+"257": {
+"t": "附件已编辑",
+"de": "Anhänge bearbeitet"
+},
+"258": {
+"t": "已删除 {1}",
+"de": "{1} gelöscht"
+},
+"259": {
+"t": "已添加 {1}",
+"de": "{1} hinzugefügt"
+},
+"260": {
+"t": "附件已保存",
+"de": "Anhänge gespeichert"
+},
+"261": {
+"t": "撤销",
+"de": "Rückgängig"
+},
+"262": {
+"t": "选择 {1}",
+"de": "Auswahl {1}"
+},
+"263": {
+"t": "拖动以移动",
+"de": "Ziehen zum Verschieben"
+},
+"264": {
+"t": "附件无法读取：{1}",
+"de": "Anhang nicht lesbar: {1}"
+},
+"265": {
+"t": "“{1}”无法在此播放 – 请尝试“打开方式 …”。",
+"de": "„{1}“ lässt sich hier nicht abspielen – „Öffnen mit …“ versuchen."
+},
+"266": {
+"t": "用以下方式打开“{1}”",
+"de": "„{1}“ öffnen mit"
+},
+"267": {
+"t": "未找到可打开“{1}”的应用 – 点击“导出”可保存该文件。",
+"de": "Keine App zum Öffnen von „{1}“ gefunden – „Exportieren“ speichert die Datei."
+},
+"268": {
+"t": "播放",
+"de": "Abspielen"
+},
+"269": {
+"t": "打开方式 …",
+"de": "Öffnen mit …"
+},
+"270": {
+"t": "导出 …",
+"de": "Exportieren …"
+},
+"271": {
+"t": "转到第 {1} 页",
+"de": "Zur Seite {1}"
+},
+"272": {
+"t": "删除 …",
+"de": "Löschen …"
+},
+"273": {
+"t": "▶  此页有 {1} 个音频文件",
+"de": "▶  {1} Audiodateien zu dieser Seite"
+},
+"274": {
+"t": "第 {1} 页的音频",
+"de": "Audio zu Seite {1}"
+},
+"275": {
+"t": "1 个音频文件",
+"de": "eine Audiodatei"
+},
+"276": {
+"t": "1 个附件",
+"de": "einen Anhang"
+},
+"277": {
+"t": "{1} 个音频文件",
+"de": "{1} Audiodateien"
+},
+"278": {
+"t": "{1} 个附件，其中 {2} 个为音频",
+"de": "{1} Anhänge, davon {2} Audio"
+},
+"279": {
+"t": "{1} 个附件",
+"de": "{1} Anhänge"
+},
+"280": {
+"t": "此 PDF 包含{1}。",
+"de": "Diese PDF enthält {1}."
+},
+"281": {
+"t": "显示",
+"de": "Anzeigen"
+},
+"282": {
+"t": "导出附件",
+"de": "Anhänge exportieren"
+},
+"283": {
+"t": "此 PDF 不含附件。",
+"de": "Diese PDF enthält keine Anhänge."
+},
+"284": {
+"t": "导出附件（{1}）",
+"de": "Anhänge exportieren ({1})"
+},
+"285": {
+"t": "导出",
+"de": "Exportieren"
+},
+"286": {
+"t": "删除附件？",
+"de": "Anhang löschen?"
+},
+"287": {
+"t": "从此 PDF 中删除{1}？文件打开期间，可通过箭头撤销。",
+"de": "{1} aus dieser PDF löschen? Rückgängig ist über den Pfeil möglich, solange die Datei geöffnet ist."
+},
+"288": {
+"t": "附件已删除",
+"de": "Anhang gelöscht"
+},
+"289": {
+"t": "已删除 {1} 个附件",
+"de": "{1} Anhänge gelöscht"
+},
+"290": {
+"t": "附件已删除。",
+"de": "Anhang gelöscht."
+},
+"291": {
+"t": "已删除 {1} 个附件。",
+"de": "{1} Anhänge gelöscht."
+},
+"292": {
+"t": " 到“{1}”",
+"de": " in „{1}“"
+},
+"293": {
+"t": "附件已保存{1}。",
+"de": "Anhang gespeichert{1}."
+},
+"294": {
+"t": "{1} 个附件已保存{2}。",
+"de": "{1} Anhänge gespeichert{2}."
+},
+"295": {
+"t": "并非所有附件都已导出",
+"de": "Nicht alle Anhänge exportiert"
+},
+"296": {
+"t": "已保存：{1}{2}\n失败：{3}",
+"de": "Gespeichert: {1}{2}\nFehlgeschlagen: {3}"
+},
+"297": {
+"t": "没有麦克风权限则无法录音。",
+"de": "Ohne Mikrofon-Erlaubnis keine Aufnahme."
+},
+"298": {
+"t": "录音",
+"de": "Aufnehmen"
+},
+"299": {
+"t": "插入",
+"de": "Einfügen"
+},
+"300": {
+"t": "录音栏",
+"de": "Aufnahmeleiste"
+},
+"301": {
+"t": "停止录音",
+"de": "Aufnahme beenden"
+},
+"302": {
+"t": "麦克风不可用。",
+"de": "Mikrofon nicht verfügbar."
+},
+"303": {
+"t": "音频录音",
+"de": "Audioaufnahme"
+},
+"304": {
+"t": "自定义颜色",
+"de": "Eigene Farbe"
+},
+"305": {
+"t": "亮度",
+"de": "Helligkeit"
+},
+"306": {
+"t": "之前 ",
+"de": "Vorher "
+},
+"307": {
+"t": "   现在 ",
+"de": "   Neu "
+},
+"308": {
+"t": "应用",
+"de": "Übernehmen"
+},
+"309": {
+"t": "返回",
+"de": "Zurück"
+},
+"310": {
+"t": "所有页面",
+"de": "Alle Seiten"
+},
+"311": {
+"t": "输入页码范围（如 1-5,10,12）",
+"de": "Seitenbereich eingeben (z. B. 1-5,10,12)"
+},
+"312": {
+"t": "页码范围",
+"de": "Seitenbereich"
+},
+"313": {
+"t": "PDF/A 始终包含整个文档。",
+"de": "PDF/A umfasst immer das ganze Dokument."
+},
+"314": {
+"t": "分辨率：",
+"de": "Auflösung:"
+},
+"315": {
+"t": "分辨率 {1} dpi",
+"de": "Auflösung {1} dpi"
+},
+"316": {
+"t": "在设备上离线完成。{1}",
+"de": "Offline auf dem Gerät. {1}"
+},
+"317": {
+"t": "保留文本、标题、强调格式和图像；复杂版式会被简化。",
+"de": "Text, Überschriften, Hervorhebungen und Bilder werden übernommen; komplexe Layouts werden vereinfacht."
+},
+"318": {
+"t": "每页一个工作表；文本行在较大间隔处拆分为列，数字仍为数字。",
+"de": "Je Seite ein Tabellenblatt; Textzeilen werden an großen Lücken in Spalten geteilt, Zahlen bleiben Zahlen."
+},
+"319": {
+"t": "每页一张幻灯片，内含页面图像（含注释）。",
+"de": "Je Seite eine Folie mit dem Seitenbild (samt Anmerkungen)."
+},
+"320": {
+"t": "每页一张图像（含注释）；多页时会放入一个文件夹。",
+"de": "Je Seite ein Bild samt Anmerkungen; mehrere Seiten kommen in einen Ordner."
+},
+"321": {
+"t": "PDF/A-2b，含 sRGB 色彩配置文件；将移除 JavaScript、附件和音频注释。",
+"de": "PDF/A-2b mit sRGB-Farbprofil; JavaScript, Anhänge und Ton-Anmerkungen werden entfernt."
+},
+"322": {
+"t": "单个 HTML 文件，含文本、标题、链接和图像。",
+"de": "Eine einzelne HTML-Datei mit Text, Überschriften, Links und Bildern."
+},
+"323": {
+"t": "转换（{1}）",
+"de": "KONVERTIEREN ({1})"
+},
+"324": {
+"t": "转换（{1}）",
+"de": "Konvertieren ({1})"
+},
+"325": {
+"t": "{1}：正在准备文本 …",
+"de": "{1}: Text wird vorbereitet …"
+},
+"326": {
+"t": "{1}：正在转换 …",
+"de": "{1}: wird umgewandelt …"
+},
+"327": {
+"t": "{1} 失败",
+"de": "{1} fehlgeschlagen"
+},
+"328": {
+"t": "未生成任何内容（空文件）。",
+"de": "Es ist nichts entstanden (leere Datei)."
+},
+"329": {
+"t": "{1}：已保存“{2}”",
+"de": "{1}: „{2}“ gespeichert"
+},
+"330": {
+"t": "保存失败",
+"de": "Speichern fehlgeschlagen"
+},
+"331": {
+"t": "无法写入“{1}”。",
+"de": "„{1}“ kann nicht geschrieben werden."
+},
+"332": {
+"t": "没有文档",
+"de": "Kein Dokument"
+},
+"333": {
+"t": "文本仍在准备中 – 请稍后再试。",
+"de": "Der Text wird noch vorbereitet – bitte gleich noch einmal versuchen."
+},
+"334": {
+"t": "{1} 页{2}",
+"de": "{1} Seite(n){2}"
+},
+"335": {
+"t": "，{1} 张图像",
+"de": ", {1} Bild(er)"
+},
+"336": {
+"t": "{1} 个工作表，{2} 行",
+"de": "{1} Tabellenblatt/-blätter, {2} Zeilen"
+},
+"337": {
+"t": "{1} 张幻灯片",
+"de": "{1} Folie(n)"
+},
+"338": {
+"t": "{1}×{2} 像素",
+"de": "{1}×{2} Pixel"
+},
+"339": {
+"t": "PDF/A-2b – ",
+"de": "PDF/A-2b – "
+},
+"340": {
+"t": "{1}：{2} 页 …",
+"de": "{1}: {2} Seiten …"
+},
+"341": {
+"t": "无法创建文件 {1}",
+"de": "Datei {1} nicht anlegbar"
+},
+"342": {
+"t": "{1} 张图像",
+"de": "{1} Bilder"
+},
+"343": {
+"t": "{1}：已保存 {2} 张图像（{3}）",
+"de": "{1}: {2} Bilder gespeichert ({3})"
+},
+"344": {
+"t": "无法绘制第 {1} 页。",
+"de": "Seite {1} konnte nicht gezeichnet werden."
+},
+"345": {
+"t": "已从常用颜色中移除",
+"de": "Aus den Lieblingsfarben entfernt"
+},
+"346": {
+"t": "自定义颜色（色轮）",
+"de": "Eigene Farbe (Farbkreis)"
+},
+"347": {
+"t": "比例 1 : …  （1 = 原始大小，100 = 1:100 比例的图纸）",
+"de": "Maßstab 1 : …  (1 = Originalgröße, 100 = Plan im Maßstab 1:100)"
+},
+"348": {
+"t": "单位",
+"de": "Einheit"
+},
+"349": {
+"t": "线宽",
+"de": "Strichstärke"
+},
+"350": {
+"t": "已为{1}保存：{2}%",
+"de": "Für {1} gespeichert: {2} %"
+},
+"351": {
+"t": "尚未为{1}保存不透明度。",
+"de": "Für {1} ist noch keine Deckkraft gespeichert."
+},
+"352": {
+"t": "边框颜色",
+"de": "Rahmenfarbe"
+},
+"353": {
+"t": "颜色",
+"de": "Farbe"
+},
+"354": {
+"t": "不透明度（可按颜色设置）",
+"de": "Deckkraft (je Farbe einstellbar)"
+},
+"355": {
+"t": "不透明度",
+"de": "Deckkraft"
+},
+"356": {
+"t": "保存此颜色的不透明度",
+"de": "Deckkraft für diese Farbe speichern"
+},
+"357": {
+"t": "{1}：已保存为预设（{2}%）",
+"de": "{1}: {2} % als Voreinstellung gespeichert"
+},
+"358": {
+"t": "已保存的各颜色不透明度（点按 = 使用，✕ = 移除）。适用于新高亮及重新着色。",
+"de": "Gespeicherte Deckkraft je Farbe (antippen = verwenden, ✕ = entfernen). Gilt für neue Markierungen und beim Umfärben."
+},
+"359": {
+"t": "背景",
+"de": "Hintergrund"
+},
+"360": {
+"t": "填充",
+"de": "Füllung"
+},
+"361": {
+"t": "字体颜色",
+"de": "Schriftfarbe"
+},
+"362": {
+"t": "字号",
+"de": "Schriftgröße"
+},
+"363": {
+"t": "字体",
+"de": "Schriftart"
+},
+"364": {
+"t": "+ 添加字体",
+"de": "+ Schrift hinzufügen"
+},
+"365": {
+"t": "无法导入字体（需要 TTF/OTF）。",
+"de": "Schrift konnte nicht übernommen werden (TTF/OTF erwartet)."
+},
+"366": {
+"t": "已添加字体“{1}”",
+"de": "Schrift „{1}“ hinzugefügt"
+},
+"367": {
+"t": "模板（点按 = 使用，长按 = 删除）",
+"de": "Vorlagen (antippen = verwenden, lange drücken = löschen)"
+},
+"368": {
+"t": "模板 {1}",
+"de": "Vorlage {1}"
+},
+"369": {
+"t": "将当前样式保存为模板",
+"de": "Aktuellen Stil als Vorlage speichern"
+},
+"370": {
+"t": "名称，例如“红色细笔”",
+"de": "Name, z. B. „Fineliner rot“"
+},
+"371": {
+"t": "保存模板",
+"de": "Vorlage speichern"
+},
+"372": {
+"t": "保存",
+"de": "Speichern"
+},
+"373": {
+"t": "{1}：已保存 {2}% – 适用于新高亮及重新着色",
+"de": "{1}: {2} % gespeichert – gilt für neue Markierungen und beim Umfärben"
+},
+"374": {
+"t": "✓ 触控笔工具",
+"de": "✓ Werkzeug des Stifts"
+},
+"375": {
+"t": "设为触控笔工具",
+"de": "Als Werkzeug des Stifts festlegen"
+},
+"376": {
+"t": "默认工具：{1}",
+"de": "Standardwerkzeug: {1}"
+},
+"377": {
+"t": "删除模板“{1}”？",
+"de": "Vorlage „{1}“ löschen?"
+},
+"378": {
+"t": "橡皮擦大小",
+"de": "Radiergröße"
+},
+"379": {
+"t": "{1} – 样式",
+"de": "{1} – Stil"
+},
+"380": {
+"t": "将此样式应用到“{1}”工具",
+"de": "Diesen Stil für das Werkzeug „{1}“ übernehmen"
+},
+"381": {
+"t": "已应用",
+"de": "Übernommen"
+},
+"382": {
+"t": "替换为",
+"de": "Ersetzen durch"
+},
+"383": {
+"t": "要插入的文本",
+"de": "Einzufügender Text"
+},
+"384": {
+"t": "涂黑区域上的替换文本（可选）",
+"de": "Ersatztext auf der geschwärzten Fläche (optional)"
+},
+"385": {
+"t": "隐藏答案",
+"de": "Verdeckte Lösung"
+},
+"386": {
+"t": "对{1}的评论",
+"de": "Kommentar zu {1}"
+},
+"387": {
+"t": "输入答案 – 点按方框时显示",
+"de": "Lösung eingeben – erscheint beim Antippen des Kästchens"
+},
+"388": {
+"t": "在此输入备注 …",
+"de": "Hier eine Notiz schreiben …"
+},
+"389": {
+"t": "在此输入一些文字 …",
+"de": "Schreiben Sie hier etwas Text …"
+},
+"390": {
+"t": "左",
+"de": "Links"
+},
+"391": {
+"t": "上",
+"de": "Oben"
+},
+"392": {
+"t": "宽度",
+"de": "Breite"
+},
+"393": {
+"t": "高度",
+"de": "Höhe"
+},
+"394": {
+"t": "尺寸单位为毫米，从页面左上角起量（第 {1} 页：{2}）。",
+"de": "Maße in Millimetern, gemessen von der linken oberen Seitenecke (Seite {1}: {2})."
+},
+"395": {
+"t": "保持纵横比",
+"de": "Seitenverhältnis beibehalten"
+},
+"396": {
+"t": "移动（步长 0.5 毫米；长按 = 5 毫米）",
+"de": "Verschieben (Schritt 0,5 mm; lange drücken = 5 mm)"
+},
+"397": {
+"t": "{1} – 位置",
+"de": "{1} – Position"
+},
+"398": {
+"t": "关闭",
+"de": "Schließen"
+},
+"399": {
+"t": "将“{1}”替换为 …",
+"de": "„{1}“ ersetzen durch …"
+},
+"400": {
+"t": "插入文本（在“{1}”之后）",
+"de": "Text einfügen (nach „{1}“)"
+},
+"401": {
+"t": "已设置替换标记",
+"de": "Ersetzungshinweis gesetzt"
+},
+"402": {
+"t": "已设置插入标记",
+"de": "Einfügehinweis gesetzt"
+},
+"403": {
+"t": "编辑备注",
+"de": "Notiz bearbeiten"
+},
+"404": {
+"t": "（第 {1} 页上的区域）",
+"de": "(Bereich auf Seite {1})"
+},
+"405": {
+"t": "笔画",
+"de": "Strich"
+},
+"406": {
+"t": "笔画",
+"de": "Striche"
+},
+"407": {
+"t": "注释（{1}）",
+"de": "Anmerkungen ({1})"
+},
+"408": {
+"t": "选择所有可见项",
+"de": "Alle sichtbaren auswählen"
+},
+"409": {
+"t": "取消选择",
+"de": "Auswahl aufheben"
+},
+"410": {
+"t": "选择多项",
+"de": "Mehrere auswählen"
+},
+"411": {
+"t": "移除所有注释 …",
+"de": "Alle Anmerkungen entfernen …"
+},
+"412": {
+"t": "删除 {1} 个注释？",
+"de": "{1} Anmerkung(en) löschen?"
+},
+"413": {
+"t": "点按条目即可选择",
+"de": "Einträge antippen zum Auswählen"
+},
+"414": {
+"t": "所有类型",
+"de": "Alle Arten"
+},
+"415": {
+"t": "所有颜色",
+"de": "Alle Farben"
+},
+"416": {
+"t": "所有作者",
+"de": "Alle Autoren"
+},
+"417": {
+"t": " · 评论：{1}",
+"de": " · Kommentar: {1}"
+},
+"418": {
+"t": "没有注释。",
+"de": "Keine Anmerkungen vorhanden."
+},
+"419": {
+"t": "移除全部 {1} 个注释？",
+"de": "Alle {1} Anmerkungen entfernen?"
+},
+"420": {
+"t": "将移除此文档中所有的高亮、绘图、形状、文本框和备注（包括 PDF 中已有的）。文档保持打开时，可通过“撤销”恢复。",
+"de": "Entfernt alle Markierungen, Zeichnungen, Formen, Textfelder und Notizen dieses Dokuments (auch aus der PDF). Kann mit „Rückgängig“ zurückgeholt werden, solange das Dokument geöffnet ist."
+},
+"421": {
+"t": "全部移除",
+"de": "Alle entfernen"
+},
+"422": {
+"t": "已移除 {1} 个注释",
+"de": "{1} Anmerkungen entfernt"
+},
+"423": {
+"t": "视图",
+"de": "Ansicht"
+},
+"424": {
+"t": "阅读模式（重排）",
+"de": "Lesemodus (Reflow)"
+},
+"425": {
+"t": "页面视图",
+"de": "Seitenansicht"
+},
+"426": {
+"t": "没有文本层 – 无法使用阅读模式。",
+"de": "Keine Textebene – Lesemodus nicht möglich."
+},
+"427": {
+"t": "页面",
+"de": "Seiten"
+},
+"428": {
+"t": "单页",
+"de": "Einzelseite"
+},
+"429": {
+"t": "双页",
+"de": "Doppelseite"
+},
+"430": {
+"t": "双页 + 封面",
+"de": "Doppel + Titel"
+},
+"431": {
+"t": "翻页",
+"de": "Blättern"
+},
+"432": {
+"t": "连续",
+"de": "Fortlaufend"
+},
+"433": {
+"t": "逐页",
+"de": "Seitenweise"
+},
+"434": {
+"t": "方向",
+"de": "Richtung"
+},
+"435": {
+"t": "垂直",
+"de": "Vertikal"
+},
+"436": {
+"t": "水平",
+"de": "Horizontal"
+},
+"437": {
+"t": "从右到左的阅读方向 (RTL)",
+"de": "Leserichtung rechts nach links (RTL)"
+},
+"438": {
+"t": "适应",
+"de": "Einpassen"
+},
+"439": {
+"t": "整页",
+"de": "Ganze Seite"
+},
+"440": {
+"t": "切换页面时保持缩放",
+"de": "Zoom beim Seitenwechsel beibehalten"
+},
+"441": {
+"t": "缩放",
+"de": "Zoom"
+},
+"442": {
+"t": "点按边缘翻页",
+"de": "Tippen an den Rand blättert um"
+},
+"443": {
+"t": "图层（{1}）…",
+"de": "Ebenen ({1}) …"
+},
+"444": {
+"t": "显示图像",
+"de": "Bilder anzeigen"
+},
+"445": {
+"t": "常规",
+"de": "Allgemein"
+},
+"446": {
+"t": "保持屏幕常亮",
+"de": "Bildschirm nicht ausschalten"
+},
+"447": {
+"t": "在页面视图中打开新文档",
+"de": "Neue Dokumente in der Seitenansicht öffnen"
+},
+"448": {
+"t": "全屏",
+"de": "Vollbild"
+},
+"449": {
+"t": "转到页面 …",
+"de": "Gehe zu Seite …"
+},
+"450": {
+"t": "正在准备缩略图 …",
+"de": "Miniaturen werden vorbereitet …"
+},
+"451": {
+"t": "页面预览不可用。",
+"de": "Seitenvorschau nicht verfügbar."
+},
+"452": {
+"t": "页面概览（{1}）",
+"de": "Seitenübersicht ({1})"
+},
+"453": {
+"t": "含注释的页面",
+"de": "Seiten mit Anmerkungen"
+},
+"454": {
+"t": "含书签的页面",
+"de": "Seiten mit Lesezeichen"
+},
+"455": {
+"t": "筛选页面",
+"de": "Seiten filtern"
+},
+"456": {
+"t": "第 {1} 页的书签",
+"de": "Lesezeichen für Seite {1}"
+},
+"457": {
+"t": "已添加书签：{1}",
+"de": "Lesezeichen gesetzt: {1}"
+},
+"458": {
+"t": "此 PDF 没有图层。",
+"de": "Diese PDF hat keine Ebenen."
+},
+"459": {
+"t": "显示图层",
+"de": "Ebenen anzeigen"
+},
+"460": {
+"t": "正在更新图层 …",
+"de": "Ebenen werden aktualisiert …"
+},
+"461": {
+"t": "无结果。",
+"de": "Keine Treffer."
+},
+"462": {
+"t": "{1} 个结果",
+"de": "{1} Treffer"
+},
+"463": {
+"t": "高亮与触控笔",
+"de": "Markieren und Stift"
+},
+"464": {
+"t": "高亮模式（文本）",
+"de": "Markiermodus (Text)"
+},
+"465": {
+"t": "手柄（预选）",
+"de": "Anfasser (vormarkieren)"
+},
+"466": {
+"t": "划选（即时）",
+"de": "Strich (sofort)"
+},
+"467": {
+"t": "手柄：点按触控笔 = 预选一个词（点按 2 次 = 一句），划选 = 一个范围；然后拖动蓝色手柄。用手指继续滚动会自动结束选择。",
+"de": "Anfasser: Stift antippen = Wort vormarkieren (2× = Satz), Strich = Bereich; dann die blauen Anfasser ziehen. Mit dem Finger weiterscrollen beendet die Auswahl automatisch."
+},
+"468": {
+"t": "荧光笔工具",
+"de": "Textmarker-Werkzeug"
+},
+"469": {
+"t": "荧光笔",
+"de": "Marker"
+},
+"470": {
+"t": "下划线",
+"de": "Unterstr."
+},
+"471": {
+"t": "删除线",
+"de": "Durchstr."
+},
+"472": {
+"t": "波浪线",
+"de": "Welle"
+},
+"473": {
+"t": "触控笔",
+"de": "Stift"
+},
+"474": {
+"t": "触控笔自动高亮/绘制（手指滚动）",
+"de": "Stift markiert/zeichnet automatisch (Finger scrollt)"
+},
+"475": {
+"t": "保留上次选择的工具（而非固定默认值）",
+"de": "Zuletzt gewähltes Werkzeug behalten (statt festem Standard)"
+},
+"476": {
+"t": "触控笔工具（页面视图）",
+"de": "Werkzeug des Stifts (Seitenansicht)"
+},
+"477": {
+"t": "工具保持启用（连续注释模式）",
+"de": "Werkzeug bleibt aktiv (Daueranmerkungsmodus)"
+},
+"478": {
+"t": "选择工具后用手指绘制（此时用两指滚动）",
+"de": "Mit dem Finger zeichnen, wenn ein Werkzeug gewählt ist (dann mit zwei Fingern scrollen)"
+},
+"479": {
+"t": "直线/箭头按 15° 步长吸附",
+"de": "Linien/Pfeile in 15°-Schritten einrasten"
+},
+"480": {
+"t": "手指长按 = 选择文本（否则：高亮）",
+"de": "Finger lange drücken = Text auswählen (sonst: markieren)"
+},
+"481": {
+"t": "触控笔靠近时忽略手掌",
+"de": "Handballen ignorieren, solange der Stift in der Nähe ist"
+},
+"482": {
+"t": "按住触控笔按键并划过注释 = 删除。",
+"de": "Stifttaste gedrückt halten und über eine Anmerkung fahren = löschen."
+},
+"483": {
+"t": "按住触控笔按键 = 用触控笔滚动。",
+"de": "Stifttaste gedrückt halten = mit dem Stift scrollen."
+},
+"484": {
+"t": "触控笔按键：无功能（设置）。",
+"de": "Stifttaste: keine Funktion (Einstellungen)."
+},
+"485": {
+"t": "“{1}”是在没有写入权限的情况下打开的。您的注释已保存在应用中，获得访问权限后会写入 PDF。\n\n• “确认文件”：在文件选择器中点按同一文件一次（推荐）。\n• “所有文件”：对于明确匹配的本地文件，应用可直接保存。",
+"de": "„{1}“ wurde ohne Schreibrecht geöffnet. Deine Anmerkungen sind in der App gesichert und werden in die PDF geschrieben, sobald der Zugriff besteht.\n\n• „Datei bestätigen“: dieselbe Datei einmal in der Dateiauswahl antippen (empfohlen).\n• „Alle Dateien“: Bei einer eindeutig zugeordneten lokalen Datei kann die App direkt speichern."
+},
+"486": {
+"t": "无法覆盖 PDF",
+"de": "PDF kann nicht überschrieben werden"
+},
+"487": {
+"t": "确认文件",
+"de": "Datei bestätigen"
+},
+"488": {
+"t": "稍后",
+"de": "Später"
+},
+"489": {
+"t": "拼合所选内容？",
+"de": "Auswahl abflachen?"
+},
+"490": {
+"t": "所选项目将被永久嵌入 PDF 页面。",
+"de": "Die ausgewählten Elemente werden fest in die PDF-Seiten eingebettet."
+},
+"491": {
+"t": "拼合",
+"de": "Abflachen"
+},
+"492": {
+"t": "无法拼合所选内容。",
+"de": "Auswahl konnte nicht abgeflacht werden."
+},
+"493": {
+"t": "没有可拼合的注释。",
+"de": "Keine Anmerkungen zum Reduzieren."
+},
+"494": {
+"t": "拼合注释",
+"de": "Anmerkungen reduzieren (flatten)"
+},
+"495": {
+"t": "创建一个新 PDF，其中所有注释都会固化到页面内容中 – 外观不变，但无法再编辑或删除。当前打开的文件保持不变。",
+"de": "Erstellt eine neue PDF, in der alle Anmerkungen fest in den Seiteninhalt eingebrannt sind – sie sehen gleich aus, lassen sich aber nicht mehr bearbeiten oder löschen. Die geöffnete Datei bleibt unverändert."
+},
+"496": {
+"t": "创建新 PDF",
+"de": "Neue PDF erstellen"
+},
+"497": {
+"t": "正在创建 PDF …",
+"de": "PDF wird erstellt …"
+},
+"498": {
+"t": "已固化 {1} 个注释",
+"de": "{1} Anmerkungen eingebrannt"
+},
+"499": {
+"t": "打开",
+"de": "Öffnen"
+},
+"500": {
+"t": "拼合失败",
+"de": "Reduzieren fehlgeschlagen"
+},
+"501": {
+"t": "打开 PDF",
+"de": "PDF öffnen"
+},
+"502": {
+"t": "没有可导出的注释。",
+"de": "Keine Anmerkungen zum Exportieren."
+},
+"503": {
+"t": "文件名",
+"de": "Dateiname"
+},
+"504": {
+"t": "标题“Summary of Annotations”",
+"de": "Überschrift „Summary of Annotations“"
+},
+"505": {
+"t": "每个注释的标题行（“#1 Highlight”）",
+"de": "Kopfzeile je Anmerkung („#1 Highlight“)"
+},
+"506": {
+"t": "按页码分组（“Page 3”）",
+"de": "Nach Seitenzahlen unterteilen („Page 3“)"
+},
+"507": {
+"t": "版式",
+"de": "Gestaltung"
+},
+"508": {
+"t": "改为按章节分组导出 …",
+"de": "Stattdessen nach Abschnitten gegliedert exportieren …"
+},
+"509": {
+"t": "导出失败",
+"de": "Export fehlgeschlagen"
+},
+"510": {
+"t": "导出注释",
+"de": "Anmerkungen exportieren"
+},
+"511": {
+"t": "AI 应用",
+"de": "KI-App"
+},
+"512": {
+"t": "导出会收集已高亮的文本 – 绘图/形状请通过“拼合”保存。",
+"de": "Der Export sammelt markierten Text – Zeichnungen/Formen bitte über „Reduzieren“ sichern."
+},
+"513": {
+"t": "尚无可导出的高亮。",
+"de": "Noch keine Markierungen zum Exportieren."
+},
+"514": {
+"t": "保存位置：固定导出文件夹（设置）",
+"de": "Speicherort: fester Exportordner (Einstellungen)"
+},
+"515": {
+"t": "保存位置：原 PDF 旁边",
+"de": "Speicherort: neben der Original-PDF"
+},
+"516": {
+"t": " – 无法使用，将询问保存位置",
+"de": " – nicht möglich, Ort wird abgefragt"
+},
+"517": {
+"t": "点击“导出”后将询问保存位置。",
+"de": "Speicherort wird nach „Exportieren“ abgefragt."
+},
+"518": {
+"t": "将高亮导出为 PDF",
+"de": "Markierungen als PDF exportieren"
+},
+"519": {
+"t": "未选择颜色。",
+"de": "Keine Farbe ausgewählt."
+},
+"520": {
+"t": "导出文件夹不可用 – 请选择位置。",
+"de": "Exportordner nicht verfügbar – bitte Ort wählen."
+},
+"521": {
+"t": "已创建“{1}.pdf”：{2} {3}",
+"de": "„{1}.pdf“ erstellt: {2} {3}"
+},
+"522": {
+"t": "处",
+"de": "Stelle"
+},
+"523": {
+"t": "处",
+"de": "Stellen"
+},
+"524": {
+"t": " 来自 {1} 个部分",
+"de": " aus {1} Abschnitten"
+},
+"525": {
+"t": "页",
+"de": "Seite"
+},
+"526": {
+"t": "搜索 …",
+"de": "Suchen …"
+},
+"527": {
+"t": "搜索侧边栏",
+"de": "Seitenleiste durchsuchen"
+},
+"528": {
+"t": "当前页的书签",
+"de": "Lesezeichen für die aktuelle Seite"
+},
+"529": {
+"t": "书签",
+"de": "Lesezeichen"
+},
+"530": {
+"t": "大纲",
+"de": "Gliederung"
+},
+"531": {
+"t": "注释",
+"de": "Anmerkungen"
+},
+"532": {
+"t": "附件",
+"de": "Anhänge"
+},
+"533": {
+"t": "关闭搜索",
+"de": "Suche schließen"
+},
+"534": {
+"t": "搜索列表",
+"de": "Liste durchsuchen"
+},
+"535": {
+"t": "正在读取附件 …",
+"de": "Anhänge werden gelesen …"
+},
+"536": {
+"t": "编辑",
+"de": "Bearbeiten"
+},
+"537": {
+"t": "无结果",
+"de": "Keine Treffer"
+},
+"538": {
+"t": "进行中",
+"de": "läuft"
+},
+"539": {
+"t": "附件选项",
+"de": "Anhangoptionen"
+},
+"540": {
+"t": "暂无书签。",
+"de": "Noch keine Lesezeichen."
+},
+"541": {
+"t": "重命名此书签",
+"de": "Dieses Lesezeichen umbenennen"
+},
+"542": {
+"t": "删除此书签",
+"de": "Dieses Lesezeichen löschen"
+},
+"543": {
+"t": "删除文档中的所有书签",
+"de": "Alle Lesezeichen im Dokument löschen"
+},
+"544": {
+"t": "重命名书签",
+"de": "Lesezeichen umbenennen"
+},
+"545": {
+"t": "删除文档中的所有书签？",
+"de": "Alle Lesezeichen im Dokument löschen?"
+},
+"546": {
+"t": "书签选项",
+"de": "Lesezeichenoptionen"
+},
+"547": {
+"t": "此 PDF 没有大纲。",
+"de": "Diese PDF hat keine Gliederung."
+},
+"548": {
+"t": "章节颜色",
+"de": "Kapitelfarbe"
+},
+"549": {
+"t": "总结（AI）",
+"de": "Zusammenfassen (KI)"
+},
+"550": {
+"t": "询问本章内容（AI）",
+"de": "Fragen zu diesem Kapitel (KI)"
+},
+"551": {
+"t": "此 PDF 没有大纲。\n\n",
+"de": "Diese PDF hat keine Gliederung.\n\n"
+},
+"552": {
+"t": "自动创建",
+"de": "Automatisch erstellen"
+},
+"553": {
+"t": "排序注释",
+"de": "Anmerkungen sortieren"
+},
+"554": {
+"t": "页面位置",
+"de": "Seitenposition"
+},
+"555": {
+"t": "筛选注释",
+"de": "Anmerkungen filtern"
+},
+"556": {
+"t": "此文档不含注释。",
+"de": "Dieses Dokument enthält keine Anmerkungen."
+},
+"557": {
+"t": "删除此注释",
+"de": "Diese Anmerkung löschen"
+},
+"558": {
+"t": "删除此页上的所有注释",
+"de": "Alle Anmerkungen auf der Seite löschen"
+},
+"559": {
+"t": "删除文档中的所有注释",
+"de": "Alle Anmerkungen im Dokument löschen"
+},
+"560": {
+"t": "筛选注释",
+"de": "Filter Anmerkungen"
+},
+"561": {
+"t": "类型",
+"de": "Typen"
+},
+"562": {
+"t": "重置",
+"de": "Zurücksetzen"
+},
+"563": {
+"t": "正在准备文本 …",
+"de": "Text wird vorbereitet …"
+},
+"564": {
+"t": "正在查找表单字段 …",
+"de": "Formularfelder werden gesucht …"
+},
+"565": {
+"t": "识别表单字段",
+"de": "Formularfelder erkennen"
+},
+"566": {
+"t": "未找到书写线、下划线、空白边框或方框。扫描的表单（仅图像）无法通过此方式识别 – 请改用此工具栏中的工具创建字段。",
+"de": "Keine Schreiblinien, Unterstriche, leeren Rahmen oder Kästchen gefunden. Gescannte Formulare (nur Bild) lassen sich so nicht erkennen – Felder dann mit den Werkzeugen dieser Leiste anlegen."
+},
+"567": {
+"t": "☐ 复选框",
+"de": "☐ Kästchen"
+},
+"568": {
+"t": "▭ 文本框（多行）",
+"de": "▭ Textfeld (mehrzeilig)"
+},
+"569": {
+"t": "▭ 文本框",
+"de": "▭ Textfeld"
+},
+"570": {
+"t": "已识别 {1} 个表单字段",
+"de": "{1} Formularfelder erkannt"
+},
+"571": {
+"t": "创建",
+"de": "Anlegen"
+},
+"572": {
+"t": "无法创建字段。",
+"de": "Felder konnten nicht angelegt werden."
+},
+"573": {
+"t": "已创建 {1} 个表单字段 – 点按可填写，长按可移动",
+"de": "{1} Formularfelder angelegt – antippen zum Ausfüllen, lange drücken zum Verschieben"
+},
+"574": {
+"t": "已保存的签名",
+"de": "Gespeicherte Unterschrift"
+},
+"575": {
+"t": "其他签名",
+"de": "Zusätzliche Signatur"
+},
+"576": {
+"t": "管理",
+"de": "Verwalten"
+},
+"577": {
+"t": "创建",
+"de": "Erstellen"
+},
+"578": {
+"t": "尚未保存签名。",
+"de": "Noch keine Unterschriften gespeichert."
+},
+"579": {
+"t": "删除签名",
+"de": "Unterschrift löschen"
+},
+"580": {
+"t": "删除签名？",
+"de": "Unterschrift löschen?"
+},
+"581": {
+"t": "创建签名",
+"de": "Signatur erstellen"
+},
+"582": {
+"t": "我的签名",
+"de": "Meine Unterschriften"
+},
+"583": {
+"t": "输入姓名",
+"de": "Name eingeben"
+},
+"584": {
+"t": "导入签名的预览",
+"de": "Vorschau der importierten Unterschrift"
+},
+"585": {
+"t": "删除",
+"de": "LÖSCHEN"
+},
+"586": {
+"t": "蓝色",
+"de": "Blau"
+},
+"587": {
+"t": "颜色 {1}",
+"de": "Farbe {1}"
+},
+"588": {
+"t": "键入签名",
+"de": "Unterschrift tippen"
+},
+"589": {
+"t": "字体",
+"de": "Schrift"
+},
+"590": {
+"t": "以图像作为签名",
+"de": "Bild als Unterschrift"
+},
+"591": {
+"t": "无法读取该图像。",
+"de": "Bild konnte nicht gelesen werden."
+},
+"592": {
+"t": "保存签名",
+"de": "Signatur speichern"
+},
+"593": {
+"t": "请先手写签名、键入或选择图像。",
+"de": "Bitte zuerst unterschreiben, tippen oder ein Bild wählen."
+},
+"594": {
+"t": "尚无自定义图章 – 点按“+”。",
+"de": "Noch keine eigenen Stempel – „+“ tippen."
+},
+"595": {
+"t": "删除图章？",
+"de": "Stempel löschen?"
+},
+"596": {
+"t": "标准",
+"de": "STANDARD"
+},
+"597": {
+"t": "自定义",
+"de": "BENUTZERDEFINIERT"
+},
+"598": {
+"t": "新建图章",
+"de": "Neuer Stempel"
+},
+"599": {
+"t": "请在“自定义”下编辑自定义图章。",
+"de": "Eigene Stempel unter „Benutzerdefiniert“ bearbeiten."
+},
+"600": {
+"t": "输入图章文字",
+"de": "Stempeltext eingeben"
+},
+"601": {
+"t": "日期",
+"de": "Datum"
+},
+"602": {
+"t": "时间",
+"de": "Zeit"
+},
+"603": {
+"t": "左箭头",
+"de": "Pfeil links"
+},
+"604": {
+"t": "右箭头",
+"de": "Pfeil rechts"
+},
+"605": {
+"t": "浅红色",
+"de": "Rot hell"
+},
+"606": {
+"t": "紫罗兰色",
+"de": "Violett"
+},
+"607": {
+"t": "新建自定义图章",
+"de": "Neuer benutzerdefinierter Stempel"
+},
+"608": {
+"t": "编辑图章",
+"de": "Stempel bearbeiten"
+},
+"609": {
+"t": "请输入图章文字。",
+"de": "Bitte einen Stempeltext eingeben."
+},
+"610": {
+"t": "填写字段 {1}",
+"de": "Feld {1} ausfüllen"
+},
+"611": {
+"t": "切换到输入卡片",
+"de": "Zur Eingabekarte wechseln"
+},
+"612": {
+"t": "直接在页面上输入文字",
+"de": "Text direkt auf der Seite"
+},
+"613": {
+"t": "Mistral API 密钥",
+"de": "Mistral-API-Schlüssel"
+},
+"614": {
+"t": "Gemini API 密钥",
+"de": "Gemini-API-Schlüssel"
+},
+"615": {
+"t": "AI 助手使用 Mistral；如果 Mistral 拒绝（例如免费配额已用完），则使用 Google Gemini。两种密钥均免费，无需信用卡：Mistral 在 console.mistral.ai → “API Keys”，Gemini 在 aistudio.google.com → “Get API key”。只需一个密钥即可。",
+"de": "Der KI-Assistent nutzt Mistral und, wenn Mistral ablehnt (z. B. kostenloses Kontingent aufgebraucht), Google Gemini. Beide Schlüssel sind kostenlos und ohne Kreditkarte: Mistral unter console.mistral.ai → „API Keys“, Gemini unter aistudio.google.com → „Get API key“. Ein Schlüssel genügt."
+},
+"616": {
+"t": "填写 AI 密钥",
+"de": "KI-Schlüssel eintragen"
+},
+"617": {
+"t": "获取密钥 …",
+"de": "Schlüssel holen …"
+},
+"618": {
+"t": "打开 Mistral 控制台",
+"de": "Mistral-Konsole öffnen"
+},
+"619": {
+"t": "打开 Google AI Studio",
+"de": "Google AI Studio öffnen"
+},
+"620": {
+"t": "粘贴密钥",
+"de": "Schlüssel einfügen"
+},
+"621": {
+"t": "AI 密钥",
+"de": "KI-Schlüssel"
+},
+"622": {
+"t": "所选服务商尚未设置密钥（设置 › AI 助手）。",
+"de": "Für den eingestellten Anbieter fehlt noch der Schlüssel (Einstellungen › KI-Assistent)."
+},
+"623": {
+"t": "{1} – 由 {2} 响应。",
+"de": "{1} – es antwortet {2}."
+},
+"624": {
+"t": "AI 助手（Mistral、Gemini）",
+"de": "KI-Assistent (Mistral, Gemini)"
+},
+"625": {
+"t": "使用此功能时，应用会将 PDF 中的文本发送给 Mistral；如果 Mistral 拒绝，则发送给 Google Gemini – 仅发送文本，绝不发送文件。在 Mistral 免费套餐中，Mistral 默认可使用请求内容改进其模型（可在 Mistral 控制台的“Privacy”下关闭）；在 Gemini 免费套餐中，Google 可使用输入内容改进其产品，并且可能有人工查看。\n\n设置 › AI 助手：服务商、密钥、模型、语言、长度。",
+"de": "Für diese Funktion sendet die App Text aus der PDF an Mistral bzw. (wenn Mistral ablehnt) an Google Gemini – nur Text, nie die Datei. Im kostenlosen Mistral-Tarif darf Mistral Anfragen standardmäßig zur Verbesserung seiner Modelle nutzen (abschaltbar in der Mistral-Konsole unter „Privacy“); im kostenlosen Gemini-Tarif darf Google Eingaben zur Produktverbesserung nutzen, auch Menschen können sie lesen.\n\nEinstellungen › KI-Assistent: Anbieter, Schlüssel, Modell, Sprache, Länge."
+},
+"626": {
+"t": "知道了",
+"de": "Verstanden"
+},
+"627": {
+"t": "发送给 AI？",
+"de": "An die KI senden?"
+},
+"628": {
+"t": "所需的 PDF 文本将发送给 Mistral 或 Gemini。",
+"de": "Der benötigte Text der PDF wird an Mistral bzw. Gemini gesendet."
+},
+"629": {
+"t": "发送",
+"de": "Senden"
+},
+"630": {
+"t": "此 PDF 不含文本（例如未经文字识别的扫描件）。AI 助手需要 PDF 中的文本。",
+"de": "Diese PDF enthält keinen Text (z. B. ein Scan ohne Texterkennung). Der KI-Assistent braucht den Text der PDF."
+},
+"631": {
+"t": "在此 PDF 中未找到文本。",
+"de": "In dieser PDF wurde kein Text gefunden."
+},
+"632": {
+"t": "AI (",
+"de": "KI ("
+},
+"633": {
+"t": "AI 摘要：{1}\n\n",
+"de": "KI-Zusammenfassung: {1}\n\n"
+},
+"634": {
+"t": "AI 摘要\n\n",
+"de": "KI-Zusammenfassung\n\n"
+},
+"635": {
+"t": "总结",
+"de": "Zusammenfassen"
+},
+"636": {
+"t": "当前页（{1}）",
+"de": "Aktuelle Seite ({1})"
+},
+"637": {
+"t": "整个文档",
+"de": "Ganzes Dokument"
+},
+"638": {
+"t": "自动创建大纲 …",
+"de": "Gliederung automatisch erstellen …"
+},
+"639": {
+"t": "此处没有章节",
+"de": "Kein Kapitel an dieser Stelle"
+},
+"640": {
+"t": "此大纲条目下没有文本。",
+"de": "Zu diesem Gliederungspunkt gehört kein Text."
+},
+"641": {
+"t": "请高亮较长的文本。",
+"de": "Bitte einen längeren Text markieren."
+},
+"642": {
+"t": "高亮的文本 · ",
+"de": "Markierter Text · "
+},
+"643": {
+"t": "摘要",
+"de": "Zusammenfassung"
+},
+"644": {
+"t": "插入备注",
+"de": "Notiz einfügen"
+},
+"645": {
+"t": "更多 …",
+"de": "Mehr …"
+},
+"646": {
+"t": "AI 正在总结 …",
+"de": "Die KI fasst zusammen …"
+},
+"647": {
+"t": "完成 · ",
+"de": "Fertig · "
+},
+"648": {
+"t": "错误：{1}",
+"de": "Fehler: {1}"
+},
+"649": {
+"t": "已在第 {1} 页插入备注",
+"de": "Notiz auf Seite {1} eingefügt"
+},
+"650": {
+"t": "重新生成",
+"de": "Neu erzeugen"
+},
+"651": {
+"t": "复制",
+"de": "Kopieren"
+},
+"652": {
+"t": "发送到 ChatGPT",
+"de": "An ChatGPT übergeben"
+},
+"653": {
+"t": "发送到 Claude",
+"de": "An Claude übergeben"
+},
+"654": {
+"t": "发送到 Gemini",
+"de": "An Gemini übergeben"
+},
+"655": {
+"t": "已复制",
+"de": "Kopiert"
+},
+"656": {
+"t": "总结章节",
+"de": "Kapitel zusammenfassen"
+},
+"657": {
+"t": "没有大纲",
+"de": "Keine Gliederung"
+},
+"658": {
+"t": "要总结所有章节，PDF 需要有大纲。是否自动创建？",
+"de": "Zum Zusammenfassen aller Kapitel braucht die PDF eine Gliederung. Soll sie automatisch erstellt werden?"
+},
+"659": {
+"t": "创建大纲",
+"de": "Gliederung erstellen"
+},
+"660": {
+"t": "每个大纲条目的章节开头会生成一个便签。所有便签都可通过一次“撤销”移除。",
+"de": "Je Gliederungspunkt entsteht eine Haftnotiz am Anfang des Abschnitts. Alle Notizen lassen sich mit einem „Rückgängig“ wieder entfernen."
+},
+"661": {
+"t": "第 {1} 级（{2} {3}）",
+"de": "Ebene {1} ({2} {3})"
+},
+"662": {
+"t": "项",
+"de": "Punkt"
+},
+"663": {
+"t": "项",
+"de": "Punkte"
+},
+"664": {
+"t": "长度",
+"de": "Länge"
+},
+"665": {
+"t": "开始",
+"de": "Starten"
+},
+"666": {
+"t": "第 1 章，共 {1} 章 …",
+"de": "Kapitel 1 von {1} …"
+},
+"667": {
+"t": "正在总结章节",
+"de": "Kapitel werden zusammengefasst"
+},
+"668": {
+"t": "第 {1} 章，共 {2} 章：{3}",
+"de": "Kapitel {1} von {2}: {3}"
+},
+"669": {
+"t": "已取消：{1} – 已插入 {2}/{3} 条备注",
+"de": "Abgebrochen: {1} – {2} von {3} Notizen eingefügt"
+},
+"670": {
+"t": "已取消 – 已插入 {1}/{2} 条备注",
+"de": "Abgebrochen – {1} von {2} Notizen eingefügt"
+},
+"671": {
+"t": "已插入 {1} {2}",
+"de": "{1} {2} eingefügt"
+},
+"672": {
+"t": "条备注",
+"de": "Notizen"
+},
+"673": {
+"t": "自动创建大纲",
+"de": "Gliederung automatisch erstellen"
+},
+"674": {
+"t": "此 PDF 不含文本（例如未经文字识别的扫描件）。",
+"de": "Diese PDF enthält keinen Text (z. B. ein Scan ohne Texterkennung)."
+},
+"675": {
+"t": "识别方式",
+"de": "Erkennung"
+},
+"676": {
+"t": "仅在设备上 – 速度快，不发送任何内容",
+"de": "Nur auf dem Gerät – schnell, es wird nichts gesendet"
+},
+"677": {
+"t": "用 AI 优化（Mistral/Gemini）– 更准确；仅发送识别出的标题行",
+"de": "Mit KI verfeinern (Mistral/Gemini) – genauer; gesendet werden nur die erkannten Überschriftenzeilen"
+},
+"678": {
+"t": "级别",
+"de": "Ebenen"
+},
+"679": {
+"t": "现有大纲（{1} {2}）",
+"de": "Vorhandene Gliederung ({1} {2})"
+},
+"680": {
+"t": "仅补全空缺（没有大纲条目的页面）",
+"de": "Nur Lücken füllen (Seiten ohne Gliederungspunkt)"
+},
+"681": {
+"t": "替换",
+"de": "Ersetzen"
+},
+"682": {
+"t": "追加",
+"de": "Anhängen"
+},
+"683": {
+"t": "结果会作为草稿显示在大纲编辑器中。请检查并根据需要编辑，然后点击“完成”。",
+"de": "Das Ergebnis erscheint als Entwurf im Gliederungseditor. Prüfen, bei Bedarf bearbeiten, dann „Fertig“."
+},
+"684": {
+"t": "正在识别标题 …",
+"de": "Überschriften werden erkannt …"
+},
+"685": {
+"t": "未识别到标题（没有较大或粗体的字体，也没有编号）。您可以在大纲编辑器中通过“添加”手动创建条目。",
+"de": "Es wurden keine Überschriften erkannt (keine größere oder fette Schrift, keine Nummerierung). Einträge lassen sich im Gliederungseditor mit „Hinzufügen“ von Hand anlegen."
+},
+"686": {
+"t": "已识别 {1} {2}（未使用 AI）",
+"de": "{1} {2} erkannt (ohne KI)"
+},
+"687": {
+"t": "个条目",
+"de": "Eintrag"
+},
+"688": {
+"t": "个条目",
+"de": "Einträge"
+},
+"689": {
+"t": "AI 正在整理 {1} 个可能的标题 …",
+"de": "Die KI ordnet {1} mögliche Überschriften …"
+},
+"690": {
+"t": "{1} {2}（已由 AI 整理）",
+"de": "{1} {2} (mit KI geordnet)"
+},
+"691": {
+"t": "AI 的回复无法使用 – 已改用非 AI 结果（{1} 个条目）",
+"de": "Die KI-Antwort war nicht verwendbar – Ergebnis ohne KI ({1} Einträge)"
+},
+"692": {
+"t": "无法连接 AI（{1}）– 已改用非 AI 结果（{2} 个条目）",
+"de": "KI nicht erreichbar ({1}) – Ergebnis ohne KI ({2} Einträge)"
+},
+"693": {
+"t": "章节：{1}",
+"de": "Kapitel: {1}"
+},
+"694": {
+"t": "高亮的文本",
+"de": "Markierter Text"
+},
+"695": {
+"t": "向文档提问",
+"de": "Fragen an das Dokument"
+},
+"696": {
+"t": "已发送到 {1} – 文本也已在剪贴板中。",
+"de": "An {1} übergeben – der Text liegt auch in der Zwischenablage."
+},
+"697": {
+"t": "未找到 {1} 应用 – 文本已在剪贴板中。",
+"de": "{1}-App nicht gefunden – der Text liegt in der Zwischenablage."
+},
+"698": {
+"t": "发送到",
+"de": "Übergeben an"
+},
+"699": {
+"t": "向文档提问 …",
+"de": "Frage zum Dokument …"
+},
+"700": {
+"t": "调整高度",
+"de": "Höhe ändern"
+},
+"701": {
+"t": "询问文档",
+"de": "Dokument fragen"
+},
+"702": {
+"t": "更多",
+"de": "Mehr"
+},
+"703": {
+"t": "删除此文档的历史记录",
+"de": "Verlauf dieses Dokuments löschen"
+},
+"704": {
+"t": "AI 助手设置 …",
+"de": "Einstellungen KI-Assistent …"
+},
+"705": {
+"t": "保存为备注",
+"de": "Als Notiz speichern"
+},
+"706": {
+"t": "问题：{1}\n\n",
+"de": "Frage: {1}\n\n"
+},
+"707": {
+"t": "回答（AI）： ",
+"de": "Antwort (KI): "
+},
+"708": {
+"t": "已在第 {1} 页保存备注",
+"de": "Notiz auf Seite {1} gespeichert"
+},
+"709": {
+"t": "请就内容提问。回答会注明页码（[S. 12]）– 点按即可跳转。",
+"de": "Stelle eine Frage zum Inhalt. Die Antwort nennt die Seiten ([S. 12]) – antippen springt dorthin."
+},
+"710": {
+"t": "这是关于什么的？",
+"de": "Worum geht es hier?"
+},
+"711": {
+"t": "总结要点。",
+"de": "Fasse die wichtigsten Punkte zusammen."
+},
+"712": {
+"t": "解释了哪些术语？",
+"de": "Welche Begriffe werden erklärt?"
+},
+"713": {
+"t": "AI 正在阅读 …",
+"de": "Die KI liest mit …"
+},
+"714": {
+"t": "已取消。",
+"de": "Abgebrochen."
+},
+"715": {
+"t": "网站：{1} · PDF 内页面：{2}（适用于新建文本链接）",
+"de": "Website: {1} · Seite im PDF: {2} (gilt für neue Text-Links)"
+},
+"716": {
+"t": "指向网站的链接",
+"de": "Link zu einer Website"
+},
+"717": {
+"t": "指向 PDF 内页面的链接",
+"de": "Link zu einer Seite im PDF"
+},
+"718": {
+"t": "高亮文本将以此颜色显示。已设置的文本链接保持原有颜色（可通过其快捷菜单 › 颜色更改）。",
+"de": "Der markierte Text erscheint in dieser Farbe. Bereits gesetzte Text-Links behalten ihre Farbe (änderbar über ihr Schnellmenü › Farbe)."
+},
+"719": {
+"t": "链接颜色",
+"de": "Linkfarben"
+},
+"720": {
+"t": "→ 第 {1} 页",
+"de": "→ Seite {1}"
+},
+"721": {
+"t": "链接的网站模板",
+"de": "Website-Vorlagen für Links"
+},
+"722": {
+"t": "尚无模板。在链接对话框中，可通过 ▾ 模板 › “另存为模板”保存输入的地址。",
+"de": "Noch keine Vorlagen. Im Link-Dialog lässt sich die eingegebene Adresse mit ▾ Vorlagen › „Als Vorlage speichern“ ablegen."
+},
+"723": {
+"t": "新建模板 …",
+"de": "Neue Vorlage …"
+},
+"724": {
+"t": "修改 …",
+"de": "Ändern …"
+},
+"725": {
+"t": "名称（例如学校网站）",
+"de": "Name (z. B. Schulwebsite)"
+},
+"726": {
+"t": "新建模板",
+"de": "Neue Vorlage"
+},
+"727": {
+"t": "修改模板",
+"de": "Vorlage ändern"
+},
+"728": {
+"t": "选择日志",
+"de": "Protokoll wählen"
+},
+"729": {
+"t": "分享日志",
+"de": "Protokoll teilen"
+},
+"730": {
+"t": "已保存到 Download/{1}/",
+"de": "Gespeichert in Download/{1}/"
+},
+"731": {
+"t": "日志",
+"de": "Protokoll"
+},
+"732": {
+"t": "提示： ",
+"de": "Hinweis: "
+},
+"733": {
+"t": "没有可用的日志。",
+"de": "Kein Protokoll vorhanden."
+},
+"734": {
+"t": "文件选项",
+"de": "Dateioptionen"
+},
+"735": {
+"t": "最近",
+"de": "Neueste"
+},
+"736": {
+"t": "收藏",
+"de": "Favoriten"
+},
+"737": {
+"t": "已处理",
+"de": "Verarbeitet"
+},
+"738": {
+"t": "打开的标签页",
+"de": "Offene Registerkarten"
+},
+"739": {
+"t": "内部存储{1}",
+"de": "Interner Speicher{1}"
+},
+"740": {
+"t": "{1} 个注释",
+"de": "{1} Anmerkungen"
+},
+"741": {
+"t": "没有可显示的最近文档",
+"de": "Keine zuletzt verwendeten Dokumente zum Anzeigen"
+},
+"742": {
+"t": "未找到任何内容。",
+"de": "Nichts gefunden."
+},
+"743": {
+"t": "+ 列表",
+"de": "+ Liste"
+},
+"744": {
+"t": "此列表为空。可通过 ⋮ → “加入收藏”添加文件（长按列表可重命名/删除）。",
+"de": "Diese Liste ist leer. Dateien über ⋮ → „Zu Favoriten“ hinzufügen (lange auf eine Liste drücken = umbenennen/löschen)."
+},
+"745": {
+"t": "文件浏览器需要应用拥有“访问所有文件”。\n\n菜单 ⋮ → “访问所有文件…”（或使用下方的“打开 PDF”选择单个文件）。",
+"de": "Für den Dateibrowser braucht die App „Zugriff auf alle Dateien“.\n\nMenü ⋮ → „Zugriff auf alle Dateien …“ (oder unten „PDF öffnen“ für einzelne Dateien)."
+},
+"746": {
+"t": "在 {2} 中搜索“{1}” …",
+"de": "Suche „{1}“ in {2} …"
+},
+"747": {
+"t": "内部存储",
+"de": "Interner Speicher"
+},
+"748": {
+"t": "“{2}”的 {1} 个结果",
+"de": "{1} Treffer für „{2}“"
+},
+"749": {
+"t": "未找到文件。",
+"de": "Keine Datei gefunden."
+},
+"750": {
+"t": "此文件夹为空。",
+"de": "Dieser Ordner ist leer."
+},
+"751": {
+"t": "应用创建的文件会显示在这里（导出、合并、拆分、提取、副本、新建的 PDF）。",
+"de": "Hier erscheinen Dateien, die die App erstellt hat (Export, Zusammenführen, Aufteilen, Extrahieren, Kopien, neue PDFs)."
+},
+"752": {
+"t": "1 项",
+"de": "1 Element"
+},
+"753": {
+"t": "{1} 项",
+"de": "{1} Elemente"
+},
+"754": {
+"t": "列表视图",
+"de": "Listenansicht"
+},
+"755": {
+"t": "网格视图",
+"de": "Rasteransicht"
+},
+"756": {
+"t": "选项",
+"de": "Optionen"
+},
+"757": {
+"t": "打开方式",
+"de": "Öffnen mit"
+},
+"758": {
+"t": "未找到合适的应用",
+"de": "Keine passende App gefunden"
+},
+"759": {
+"t": "分享",
+"de": "Teilen"
+},
+"760": {
+"t": "_副本.pdf",
+"de": "_Kopie.pdf"
+},
+"761": {
+"t": "副本",
+"de": "Kopie"
+},
+"762": {
+"t": "副本已保存",
+"de": "Kopie gespeichert"
+},
+"763": {
+"t": "复制失败",
+"de": "Kopie fehlgeschlagen"
+},
+"764": {
+"t": "打印 …",
+"de": "Drucken …"
+},
+"765": {
+"t": "将副本另存为 …",
+"de": "Kopie speichern unter …"
+},
+"766": {
+"t": "重命名 …",
+"de": "Umbenennen …"
+},
+"767": {
+"t": "复制一份",
+"de": "Duplizieren"
+},
+"768": {
+"t": "移动 …",
+"de": "Verschieben …"
+},
+"769": {
+"t": "在此新建文件夹 …",
+"de": "Neuer Ordner hier …"
+},
+"770": {
+"t": "收藏列表 …",
+"de": "Favoritenlisten …"
+},
+"771": {
+"t": "加入收藏",
+"de": "Zu Favoriten"
+},
+"772": {
+"t": "在文件夹中显示",
+"de": "Im Ordner anzeigen"
+},
+"773": {
+"t": "从“最近”中移除",
+"de": "Aus „Zuletzt“ entfernen"
+},
+"774": {
+"t": "从此列表中移除",
+"de": "Aus dieser Liste entfernen"
+},
+"775": {
+"t": "从“已处理”中移除",
+"de": "Aus „Verarbeitet“ entfernen"
+},
+"776": {
+"t": "属性",
+"de": "Eigenschaften"
+},
+"777": {
+"t": "已复制一份：{1}",
+"de": "Dupliziert: {1}"
+},
+"778": {
+"t": "无法复制一份",
+"de": "Duplizieren nicht möglich"
+},
+"779": {
+"t": "已移动到 {1}",
+"de": "Verschoben nach {1}"
+},
+"780": {
+"t": "无法移动",
+"de": "Verschieben nicht möglich"
+},
+"781": {
+"t": "已重命名",
+"de": "Umbenannt"
+},
+"782": {
+"t": "无法重命名（名称已被使用？）",
+"de": "Umbenennen nicht möglich (Name vergeben?)"
+},
+"783": {
+"t": "新建文件夹",
+"de": "Neuer Ordner"
+},
+"784": {
+"t": "在“{1}”中新建文件夹",
+"de": "Neuer Ordner in „{1}“"
+},
+"785": {
+"t": "已创建文件夹“{1}”",
+"de": "Ordner „{1}“ angelegt"
+},
+"786": {
+"t": "无法创建文件夹",
+"de": "Ordner konnte nicht angelegt werden"
+},
+"787": {
+"t": "删除 {1} 项？",
+"de": "{1} Element(e) löschen?"
+},
+"788": {
+"t": "\n\n文件夹将连同其内容一并删除。此操作无法撤销。",
+"de": "\n\nOrdner werden mit Inhalt gelöscht. Das lässt sich nicht rückgängig machen."
+},
+"789": {
+"t": "↑ 上级文件夹",
+"de": "↑ Übergeordneter Ordner"
+},
+"790": {
+"t": "移到此处",
+"de": "Hierher"
+},
+"791": {
+"t": "已添加到“{1}”",
+"de": "Zu „{1}“ hinzugefügt"
+},
+"792": {
+"t": "收藏列表",
+"de": "Favoritenlisten"
+},
+"793": {
+"t": "新建列表 …",
+"de": "Neue Liste …"
+},
+"794": {
+"t": "列表名称",
+"de": "Name der Liste"
+},
+"795": {
+"t": "新建收藏列表",
+"de": "Neue Favoritenliste"
+},
+"796": {
+"t": "清空",
+"de": "Leeren"
+},
+"797": {
+"t": "名称：{1}",
+"de": "Name: {1}"
+},
+"798": {
+"t": "大小：{1}",
+"de": "Größe: {1}"
+},
+"799": {
+"t": "修改时间：{1}",
+"de": "Geändert: {1}"
+},
+"800": {
+"t": "页数：{1}",
+"de": "Seiten: {1}"
+},
+"801": {
+"t": "来源：{1}",
+"de": "Quelle: {1}"
+},
+"802": {
+"t": "已选 {1} 项  ",
+"de": "{1} ausgewählt  "
+},
+"803": {
+"t": "合并",
+"de": "Zusammenführen"
+},
+"804": {
+"t": "移动",
+"de": "Verschieben"
+},
+"805": {
+"t": "已移动 {1}",
+"de": "{1} verschoben"
+},
+"806": {
+"t": "已复制一份 {1}",
+"de": "{1} dupliziert"
+},
+"807": {
+"t": "★ 收藏",
+"de": "★ Favorit"
+},
+"808": {
+"t": "已合并.pdf",
+"de": "Zusammengefuehrt.pdf"
+},
+"809": {
+"t": "已合并",
+"de": "Zusammengeführt"
+},
+"810": {
+"t": "已创建“{1}”",
+"de": "„{1}“ erstellt"
+},
+"811": {
+"t": "合并失败：{1}",
+"de": "Zusammenführen fehlgeschlagen: {1}"
+},
+"812": {
+"t": "网格",
+"de": "Raster"
+},
+"813": {
+"t": "列表",
+"de": "Liste"
+},
+"814": {
+"t": "清空列表",
+"de": "Liste löschen"
+},
+"815": {
+"t": "要移除最近文档列表中的所有条目吗？",
+"de": "Alle Einträge aus der Liste der letzten Dokumente entfernen?"
+},
+"816": {
+"t": "查看和评论",
+"de": "Anzeigen & Kommentieren"
+},
+"817": {
+"t": "签署\nPDF",
+"de": "PDF unter-\nschreiben"
+},
+"818": {
+"t": "转换为 PDF",
+"de": "In PDF umwandeln"
+},
+"819": {
+"t": "合并\n页面",
+"de": "Seiten zusammen-\nführen"
+},
+"820": {
+"t": "提取页面",
+"de": "Seiten extrahieren"
+},
+"821": {
+"t": "编辑页面",
+"de": "Seiten bearbeiten"
+},
+"822": {
+"t": "拆分 PDF",
+"de": "PDF aufteilen"
+},
+"823": {
+"t": "填写表单",
+"de": "Formular ausfüllen"
+},
+"824": {
+"t": "嵌入注释",
+"de": "Anmerkungen einbetten"
+},
+"825": {
+"t": "添加页码",
+"de": "Seiten nummerieren"
+},
+"826": {
+"t": "编辑大纲",
+"de": "Gliederung bearbeiten"
+},
+"827": {
+"t": "安全 PDF",
+"de": "Sicheres PDF"
+},
+"828": {
+"t": "打印",
+"de": "Drucken"
+},
+"829": {
+"t": "元数据",
+"de": "Metadaten"
+},
+"830": {
+"t": "自动大纲",
+"de": "Gliederung automatisch"
+},
+"831": {
+"t": "询问文档（AI）",
+"de": "Dokument fragen (KI)"
+},
+"832": {
+"t": "总结\n章节（AI）",
+"de": "Kapitel zusammen-\nfassen (KI)"
+},
+"833": {
+"t": "新建空白 PDF",
+"de": "Neue leere PDF"
+},
+"834": {
+"t": "为您精选",
+"de": "Für Sie ausgewählt"
+},
+"835": {
+"t": "工具箱",
+"de": "Werkzeugkasten"
+},
+"836": {
+"t": "点按一个工具，然后选择 PDF。",
+"de": "Werkzeug antippen, dann die PDF wählen."
+},
+"837": {
+"t": "文件",
+"de": "Dateien"
+},
+"838": {
+"t": "签署",
+"de": "Unterschreiben"
+},
+"839": {
+"t": "图像 → PDF",
+"de": "Bild → PDF"
+},
+"840": {
+"t": "打开或新建 PDF",
+"de": "PDF öffnen oder neu erstellen"
+},
+"841": {
+"t": "从图像（转换为 PDF）",
+"de": "Aus Bildern (In PDF umwandeln)"
+},
+"842": {
+"t": "合并 PDF",
+"de": "PDFs zusammenführen"
+},
+"843": {
+"t": "请至少选择两个 PDF。",
+"de": "Bitte mindestens zwei PDFs wählen."
+},
+"844": {
+"t": "图片.pdf",
+"de": "Bilder.pdf"
+},
+"845": {
+"t": "来自 {1} 张图像",
+"de": "Aus {1} Bild(ern)"
+},
+"846": {
+"t": "已创建“{1}”，共 {2} 页",
+"de": "„{1}“ mit {2} Seite(n) erstellt"
+},
+"847": {
+"t": "转换失败：{1}",
+"de": "Umwandeln fehlgeschlagen: {1}"
+},
+"848": {
+"t": "文件类型",
+"de": "Dateityp"
+},
+"849": {
+"t": "预览大小",
+"de": "Vorschaugröße"
+},
+"850": {
+"t": "小",
+"de": "Klein"
+},
+"851": {
+"t": "中",
+"de": "Mittel"
+},
+"852": {
+"t": "大",
+"de": "Groß"
+},
+"854": {
+"t": "纵向",
+"de": "Hochformat"
+},
+"855": {
+"t": "横向",
+"de": "Querformat"
+},
+"856": {
+"t": "创建 …",
+"de": "Erstellen …"
+},
+"857": {
+"t": "新建.pdf",
+"de": "Neu.pdf"
+},
+"858": {
+"t": "新创建",
+"de": "Neu erstellt"
+},
+"859": {
+"t": "应用上次崩溃了",
+"de": "Die App ist beim letzten Mal abgestürzt"
+},
+"860": {
+"t": "已保存崩溃报告。点按“分享”即可转发。",
+"de": "Ein Absturzbericht wurde gespeichert. Zum Weiterleiten auf „Teilen“ tippen."
+},
+"861": {
+"t": "分享崩溃报告",
+"de": "Absturzbericht teilen"
+},
+"862": {
+"t": "保存到“下载”",
+"de": "In Download speichern"
+},
+"863": {
+"t": "找不到附件文件。",
+"de": "Datei des Anhangs nicht gefunden."
+},
+"864": {
+"t": "合并文件",
+"de": "Dateien zusammenführen"
+},
+"865": {
+"t": "拖放以排序文件",
+"de": "Ziehen & ablegen, um Dateien zu sortieren"
+},
+"866": {
+"t": "合并（{1}）",
+"de": "ZUSAMMENFÜHREN ({1})"
+},
+"867": {
+"t": "标题",
+"de": "Titel"
+},
+"868": {
+"t": "作者",
+"de": "Autor"
+},
+"869": {
+"t": "主题",
+"de": "Thema"
+},
+"870": {
+"t": "关键词",
+"de": "Stichwörter"
+},
+"871": {
+"t": "创建者（程序）",
+"de": "Ersteller (Programm)"
+},
+"872": {
+"t": "生成工具（PDF 生成器）",
+"de": "Erzeugt mit (PDF-Erzeuger)"
+},
+"873": {
+"t": "创建时间",
+"de": "Erstellt am"
+},
+"874": {
+"t": "修改时间",
+"de": "Geändert am"
+},
+"875": {
+"t": "日期“{1}”",
+"de": "Datum „{1}“"
+},
+"876": {
+"t": "清空字段即删除该条目。日期格式为 DD.MM.YYYY hh:mm:ss。",
+"de": "Ein geleertes Feld löscht den Eintrag. Datumsangaben als TT.MM.JJJJ hh:mm:ss."
+},
+"877": {
+"t": "条目名称",
+"de": "Name des Eintrags"
+},
+"878": {
+"t": "值",
+"de": "Wert"
+},
+"879": {
+"t": "{1} 的值",
+"de": "Wert von {1}"
+},
+"880": {
+"t": "更多条目",
+"de": "Weitere Einträge"
+},
+"881": {
+"t": "+ 添加条目",
+"de": "+ Eintrag hinzufügen"
+},
+"882": {
+"t": "移除 XMP 元数据（{1} 字节 – 某些程序会显示它而不是上面的字段）",
+"de": "XMP-Metadaten entfernen ({1} Bytes – manche Programme zeigen diese statt der Felder oben)"
+},
+"883": {
+"t": "没有 XMP 元数据",
+"de": "Keine XMP-Metadaten vorhanden"
+},
+"884": {
+"t": "PDF 版本 {1} · {2} 页",
+"de": "PDF-Version {1} · {2} Seite"
+},
+"885": {
+"t": " · 已加密",
+"de": " · verschlüsselt"
+},
+"886": {
+"t": " · 未加密",
+"de": " · nicht verschlüsselt"
+},
+"887": {
+"t": "全部清除",
+"de": "Alles löschen"
+},
+"888": {
+"t": "清除所有元数据？",
+"de": "Alle Metadaten löschen?"
+},
+"889": {
+"t": "标题、作者、主题、关键词、程序和日期信息、更多条目以及 XMP 元数据将从文件中移除。",
+"de": "Titel, Autor, Thema, Stichwörter, Programm- und Datumsangaben, weitere Einträge und XMP-Metadaten werden aus der Datei entfernt."
+},
+"890": {
+"t": "元数据已清除",
+"de": "Metadaten gelöscht"
+},
+"891": {
+"t": "无法识别日期“{1}”（DD.MM.YYYY hh:mm:ss）。",
+"de": "Datum „{1}“ nicht erkannt (TT.MM.JJJJ hh:mm:ss)."
+},
+"892": {
+"t": "元数据已更改",
+"de": "Metadaten geändert"
+},
+"893": {
+"t": "无法{1}（写入权限？）。",
+"de": "{1} nicht möglich (Schreibrecht?)."
+},
+"894": {
+"t": "评论",
+"de": "Kommentar"
+},
+"895": {
+"t": "帮助",
+"de": "Hilfe"
+},
+"896": {
+"t": "钥匙",
+"de": "Schlüssel"
+},
+"897": {
+"t": "段落",
+"de": "Absatz"
+},
+"898": {
+"t": "新段落",
+"de": "Neuer Absatz"
+},
+"899": {
+"t": "星形",
+"de": "Stern"
+},
+"900": {
+"t": "圆形",
+"de": "Kreis"
+},
+"901": {
+"t": "所有页面已旋转",
+"de": "Alle Seiten gedreht"
+},
+"902": {
+"t": "自动裁剪页面",
+"de": "Seiten automatisch zuschneiden"
+},
+"903": {
+"t": "手动裁剪页面",
+"de": "Seiten manuell zuschneiden"
+},
+"904": {
+"t": "移除所有页面裁剪",
+"de": "Alle Seitenzuschnitte entfernen"
+},
+"905": {
+"t": "裁剪已移除",
+"de": "Zuschnitt entfernt"
+},
+"906": {
+"t": "正在分析页面 …",
+"de": "Seiten werden analysiert …"
+},
+"907": {
+"t": "缺少页面预览",
+"de": "Seitenvorschau fehlt"
+},
+"908": {
+"t": "未找到可裁剪的页边距。",
+"de": "Keine zuschneidbaren Seitenränder gefunden."
+},
+"909": {
+"t": "页面已自动裁剪",
+"de": "Seiten automatisch zugeschnitten"
+},
+"910": {
+"t": "自动裁剪失败。",
+"de": "Automatischer Zuschnitt fehlgeschlagen."
+},
+"911": {
+"t": "裁剪页面",
+"de": "Seiten zuschneiden"
+},
+"912": {
+"t": "上一页",
+"de": "Vorherige Seite"
+},
+"913": {
+"t": "下一页",
+"de": "Nächste Seite"
+},
+"914": {
+"t": "裁剪",
+"de": "Zuschneiden"
+},
+"915": {
+"t": "页面已裁剪",
+"de": "Seiten zugeschnitten"
+},
+"916": {
+"t": "裁剪（{1}）",
+"de": "Zuschneiden ({1})"
+},
+"917": {
+"t": "当前页",
+"de": "Aktuelle Seite"
+},
+"918": {
+"t": "偶数页",
+"de": "Gerade Seiten"
+},
+"919": {
+"t": "奇数页",
+"de": "Ungerade Seiten"
+},
+"920": {
+"t": "裁剪应用于",
+"de": "Zuschneiden anwenden auf"
+},
+"922": {
+"t": "正在准备页面 …",
+"de": "Seiten werden vorbereitet …"
+},
+"923": {
+"t": "请先点按页面进行选择。",
+"de": "Bitte zuerst Seiten antippen (auswählen)."
+},
+"924": {
+"t": "已删除 1 页",
+"de": "1 Seite gelöscht"
+},
+"925": {
+"t": "已删除 {1} 页",
+"de": "{1} Seiten gelöscht"
+},
+"926": {
+"t": "页面已整理",
+"de": "Seiten organisiert"
+},
+"927": {
+"t": "可对此文档的页面进行裁剪。",
+"de": "Zuschneiden ist für Seiten dieses Dokuments möglich."
+},
+"928": {
+"t": "逆时针旋转",
+"de": "Gegen den Uhrzeigersinn drehen"
+},
+"929": {
+"t": "旋转 180°",
+"de": "Um 180° drehen"
+},
+"930": {
+"t": "前移",
+"de": "Nach vorn verschieben"
+},
+"931": {
+"t": "后移",
+"de": "Nach hinten verschieben"
+},
+"932": {
+"t": "裁剪 …",
+"de": "Zuschneiden …"
+},
+"933": {
+"t": "提取（新 PDF）…",
+"de": "Extrahieren (neue PDF) …"
+},
+"934": {
+"t": "更改页面标签 …",
+"de": "Seitenbeschriftungen ändern …"
+},
+"935": {
+"t": "全选",
+"de": "Alle auswählen"
+},
+"936": {
+"t": " （副本）",
+"de": " (Kopie)"
+},
+"937": {
+"t": "{1}_页面_{2}{3}.pdf",
+"de": "{1}_Seiten_{2}{3}.pdf"
+},
+"938": {
+"t": "请先点按“完成”，再更改标签。",
+"de": "Erst „Fertig“ tippen, dann Beschriftungen ändern."
+},
+"939": {
+"t": "提取页面 …",
+"de": "Seiten extrahieren …"
+},
+"940": {
+"t": "拆分 PDF …",
+"de": "PDF aufteilen …"
+},
+"941": {
+"t": "删除章节中的页面 …",
+"de": "Seiten aus Kapitel löschen …"
+},
+"942": {
+"t": "退出编辑",
+"de": "Bearbeitung beenden"
+},
+"943": {
+"t": "重做",
+"de": "Wiederholen"
+},
+"944": {
+"t": "顺时针旋转",
+"de": "Im Uhrzeigersinn drehen"
+},
+"945": {
+"t": "至少须保留一页。",
+"de": "Mindestens eine Seite muss bleiben."
+},
+"946": {
+"t": "更多命令",
+"de": "Weitere Befehle"
+},
+"947": {
+"t": "，已选",
+"de": ", ausgewählt"
+},
+"948": {
+"t": "添加页面",
+"de": "Seiten hinzufügen"
+},
+"949": {
+"t": "添加新页面",
+"de": "Neue Seite hinzufügen"
+},
+"950": {
+"t": "从图像",
+"de": "Aus Bild"
+},
+"951": {
+"t": "从其他文档",
+"de": "Aus einem anderen Dokument"
+},
+"952": {
+"t": "边距：左 %.0f 毫米，上 %.0f 毫米，右 %.0f 毫米，下 %.0f 毫米",
+"de": "Ränder: links %.0f mm, oben %.0f mm, rechts %.0f mm, unten %.0f mm"
+},
+"953": {
+"t": "永久裁剪（同时设置媒体框 – 框外内容将不再在任何应用中显示）",
+"de": "Dauerhaft zuschneiden (auch Medienrahmen setzen – Inhalt außerhalb wird in keiner App mehr angezeigt)"
+},
+"954": {
+"t": "用手指拖动边距。适用于所有选中的页面。不选“永久”时，仅设置可见区域 (CropBox)，之后可以重置。",
+"de": "Die Ränder mit dem Finger ziehen. Gilt für alle ausgewählten Seiten. Ohne „dauerhaft“ wird nur der sichtbare Ausschnitt (CropBox) gesetzt und lässt sich später zurücksetzen."
+},
+"955": {
+"t": "移除裁剪",
+"de": "Zuschnitt entfernen"
+},
+"956": {
+"t": "数量",
+"de": "Anzahl"
+},
+"957": {
+"t": "位置（当前页 {1}）",
+"de": "Position (aktuelle Seite {1})"
+},
+"958": {
+"t": "在该页之前",
+"de": "Vor der Seite"
+},
+"959": {
+"t": "在该页之后",
+"de": "Nach der Seite"
+},
+"960": {
+"t": "在开头",
+"de": "Am Anfang"
+},
+"961": {
+"t": "在末尾",
+"de": "Am Ende"
+},
+"962": {
+"t": "空白页",
+"de": "Leere Seiten"
+},
+"963": {
+"t": "与当前页相同",
+"de": "Wie aktuelle Seite"
+},
+"964": {
+"t": "已插入 {1} 页",
+"de": "{1} Seite(n) eingefügt"
+},
+"965": {
+"t": "插入空白页",
+"de": "Leere einfügen"
+},
+"966": {
+"t": "来自其他文件",
+"de": "Aus anderen Dateien"
+},
+"967": {
+"t": "来自 PDF …",
+"de": "Aus PDF …"
+},
+"968": {
+"t": "来自图像 …",
+"de": "Aus Bild …"
+},
+"969": {
+"t": "插入页面",
+"de": "Seiten einfügen"
+},
+"970": {
+"t": "来自“{1}”的页面（{2} 页）",
+"de": "Seiten aus „{1}“ ({2} Seiten)"
+},
+"971": {
+"t": "输入无效",
+"de": "Ungültige Angabe"
+},
+"972": {
+"t": "页面（1–{1}），范围用连字符表示，多个用逗号分隔：",
+"de": "Seiten (1–{1}), Bereiche mit Bindestrich, mehrere mit Komma:"
+},
+"973": {
+"t": "另存为新 PDF",
+"de": "Als neue PDF speichern"
+},
+"974": {
+"t": "页码范围无效。",
+"de": "Ungültige Seitenangabe."
+},
+"975": {
+"t": "{1}_页面_{2}.pdf",
+"de": "{1}_Seiten_{2}.pdf"
+},
+"976": {
+"t": "已提取",
+"de": "Extrahiert"
+},
+"977": {
+"t": "提取失败：{1}",
+"de": "Extrahieren fehlgeschlagen: {1}"
+},
+"978": {
+"t": "每个文件的页数",
+"de": "Seiten je Datei"
+},
+"979": {
+"t": "每 N 页",
+"de": "Alle N Seiten"
+},
+"980": {
+"t": "按范围",
+"de": "Nach Bereichen"
+},
+"981": {
+"t": "按章节（{1}）",
+"de": "Nach Kapiteln ({1})"
+},
+"982": {
+"t": "范围（用 ; 分隔）",
+"de": "Bereiche (durch ; getrennt)"
+},
+"983": {
+"t": "各部分将以“{1}_部分_1.pdf”… ",
+"de": "Die Teile werden als „{1}_Teil_1.pdf“ … "
+},
+"984": {
+"t": "保存到默认位置（{1}）。",
+"de": "am Standardspeicherort ({1}) gespeichert."
+},
+"985": {
+"t": "保存到您选择的文件夹中。",
+"de": "in einem Ordner deiner Wahl gespeichert."
+},
+"986": {
+"t": "拆分 PDF（{1} 页）",
+"de": "PDF aufteilen ({1} Seiten)"
+},
+"987": {
+"t": "拆分",
+"de": "Aufteilen"
+},
+"988": {
+"t": "选择文件夹并拆分",
+"de": "Ordner wählen und aufteilen"
+},
+"989": {
+"t": "部分_{1}",
+"de": "Teil_{1}"
+},
+"990": {
+"t": "章节_{1}",
+"de": "Kapitel_{1}"
+},
+"991": {
+"t": "没有有效的部分。",
+"de": "Keine gültigen Teile."
+},
+"992": {
+"t": "已拆分",
+"de": "Aufgeteilt"
+},
+"993": {
+"t": "已创建 {1} 个部分文件。",
+"de": "{1} Teil-Dateien erstellt."
+},
+"994": {
+"t": "拆分失败：{1}",
+"de": "Aufteilen fehlgeschlagen: {1}"
+},
+"995": {
+"t": " （已打开）",
+"de": " (geöffnet)"
+},
+"996": {
+"t": "+ 添加 PDF",
+"de": "+ PDFs hinzufügen"
+},
+"997": {
+"t": "用 ▲ 更改顺序。大纲和表单字段会保留。",
+"de": "Reihenfolge mit ▲ ändern. Gliederungen und Formularfelder werden übernommen."
+},
+"998": {
+"t": "合并 …",
+"de": "Zusammenführen …"
+},
+"999": {
+"t": "请至少选择两个文件。",
+"de": "Mindestens zwei Dateien wählen."
+},
+"1000": {
+"t": "已合并",
+"de": "Zusammengefuehrt"
+},
+"1001": {
+"t": "页码",
+"de": "Seitenzahl"
+},
+"1003": {
+"t": "仅前缀",
+"de": "nur Präfix"
+},
+"1004": {
+"t": "预览： ",
+"de": "Vorschau: "
+},
+"1005": {
+"t": "起始页",
+"de": "ab Seite"
+},
+"1006": {
+"t": "前缀（例如 A-）",
+"de": "Präfix (z. B. A-)"
+},
+"1007": {
+"t": "起始编号",
+"de": "Startnummer"
+},
+"1008": {
+"t": "范围 {1}",
+"de": "Bereich {1}"
+},
+"1009": {
+"t": " （从第 1 页起）",
+"de": " (ab Seite 1)"
+},
+"1010": {
+"t": "起始页 · 起始编号 · 前缀",
+"de": "ab Seite · Startnummer · Präfix"
+},
+"1011": {
+"t": "移除范围",
+"de": "Bereich entfernen"
+},
+"1012": {
+"t": "示例：第 1–4 页用罗马数字 (i–iv)，从第 5 页起用阿拉伯数字并从 1 开始。这些标签会显示在页码显示、“转到”以及其他 PDF 应用中。",
+"de": "Beispiel: Seiten 1–4 römisch (i–iv), ab Seite 5 arabisch ab 1. Die Bezeichnungen erscheinen in Seitenanzeige, „Gehe zu“ und in anderen PDF-Apps."
+},
+"1013": {
+"t": "+ 另一个范围",
+"de": "+ Weiterer Bereich"
+},
+"1014": {
+"t": "页面标签",
+"de": "Seitenbezeichnungen"
+},
+"1015": {
+"t": "页面标签已更改",
+"de": "Seitenbezeichnungen geändert"
+},
+"1016": {
+"t": "移除（1, 2, 3 …）",
+"de": "Entfernen (1, 2, 3 …)"
+},
+"1017": {
+"t": "页面标签已移除",
+"de": "Seitenbezeichnungen entfernt"
+},
+"1018": {
+"t": "正在分配页面 …",
+"de": "Seiten werden zugeordnet …"
+},
+"1019": {
+"t": "点按大纲条目。其子条目也会一并删除。",
+"de": "Gliederungspunkte antippen. Unterpunkte werden mitgelöscht."
+},
+"1020": {
+"t": "不涉及任何整页",
+"de": "Keine ganze Seite betroffen"
+},
+"1021": {
+"t": "删除 {1} {2}（{3}）",
+"de": "{1} {2} löschen ({3})"
+},
+"1022": {
+"t": " · 移除 {1} {2}",
+"de": " · {1} {2} entfernen"
+},
+"1023": {
+"t": "个大纲条目",
+"de": "Gliederungspunkt"
+},
+"1024": {
+"t": "个大纲条目",
+"de": "Gliederungspunkte"
+},
+"1025": {
+"t": "\n{1} – 该处还有另一个章节。",
+"de": "\n{1} – dort steht auch ein anderes Kapitel."
+},
+"1026": {
+"t": "保留第 {1} 页",
+"de": "Seite {1} bleibt"
+},
+"1027": {
+"t": "保留第 {1} 页",
+"de": "Seiten {1} bleiben"
+},
+"1028": {
+"t": "删除章节中的页面",
+"de": "Seiten aus Kapitel löschen"
+},
+"1029": {
+"t": "大纲条目已移除",
+"de": "Gliederungspunkte entfernt"
+},
+"1030": {
+"t": "已从章节中删除 1 页",
+"de": "1 Seite aus Kapitel gelöscht"
+},
+"1031": {
+"t": "已从章节中删除 {1} 页",
+"de": "{1} Seiten aus Kapitel gelöscht"
+},
+"1032": {
+"t": "大纲已更改",
+"de": "Gliederung hat sich geändert"
+},
+"1033": {
+"t": "折叠所有大纲条目",
+"de": "Alle Gliederungspunkte einklappen"
+},
+"1034": {
+"t": "展开所有大纲条目",
+"de": "Alle Gliederungspunkte ausklappen"
+},
+"1035": {
+"t": "按页码排序",
+"de": "Nach Seitenzahl sortieren"
+},
+"1036": {
+"t": "移动",
+"de": "Bewegen"
+},
+"1037": {
+"t": "总\n结",
+"de": "Zusammen-\nfassen"
+},
+"1038": {
+"t": "{1} – 请检查，然后点击“完成”。",
+"de": "{1} – prüfen, dann „Fertig“."
+},
+"1039": {
+"t": "所选条目下没有文本。",
+"de": "Zu den gewählten Punkten gehört kein Text."
+},
+"1040": {
+"t": "正在保存 …",
+"de": "Wird gespeichert …"
+},
+"1041": {
+"t": "移动 {1}",
+"de": "{1} verschieben"
+},
+"1042": {
+"t": "页码（1–{1}）",
+"de": "Seitenzahl (1–{1})"
+},
+"1043": {
+"t": "添加条目",
+"de": "Eintrag hinzufügen"
+},
+"1044": {
+"t": "编辑条目",
+"de": "Eintrag bearbeiten"
+},
+"1045": {
+"t": "输入标题",
+"de": "Titel eingeben"
+},
+"1046": {
+"t": "请输入 1 到 {1} 之间的页码",
+"de": "Seitenzahl von 1 bis {1} eingeben"
+},
+"1047": {
+"t": "大纲已按页码排序。",
+"de": "Die Gliederung ist bereits nach Seitenzahl sortiert."
+},
+"1048": {
+"t": "大纲已按页码排序并保存。",
+"de": "Gliederung nach Seitenzahl sortiert und gespeichert."
+},
+"1049": {
+"t": "顶级",
+"de": "Oberste Ebene"
+},
+"1050": {
+"t": "无子条目",
+"de": "Keine Untereinträge"
+},
+"1051": {
+"t": "将条目移动到",
+"de": "Eintrag verschieben nach"
+},
+"1052": {
+"t": "删除所选大纲条目及其子条目？",
+"de": "Ausgewählte Gliederungspunkte und ihre Unterpunkte löschen?"
+},
+"1053": {
+"t": "目前无法分配页面 – 大纲在此期间已被更改。",
+"de": "Seiten lassen sich gerade nicht zuordnen – die Gliederung wurde zwischenzeitlich geändert."
+},
+"1054": {
+"t": "这些条目没有分配整页。",
+"de": "Diesen Punkten sind keine ganzen Seiten zugeordnet."
+},
+"1055": {
+"t": "所有页面都属于它们 – 至少须保留一页。",
+"de": "Alle Seiten gehören dazu – mindestens eine Seite muss bleiben."
+},
+"1056": {
+"t": "已分配页面：{1}（{2} {3}）。",
+"de": "Zugeordnete Seiten: {1} ({2} {3})."
+},
+"1057": {
+"t": " 删除时保留 {1} – 该处还有另一个章节；导出时包含 {2}。",
+"de": " {1} beim Löschen erhalten – dort steht auch ein anderes Kapitel; beim Export {2} dabei."
+},
+"1058": {
+"t": "同时删除页面",
+"de": "Auch Seiten löschen"
+},
+"1059": {
+"t": "导出并删除章节",
+"de": "Kapitel exportieren und löschen"
+},
+"1060": {
+"t": "导出章节",
+"de": "Kapitel exportieren"
+},
+"1061": {
+"t": "删除条目",
+"de": "Eintrag löschen"
+},
+"1062": {
+"t": "删除条目",
+"de": "Einträge löschen"
+},
+"1063": {
+"t": "大纲在此期间已被更改",
+"de": "Gliederung wurde zwischenzeitlich geändert"
+},
+"1064": {
+"t": "请关闭编辑器并重新打开当前大纲。",
+"de": "Schließe den Editor und öffne die aktuelle Gliederung erneut."
+},
+"1065": {
+"t": "章节已导出， ",
+"de": "Kapitel exportiert, "
+},
+"1066": {
+"t": "无法删除页面",
+"de": "Seiten konnten nicht gelöscht werden"
+},
+"1067": {
+"t": "大纲条目已在编辑器中移除；点击“完成”只会保存大纲。",
+"de": "Die Gliederungspunkte sind im Editor entfernt; mit „Fertig“ wird nur die Gliederung gespeichert."
+},
+"1068": {
+"t": "章节 {1}",
+"de": "Kapitel {1}"
+},
+"1069": {
+"t": "章节已导出",
+"de": "Kapitel exportiert"
+},
+"1070": {
+"t": "未删除任何内容。\n\n{1}",
+"de": "Es wurde nichts gelöscht.\n\n{1}"
+},
+"1071": {
+"t": "章节已导出：{1}.pdf",
+"de": "Kapitel exportiert: {1}.pdf"
+},
+"1072": {
+"t": "已导出 {1} 个章节",
+"de": "{1} Kapitel exportiert"
+},
+"1073": {
+"t": "{1} – 大纲和页面保持不变。",
+"de": "{1} – Gliederung und Seiten bleiben unverändert."
+},
+"1074": {
+"t": "无法在所选文件夹中创建文件。未删除任何内容。",
+"de": "Im gewählten Ordner konnten keine Dateien angelegt werden. Es wurde nichts gelöscht."
+},
+"1075": {
+"t": "大纲已保存",
+"de": "Gliederung gespeichert"
+},
+"1076": {
+"t": "无法保存大纲",
+"de": "Gliederung konnte nicht gespeichert werden"
+},
+"1077": {
+"t": "您的更改仍保留在编辑器中。",
+"de": "Deine Änderungen sind im Editor weiterhin verfügbar."
+},
+"1078": {
+"t": "占位符：{seite} = 页码，{nr} = 序号，{nr2} = 两位数 (05)，{ueberschrift} = 页面标题",
+"de": "Platzhalter: {seite} = Seitenzahl, {nr} = laufende Nummer, {nr2} = zweistellig (05), {ueberschrift} = Überschrift der Seite"
+},
+"1079": {
+"t": "页 + 序号（同以前，例如“第 13 页”）",
+"de": "Seite + Nummer (wie bisher, z. B. „Seite 13“)"
+},
+"1080": {
+"t": "第 {seite} 页",
+"de": "Seite {seite}"
+},
+"1081": {
+"t": "序号（例如“05. ”）",
+"de": "Laufende Nummer (z. B. „05. “)"
+},
+"1082": {
+"t": "章 + 序号（例如“第 5 章”）",
+"de": "Kapitel + Nummer (z. B. „Kapitel 5“)"
+},
+"1083": {
+"t": "第 {nr} 章",
+"de": "Kapitel {nr}"
+},
+"1084": {
+"t": "页面标题",
+"de": "Überschrift der Seite"
+},
+"1085": {
+"t": "大纲条目的自定义模板",
+"de": "Eigene Vorlagen für Gliederungspunkte"
+},
+"1086": {
+"t": "尚无自定义模板。\n\n{1}",
+"de": "Noch keine eigenen Vorlagen.\n\n{1}"
+},
+"1087": {
+"t": "例如：第 {nr} 课 – {ueberschrift}",
+"de": "z. B. Lektion {nr} – {ueberschrift}"
+},
+"1088": {
+"t": "页面视图：{1}{2} → {3}{4}",
+"de": "Seitenansicht: {1}{2} → {3}{4}"
+},
+"1089": {
+"t": "手指",
+"de": "Finger"
+},
+"1090": {
+"t": "触控笔：选中高亮工具时滚动（页面视图）",
+"de": "Stift: mit ausgewählter Markierung scrollen (Seitenansicht)"
+},
+"1091": {
+"t": "更多",
+"de": "Weitere"
+},
+"1092": {
+"t": "无法明确匹配文件",
+"de": "Datei nicht eindeutig zugeordnet"
+},
+"1093": {
+"t": "请通过“打开 PDF”打开所需的 PDF，或保存一个副本。您的编辑会保留在本次会话中。",
+"de": "Öffne die gewünschte PDF über „PDF öffnen“ oder speichere eine Kopie. Die Bearbeitungen bleiben in dieser Sitzung erhalten."
+},
+"1094": {
+"t": "高亮已删除",
+"de": "Markierung gelöscht"
+},
+"1095": {
+"t": "未指定 PDF。",
+"de": "Keine PDF angegeben."
+},
+"1096": {
+"t": "正在打开 DjVu 文件 …",
+"de": "DjVu-Datei wird geöffnet …"
+},
+"1097": {
+"t": "正在将 DjVu 转换为 PDF（仅一次）… 第 {1} 页，共 {2} 页",
+"de": "DjVu wird einmalig in PDF umgewandelt … Seite {1} von {2}"
+},
+"1098": {
+"t": "DjVu：{1} 页无法读取（{2}{3}）– 已插入提示页。",
+"de": "DjVu: {1} Seite(n) nicht lesbar ({2}{3}) – Hinweisseite eingefügt."
+},
+"1099": {
+"t": "此 DjVu 文件的内存不足。",
+"de": "Zu wenig Arbeitsspeicher für diese DjVu-Datei."
+},
+"1100": {
+"t": "无法打开 DjVu 文件",
+"de": "DjVu-Datei kann nicht geöffnet werden"
+},
+"1101": {
+"t": "正在打开文件 …",
+"de": "Datei wird geöffnet …"
+},
+"1102": {
+"t": "内存不足，无法打开此 PDF。",
+"de": "Zu wenig Arbeitsspeicher, um diese PDF zu öffnen."
+},
+"1103": {
+"t": "无法打开 PDF",
+"de": "PDF kann nicht geöffnet werden"
+},
+"1104": {
+"t": "工具：点按顶部的“视图 ▾”，然后选择一个工具栏",
+"de": "Werkzeuge: oben auf „Ansicht ▾“ tippen und eine Werkzeugleiste wählen"
+},
+"1105": {
+"t": "内存不足，无法打开“{1}”。",
+"de": "Zu wenig Arbeitsspeicher, um „{1}“ zu öffnen."
+},
+"1106": {
+"t": "标签页保持打开",
+"de": "Tab bleibt geöffnet"
+},
+"1107": {
+"t": "“{1}”需要写入权限，才能将更改保存到 PDF 中。",
+"de": "„{1}“ benötigt eine Schreibfreigabe, um die Änderungen in der PDF zu speichern."
+},
+"1108": {
+"t": "“{1}”未能完整保存。",
+"de": "„{1}“ konnte nicht vollständig gespeichert werden."
+},
+"1109": {
+"t": "写入权限",
+"de": "Schreibzugriff"
+},
+"1110": {
+"t": "重试",
+"de": "Erneut versuchen"
+},
+"1111": {
+"t": "页面视图不可用。",
+"de": "Seitenansicht nicht verfügbar."
+},
+"1112": {
+"t": " · 仅应用",
+"de": " · nur App"
+},
+"1113": {
+"t": " · ⚠ 无写入权限",
+"de": " · ⚠ kein Schreibrecht"
+},
+"1114": {
+"t": " · ⚠ 未保存",
+"de": " · ⚠ nicht gespeichert"
+},
+"1115": {
+"t": "第 {1} 页，共 {2} 页 · {3} {4}{5}",
+"de": "Seite {1} von {2} · {3} {4}{5}"
+},
+"1116": {
+"t": "注释",
+"de": "Anmerkung"
+},
+"1117": {
+"t": "说明：点按图标 – 显示该工具的功能和设置",
+"de": "Erklärung: Symbol antippen – zeigt Funktion und Einstellungen des Werkzeugs"
+},
+"1118": {
+"t": "“{1}”：页面视图工具 – 点按即可切换过去。",
+"de": "„{1}“: Werkzeuge der Seitenansicht – Antippen wechselt dorthin."
+},
+"1119": {
+"t": "撤销：{1}",
+"de": "Rückgängig: {1}"
+},
+"1120": {
+"t": "已识别文本 – 现在可以选择和高亮了。",
+"de": "Text erkannt – jetzt lässt er sich auswählen und markieren."
+},
+"1121": {
+"t": "完成",
+"de": "FERTIG"
+},
+"1122": {
+"t": "撤销上一个点",
+"de": "Punkt zurücknehmen"
+},
+"1123": {
+"t": "恢复该点",
+"de": "Punkt wiederherstellen"
+},
+"1124": {
+"t": "翻页/选择（无工具）",
+"de": "Blättern/Auswählen (kein Werkzeug)"
+},
+"1125": {
+"t": "所有工具一览",
+"de": "Alle Werkzeuge im Überblick"
+},
+"1126": {
+"t": "{1} – 说明",
+"de": "{1} – Erklärung"
+},
+"1127": {
+"t": "应用",
+"de": "ANWENDEN"
+},
+"1128": {
+"t": "应用涂黑",
+"de": "Schwärzungen anwenden"
+},
+"1129": {
+"t": "应用所有待处理的涂黑",
+"de": "Alle vorgemerkten Schwärzungen anwenden"
+},
+"1130": {
+"t": "{1}（页面视图）",
+"de": "{1} (Seitenansicht)"
+},
+"1131": {
+"t": "编辑工具栏",
+"de": "Werkzeugleiste bearbeiten"
+},
+"1132": {
+"t": "高亮模式和触控笔设置",
+"de": "Markiermodus und Stift-Einstellungen"
+},
+"1133": {
+"t": "图像：点按某处或拖出方框",
+"de": "Bild: Stelle antippen oder Rahmen aufziehen"
+},
+"1134": {
+"t": "图章：点按某处或拖出方框",
+"de": "Stempel: Stelle antippen oder Rahmen aufziehen"
+},
+"1135": {
+"t": "签名：点按某处或拖出方框",
+"de": "Unterschrift: Stelle antippen oder Rahmen aufziehen"
+},
+"1136": {
+"t": "签名字段：拖出方框",
+"de": "Unterschriftsfeld: Rahmen aufziehen"
+},
+"1137": {
+"t": "智能笔：在文本上 → 文本高亮，否则为手绘",
+"de": "Intelligenter Stift: über Text → Textmarkierung, sonst Freihand"
+},
+"1138": {
+"t": "标注框：从箭头尖端拖到文本框，或点按",
+"de": "Legende: von der Pfeilspitze zum Textkasten ziehen oder antippen"
+},
+"1139": {
+"t": "{1}：拖动框选或点按位置",
+"de": "{1}: Rahmen aufziehen oder Stelle antippen"
+},
+"1140": {
+"t": "{1}：点按位置",
+"de": "{1}: Stelle antippen"
+},
+"1141": {
+"t": "距离：拖动画线（比例 {1}）",
+"de": "Distanz: Linie ziehen (Maßstab {1})"
+},
+"1142": {
+"t": "{1}：点按各点，双击结束",
+"de": "{1}: Punkte antippen, Doppeltippen beendet"
+},
+"1143": {
+"t": "涂黑：划过文字，然后选择“涂黑”",
+"de": "Schwärzen: Text überstreichen, dann Redigieren wählen"
+},
+"1144": {
+"t": "词汇荧光笔：备注 = 单词的原形（法语）",
+"de": "Vokabel-Textmarker: Notiz = Grundform des Wortes (Französisch)"
+},
+"1145": {
+"t": "引文荧光笔：备注 = 高亮文字，保持原样",
+"de": "Zitat-Textmarker: Notiz = markierter Text, unverändert"
+},
+"1146": {
+"t": "短语荧光笔：备注 = 高亮文字，使用独立颜色",
+"de": "Redewendungs-Textmarker: Notiz = markierter Text, eigene Farbe"
+},
+"1147": {
+"t": "插入文字：点按位置后直接输入（卡片通过 ↖）",
+"de": "Text einfügen: Stelle antippen und direkt schreiben (Karte über ↖)"
+},
+"1148": {
+"t": "插入文字：点按位置",
+"de": "Text einfügen: Stelle antippen"
+},
+"1149": {
+"t": "直接插入文字：点按位置后开始输入——点按其他位置即保存",
+"de": "Text direkt einfügen: Stelle antippen und lostippen – woanders tippen speichert"
+},
+"1150": {
+"t": "隐藏答案：拖出方框，然后输入答案",
+"de": "Verdeckte Lösung: Kästchen aufziehen, dann Lösung eingeben"
+},
+"1151": {
+"t": "区域涂黑：拖出矩形——点按“应用”将永久涂黑",
+"de": "Bereichsredaktion: Rechteck aufziehen – ANWENDEN schwärzt endgültig"
+},
+"1152": {
+"t": "链接：拖出矩形，然后选择网站或页面",
+"de": "Link: Rechteck aufziehen, dann Website oder Seite wählen"
+},
+"1153": {
+"t": "附件：点按位置并选择文件",
+"de": "Anhang: Stelle antippen und Datei wählen"
+},
+"1154": {
+"t": "录音：点按位置",
+"de": "Audio aufnehmen: Stelle antippen"
+},
+"1155": {
+"t": "音频按钮：点按位置或拖动框选，然后选择音频",
+"de": "Audio-Button: Stelle antippen oder Rahmen aufziehen, dann Audio wählen"
+},
+"1156": {
+"t": "文本框：拖动框选或点按位置——点按文本框即可编辑",
+"de": "Textfeld: Rahmen aufziehen oder Stelle antippen – Feld antippen zum Bearbeiten"
+},
+"1157": {
+"t": "{1}已启用——再次点按可取消选择",
+"de": "{1} aktiv – nochmals antippen zum Abwählen"
+},
+"1158": {
+"t": "单行显示",
+"de": "Einzeilig anzeigen"
+},
+"1159": {
+"t": "双行显示",
+"de": "Zweizeilig anzeigen"
+},
+"1160": {
+"t": "自定义工具栏…",
+"de": "Werkzeugleisten anpassen …"
+},
+"1161": {
+"t": "注释已复制",
+"de": "Anmerkung kopiert"
+},
+"1162": {
+"t": "触控笔自动高亮/绘制",
+"de": "Stift markiert/zeichnet automatisch"
+},
+"1163": {
+"t": "触控笔滚动（通过工具栏选择工具）",
+"de": "Stift scrollt (Werkzeug über die Leiste wählen)"
+},
+"1164": {
+"t": "已保存到 PDF 中",
+"de": "In der PDF gespeichert"
+},
+"1165": {
+"t": "跟随系统",
+"de": "Wie das System"
+},
+"1166": {
+"t": "浅色",
+"de": "Hell"
+},
+"1167": {
+"t": "深色",
+"de": "Dunkel"
+},
+"1168": {
+"t": "护眼",
+"de": "Sepia"
+},
+"1169": {
+"t": "更改主题",
+"de": "Thema ändern"
+},
+"1170": {
+"t": "未找到应用",
+"de": "Keine App gefunden"
+},
+"1171": {
+"t": "触控笔：翻页",
+"de": "Stift: blättern"
+},
+"1172": {
+"t": "触控笔：高亮",
+"de": "Stift: markieren"
+},
+"1173": {
+"t": "触控笔下一笔选择文字",
+"de": "Nächster Stiftzug wählt Text aus"
+},
+"1174": {
+"t": "选择已结束",
+"de": "Auswählen beendet"
+},
+"1175": {
+"t": "未选择任何内容",
+"de": "Nichts ausgewählt"
+},
+"1176": {
+"t": "注释：{1}",
+"de": "Anmerkung: {1}"
+},
+"1177": {
+"t": "词组——只有单个单词会转换为原形。",
+"de": "Wortgruppe – nur einzelne Wörter werden in die Grundform gebracht."
+},
+"1178": {
+"t": "未找到原形",
+"de": "Keine Grundform gefunden"
+},
+"1179": {
+"t": "已删除 {1} 条注释",
+"de": "{1} Anmerkung(en) gelöscht"
+},
+"1180": {
+"t": "字号 {1} sp",
+"de": "Schrift {1} sp"
+},
+"1181": {
+"t": "已标记涂黑。永久生效：⋮ → 表单、签名、涂黑 → 应用",
+"de": "Schwärzung vorgemerkt. Endgültig: ⋮ → Formular, Unterschrift, Schwärzen → anwenden"
+},
+"1182": {
+"t": "立即应用",
+"de": "Jetzt anwenden"
+},
+"1183": {
+"t": "已擦除：{1}",
+"de": "Radiert: {1}"
+},
+"1184": {
+"t": "删除 {1} 条注释？",
+"de": "{1} Anmerkungen löschen?"
+},
+"1185": {
+"t": "涂黑",
+"de": "Redigieren"
+},
+"1186": {
+"t": "样式",
+"de": "Stil"
+},
+"1187": {
+"t": "替换文字",
+"de": "Ersatztext"
+},
+"1188": {
+"t": "编辑链接",
+"de": "Link bearbeiten"
+},
+"1189": {
+"t": "打开链接",
+"de": "Link öffnen"
+},
+"1190": {
+"t": "选择音频",
+"de": "Audio wählen"
+},
+"1191": {
+"t": "标题",
+"de": "Beschriftung"
+},
+"1192": {
+"t": "编辑日期",
+"de": "Datum bearbeiten"
+},
+"1193": {
+"t": "编辑答案",
+"de": "Lösung bearbeiten"
+},
+"1194": {
+"t": "编辑文字",
+"de": "Text bearbeiten"
+},
+"1195": {
+"t": "打开备注",
+"de": "Notiz öffnen"
+},
+"1196": {
+"t": "已复制 · 菜单 ⋮ → “粘贴注释”",
+"de": "Kopiert · Menü ⋮ → „Anmerkung einfügen“"
+},
+"1197": {
+"t": "位置",
+"de": "Position"
+},
+"1198": {
+"t": "上一条注释",
+"de": "Vorige Anmerkung"
+},
+"1199": {
+"t": "下一条注释",
+"de": "Nächste Anmerkung"
+},
+"1200": {
+"t": "朗读",
+"de": "Vorlesen"
+},
+"1201": {
+"t": "搜索",
+"de": "Suchen"
+},
+"1202": {
+"t": "翻译",
+"de": "Übersetzen"
+},
+"1203": {
+"t": "类型：{1}",
+"de": "Typ: {1}"
+},
+"1204": {
+"t": "句子",
+"de": "Satz"
+},
+"1205": {
+"t": "网页搜索",
+"de": "Websuche"
+},
+"1206": {
+"t": "复制高亮文字",
+"de": "Markierten Text kopieren"
+},
+"1207": {
+"t": "没有文字层——无法搜索。",
+"de": "Keine Textebene – Suche nicht möglich."
+},
+"1208": {
+"t": "没有可朗读的文字层。",
+"de": "Keine Textebene zum Vorlesen."
+},
+"1209": {
+"t": "无法朗读",
+"de": "Vorlesen nicht möglich"
+},
+"1210": {
+"t": "请在 Android 设置 → 无障碍 → 文字转语音输出中，为所选语言安装离线语音。",
+"de": "Unter Android-Einstellungen → Bedienungshilfen → Text-in-Sprache-Ausgabe eine lokale Stimme für die gewählte Sprache installieren."
+},
+"1211": {
+"t": "保存失败：{1}",
+"de": "Speichern fehlgeschlagen: {1}"
+},
+"1212": {
+"t": "为此需要先一次性处理 PDF 的文字——大型 PDF 需要几秒钟。",
+"de": "Dafür wird der Text der PDF einmalig vorbereitet – bei großen PDFs einige Sekunden."
+},
+"1213": {
+"t": "无法处理 PDF 的文字。",
+"de": "Der Text der PDF konnte nicht vorbereitet werden."
+},
+"1214": {
+"t": "正在准备阅读模式…",
+"de": "Lesemodus wird vorbereitet …"
+},
+"1215": {
+"t": "未找到浏览器",
+"de": "Kein Browser gefunden"
+},
+"1216": {
+"t": "将备注转换为原形",
+"de": "Notiz in Grundform umwandeln"
+},
+"1217": {
+"t": "将备注转换为高亮文字",
+"de": "Notiz in markierten Text umwandeln"
+},
+"1218": {
+"t": "页面（缩略图、编辑）",
+"de": "Seiten (Miniaturen, bearbeiten)"
+},
+"1219": {
+"t": "开/关阅读模式",
+"de": "Lesemodus ein/aus"
+},
+"1220": {
+"t": "为此页添加书签",
+"de": "Lesezeichen für diese Seite"
+},
+"1221": {
+"t": "书签、大纲、注释",
+"de": "Lesezeichen, Gliederung, Anmerkungen"
+},
+"1222": {
+"t": "页面滚动条",
+"de": "Seiten-Scrollleiste"
+},
+"1223": {
+"t": "拖动滚动 · 点按进入全屏",
+"de": "Ziehen zum Scrollen · Antippen für Vollbild"
+},
+"1224": {
+"t": "区域：{1}",
+"de": "Ausschnitt: {1}"
+},
+"1225": {
+"t": "取消选择工具",
+"de": "Werkzeug abwählen"
+},
+"1226": {
+"t": "{1}：样式",
+"de": "{1}: Stil"
+},
+"1227": {
+"t": "{1}：预设 {2}",
+"de": "{1}: Voreinstellung {2}"
+},
+"1228": {
+"t": "更换签名",
+"de": "Unterschrift wechseln"
+},
+"1229": {
+"t": "更换图章",
+"de": "Stempel wechseln"
+},
+"1230": {
+"t": "当前样式",
+"de": "Aktueller Stil"
+},
+"1231": {
+"t": "样式 – {1}",
+"de": "Stil – {1}"
+},
+"1232": {
+"t": "阅读模式（文字自动重排）",
+"de": "Lesemodus (Text fließt neu)"
+},
+"1233": {
+"t": "书签已移除",
+"de": "Lesezeichen entfernt"
+},
+"1234": {
+"t": "单行工具栏",
+"de": "Einzeilige Werkzeugleiste"
+},
+"1235": {
+"t": "双行工具栏",
+"de": "Zweizeilige Werkzeugleiste"
+},
+"1236": {
+"t": "编辑工具栏…",
+"de": "Werkzeugleisten bearbeiten …"
+},
+"1237": {
+"t": "从收藏中移除",
+"de": "Aus Favoriten entfernen"
+},
+"1238": {
+"t": "标签页",
+"de": "Registerkarten"
+},
+"1239": {
+"t": "添加标签页  +",
+"de": "Tab hinzufügen  +"
+},
+"1240": {
+"t": "长按并拖动以重新排序",
+"de": "Halten und ziehen, um neu anzuordnen"
+},
+"1241": {
+"t": "关闭标签页",
+"de": "Tab schließen"
+},
+"1242": {
+"t": "查看模式",
+"de": "Ansichtsmodus"
+},
+"1243": {
+"t": "单页",
+"de": "Einzeln"
+},
+"1244": {
+"t": "双页",
+"de": "Doppelt"
+},
+"1245": {
+"t": "阅读",
+"de": "Lesen"
+},
+"1246": {
+"t": "封面",
+"de": "Umschlag"
+},
+"1247": {
+"t": "垂直滚动",
+"de": "Vertikales Scrollen"
+},
+"1248": {
+"t": "颜色模式",
+"de": "Farbmodus"
+},
+"1249": {
+"t": "操作",
+"de": "Aktionen"
+},
+"1250": {
+"t": "更多显示设置…",
+"de": "Weitere Anzeigeeinstellungen …"
+},
+"1251": {
+"t": "原始",
+"de": "Original"
+},
+"1252": {
+"t": "适应",
+"de": "Angepasst"
+},
+"1253": {
+"t": "缩略图",
+"de": "Miniatur"
+},
+"1254": {
+"t": "百分比",
+"de": "Prozent"
+},
+"1255": {
+"t": "右侧",
+"de": "Rechts"
+},
+"1256": {
+"t": "底部",
+"de": "Unten"
+},
+"1257": {
+"t": "移动工具栏",
+"de": "Werkzeugleiste verschieben"
+},
+"1258": {
+"t": "反转顺序",
+"de": "Reihenfolge umkehren"
+},
+"1259": {
+"t": "手指：在偏移量 {1} 处长按——高亮",
+"de": "Finger: lange gedrückt bei Offset {1} – markieren"
+},
+"1260": {
+"t": "触摸：{1}{2} → {3}（x={4}，y={5}，压力 {6}）",
+"de": "Berührung: {1}{2} → {3} (x={4}, y={5}, Druck {6})"
+},
+"1261": {
+"t": " + 触控笔按键",
+"de": " + Stifttaste"
+},
+"1262": {
+"t": "触控笔：选中高亮工具时滚动（阅读模式）",
+"de": "Stift: mit ausgewählter Markierung scrollen (Lesemodus)"
+},
+"1263": {
+"t": "触控笔：笔画 {1}→{2}（{3} 次移动）",
+"de": "Stift: Strich {1}→{2} ({3} Bewegungen)"
+},
+"1264": {
+"t": "触控笔：已取消（系统）",
+"de": "Stift: abgebrochen (System)"
+},
+"1265": {
+"t": "触控笔橡皮擦",
+"de": "Stift-Radierer"
+},
+"1266": {
+"t": "鼠标",
+"de": "Maus"
+},
+"1267": {
+"t": "工具 {1}",
+"de": "Werkzeug {1}"
+},
+"1268": {
+"t": "搜索词",
+"de": "Suchbegriff"
+},
+"1269": {
+"t": "搜索选项",
+"de": "Suchoptionen"
+},
+"1270": {
+"t": "标记涂黑",
+"de": "REDAKTION MARKIEREN"
+},
+"1271": {
+"t": "区分大小写",
+"de": "Groß-/Kleinschreibung beachten"
+},
+"1272": {
+"t": "仅匹配整词",
+"de": "Nur ganze Wörter"
+},
+"1273": {
+"t": "匹配项 {1}",
+"de": "Treffer {1}"
+},
+"1274": {
+"t": "未找到结果",
+"de": "Keine Ergebnisse gefunden"
+},
+"1275": {
+"t": "找到 1 个结果",
+"de": "1 Ergebnis gefunden"
+},
+"1276": {
+"t": "找到 {1} 个结果",
+"de": "{1} Ergebnisse gefunden"
+},
+"1277": {
+"t": "已标记 {1} {2}待涂黑——点按“应用”将永久涂黑",
+"de": "{1} {2} zum Schwärzen vorgemerkt – ANWENDEN schwärzt endgültig"
+},
+"1278": {
+"t": "匹配项",
+"de": "Fundstelle"
+},
+"1279": {
+"t": "匹配项",
+"de": "Fundstellen"
+},
+"1280": {
+"t": "默认文件夹不可用——请选择位置。",
+"de": "Standardordner nicht verfügbar – bitte Ort wählen."
+},
+"1281": {
+"t": "无法保存在原 PDF 旁——请选择位置。",
+"de": "Neben der Original-PDF nicht möglich – bitte Ort wählen."
+},
+"1282": {
+"t": "文件夹“{1}”",
+"de": "Ordner „{1}“"
+},
+"1283": {
+"t": "固定文件夹（尚未选择）",
+"de": "fester Ordner (noch nicht gewählt)"
+},
+"1284": {
+"t": "原 PDF 旁",
+"de": "neben der Original-PDF"
+},
+"1285": {
+"t": "每次询问",
+"de": "wird abgefragt"
+},
+"1286": {
+"t": "没有扫描任何页面。",
+"de": "Keine Seiten gescannt."
+},
+"1287": {
+"t": "没有可用的相机应用。",
+"de": "Keine Kamera-App verfügbar."
+},
+"1288": {
+"t": "无法读取扫描的页面。",
+"de": "Die gescannten Seiten konnten nicht gelesen werden."
+},
+"1289": {
+"t": "请扫描{1}",
+"de": "Scannen Sie {1}"
+},
+"1290": {
+"t": "向左旋转",
+"de": "Links drehen"
+},
+"1291": {
+"t": "向右旋转",
+"de": "Rechts drehen"
+},
+"1292": {
+"t": "扫描的页面",
+"de": "Gescannte Seite"
+},
+"1293": {
+"t": "上一页",
+"de": "Vorige Seite"
+},
+"1294": {
+"t": "保存",
+"de": "SPEICHERN"
+},
+"1295": {
+"t": "已放弃所有扫描的页面。",
+"de": "Alle gescannten Seiten verworfen."
+},
+"1296": {
+"t": "已插入扫描的页面",
+"de": "Gescannte Seite eingefügt"
+},
+"1297": {
+"t": "已插入 {1} 个扫描的页面",
+"de": "{1} gescannte Seiten eingefügt"
+},
+"1298": {
+"t": "无法插入。",
+"de": "Einfügen nicht möglich."
+},
+"1299": {
+"t": "{1}（从第 {2} 页起）",
+"de": "{1} (ab Seite {2})"
+},
+"1300": {
+"t": "更改密码",
+"de": "Passwort ändern"
+},
+"1301": {
+"t": "移除密码",
+"de": "Passwort entfernen"
+},
+"1302": {
+"t": "创建受保护的副本",
+"de": "Geschützte Kopie erstellen"
+},
+"1303": {
+"t": "保护 PDF（设置密码）",
+"de": "PDF schützen (Passwort festlegen)"
+},
+"1304": {
+"t": "安全 PDF——此 PDF 受保护",
+"de": "Sicheres PDF – diese PDF ist geschützt"
+},
+"1305": {
+"t": "密码",
+"de": "Passwort"
+},
+"1306": {
+"t": "确认密码",
+"de": "Passwort bestätigen"
+},
+"1307": {
+"t": "之后只能使用此密码打开该 PDF（在其他程序中也一样）。采用 AES-256 加密。忘记的密码无法找回。",
+"de": "Die PDF lässt sich danach nur noch mit diesem Passwort öffnen (auch in anderen Programmen). Verschlüsselung AES-256. Ein vergessenes Passwort lässt sich nicht wiederherstellen."
+},
+"1308": {
+"t": "保护 PDF",
+"de": "PDF schützen"
+},
+"1309": {
+"t": "保护",
+"de": "Schützen"
+},
+"1310": {
+"t": "至少 4 个字符",
+"de": "Mindestens 4 Zeichen"
+},
+"1311": {
+"t": "两次输入的密码不一致",
+"de": "Passwörter stimmen nicht überein"
+},
+"1312": {
+"t": "密码已更改",
+"de": "Passwort geändert"
+},
+"1313": {
+"t": "PDF 已保护",
+"de": "PDF geschützt"
+},
+"1314": {
+"t": "PDF 已用密码保护（AES-256）。",
+"de": "PDF mit Passwort geschützt (AES-256)."
+},
+"1315": {
+"t": "无法保护。",
+"de": "Schützen nicht möglich."
+},
+"1316": {
+"t": "移除密码？",
+"de": "Passwort entfernen?"
+},
+"1317": {
+"t": "PDF 将不带密码保存，之后任何人都可以打开。",
+"de": "Die PDF wird ohne Passwort gespeichert und lässt sich dann von jedem öffnen."
+},
+"1318": {
+"t": "密码已移除",
+"de": "Passwort entfernt"
+},
+"1319": {
+"t": "密码已移除。",
+"de": "Passwort entfernt."
+},
+"1320": {
+"t": "无法移除。",
+"de": "Entfernen nicht möglich."
+},
+"1321": {
+"t": "密码错误",
+"de": "Falsches Passwort"
+},
+"1322": {
+"t": "受保护的 PDF",
+"de": "Geschützte PDF"
+},
+"1323": {
+"t": "“{1}”已设置密码保护。",
+"de": "„{1}“ ist mit einem Passwort geschützt."
+},
+"1324": {
+"t": "高亮",
+"de": "Markieren"
+},
+"1325": {
+"t": "下划线",
+"de": "Unterstreichen"
+},
+"1326": {
+"t": "删除线",
+"de": "Durchstreichen"
+},
+"1327": {
+"t": "波浪线",
+"de": "Wellenlinie"
+},
+"1328": {
+"t": "插入文字",
+"de": "Text einfügen"
+},
+"1329": {
+"t": "在文档中搜索",
+"de": "Im Dokument suchen"
+},
+"1330": {
+"t": "询问 AI",
+"de": "KI fragen"
+},
+"1331": {
+"t": "文字命令",
+"de": "Textbefehle"
+},
+"1332": {
+"t": "工具栏工具",
+"de": "Werkzeuge der Werkzeugleiste"
+},
+"1333": {
+"t": "选择菜单（页面视图）",
+"de": "Auswahlmenü Seitenansicht"
+},
+"1334": {
+"t": "选择菜单（阅读模式）",
+"de": "Auswahlmenü Lesemodus"
+},
+"1335": {
+"t": "扩展菜单（页面视图）",
+"de": "Erweitertes Menü Seitenansicht"
+},
+"1336": {
+"t": "扩展菜单（阅读模式）",
+"de": "Erweitertes Menü Lesemodus"
+},
+"1337": {
+"t": "恢复默认",
+"de": "Auf Standard zurücksetzen"
+},
+"1338": {
+"t": "放弃更改",
+"de": "Änderungen verwerfen"
+},
+"1339": {
+"t": "菜单按钮",
+"de": "Knöpfe des Menüs"
+},
+"1340": {
+"t": "这些命令会在点按选择菜单中的“⋮”后出现（已显示在选择菜单上方的命令不再重复）。长按并拖动：更改顺序、添加命令，或拖出以移除。",
+"de": "Diese Befehle erscheinen nach Tippen auf „⋮“ im Auswahlmenü (Befehle, die schon oben im Auswahlmenü stehen, nicht noch einmal). Halten und ziehen: Reihenfolge ändern, hinzufügen oder herausziehen zum Entfernen."
+},
+"1341": {
+"t": "长按并拖动：更改顺序、添加命令，或拖出以移除。前三项显示在“⋮”旁边的顶部。",
+"de": "Halten und ziehen: Reihenfolge ändern, hinzufügen oder herausziehen zum Entfernen. Die ersten drei stehen oben neben „⋮“."
+},
+"1342": {
+"t": "下划线",
+"de": "Unterstreichung"
+},
+"1343": {
+"t": "删除线",
+"de": "Durchstreichung"
+},
+"1344": {
+"t": "设置",
+"de": "Einstellungen"
+},
+"1345": {
+"t": "未找到设置项。",
+"de": "Keine Einstellung gefunden."
+},
+"1346": {
+"t": "已将 1 个现有的阅读模式版本移至该文件夹",
+"de": "1 vorhandene Lesemodus-Fassung in den Ordner verschoben"
+},
+"1347": {
+"t": "已将 {1} 个现有的阅读模式版本移至该文件夹",
+"de": "{1} vorhandene Lesemodus-Fassungen in den Ordner verschoben"
+},
+"1348": {
+"t": "没有历史记录。",
+"de": "Kein Verlauf vorhanden."
+},
+"1349": {
+"t": "已清除 {1} 个{2}的历史记录。",
+"de": "Verlauf von {1} {2} gelöscht."
+},
+"1350": {
+"t": "文档",
+"de": "Dokument"
+},
+"1351": {
+"t": "文档",
+"de": "Dokumenten"
+},
+"1352": {
+"t": "未设置",
+"de": "Nicht festgelegt"
+},
+"1353": {
+"t": "没有阅读模式数据",
+"de": "Keine Lesemodus-Daten vorhanden"
+},
+"1354": {
+"t": "已删除 1 个阅读模式版本",
+"de": "1 Lesemodus-Fassung gelöscht"
+},
+"1355": {
+"t": "已删除 {1} 个阅读模式版本",
+"de": "{1} Lesemodus-Fassungen gelöscht"
+},
+"1356": {
+"t": "阅读模式数据将重新存放在应用存储中",
+"de": "Lesemodus-Daten werden wieder im App-Speicher abgelegt"
+},
+"1357": {
+"t": "版本 {1}（{2}）· 离线工作（仅“翻译”、Wiktionary 和 AI 助手需要联网）· 可阅读 PDF 和 DjVu · 高亮是真正的 PDF 注释（Highlight/Underline/StrikeOut），备注 = 高亮文字，在其他 PDF 程序中也可见。高亮模式：手柄或划选。",
+"de": "Version {1} ({2}) · arbeitet offline (Internet nur für „Übersetzen“, Wiktionary und den KI-Assistenten) · liest PDF und DjVu · Markierungen sind echte PDF-Anmerkungen (Highlight/Underline/StrikeOut) mit Notiz = markierter Text und in anderen PDF-Programmen sichtbar. Markiermodus Anfasser oder Strich."
+},
+"1358": {
+"t": "已授权——从文件管理器使用“打开方式”时直接保存到该文件；可导出到“原 PDF 旁”。",
+"de": "Erteilt – „Öffnen mit“ aus dem Dateimanager speichert direkt in die Datei; Export „neben der Original-PDF“ möglich."
+},
+"1359": {
+"t": "未授权。如果通过“打开方式”打开 PDF，建议授权——否则可能需要确认一次该文件。",
+"de": "Nicht erteilt. Empfohlen, wenn PDFs über „Öffnen mit“ geöffnet werden – sonst muss die Datei ggf. einmal bestätigt werden."
+},
+"1360": {
+"t": "未选择文件夹",
+"de": "Kein Ordner gewählt"
+},
+"1361": {
+"t": "自定义：{1}",
+"de": "Eigene: {1}"
+},
+"1362": {
+"t": "创建、修改或删除自定义模板",
+"de": "Eigene Vorlagen erstellen, ändern oder löschen"
+},
+"1363": {
+"t": "1 个自定义模板",
+"de": "1 eigene Vorlage"
+},
+"1364": {
+"t": "{1} 个自定义模板",
+"de": "{1} eigene Vorlagen"
+},
+"1365": {
+"t": "✓ 已签名",
+"de": "✓ signiert"
+},
+"1366": {
+"t": "✍ 签名",
+"de": "✍ Unterschrift"
+},
+"1367": {
+"t": "列表（无选项）",
+"de": "Liste (keine Optionen)"
+},
+"1368": {
+"t": "下拉列表（无选项）",
+"de": "Dropdown (keine Optionen)"
+},
+"1369": {
+"t": "发送到 AI 应用（带提示词）",
+"de": "An KI-App senden (mit Auftrag)"
+},
+"1370": {
+"t": "发送到 AI 应用（不带提示词）",
+"de": "An KI-App senden (ohne Auftrag)"
+},
+"1371": {
+"t": "仅复制 AI 提示词",
+"de": "Nur KI-Auftrag kopieren"
+},
+"1372": {
+"t": "未设置提示词文本——设置 › 分享设置。",
+"de": "Kein Auftragstext festgelegt – Einstellungen › Einstellungen zum Teilen."
+},
+"1373": {
+"t": "AI 提示词",
+"de": "KI-Auftrag"
+},
+"1374": {
+"t": "AI 提示词已复制。",
+"de": "KI-Auftrag kopiert."
+},
+"1375": {
+"t": "暂无模板",
+"de": "Noch keine Vorlagen"
+},
+"1376": {
+"t": "1 个模板",
+"de": "1 Vorlage"
+},
+"1377": {
+"t": "{1} 个模板",
+"de": "{1} Vorlagen"
+},
+"1378": {
+"t": "无文字——该按钮不复制任何内容",
+"de": "Kein Text – der Knopf kopiert nichts"
+},
+"1379": {
+"t": "无文字——仅文件",
+"de": "Kein Text – nur die Datei"
+},
+"1380": {
+"t": "{1}（默认）",
+"de": "{1} (Standard)"
+},
+"1381": {
+"t": "留空 = 仅文件，不带文字",
+"de": "Leer lassen = nur die Datei, kein Text"
+},
+"1382": {
+"t": "复制到剪贴板的文字",
+"de": "Text, der in die Zwischenablage kopiert wird"
+},
+"1383": {
+"t": "新 AI 对话的文字（留空 = 无文字）",
+"de": "Text für den neuen KI-Chat (leer = kein Text)"
+},
+"1384": {
+"t": "点按“{1}”时，仅复制到剪贴板——不会打开任何应用。",
+"de": "Wird beim Tippen auf „{1}“ nur in die Zwischenablage kopiert – es öffnet sich keine App."
+},
+"1385": {
+"t": "点按“{1}”时，会填入新对话的输入框（同时保留在剪贴板中）。",
+"de": "Wird beim Tippen auf „{1}“ in das Eingabefeld des neuen Chats übertragen (und liegt zusätzlich in der Zwischenablage)."
+},
+"1386": {
+"t": "选择模板…",
+"de": "Vorlage wählen …"
+},
+"1387": {
+"t": "另存为模板…",
+"de": "Als Vorlage speichern …"
+},
+"1388": {
+"t": "“{1}”的文字",
+"de": "Text für „{1}“"
+},
+"1389": {
+"t": "选择模板",
+"de": "Vorlage wählen"
+},
+"1390": {
+"t": "暂无模板。请输入文字并点按“另存为模板…”。",
+"de": "Noch keine Vorlagen. Text eingeben und „Als Vorlage speichern …“ tippen."
+},
+"1391": {
+"t": "管理…",
+"de": "Verwalten …"
+},
+"1392": {
+"t": "文字为空——没有可保存的内容。",
+"de": "Leerer Text – nichts zu speichern."
+},
+"1393": {
+"t": "另存为模板",
+"de": "Als Vorlage speichern"
+},
+"1394": {
+"t": "模板名称（同名将替换旧模板）：",
+"de": "Name der Vorlage (gleicher Name ersetzt die alte Vorlage):"
+},
+"1395": {
+"t": "此名称属于内置模板。",
+"de": "Dieser Name gehört zu einer mitgelieferten Vorlage."
+},
+"1396": {
+"t": "模板“{1}”已保存。",
+"de": "Vorlage „{1}“ gespeichert."
+},
+"1397": {
+"t": "“仅复制 AI 提示词”的模板",
+"de": "Vorlagen für „Nur KI-Auftrag kopieren“"
+},
+"1398": {
+"t": "模板",
+"de": "Vorlagen"
+},
+"1399": {
+"t": "暂无模板。",
+"de": "Noch keine Vorlagen."
+},
+"1400": {
+"t": "（无文字）",
+"de": "(kein Text)"
+},
+"1401": {
+"t": "模板文字",
+"de": "Text der Vorlage"
+},
+"1402": {
+"t": "继续…",
+"de": "Weiter …"
+},
+"1403": {
+"t": "自由",
+"de": "Frei"
+},
+"1404": {
+"t": "这些页面中没有嵌入的图片。",
+"de": "Auf diesen Seiten sind keine eingebetteten Bilder."
+},
+"1405": {
+"t": "自由形状",
+"de": "Freiform"
+},
+"1406": {
+"t": "截图",
+"de": "Ausschnitt"
+},
+"1407": {
+"t": "拖出框选该区域",
+"de": "Rahmen um den Bereich aufziehen"
+},
+"1408": {
+"t": "绘制该区域的轮廓",
+"de": "Umriss um den Bereich zeichnen"
+},
+"1409": {
+"t": "点按带轮廓的图片。",
+"de": "Ein umrandetes Bild antippen."
+},
+"1410": {
+"t": "无法读取该图片。",
+"de": "Das Bild konnte nicht gelesen werden."
+},
+"1411": {
+"t": "无法保存。",
+"de": "Speichern nicht möglich."
+},
+"1412": {
+"t": "已保存 {1}：Pictures/PDF Reader（{2}×{3}）",
+"de": "{1} gespeichert: Bilder/PDF Reader ({2}×{3})"
+},
+"1413": {
+"t": "分享图片",
+"de": "Bild teilen"
+},
+"1414": {
+"t": "无输出流",
+"de": "kein Ausgabestrom"
+},
+"1415": {
+"t": "答案",
+"de": "Lösung"
+},
+"1416": {
+"t": "编辑隐藏答案",
+"de": "Verdeckte Lösung bearbeiten"
+},
+"1417": {
+"t": "（未保存答案）",
+"de": "(keine Lösung hinterlegt)"
+},
+"1419": {
+"t": "未选择文字。",
+"de": "Kein Text ausgewählt."
+},
+"1420": {
+"t": "未找到浏览器。",
+"de": "Kein Browser gefunden."
+},
+"1421": {
+"t": "AI 提示词",
+"de": "KI-Auftrag"
+},
+"1422": {
+"t": "已传递给 {1}。",
+"de": "An {1} übergeben."
+},
+"1423": {
+"t": "未找到 {1} 应用——请在分享菜单中选择。",
+"de": "{1}-App nicht gefunden – bitte im Teilen-Menü wählen."
+},
+"1424": {
+"t": " 文字已在剪贴板中。",
+"de": " Der Text liegt in der Zwischenablage."
+},
+"1425": {
+"t": "没有已安装的应用可接收高亮文字。",
+"de": "Keine App installiert, die markierten Text annimmt."
+},
+"1426": {
+"t": "未选择应用（可用 {1} 个）",
+"de": "Keine App ausgewählt ({1} verfügbar)"
+},
+"1427": {
+"t": "{1}无法打开该文字。",
+"de": "{1} konnte den Text nicht öffnen."
+},
+"1428": {
+"t": "选择要显示在选择菜单（⋮）中的应用。高亮文字会传递给该应用并在其中打开。",
+"de": "Wähle Apps aus, die im Auswahlmenü (⋮) angezeigt werden. Der markierte Text wird an die App übergeben und dort geöffnet."
+},
+"1429": {
+"t": "管理应用",
+"de": "Apps verwalten"
+},
+"1430": {
+"t": "直接在页面上书写",
+"de": "Direkt auf der Seite schreiben"
+},
+"1431": {
+"t": "取消",
+"de": "ABBRECHEN"
+},
+"1432": {
+"t": "颜色——调色板、收藏、最近使用的颜色，或带十六进制输入的色轮",
+"de": "Farbe – Palette, Favoriten, zuletzt benutzte Farben oder Farbkreis mit Hex-Eingabe"
+},
+"1433": {
+"t": "边框颜色——线条或边框的颜色",
+"de": "Randfarbe – Farbe der Linie bzw. des Rahmens"
+},
+"1434": {
+"t": "不透明度（%）——点按数值即可输入",
+"de": "Deckkraft in % – der Wert lässt sich antippen und eintippen"
+},
+"1435": {
+"t": "线宽——线条粗细（pt）",
+"de": "Strich – Linienstärke in pt"
+},
+"1436": {
+"t": "压感——笔画粗细随触控笔压力变化",
+"de": "Druck – die Strichbreite folgt dem Druck des Stifts"
+},
+"1437": {
+"t": "填充颜色——内部区域（也可选“无颜色”）",
+"de": "Füllfarbe – Fläche innen (auch „keine Farbe“)"
+},
+"1438": {
+"t": "线条样式——实线、虚线或云朵边缘",
+"de": "Strichstil – durchgezogen, gestrichelt oder Wolkenrand"
+},
+"1439": {
+"t": "线条样式——实线或虚线",
+"de": "Strichstil – durchgezogen oder gestrichelt"
+},
+"1440": {
+"t": "线条起点和终点——无、开放或闭合箭头、反向箭头、横线、圆形、菱形、方形、斜线",
+"de": "Linienanfang und Linienende – ohne, offener oder geschlossener Pfeil, umgekehrter Pfeil, Querstrich, Kreis, Raute, Quadrat, Schrägstrich"
+},
+"1441": {
+"t": "预设——底部工具栏中保存的四种样式；点按即可切换，每次样式更改都会保存到当前预设",
+"de": "Voreinstellungen – vier gespeicherte Stile in der unteren Leiste; Antippen wechselt, jede Stiländerung wird in der aktiven Voreinstellung gespeichert"
+},
+"1442": {
+"t": "文字颜色（Aa）",
+"de": "Textfarbe (Aa)"
+},
+"1443": {
+"t": "文本框背景颜色（也可选“无颜色”）",
+"de": "Hintergrundfarbe des Kastens (auch „keine Farbe“)"
+},
+"1444": {
+"t": "文字大小（pt）",
+"de": "Textgröße in pt"
+},
+"1445": {
+"t": "字体——无衬线、衬线、等宽或自定义字体（TTF/OTF）",
+"de": "Schriftart – Sans, Serif, Mono oder eigene Schrift (TTF/OTF)"
+},
+"1446": {
+"t": "对齐——左、中、右，以及上、中、下",
+"de": "Ausrichtung – links, Mitte, rechts sowie oben, Mitte, unten"
+},
+"1447": {
+"t": "扩展文字格式——粗体、斜体、下划线",
+"de": "Erweitertes Textformat – fett, kursiv, unterstrichen"
+},
+"1448": {
+"t": "打开样式：长按工具栏中的图标，或在注释的快捷菜单中点按“样式”。",
+"de": "Stil öffnen: lange auf das Symbol in der Leiste drücken oder im Schnellmenü der Anmerkung auf „Stil“ tippen."
+},
+"1449": {
+"t": " （边框）",
+"de": " (Rahmen)"
+},
+"1450": {
+"t": " （默认：黄色、青色、绿色、红色）",
+"de": " (Standard: Gelb, Türkis, Grün, Rot)"
+},
+"1451": {
+"t": "字段名称和选项——创建时设置；之后可通过字段的快捷菜单更改",
+"de": "Name des Feldes und Optionen – beim Anlegen; später über das Schnellmenü des Feldes änderbar"
+},
+"1452": {
+"t": "为文字添加彩色底色——就像纸上的荧光笔。",
+"de": "Hinterlegt Text farbig – wie ein Leuchtstift auf Papier."
+},
+"1453": {
+"t": "用触控笔划过文字（用手指：长按并拖动）。在阅读模式和页面视图中均可使用，并会跟随字符，即使是两端对齐的文字。点按高亮会打开其菜单（复制、朗读、搜索、备注、类型、删除…）。",
+"de": "Mit dem Stift über den Text ziehen (mit dem Finger: lange drücken und ziehen). Funktioniert im Lesemodus und in der Seitenansicht und folgt den Zeichen, auch im Blocksatz. Eine Markierung antippen öffnet ihr Menü (Kopieren, Vorlesen, Suchen, Notiz, Typ, Löschen …)."
+},
+"1454": {
+"t": "拖动所选高亮首尾的手柄可放大或缩小高亮。",
+"de": "Anfasser an Anfang und Ende einer gewählten Markierung vergrößern oder verkleinern sie."
+},
+"1455": {
+"t": "词汇荧光笔（法语）：高亮的备注为单词的原形（例如“frugaux”→“frugal”）。",
+"de": "Textmarker für Vokabeln (Französisch): Die Notiz der Markierung ist die Grundform des Wortes (z. B. „frugaux“ → „frugal“)."
+},
+"1456": {
+"t": "像荧光笔一样划过单词或短语。原形会自动保存为备注——也可选择在 Wiktionary 在线查询。",
+"de": "Wie den Textmarker über ein Wort oder eine Wendung ziehen. Die Grundform wird automatisch als Notiz gespeichert – auf Wunsch online im Wiktionary nachgeschlagen."
+},
+"1457": {
+"t": "颜色——固定（默认黄色）；只能在设置 › 注释 ›“语言学习荧光笔（词汇、引文、短语）”中更改",
+"de": "Farbe – fest (Standard Gelb); änderbar nur unter Einstellungen › Anmerkungen › „Sprachlern-Textmarker (Vokabel, Zitat, Redewendung)“"
+},
+"1458": {
+"t": "在线查询原形——也在同一处开启或关闭",
+"de": "Grundform online nachschlagen – ebenda ein- oder ausschalten"
+},
+"1459": {
+"t": "在高亮菜单中选择“将备注转换为高亮文字”，可将其变为引文高亮。",
+"de": "„Notiz in markierten Text umwandeln“ im Menü einer Markierung macht daraus eine Zitat-Markierung."
+},
+"1460": {
+"t": "将高亮文字原样写入备注的荧光笔。",
+"de": "Textmarker, der den markierten Text unverändert in die Notiz schreibt."
+},
+"1461": {
+"t": "像荧光笔一样划过文字；文字会原样保存为备注。",
+"de": "Wie den Textmarker über den Text ziehen; der Text wird unverändert als Notiz gespeichert."
+},
+"1462": {
+"t": "颜色——固定（默认橙色）；只能在设置 › 注释 ›“语言学习荧光笔（词汇、引文、短语）”中更改",
+"de": "Farbe – fest (Standard Orange); änderbar nur unter Einstellungen › Anmerkungen › „Sprachlern-Textmarker (Vokabel, Zitat, Redewendung)“"
+},
+"1463": {
+"t": "在高亮菜单中选择“将备注转换为原形”，可将其变为词汇高亮。",
+"de": "„Notiz in Grundform umwandeln“ im Menü einer Markierung macht daraus eine Vokabel-Markierung."
+},
+"1464": {
+"t": "短语荧光笔：与引文荧光笔一样，备注为原样的高亮文字；独立的颜色用于区分短语和单个单词。",
+"de": "Textmarker für Redewendungen: Die Notiz ist – wie beim Zitat-Textmarker – der markierte Text, unverändert; die eigene Farbe unterscheidet Redewendungen von einzelnen Wörtern."
+},
+"1465": {
+"t": "像荧光笔一样划过短语；文字会原样保存为备注。",
+"de": "Wie den Textmarker über die Redewendung ziehen; der Text wird unverändert als Notiz gespeichert."
+},
+"1466": {
+"t": "颜色——固定（默认浅蓝色）；只能在设置 › 注释 ›“语言学习荧光笔（词汇、引文、短语）”中更改",
+"de": "Farbe – fest (Standard Hellblau); änderbar nur unter Einstellungen › Anmerkungen › „Sprachlern-Textmarker (Vokabel, Zitat, Redewendung)“"
+},
+"1467": {
+"t": "为文字添加下划线。",
+"de": "Unterstreicht Text."
+},
+"1468": {
+"t": "用触控笔划过文字——在阅读模式和页面视图中均可。",
+"de": "Mit dem Stift über den Text ziehen – im Lesemodus und in der Seitenansicht."
+},
+"1469": {
+"t": "高亮的类型（荧光笔、下划线、删除线、波浪线）可在其样式面板中更改。",
+"de": "Den Typ einer Markierung (Textmarker, Unterstreichen, Durchstreichen, Wellenlinie) ändert ihr Stil-Blatt."
+},
+"1470": {
+"t": "为文字添加删除线。",
+"de": "Streicht Text durch."
+},
+"1471": {
+"t": "高亮的类型可在其样式面板中更改。",
+"de": "Den Typ einer Markierung ändert ihr Stil-Blatt."
+},
+"1472": {
+"t": "在文字下方添加波浪线——例如用于标记错误或疑问。",
+"de": "Setzt eine Wellenlinie unter Text – z. B. für Fehler oder Fragen."
+},
+"1473": {
+"t": "也适用于没有文字层的扫描件的荧光笔。",
+"de": "Textmarker, der auch auf Scans ohne Textebene funktioniert."
+},
+"1474": {
+"t": "在页面视图中划过该行。如果有文字层，则高亮文字；否则该工具会高亮笔画下方行内的深色条带（图像分析）。",
+"de": "In der Seitenansicht über die Zeile ziehen. Gibt es eine Textebene, wird der Text markiert; sonst markiert das Werkzeug den dunklen Zeilenstreifen unter dem Strich (Bildanalyse)."
+},
+"1475": {
+"t": "钢笔与荧光笔二合一：划过文字的笔画会变为文字高亮，在其他位置则保持为手绘笔画。",
+"de": "Stift und Textmarker in einem: Ein Strich über Text wird zur Textmarkierung, anderswo bleibt er ein Freihandstrich."
+},
+"1476": {
+"t": "在页面视图中直接书写或划过文字——由工具自动判断。",
+"de": "In der Seitenansicht einfach schreiben bzw. über Text streichen – das Werkzeug entscheidet selbst."
+},
+"1477": {
+"t": "“墨迹”标签页：{1}；{2}；不透明度；压感；预设",
+"de": "Reiter TINTE: {1}; {2}; Deckkraft; Druck; Voreinstellungen"
+},
+"1478": {
+"t": "“文字高亮”标签页：类型（荧光笔、下划线、删除线、波浪线）、颜色、不透明度",
+"de": "Reiter TEXTMARKIERUNG: Typ (Textmarker, Unterstreichen, Durchstreichen, Wellenlinie), Farbe, Deckkraft"
+},
+"1479": {
+"t": "手写和绘画。",
+"de": "Freihand schreiben und zeichnen."
+},
+"1480": {
+"t": "在页面视图中用触控笔书写；手指用于滚动（启用“用手指绘制”设置后，手指也可绘制，此时用两根手指滚动）。短时间内连续的笔画会合并为一条注释。",
+"de": "In der Seitenansicht mit dem Stift schreiben; der Finger scrollt (mit der Einstellung „Mit dem Finger zeichnen“ zeichnet auch der Finger, gescrollt wird dann mit zwei Fingern). Kurz aufeinanderfolgende Striche werden zu einer Anmerkung zusammengefasst."
+},
+"1481": {
+"t": " （默认：红色、绿色、蓝色、黑色）",
+"de": " (Standard: Rot, Grün, Blau, Schwarz)"
+},
+"1482": {
+"t": "宽的半透明手绘笔画——像荧光笔，但与文字无关（例如用于图片或扫描件）。",
+"de": "Breiter, halbtransparenter Freihandstrich – wie ein Leuchtstift, aber unabhängig vom Text (z. B. für Bilder oder Scans)."
+},
+"1483": {
+"t": "在页面视图中涂画所需位置。",
+"de": "In der Seitenansicht über die gewünschte Stelle malen."
+},
+"1484": {
+"t": "划过注释即可将其删除。",
+"de": "Löscht Anmerkungen durch Überfahren."
+},
+"1485": {
+"t": "划过手绘笔画、形状或高亮——在阅读模式（高亮）中也可使用。一次擦除操作算作一步撤销。",
+"de": "Über Freihandstriche, Formen oder Markierungen fahren – auch im Lesemodus (Markierungen). Ein Radiervorgang ist ein Rückgängig-Schritt."
+},
+"1486": {
+"t": "线宽——橡皮擦圆圈的大小",
+"de": "Strich – Größe des Radierkreises"
+},
+"1487": {
+"t": "仅擦除墨迹——保护高亮和形状",
+"de": "Nur Tinte löschen – schützt Markierungen und Formen"
+},
+"1488": {
+"t": "墨迹擦除模式——像素（仅划过的部分）或笔画（整条笔画）",
+"de": "Tintenradiermodus – Pixel (nur die überfahrenen Teile) oder Strich (ganze Striche)"
+},
+"1489": {
+"t": "预设——四种橡皮擦大小",
+"de": "Voreinstellungen – vier Radierergrößen"
+},
+"1490": {
+"t": "根据设置，按住按键时触控笔也会擦除（设置 › 触控笔 ›“按住触控笔按键”）。",
+"de": "Je nach Einstellung radiert der Stift auch mit gedrückter Taste (Einstellungen › Stift › „Stifttaste gedrückt halten“)."
+},
+"1491": {
+"t": "绘制矩形。",
+"de": "Zeichnet ein Rechteck."
+},
+"1492": {
+"t": "在页面视图中沿对角线拖动。之后可移动、调整大小或添加批注。",
+"de": "In der Seitenansicht diagonal aufziehen. Danach verschieben, in der Größe ändern oder kommentieren."
+},
+"1493": {
+"t": "隐藏答案：一个彩色方框，只有点按时才显示保存的答案——无需键盘，也无需新窗口。",
+"de": "Verdeckte Lösung: ein farbiges Kästchen, das die hinterlegte Lösung erst beim Antippen zeigt – ohne Tastatur und ohne neues Fenster."
+},
+"1494": {
+"t": "拖出方框并输入答案。之后只需点按方框；点按其他位置、翻页或返回会再次隐藏答案。答案卡片中的铅笔图标可打开“编辑答案”。",
+"de": "Kästchen aufziehen und die Lösung eingeben. Später genügt ein Tipp auf das Kästchen; Tippen daneben, Blättern oder Zurück schließt die Lösung wieder. Der Stift in der Lösungskarte öffnet „Lösung bearbeiten“."
+},
+"1495": {
+"t": "颜色——方框的边框和填充",
+"de": "Farbe – Rand und Fläche des Kästchens"
+},
+"1496": {
+"t": "在 PDF 中，隐藏答案是带备注的矩形（主题为“Spoiler”）；其他程序会将答案显示为备注。",
+"de": "In der PDF ist die verdeckte Lösung ein Rechteck mit Notiz (Betreff „Spoiler“); andere Programme zeigen die Lösung als Notiz."
+},
+"1497": {
+"t": "绘制椭圆或圆形。",
+"de": "Zeichnet eine Ellipse oder einen Kreis."
+},
+"1498": {
+"t": "在页面视图中拖动绘制；之后可移动或调整大小。",
+"de": "In der Seitenansicht aufziehen; danach verschieben oder in der Größe ändern."
+},
+"1499": {
+"t": "绘制直线。",
+"de": "Zeichnet eine gerade Linie."
+},
+"1500": {
+"t": "在页面视图中从起点拖到终点。启用“智能吸附”后，会按 15° 步进吸附。",
+"de": "In der Seitenansicht vom Anfang zum Ende ziehen. Mit „Intelligentes Einrasten“ rastet sie in 15°-Schritten ein."
+},
+"1501": {
+"t": "绘制箭头。",
+"de": "Zeichnet einen Pfeil."
+},
+"1502": {
+"t": "在页面视图中从起点拖到箭头尖端；启用“智能吸附”后，会按 15° 步进吸附。",
+"de": "In der Seitenansicht vom Anfang zur Spitze ziehen; rastet mit „Intelligentes Einrasten“ in 15°-Schritten ein."
+},
+"1503": {
+"t": "绘制闭合多边形。",
+"de": "Zeichnet eine geschlossene Vieleckform."
+},
+"1504": {
+"t": "逐点点按。此时工具栏显示“完成 | ↶ ↷”：↶ 撤销最后一个点，↷ 恢复该点。点按“完成”、双击或点按第一个点即可闭合形状。",
+"de": "Punkt für Punkt antippen. Die Leiste zeigt dabei „FERTIG | ↶ ↷“: ↶ nimmt den letzten Punkt zurück, ↷ stellt ihn wieder her. FERTIG, Doppeltippen oder Antippen des ersten Punkts schließt die Form."
+},
+"1505": {
+"t": "绘制由多段组成的开放折线。",
+"de": "Zeichnet einen offenen Linienzug aus mehreren Abschnitten."
+},
+"1506": {
+"t": "逐点点按；点按“完成”或双击结束。↶ 撤销最后一个点。",
+"de": "Punkt für Punkt antippen; FERTIG oder Doppeltippen beendet. ↶ nimmt den letzten Punkt zurück."
+},
+"1507": {
+"t": "用于突出显示区域的云朵形状（例如图纸中的修改处）。",
+"de": "Wolkenform zum Hervorheben eines Bereichs (z. B. Korrekturen in Plänen)."
+},
+"1508": {
+"t": "围绕该区域逐点点按；点按“完成”或双击可闭合云朵。",
+"de": "Punkt für Punkt um den Bereich antippen; FERTIG oder Doppeltippen schließt die Wolke."
+},
+"1509": {
+"t": "带边框的文本框。",
+"de": "Text in einem Kasten mit Rahmen."
+},
+"1510": {
+"t": "拖动框选或点按位置，然后在卡片中输入文字（卡片中的 ↙：继续直接在页面上书写）。文本框会随文字扩大。",
+"de": "Rahmen aufziehen oder Stelle antippen, dann den Text in der Karte eingeben (↙ in der Karte: direkt auf der Seite weiterschreiben). Der Kasten wächst mit dem Text."
+},
+"1511": {
+"t": "标注框：带引线和箭头的文本框，箭头指向某个位置。",
+"de": "Legende: Textkasten mit Hinweislinie und Pfeil, der auf eine Stelle zeigt."
+},
+"1512": {
+"t": "从箭头尖端拖到文本框（或点按）并输入文字。之后可移动箭头尖端和折点。",
+"de": "Von der Pfeilspitze zum Textkasten ziehen (oder antippen) und den Text eingeben. Pfeilspitze und Knick lassen sich danach verschieben."
+},
+"1513": {
+"t": "便签：页面上的小图标，背后附有一条评论。",
+"de": "Haftnotiz: kleines Symbol auf der Seite mit einem Kommentar dahinter."
+},
+"1514": {
+"t": "点按位置并输入评论。点按图标可查看或编辑备注。",
+"de": "Stelle antippen und den Kommentar eingeben. Antippen des Symbols zeigt bzw. bearbeitet die Notiz."
+},
+"1515": {
+"t": "图标——评论、备注、帮助、插入、钥匙、段落、新段落、星形、对勾、叉号、圆形、箭头",
+"de": "Symbol – Kommentar, Notiz, Hilfe, Einfügen, Schlüssel, Absatz, Neuer Absatz, Stern, Häkchen, Kreuz, Kreis, Pfeil"
+},
+"1516": {
+"t": "插入符（^）：标记文字中需要补充内容的位置；要补充的文字作为评论附在旁边。",
+"de": "Einfügezeichen (^): markiert eine Stelle im Text, an der etwas ergänzt werden soll; der zu ergänzende Text steht als Kommentar dabei."
+},
+"1517": {
+"t": "在页面视图中点按两个字符之间——符号会吸附到文字位置——然后输入要插入的文字。",
+"de": "In der Seitenansicht zwischen zwei Buchstaben antippen – das Zeichen rastet an der Textstelle ein – und den einzufügenden Text eingeben."
+},
+"1518": {
+"t": "选择菜单中的“替换”将删除线和带新文字的插入符组合在一起。",
+"de": "„Ersetzen“ im Auswahlmenü kombiniert Durchstreichen und Einfügezeichen mit neuem Text."
+},
+"1519": {
+"t": "在页面上书写不带边框的自由文本。",
+"de": "Freitext ohne Rahmen auf die Seite schreiben."
+},
+"1520": {
+"t": "点按位置（或拖动框选）并在卡片中输入文字。卡片左下角的 ↙ 改为直接在页面上书写并记住此模式；文字旁的 ↖ 切换回卡片。",
+"de": "Stelle antippen (oder Rahmen aufziehen) und den Text in der Karte eingeben. ↙ unten links in der Karte schreibt stattdessen direkt auf der Seite und merkt sich diesen Modus; ↖ neben dem Text wechselt zurück zur Karte."
+},
+"1521": {
+"t": "直接在页面上书写文字——也可在设置 › 注释中设置",
+"de": "Text direkt auf der Seite schreiben – auch unter Einstellungen › Anmerkungen"
+},
+"1522": {
+"t": "与“插入文字”类似，但始终直接在页面上书写——没有输入卡片。",
+"de": "Wie „Text einfügen“, aber immer direkt auf der Seite – ohne Eingabekarte."
+},
+"1523": {
+"t": "点按位置后开始输入；字体、大小和颜色与页面上一致。点按其他位置、返回或切换工具即保存；空文字会被丢弃。文字旁的 ↖ 会为该文字打开卡片。",
+"de": "Stelle antippen und lostippen; Schrift, Größe und Farbe sind wie auf der Seite. Woanders tippen, Zurück oder ein Werkzeugwechsel speichert; ein leerer Text wird verworfen. ↖ neben dem Text öffnet für diesen Text die Karte."
+},
+"1524": {
+"t": "“插入文字”已记住的模式不受此影响。",
+"de": "Der gemerkte Modus von „Text einfügen“ bleibt davon unberührt."
+},
+"1525": {
+"t": "字符间距固定的单行文字——用于方格字段（梳状字段），如邮政编码或客户编号。",
+"de": "Einzeiliger Text mit festem Zeichenabstand – für Kästchenfelder (Kammfelder) wie Postleitzahl oder Kundennummer."
+},
+"1526": {
+"t": "点按位置并输入文字；字段会随文字扩大。调整间距，使每个字符各占一个方格。",
+"de": "Stelle antippen und den Text eingeben; das Feld wächst mit dem Text. Den Abstand so einstellen, dass jedes Zeichen in einem Kästchen steht."
+},
+"1527": {
+"t": "字符间距（pt）",
+"de": "Zeichenabstand in pt"
+},
+"1528": {
+"t": "通过日历插入日期。",
+"de": "Setzt ein Datum per Kalender."
+},
+"1529": {
+"t": "点按位置并在日历中选择日期（确定）。快捷菜单中的“编辑日期”可再次打开日历。",
+"de": "Stelle antippen und das Datum im Kalender wählen (OK). „Datum bearbeiten“ im Schnellmenü öffnet den Kalender erneut."
+},
+"1530": {
+"t": "日期格式——例如 16.11.2026、2026年11月16日、2026-11-16（更改后会重写日期）",
+"de": "Datumsformat – z. B. 16.11.2026, 16. November 2026, 2026-11-16 (Wechsel schreibt das Datum neu)"
+},
+"1531": {
+"t": "放置对勾 ✓——用于填写表单。",
+"de": "Setzt ein Häkchen ✓ – zum Ausfüllen von Formularen."
+},
+"1532": {
+"t": "点按位置——也可用手指。",
+"de": "Stelle antippen – auch mit dem Finger."
+},
+"1533": {
+"t": "放置叉号 ✗——用于填写表单。",
+"de": "Setzt ein Kreuz ✗ – zum Ausfüllen von Formularen."
+},
+"1534": {
+"t": "放置圆点 ●——用于填写表单。",
+"de": "Setzt einen Punkt ● – zum Ausfüllen von Formularen."
+},
+"1535": {
+"t": "将您文件中的图片插入页面。",
+"de": "Fügt ein Bild aus deinen Dateien auf der Seite ein."
+},
+"1536": {
+"t": "点按位置或拖动框选，然后选择图片。之后可移动，并在角上按比例缩放。",
+"de": "Stelle antippen oder Rahmen aufziehen und ein Bild wählen. Danach verschieben und an den Ecken proportional skalieren."
+},
+"1537": {
+"t": "放置图章，如“已批准”、“机密”、“草稿”、“已拒绝”或“在此签名”——或自定义图章。",
+"de": "Setzt einen Stempel wie GENEHMIGT, VERTRAULICH, ENTWURF, ABGELEHNT oder HIER UNTERSCHREIBEN – oder einen eigenen."
+},
+"1538": {
+"t": "点按位置或拖动框选。在“图章”页面的“标准”或“自定义”下选择；“+”可创建自定义图章（文字、日期、时间、形状、颜色）。",
+"de": "Stelle antippen oder Rahmen aufziehen. Auf der Seite „Stempel“ unter STANDARD oder BENUTZERDEFINIERT wählen; „+“ legt einen eigenen Stempel an (Text, Datum, Zeit, Form, Farbe)."
+},
+"1539": {
+"t": "放置您的手写签名（仅为外观，不是数字证书签名）。",
+"de": "Setzt deine handschriftliche Unterschrift (optisch, keine digitale Zertifikatssignatur)."
+},
+"1540": {
+"t": "点按位置或拖动框选，然后选择已保存的签名——或选择“创建”：绘制、输入或使用图片，也可选择保存。“管理”可删除已保存的签名。",
+"de": "Stelle antippen oder Rahmen aufziehen und eine gespeicherte Unterschrift wählen – oder „Erstellen“: zeichnen, tippen oder als Bild, auf Wunsch speichern. „Verwalten“ löscht gespeicherte Unterschriften."
+},
+"1541": {
+"t": "创建空白签名字段（表单字段）。之后点按该字段即可放入签名。",
+"de": "Legt ein leeres Unterschriftsfeld (Formularfeld) an. Antippen des Feldes setzt später eine Unterschrift ein."
+},
+"1542": {
+"t": "在页面视图中拖出一个框。",
+"de": "In der Seitenansicht einen Rahmen aufziehen."
+},
+"1543": {
+"t": "文字涂黑：从 PDF 中永久删除文字。",
+"de": "Textschwärzung: entfernt Text dauerhaft aus der PDF."
+},
+"1544": {
+"t": "划过文字——这些区域起初只是被标记（红色轮廓）。只有点按“应用”工具栏前端的“涂黑”（或快捷菜单中的“涂黑”）并确认后，才会永久删除文字和像素。",
+"de": "Über den Text ziehen – die Bereiche werden zuerst nur vorgemerkt (rote Umrandung). Erst „ANWENDEN“ vorn in der Leiste „Redigieren“ (oder „Redigieren“ im Schnellmenü) entfernt nach Bestätigung Text und Bildpunkte endgültig."
+},
+"1545": {
+"t": "涂黑的填充颜色",
+"de": "Füllfarbe der Schwärzung"
+},
+"1546": {
+"t": "删除替换文字和标记——在已标记区域的预览中",
+"de": "Ersatztext und Vormerkung löschen – in der Vorschau einer vorgemerkten Fläche"
+},
+"1547": {
+"t": "应用后，涂黑无法撤销。",
+"de": "Nach dem Anwenden lässt sich das Schwärzen nicht rückgängig machen."
+},
+"1548": {
+"t": "创建可填写的表单文本框（AcroForm）——在其他程序中也可填写。",
+"de": "Legt ein ausfüllbares Formular-Textfeld (AcroForm) an – ausfüllbar auch in anderen Programmen."
+},
+"1549": {
+"t": "拖动框选或点按位置——字段会立即创建（名称自动生成）并显示快捷菜单：样式、属性（名称、多行）、删除。之后点按该字段即可直接输入；点按其他位置即保存，键盘上的“继续”会跳到下一个字段。编辑已有字段：在工具启用时点按它。",
+"de": "Rahmen aufziehen oder Stelle antippen – das Feld entsteht sofort (Name automatisch) und zeigt das Schnellmenü: Stil, Eigenschaften (Name, mehrzeilig), Löschen. Später das Feld antippen und direkt hineintippen; woanders tippen speichert, „Weiter“ auf der Tastatur springt zum nächsten Feld. Ein vorhandenes Feld bearbeiten: mit aktivem Werkzeug antippen."
+},
+"1550": {
+"t": "字体——无衬线（Helvetica）、衬线（Times）或等宽（Courier），使每个程序显示的字段都一致",
+"de": "Schriftart – Sans (Helvetica), Serif (Times) oder Mono (Courier), damit jedes Programm das Feld gleich zeigt"
+},
+"1551": {
+"t": "创建复选框（表单字段）。",
+"de": "Legt ein Kontrollkästchen (Formularfeld) an."
+},
+"1552": {
+"t": "点按位置（手指或触控笔）——复选框会立即创建，无需输入名称，并处于选中状态：在内部拖动可移动，拖动边缘可调整大小。之后：点按即勾选，长按可选中（移动、大小、含名称的属性、删除）。",
+"de": "Stelle antippen (Finger oder Stift) – das Kästchen entsteht sofort ohne Namensabfrage und ist ausgewählt: innen ziehen verschiebt, an einem Rand ziehen ändert die Größe. Später: antippen kreuzt an, lange drücken wählt aus (verschieben, Größe, Eigenschaften mit dem Namen, Löschen)."
+},
+"1553": {
+"t": "创建单选按钮。组名相同的字段组成一组，其中只能选择一个。",
+"de": "Legt ein Optionsfeld an. Felder mit gleichem Gruppennamen bilden eine Gruppe, von der nur eines gewählt sein kann."
+},
+"1554": {
+"t": "点按位置——字段会立即在最近使用的组中创建（初始为“单选按钮”）。更改组名：长按 › 属性。",
+"de": "Stelle antippen – das Feld entsteht sofort in der zuletzt benutzten Gruppe (anfangs „Optionsfeld“). Gruppenname ändern: lange drücken › Eigenschaften."
+},
+"1555": {
+"t": "创建选择列表——可为下拉列表（一行，带 ▾）或列表（所有选项依次可见，可直接点按）。",
+"de": "Legt eine Auswahlliste an – als Dropdown (eine Zeile mit ▾) oder Liste (alle Optionen untereinander sichtbar, direkt antippen)."
+},
+"1556": {
+"t": "拖动框选或点按位置——列表会立即创建，无需输入名称，也没有选项。选项、名称和“显示为列表而非下拉列表”：长按 › 属性（点按空列表时也会提供此选项）。",
+"de": "Rahmen aufziehen oder Stelle antippen – die Liste entsteht sofort, ohne Namensabfrage und ohne Optionen. Optionen, Name und „Als Liste statt Dropdown“: lange drücken › Eigenschaften (Antippen einer leeren Liste bietet es auch an)."
+},
+"1557": {
+"t": "测量距离；测量值作为标签显示在线上。",
+"de": "Misst eine Strecke; der Messwert steht als Etikett an der Linie."
+},
+"1558": {
+"t": "在页面视图中从起点拖到终点。",
+"de": "In der Seitenansicht vom Anfang zum Ende ziehen."
+},
+"1559": {
+"t": "单位（mm、cm、m、in、ft、pt）和比例 1 : x——也可在设置 › 注释 › 测量中设置",
+"de": "Einheit (mm, cm, m, in, ft, pt) und Maßstab 1 : x – auch unter Einstellungen › Anmerkungen › Messen"
+},
+"1560": {
+"t": "测量折线的周长或长度。",
+"de": "Misst den Umfang bzw. die Länge eines Linienzugs."
+},
+"1561": {
+"t": "点按各点；双击或点按“完成”结束测量。",
+"de": "Punkte antippen; Doppeltippen oder FERTIG beendet die Messung."
+},
+"1562": {
+"t": "单位和比例 1 : x",
+"de": "Einheit und Maßstab 1 : x"
+},
+"1563": {
+"t": "测量面积。",
+"de": "Misst eine Fläche."
+},
+"1564": {
+"t": "点按各角点；双击或点按“完成”闭合区域并显示数值。",
+"de": "Eckpunkte antippen; Doppeltippen oder FERTIG schließt die Fläche und zeigt den Wert."
+},
+"1565": {
+"t": "一次选择多条注释。",
+"de": "Wählt mehrere Anmerkungen auf einmal aus."
+},
+"1566": {
+"t": "在页面视图中围绕注释拖出一个矩形。工具栏随后提供删除、拼合和完成。",
+"de": "In der Seitenansicht ein Rechteck um die Anmerkungen ziehen. Die Leiste bietet dann Löschen, Abflachen und Fertig."
+},
+"1567": {
+"t": "与多选类似，但使用自由轮廓。",
+"de": "Wie die Mehrfachauswahl, aber mit freier Umrandung."
+},
+"1568": {
+"t": "自由圈出所需注释；然后选择删除、拼合或完成。",
+"de": "Die gewünschten Anmerkungen frei umfahren; danach Löschen, Abflachen oder Fertig."
+},
+"1569": {
+"t": "区域涂黑：标记一个矩形区域（文字、图片、扫描件）待涂黑。",
+"de": "Bereichsredaktion: eine rechteckige Fläche – Text, Bilder, Scans – zum Schwärzen vormerken."
+},
+"1570": {
+"t": "在页面视图中拖出矩形；它以红色虚线轮廓显示。点按标记：涂黑、样式、替换文字、删除。点按工具栏前端的“应用”会永久涂黑所有标记。",
+"de": "In der Seitenansicht ein Rechteck aufziehen; es erscheint rot gestrichelt. Antippen der Vormerkung: REDIGIEREN, Stil, Ersatztext, Löschen. „ANWENDEN“ vorn in der Leiste schwärzt alle Vormerkungen endgültig."
+},
+"1571": {
+"t": " （黑色、白色、灰色、红色）",
+"de": " (Schwarz, Weiß, Grau, Rot)"
+},
+"1572": {
+"t": "页面涂黑：标记整页待涂黑。",
+"de": "Seitenredaktion: ganze Seiten zum Schwärzen vormerken."
+},
+"1573": {
+"t": "点按该工具。在对话框中选择“标记当前页”或“标记指定页面范围”（从 – 到），然后点按“标记涂黑”。这些页面会出现红色边框；点按“应用”将永久涂黑。",
+"de": "Werkzeug antippen. Im Dialog „Aktuelle Seite markieren“ oder „Bestimmten Seitenbereich markieren“ (von – bis) wählen und REDAKTION MARKIEREN. Die Seiten erhalten einen roten Rahmen; „ANWENDEN“ schwärzt sie endgültig."
+},
+"1574": {
+"t": "填充颜色——与区域涂黑相同",
+"de": "Füllfarbe – wie bei der Bereichsredaktion"
+},
+"1575": {
+"t": "按搜索涂黑：查找某个词、名称或数字的所有匹配项，并标记待涂黑。",
+"de": "Schwärzung durch Suche: alle Fundstellen eines Wortes, Namens oder einer Zahl finden und zum Schwärzen vormerken."
+},
+"1576": {
+"t": "点按该工具并输入搜索词。逐个勾选匹配项（含章节、页码和文字片段），或使用“全选”，然后点按“标记涂黑”。点按“应用”将永久涂黑。",
+"de": "Werkzeug antippen und den Suchbegriff eingeben. Treffer (mit Kapitel, Seite und Textausschnitt) einzeln oder mit „Alle auswählen“ ankreuzen, dann REDAKTION MARKIEREN. „ANWENDEN“ schwärzt endgültig."
+},
+"1577": {
+"t": "搜索框旁的 ⋮——区分大小写、仅匹配整词",
+"de": "⋮ neben dem Suchfeld – Groß-/Kleinschreibung beachten, nur ganze Wörter"
+},
+"1578": {
+"t": "填充颜色——与文字涂黑相同",
+"de": "Füllfarbe – wie bei der Textschwärzung"
+},
+"1579": {
+"t": "链接：页面上的矩形，可打开网站或跳转到此 PDF 中的某一页。",
+"de": "Link: Rechteck auf der Seite, das eine Website öffnet oder zu einer Seite dieser PDF springt."
+},
+"1580": {
+"t": "拖出矩形，然后选择“链接到网站”（地址，也可来自模板）或“链接到此 PDF 中的页面”（页码），并点按“确定”。点按链接会询问“打开网页？”或跳转到该页。编辑或删除：在链接工具启用时点按该链接。",
+"de": "Rechteck aufziehen, dann „Link zu einer Website“ (Adresse, auch aus den Vorlagen) oder „Link zu einer Seite in diesem PDF“ (Seitenzahl) wählen und OK. Antippen eines Links fragt „Webseite öffnen?“ bzw. springt zur Seite. Bearbeiten oder löschen: mit aktivem Link-Werkzeug den Link antippen."
+},
+"1581": {
+"t": "边框颜色",
+"de": "Farbe des Rahmens"
+},
+"1582": {
+"t": "线宽——边框粗细（pt）（0 = 无可见边框）",
+"de": "Strich – Rahmenstärke in pt (0 = ohne sichtbaren Rahmen)"
+},
+"1583": {
+"t": "网站模板——链接对话框中保存的地址（▾ 模板），也可在设置 › 注释 ›“链接的网站模板”中设置",
+"de": "Website-Vorlagen – gespeicherte Adressen im Link-Dialog (▾ Vorlagen) und unter Einstellungen › Anmerkungen › „Website-Vorlagen für Links“"
+},
+"1584": {
+"t": "文字链接：将页面上已有的文字链接到网站或此 PDF 中的某一页——文字会变为蓝色（网站）或紫色（页面）。",
+"de": "Text-Link: vorhandenen Text auf der Seite mit einer Website oder einer Seite dieser PDF verknüpfen – der Text wird blau (Website) bzw. lila (Seite)."
+},
+"1585": {
+"t": "用触控笔划过文字（点按 = 一个单词），然后选择“指向网站的链接”或“链接到此 PDF 中的页面”。点按会跟随链接；长按可选中（编辑链接、打开、颜色、删除）。触控笔悬停在文字上方时，目标会以较小、略透明的形式显示（较长的地址会被缩短）。",
+"de": "Mit dem Stift über den Text ziehen (Tippen = ein Wort), dann „Link zu einer Website“ oder „Link zu einer Seite in diesem PDF“ wählen. Antippen folgt dem Link; lange drücken wählt ihn aus (Link bearbeiten, öffnen, Farbe, Löschen). Schwebt der Stift über dem Text, erscheint das Ziel klein und leicht durchsichtig (lange Adressen gekürzt)."
+},
+"1586": {
+"t": "颜色——设置 › 注释 ›“链接颜色”（默认蓝色和紫色）",
+"de": "Farben – Einstellungen › Anmerkungen › „Linkfarben“ (Standard Blau und Lila)"
+},
+"1587": {
+"t": "单个链接的颜色——快捷菜单 › 颜色",
+"de": "Farbe eines einzelnen Links – Schnellmenü › Farbe"
+},
+"1588": {
+"t": "网站模板——与链接工具相同",
+"de": "Website-Vorlagen – wie beim Link-Werkzeug"
+},
+"1589": {
+"t": "在 PDF 中是位于文字行上方的普通链接；其他程序同样可以跟随它。",
+"de": "In der PDF ein normaler Link über den Textzeilen; andere Programme folgen ihm ebenfalls."
+},
+"1590": {
+"t": "相机：扫描纸质页面并插入到当前页之后。",
+"de": "Kamera: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"1591": {
+"t": "点按会打开文档扫描仪（Google Play 服务）：将页面对准取景框——“自动拍摄”会自行触发，“手动”则使用快门按钮。之后可裁剪、旋转、滤镜、清理；用 + 添加更多页面。“继续”会显示页面以供检查（向左旋转、向右旋转、删除），“保存”将其插入。",
+"de": "Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein."
+},
+"1592": {
+"t": "无设置——图像质量与扫描仪输出一致（JPEG）",
+"de": "Keine Einstellungen – Bildqualität wie vom Scanner geliefert (JPEG)"
+},
+"1593": {
+"t": "没有 Play 服务时，会打开相机应用拍摄单张照片。可通过箭头撤销。",
+"de": "Ohne Play-Dienste öffnet die Kamera-App für ein einzelnes Foto. Rückgängig über den Pfeil."
+},
+"1594": {
+"t": "截图为 JPEG：将屏幕的一个区域保存为图片。",
+"de": "Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern."
+},
+"1595": {
+"t": "在底部选择模式：矩形（拖动框选）、自由（绘制轮廓，轮廓外变为白色）或图片（会圈出可见页面中的嵌入图片——点按即可以原始分辨率保存该图片）。保存到 Pictures/PDF Reader，提示中带有“分享”。",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Gespeichert wird in Bilder/PDF Reader, mit „Teilen“ im Hinweis."
+},
+"1596": {
+"t": "模式——矩形、自由或图片（底部工具栏）",
+"de": "Modus – Rechteck, Frei oder Bilder (untere Leiste)"
+},
+"1597": {
+"t": "矩形和自由模式以屏幕分辨率保存，与所见一致（含注释）。",
+"de": "Rechteck und Frei speichern in Bildschirmauflösung, so wie zu sehen (mit Anmerkungen)."
+},
+"1598": {
+"t": "识别表单字段：将不可填写的表单变为可填写。",
+"de": "Formularfelder erkennen: macht ein nicht ausfüllbares Formular ausfüllbar."
+},
+"1599": {
+"t": "点按后会在所有页面中查找可书写的线条、下划线（____）、点线和小方框，并建议文本框和复选框。列表会显示每个发现项；“创建”会创建所选字段。",
+"de": "Antippen sucht auf allen Seiten Linien zum Beschriften, Unterstriche (____), Punktreihen und kleine Kästchen und schlägt Textfelder und Kontrollkästchen vor. Die Liste zeigt jeden Fund; „Anlegen“ erstellt die gewählten Felder."
+},
+"1600": {
+"t": "无——之后可像其他字段一样移动、调整大小和重命名这些字段",
+"de": "Keine – die Felder lassen sich danach wie andere verschieben, in der Größe ändern und umbenennen"
+},
+"1601": {
+"t": "识别无需联网，依据页面的绘图内容；扫描的表单（仅图像）不含可供识别的线条。",
+"de": "Erkannt wird ohne Internet anhand der Zeichnung der Seite; gescannte Formulare (nur Bild) enthalten keine Linien zum Erkennen."
+},
+"1602": {
+"t": "PDF 转 Word：文字和段落转为可编辑的 Word 文档（.docx）。",
+"de": "PDF zu Word: Text und Absätze als bearbeitbares Word-Dokument (.docx)."
+},
+"1603": {
+"t": "PDF 转 PowerPoint：每页转为一张幻灯片（.pptx）。",
+"de": "PDF zu PowerPoint: jede Seite als Folie (.pptx)."
+},
+"1604": {
+"t": "PDF 转 Excel：文字按行和列排列（.xlsx），每页一个工作表。",
+"de": "PDF zu Excel: Text in Zeilen und Spalten (.xlsx), je Seite ein Tabellenblatt."
+},
+"1605": {
+"t": "PDF 转 JPG：各页转为图片（.jpg）。",
+"de": "PDF zu JPG: Seiten als Bilder (.jpg)."
+},
+"1606": {
+"t": "PDF 转 PNG：各页转为图片（.png）。",
+"de": "PDF zu PNG: Seiten als Bilder (.png)."
+},
+"1607": {
+"t": "PDF 转 PDF/A：带色彩配置文件和标识的存档版本（PDF/A-2b）。",
+"de": "PDF zu PDF/A: Archivfassung (PDF/A-2b) mit Farbprofil und Kennzeichnung."
+},
+"1608": {
+"t": "PDF 转 HTML：文字和图片转为网页（.html）。",
+"de": "PDF zu HTML: Text und Bilder als Webseite (.html)."
+},
+"1609": {
+"t": "点按，选择页面（页面范围如“1-3,5”，或点按缩略图），然后点按“转换”。选择目标位置；多张图片会放入一个 ZIP 文件。一切都在设备上离线完成。",
+"de": "Antippen, Seiten wählen (Seitenbereich wie „1-3,5“ oder Vorschaubilder antippen) und „KONVERTIEREN“. Ziel wählen; mehrere Bilder kommen in eine ZIP-Datei. Alles geschieht offline auf dem Gerät."
+},
+"1610": {
+"t": "分辨率（96、150、300 dpi）",
+"de": "Auflösung (96, 150, 300 dpi)"
+},
+"1611": {
+"t": "无其他设置",
+"de": "Keine weiteren"
+},
+"1612": {
+"t": "文字、标题和图片会被保留；复杂版式（分栏、表格边框）会被简化。",
+"de": "Übernommen werden Text, Überschriften und Bilder; komplexe Layouts (Spalten, Tabellenrahmen) werden vereinfacht."
+},
+"1613": {
+"t": "幻灯片以图片形式显示页面——可作为图片编辑，而非文字。",
+"de": "Die Folien zeigen die Seiten als Bild – bearbeitbar sind sie als Bild, nicht als Text."
+},
+"1614": {
+"t": "只有嵌入所有字体时，文件才严格合规——否则应用会提示。",
+"de": "Streng konform ist die Datei nur, wenn alle Schriften eingebettet sind – sonst sagt die App es."
+},
+"1615": {
+"t": "录音：用麦克风录制语音备注，并以扬声器图标放置到页面上。",
+"de": "Audio aufnehmen: eine Sprachnotiz mit dem Mikrofon aufnehmen und als Lautsprecher auf die Seite setzen."
+},
+"1616": {
+"t": "点按位置（首次需允许使用麦克风）。底部会出现录音栏：● 录音，■ 停止，▶ 播放，✓ 插入，✕ 放弃。点按扬声器：播放、导出、样式、删除。",
+"de": "Stelle antippen (beim ersten Mal das Mikrofon erlauben). Unten erscheint die Aufnahmeleiste: ● nimmt auf, ■ beendet, ▶ spielt ab, ✓ fügt ein, ✕ verwirft. Antippen des Lautsprechers: Abspielen, Exportieren, Stil, Löschen."
+},
+"1617": {
+"t": "在 PDF 中为音频注释（16 位，22.05 kHz）——Acrobat 等其他 PDF 程序可播放；应用也会在“附件”下列出。",
+"de": "In der PDF als Ton-Anmerkung (16 Bit, 22,05 kHz) – andere PDF-Programme wie Acrobat spielen sie ab; die App listet sie auch unter „Anhänge“."
+},
+"1618": {
+"t": "附件：以回形针形式将任意文件（PDF、图片、音频…）嵌入页面。",
+"de": "Anhang: eine beliebige Datei (PDF, Bild, Audio …) als Büroklammer auf der Seite einbetten."
+},
+"1619": {
+"t": "点按位置并选择文件。点按回形针：打开或播放、导出、样式、删除。所有附件也列在“附件”标签页中。",
+"de": "Stelle antippen und die Datei wählen. Antippen der Büroklammer: Öffnen bzw. Abspielen, Exportieren, Stil, Löschen. Alle Anhänge stehen auch im Reiter „Anhänge“."
+},
+"1620": {
+"t": "音频按钮：点按时播放音频的按钮（▶ 加标题）——可播放此 PDF 的音频附件或设备上的音频文件。",
+"de": "Audio-Button: eine Schaltfläche (▶ mit Beschriftung), die beim Antippen ein Audio abspielt – einen Audio-Anhang dieser PDF oder eine Audiodatei vom Gerät."
+},
+"1621": {
+"t": "点按位置或拖动框选，然后选择音频。点按按钮即播放（再次点按停止）。长按可选中：移动、在边缘调整大小、“选择音频”、“标题”、样式、删除。",
+"de": "Stelle antippen oder Rahmen aufziehen, dann das Audio wählen. Antippen des Buttons spielt ab (nochmals antippen hält an). Lange drücken wählt ihn aus: verschieben, Größe am Rand ändern, „Audio wählen“, „Beschriftung“, Stil, Löschen."
+},
+"1622": {
+"t": "在 PDF 中是带按钮外观的链接；设备上的文件会嵌入到该按钮处（之后也会列在“附件”下）。其他应用会显示按钮，但不会播放任何内容。",
+"de": "In der PDF ein Link mit Schaltflächen-Darstellung; eine Datei vom Gerät wird am Button eingebettet (steht dann auch unter „Anhänge“). Andere Apps zeigen den Button, spielen aber nichts ab."
+},
+"1623": {
+"t": "选择。",
+"de": "Auswählen."
+},
+"1624": {
+"t": "点按注释。",
+"de": "Anmerkung antippen."
+},
+"1625": {
+"t": "仅限页面视图——在阅读模式中，点按会切换到页面视图。",
+"de": "Nur in der Seitenansicht – im Lesemodus wechselt Antippen dorthin."
+},
+"1626": {
+"t": "在阅读模式和页面视图中均可。",
+"de": "Im Lesemodus und in der Seitenansicht."
+},
+"1627": {
+"t": "\n工具栏：{1}、全部。",
+"de": "\nLeisten: {1}, Alle."
+},
+"1628": {
+"t": "使用方法",
+"de": "SO GEHT'S"
+},
+"1629": {
+"t": "设置",
+"de": "EINSTELLUNGEN"
+},
+"1630": {
+"t": "没有专属的样式设置。",
+"de": "Keine eigenen Stil-Einstellungen."
+},
+"1631": {
+"t": "打开样式：在工具栏中长按图标。",
+"de": "Stil öffnen: in einer Leiste lange auf das Symbol drücken."
+},
+"1632": {
+"t": "提示",
+"de": "TIPP"
+},
+"1633": {
+"t": "位置",
+"de": "WO"
+},
+"1634": {
+"t": "所有工具一览 ›",
+"de": "Alle Werkzeuge im Überblick ›"
+},
+"1635": {
+"t": "工具一览",
+"de": "Werkzeuge im Überblick"
+},
+"1636": {
+"t": "点按可查看该工具的操作方法和设置。按返回键关闭。",
+"de": "Antippen zeigt Bedienung und Einstellungen des Werkzeugs. Schließen mit Zurück."
+},
+"1637": {
+"t": "组 {1}",
+"de": "Gruppe {1}"
+},
+"1638": {
+"t": "编辑收藏",
+"de": "Favoriten bearbeiten"
+},
+"1639": {
+"t": "编辑{1}",
+"de": "Bearbeiten {1}"
+},
+"1640": {
+"t": "编辑{1}",
+"de": "{1} bearbeiten"
+},
+"1641": {
+"t": "工具栏工具",
+"de": "Werkzeuge der Leiste"
+},
+"1642": {
+"t": "请长按并将工具拖到此处",
+"de": "Halten und ziehen Sie das Werkzeug hierher"
+},
+"1643": {
+"t": "请长按并拖动工具以更改顺序",
+"de": "Halten und ziehen Sie das Werkzeug, um die Reihenfolge zu ändern"
+},
+"1644": {
+"t": "删除工具栏",
+"de": "Leiste löschen"
+},
+"1645": {
+"t": "智能",
+"de": "Intelligenter"
+},
+"1646": {
+"t": "荧光笔",
+"de": "Textmarker"
+},
+"1647": {
+"t": "字符间距",
+"de": "Zeichenabstand"
+},
+"1648": {
+"t": "签名字段",
+"de": "Unterschriftsfeld"
+},
+"1649": {
+"t": "多选",
+"de": "Mehrfachauswahl"
+},
+"1650": {
+"t": "选择列表",
+"de": "Auswahlliste"
+},
+"1651": {
+"t": "便签",
+"de": "Haftnotiz"
+},
+"1652": {
+"t": "表单",
+"de": "Formular"
+},
+"1653": {
+"t": "原形",
+"de": "Grundform"
+},
+"1654": {
+"t": "橡皮擦",
+"de": "Radierer"
+},
+"1655": {
+"t": "插入",
+"de": "einfügen"
+},
+"1656": {
+"t": "Ctrl + F",
+"de": "Strg + F"
+},
+"1657": {
+"t": "F3 / Ctrl + G",
+"de": "F3 / Strg + G"
+},
+"1658": {
+"t": "下一个匹配项（Shift = 上一个）",
+"de": "Nächster Treffer (Umschalt = vorheriger)"
+},
+"1659": {
+"t": "Ctrl + Z",
+"de": "Strg + Z"
+},
+"1660": {
+"t": "Ctrl + Y / Ctrl + Shift + Z",
+"de": "Strg + Y / Strg + Umschalt + Z"
+},
+"1661": {
+"t": "Ctrl + S",
+"de": "Strg + S"
+},
+"1662": {
+"t": "Ctrl + P",
+"de": "Strg + P"
+},
+"1663": {
+"t": "Ctrl + O",
+"de": "Strg + O"
+},
+"1664": {
+"t": "在新标签页中打开 PDF",
+"de": "PDF in neuem Tab öffnen"
+},
+"1665": {
+"t": "Ctrl + W",
+"de": "Strg + W"
+},
+"1666": {
+"t": "Ctrl + Tab",
+"de": "Strg + Tab"
+},
+"1667": {
+"t": "下一个标签页（Shift = 上一个）",
+"de": "Nächster Tab (Umschalt = vorheriger)"
+},
+"1668": {
+"t": "Ctrl + 加号 / 减号 / 0",
+"de": "Strg + Plus / Minus / 0"
+},
+"1669": {
+"t": "缩放 / 重置（页面视图）",
+"de": "Zoom / Zurücksetzen (Seitenansicht)"
+},
+"1670": {
+"t": "Page Up / Page Down / 空格键",
+"de": "Bild ↑ / Bild ↓ / Leertaste"
+},
+"1671": {
+"t": "上一页 / 下一页",
+"de": "Seite zurück / weiter"
+},
+"1672": {
+"t": "Home / End",
+"de": "Pos1 / Ende"
+},
+"1673": {
+"t": "开头 / 结尾",
+"de": "Anfang / Ende"
+},
+"1674": {
+"t": "Ctrl + L",
+"de": "Strg + L"
+},
+"1675": {
+"t": "转到页面",
+"de": "Gehe zu Seite"
+},
+"1676": {
+"t": "Ctrl + M",
+"de": "Strg + M"
+},
+"1677": {
+"t": "阅读模式 ↔ 页面视图",
+"de": "Lesemodus ↔ Seitenansicht"
+},
+"1678": {
+"t": "Ctrl + B",
+"de": "Strg + B"
+},
+"1679": {
+"t": "添加书签",
+"de": "Lesezeichen setzen"
+},
+"1680": {
+"t": "Ctrl + E",
+"de": "Strg + E"
+},
+"1681": {
+"t": "开/关工具栏",
+"de": "Werkzeugleiste ein/aus"
+},
+"1682": {
+"t": "Esc",
+"de": "Esc"
+},
+"1683": {
+"t": "取消选择 / 放下工具",
+"de": "Auswahl aufheben / Werkzeug ablegen"
+},
+"1684": {
+"t": "Del",
+"de": "Entf"
+},
+"1685": {
+"t": "删除所选注释",
+"de": "Ausgewählte Anmerkung löschen"
+},
+"1686": {
+"t": "Ctrl + C / Ctrl + V",
+"de": "Strg + C / Strg + V"
+},
+"1687": {
+"t": "复制所选内容 / 粘贴注释",
+"de": "Auswahl kopieren / Anmerkung einfügen"
+},
+"1688": {
+"t": "荧光笔、下划线、删除线、波浪线",
+"de": "Textmarker, Unterstreichen, Durchstreichen, Wellenlinie"
+},
+"1689": {
+"t": "钢笔、荧光笔、橡皮擦",
+"de": "Stift, Marker, Radierer"
+},
+"1690": {
+"t": "矩形、椭圆、直线、箭头",
+"de": "Rechteck, Ellipse, Linie, Pfeil"
+},
+"1691": {
+"t": "文字、备注、图片",
+"de": "Text, Notiz, Bild"
+},
+"1692": {
+"t": "Ctrl + /",
+"de": "Strg + /"
+},
+"1693": {
+"t": "此概览",
+"de": "Diese Übersicht"
+},
+"1694": {
+"t": "键盘快捷键",
+"de": "Tastaturkürzel"
+},
+"1695": {
+"t": "自定义工具栏",
+"de": "Werkzeugleisten anpassen"
+},
+"1696": {
+"t": "点按工具栏即可编辑（工具开关、顺序）。“收藏”是您的个人工具栏。在工具栏顶部可切换不同工具栏。",
+"de": "Leiste antippen = bearbeiten (Werkzeuge an/aus, Reihenfolge). „Favoriten“ ist deine persönliche Leiste. Oben in der Werkzeugleiste kannst du zwischen den Leisten wechseln."
+},
+"1697": {
+"t": "单行",
+"de": "Einzeilig"
+},
+"1698": {
+"t": "双行",
+"de": "Zweizeilig"
+},
+"1699": {
+"t": "显示",
+"de": "Anzeige"
+},
+"1700": {
+"t": "使用",
+"de": "Verwenden"
+},
+"1701": {
+"t": "工具栏",
+"de": "Leisten"
+},
+"1702": {
+"t": "+ 自定义工具栏",
+"de": "+ Eigene Werkzeugleiste"
+},
+"1703": {
+"t": "名称，例如：学习",
+"de": "Name, z. B. Lernen"
+},
+"1704": {
+"t": "新建工具栏",
+"de": "Neue Werkzeugleiste"
+},
+"1705": {
+"t": "词汇荧光笔",
+"de": "Vokabel-Textmarker"
+},
+"1706": {
+"t": "引文荧光笔",
+"de": "Zitat-Textmarker"
+},
+"1707": {
+"t": "短语荧光笔",
+"de": "Redewendungs-Textmarker"
+},
+"1708": {
+"t": "智能荧光笔",
+"de": "Intelligenter Textmarker"
+},
+"1709": {
+"t": "智能笔",
+"de": "Intelligenter Stift"
+},
+"1710": {
+"t": "手绘荧光笔",
+"de": "Freihand-Textmarker"
+},
+"1711": {
+"t": "隐藏答案（Spoiler）",
+"de": "Verdeckte Lösung (Spoiler)"
+},
+"1712": {
+"t": "标注框",
+"de": "Legende"
+},
+"1713": {
+"t": "直接插入文字",
+"de": "Text direkt einfügen"
+},
+"1714": {
+"t": "带字符间距的文字",
+"de": "Text mit Zeichenabstand"
+},
+"1715": {
+"t": "区域涂黑",
+"de": "Bereichsredaktion"
+},
+"1716": {
+"t": "页面涂黑",
+"de": "Seitenredaktion"
+},
+"1717": {
+"t": "按搜索涂黑",
+"de": "Schwärzung durch Suche"
+},
+"1718": {
+"t": "录音",
+"de": "Audio aufnehmen"
+},
+"1719": {
+"t": "相机",
+"de": "Kamera"
+},
+"1720": {
+"t": "截图为 JPEG",
+"de": "Ausschnitt als JPEG"
+},
+"1721": {
+"t": "PDF 转 Word",
+"de": "PDF zu Word"
+},
+"1722": {
+"t": "PDF 转 PowerPoint",
+"de": "PDF zu PowerPoint"
+},
+"1723": {
+"t": "PDF 转 Excel",
+"de": "PDF zu Excel"
+},
+"1724": {
+"t": "PDF 转 JPG",
+"de": "PDF zu JPG"
+},
+"1725": {
+"t": "PDF 转 PNG",
+"de": "PDF zu PNG"
+},
+"1726": {
+"t": "PDF 转 PDF/A",
+"de": "PDF zu PDF/A"
+},
+"1727": {
+"t": "PDF 转 HTML",
+"de": "PDF zu HTML"
+},
+"1728": {
+"t": "表单文本框",
+"de": "Formular-Textfeld"
+},
+"1729": {
+"t": "距离",
+"de": "Distanz"
+},
+"1730": {
+"t": "周长",
+"de": "Umfang"
+},
+"1731": {
+"t": "面积",
+"de": "Fläche"
+},
+"1732": {
+"t": "套索选择",
+"de": "Lasso-Auswahl"
+},
+"1733": {
+"t": "选择",
+"de": "Auswählen"
+},
+"1734": {
+"t": "黑色针管笔",
+"de": "Fineliner schwarz"
+},
+"1735": {
+"t": "蓝色圆珠笔",
+"de": "Kugelschreiber blau"
+},
+"1736": {
+"t": "红色马克笔",
+"de": "Filzstift rot"
+},
+"1737": {
+"t": "黄色记号笔",
+"de": "Marker gelb"
+},
+"1738": {
+"t": "绿色记号笔",
+"de": "Marker grün"
+},
+"1739": {
+"t": "黄色（经典）",
+"de": "Gelb (klassisch)"
+},
+"1740": {
+"t": "翻译",
+"de": "Übersetzung"
+},
+"1741": {
+"t": "作为备注（原文 = 译文）",
+"de": "Als Notiz (Original = Übersetzung)"
+},
+"1742": {
+"t": "无法翻译——{1}。",
+"de": "Übersetzung nicht möglich – {1}."
+},
+"1743": {
+"t": "无网络连接",
+"de": "keine Verbindung"
+},
+"1744": {
+"t": "\n（备用——{1}）",
+"de": "\n(Ersatz – {1})"
+},
+"1745": {
+"t": "标记当前页：{1}",
+"de": "Aktuelle Seite markieren: {1}"
+},
+"1746": {
+"t": "标记指定页面范围",
+"de": "Bestimmten Seitenbereich markieren"
+},
+"1747": {
+"t": "第一页",
+"de": "Erste Seite"
+},
+"1748": {
+"t": "最后一页",
+"de": "Letzte Seite"
+},
+"1749": {
+"t": "标记涂黑",
+"de": "Redaktion markieren"
+},
+"1750": {
+"t": "请输入 1 到 {1} 之间的页面范围（起始 ≤ 结束）。",
+"de": "Seitenbereich 1 bis {1} angeben (von ≤ bis)."
+},
+"1751": {
+"t": "已标记 {1} 待涂黑——点按“应用”将永久涂黑",
+"de": "{1} zum Schwärzen vorgemerkt – ANWENDEN schwärzt endgültig"
+},
+"1752": {
+"t": "{1} 页",
+"de": "{1} Seiten"
+},
+"1753": {
+"t": "地址",
+"de": "Adresse"
+},
+"1754": {
+"t": "链接到此 PDF 中的页面",
+"de": "Link zu einer Seite in diesem PDF"
+},
+"1755": {
+"t": "页码（1 - {1}）",
+"de": "Seitenzahl (1 - {1})"
+},
+"1756": {
+"t": "▾ 模板",
+"de": "▾ Vorlagen"
+},
+"1757": {
+"t": "请输入地址。",
+"de": "Bitte eine Adresse eingeben."
+},
+"1758": {
+"t": "请输入 1 到 {1} 之间的页码。",
+"de": "Seitenzahl 1 bis {1} angeben."
+},
+"1759": {
+"t": "将地址另存为模板…",
+"de": "Adresse als Vorlage speichern …"
+},
+"1760": {
+"t": "管理模板…",
+"de": "Vorlagen verwalten …"
+},
+"1761": {
+"t": "打开网页",
+"de": "Webseite öffnen"
+},
+"1762": {
+"t": "是否打开 {1} 的页面？",
+"de": "Möchten Sie die Seite unter {1} öffnen?"
+},
+"1763": {
+"t": "已创建{1}",
+"de": "{1} erstellt"
+},
+"1764": {
+"t": "已创建{1}“{2}”——点按即可填写",
+"de": "{1} „{2}“ erstellt – antippen zum Ausfüllen"
+},
+"1765": {
+"t": "填写",
+"de": "Ausfüllen"
+},
+"1766": {
+"t": "文字大小（pt）",
+"de": "Textgröße (pt)"
+},
+"1767": {
+"t": "衬线（Times）",
+"de": "Serif (Times)"
+},
+"1768": {
+"t": "等宽（Courier）",
+"de": "Mono (Courier)"
+},
+"1769": {
+"t": "文字颜色",
+"de": "Textfarbe"
+},
+"1770": {
+"t": "样式：{1}",
+"de": "Stil: {1}"
+},
+"1771": {
+"t": "字段样式已更改",
+"de": "Feldstil geändert"
+},
+"1772": {
+"t": "组名",
+"de": "Gruppenname"
+},
+"1773": {
+"t": "字段名称",
+"de": "Feldname"
+},
+"1774": {
+"t": "组名（名称相同 = 同一组）",
+"de": "Gruppenname (gleicher Name = gleiche Gruppe)"
+},
+"1775": {
+"t": "多行",
+"de": "Mehrzeilig"
+},
+"1776": {
+"t": "每行一个选项",
+"de": "Eine Option pro Zeile"
+},
+"1777": {
+"t": "显示为列表而非下拉列表",
+"de": "Als Liste statt Dropdown"
+},
+"1778": {
+"t": "列表：所有选项依次显示在字段中，可直接点按。\n下拉列表：一行，带 ▾——点按后才显示选项。",
+"de": "Liste: alle Optionen stehen untereinander im Feld und werden direkt angetippt.\nDropdown: eine Zeile mit ▾ – die Optionen erscheinen erst beim Antippen."
+},
+"1779": {
+"t": "选择列表已更改",
+"de": "Auswahlliste geändert"
+},
+"1780": {
+"t": "字段已更改",
+"de": "Feld geändert"
+},
+"1781": {
+"t": "表单字段",
+"de": "Formularfeld"
+},
+"1782": {
+"t": "已删除字段“{1}”",
+"de": "Feld „{1}“ gelöscht"
+},
+"1783": {
+"t": "链接颜色",
+"de": "Linkfarbe"
+},
+"1784": {
+"t": "清除历史记录",
+"de": "Verlauf löschen"
+},
+"1785": {
+"t": "请输入 1 到 {1} 之间的页码",
+"de": "Bitte eine Seite von 1 bis {1} eingeben"
+},
+"1786": {
+"t": "设备上的音频文件…",
+"de": "Audiodatei vom Gerät …"
+},
+"1787": {
+"t": "音频按钮：选择音频",
+"de": "Audio-Button: Audio wählen"
+},
+"1788": {
+"t": "此 PDF 还没有音频附件——请选择设备上的音频文件。",
+"de": "Diese PDF hat noch keine Audio-Anhänge – eine Audiodatei vom Gerät wählen."
+},
+"1789": {
+"t": "选择文件…",
+"de": "Datei wählen …"
+},
+"1790": {
+"t": "无法读取该音频文件。",
+"de": "Audiodatei konnte nicht gelesen werden."
+},
+"1791": {
+"t": "未找到链接的音频——长按按钮 → “选择音频”。",
+"de": "Das verknüpfte Audio wurde nicht gefunden – Button lange drücken → „Audio wählen“."
+},
+"1792": {
+"t": "按钮标题",
+"de": "Beschriftung des Buttons"
+},
+"1793": {
+"t": "没有可撤销的操作。",
+"de": "Nichts rückgängig zu machen."
+},
+"1794": {
+"t": "已创建签名字段",
+"de": "Unterschriftsfeld erstellt"
+},
+"1795": {
+"t": "已创建{1}——拖动可移动，拖动边缘可调整大小",
+"de": "{1} erstellt – ziehen verschiebt, Rand ziehen ändert die Größe"
+},
+"1796": {
+"t": "选择图章",
+"de": "Stempel wählen"
+},
+"1797": {
+"t": "管理图章",
+"de": "Stempel verwalten"
+},
+"1798": {
+"t": "自定义图章（长按：编辑、复制、删除）",
+"de": "Eigene Stempel (lange drücken: bearbeiten, duplizieren, löschen)"
+},
+"1799": {
+"t": "内置图章（长按：复制）",
+"de": "Vorgefertigte Stempel (lange drücken: duplizieren)"
+},
+"1800": {
+"t": "+ 新建图章",
+"de": "+ Neuer Stempel"
+},
+"1801": {
+"t": "复制（作为自定义图章编辑）",
+"de": "Duplizieren (als eigenen Stempel bearbeiten)"
+},
+"1802": {
+"t": "已审核",
+"de": "GEPRÜFT"
+},
+"1803": {
+"t": "文字，例如：已批准",
+"de": "Text, z. B. GENEHMIGT"
+},
+"1804": {
+"t": "第二行（可选）",
+"de": "Zweite Zeile (optional)"
+},
+"1805": {
+"t": "图章文字",
+"de": "Stempeltext"
+},
+"1806": {
+"t": "第二行",
+"de": "Zweite Zeile"
+},
+"1807": {
+"t": "占位符：{datum}、{zeit}、{autor}（作者来自设置）",
+"de": "Platzhalter: {datum}, {zeit}, {autor} (Autor aus den Einstellungen)"
+},
+"1808": {
+"t": "色轮…",
+"de": "Farbkreis …"
+},
+"1809": {
+"t": "选择签名",
+"de": "Unterschrift auswählen"
+},
+"1810": {
+"t": "还没有保存的签名。",
+"de": "Noch keine gespeicherten Unterschriften."
+},
+"1811": {
+"t": "绘制",
+"de": "Zeichnen"
+},
+"1812": {
+"t": "输入",
+"de": "Tippen"
+},
+"1813": {
+"t": "字体（可通过文本框的样式面板添加自己的手写字体，格式为 TTF/OTF）：",
+"de": "Schrift (eigene Handschrift-Schriften als TTF/OTF über das Stil-Blatt des Textfelds hinzufügen):"
+},
+"1814": {
+"t": "选择图片文件",
+"de": "Bilddatei wählen"
+},
+"1815": {
+"t": "请先签名或选择图片。",
+"de": "Bitte zuerst unterschreiben oder ein Bild auswählen."
+},
+"1816": {
+"t": "此选择列表还没有选项。是否输入选项？（之后：长按字段 → “属性”。）",
+"de": "Diese Auswahlliste hat noch keine Optionen. Optionen eintragen? (Später: Feld lange drücken → „Eigenschaften“.)"
+},
+"1817": {
+"t": "输入选项",
+"de": "Optionen eintragen"
+},
+"1818": {
+"t": "自定义值…",
+"de": "Eigener Wert …"
+},
+"1819": {
+"t": "下一步 ›",
+"de": "Weiter ›"
+},
+"1820": {
+"t": "此文档没有可填写的字段。",
+"de": "Dieses Dokument hat keine ausfüllbaren Felder."
+},
+"1821": {
+"t": "没有表单字段。",
+"de": "Keine Formularfelder vorhanden."
+},
+"1822": {
+"t": "拼合表单字段？",
+"de": "Formularfelder fixieren?"
+},
+"1823": {
+"t": "{1} 个表单字段将带着当前值固定嵌入页面，之后无法再填写。更改将写入 PDF（文件打开期间可通过 ⋮ 撤销）。",
+"de": "Die {1} Formularfelder werden mit ihren aktuellen Werten fest in die Seiten eingebettet und sind danach nicht mehr ausfüllbar. Die Änderung wird in die PDF geschrieben (Rückgängig über ⋮ möglich, solange die Datei geöffnet ist)."
+},
+"1824": {
+"t": "拼合",
+"de": "Fixieren"
+},
+"1825": {
+"t": "表单已拼合",
+"de": "Formular fixiert"
+},
+"1826": {
+"t": "没有已标记的涂黑。请使用“涂黑”工具，或选择文字 →“涂黑”。",
+"de": "Keine Schwärzungen vorgemerkt. Werkzeug „Schwärzen“ oder Text auswählen → „Schwärzen“."
+},
+"1827": {
+"t": "应用涂黑？",
+"de": "Redaktion anwenden?"
+},
+"1828": {
+"t": "永久应用 {1} 处涂黑？",
+"de": "{1} Schwärzungen dauerhaft anwenden?"
+},
+"1829": {
+"t": "区域下方的文字、像素和注释将从 PDF 中永久删除，并填充这些区域（如已设置则使用替换文字）。此操作无法撤销；此文件包含旧内容的应用备份将被删除。\n\n提示：如需保留原件，请先使用“将副本另存为 …”。",
+"de": "Text, Bildpunkte und Anmerkungen unter den Flächen werden endgültig aus der PDF entfernt und die Flächen gefüllt (ggf. mit Ersatztext). Das lässt sich nicht rückgängig machen; App-Sicherungen dieser Datei mit dem alten Inhalt werden gelöscht.\n\nTipp: vorher „Kopie speichern unter …“, falls das Original erhalten bleiben soll."
+},
+"1830": {
+"t": "应用",
+"de": "Anwenden"
+},
+"1831": {
+"t": "已涂黑：{1} 个字符、{2} 张图片、{3} 条注释",
+"de": "Geschwärzt: {1} Zeichen, {2} Bild(er), {3} Anmerkung(en)"
+},
+"1832": {
+"t": "无法安全地应用涂黑。",
+"de": "Schwärzung konnte nicht sicher angewendet werden."
+},
+"1833": {
+"t": "分享 PDF",
+"de": "PDF teilen"
+},
+"1834": {
+"t": "{1}_副本.pdf",
+"de": "{1}_Kopie.pdf"
+},
+"1835": {
+"t": "副本已保存：{1}",
+"de": "Kopie gespeichert: {1}"
+},
+"1836": {
+"t": "正在创建{1}…",
+"de": "{1} wird erstellt …"
+},
+"1837": {
+"t": "没有截图",
+"de": "Kein Schnappschuss"
+},
+"1838": {
+"t": "已保存{1}：{2}",
+"de": "{1} gespeichert: {2}"
+},
+"1839": {
+"t": "含注释的页面",
+"de": "Annotierte Seiten"
+},
+"1840": {
+"t": "未找到含注释的页面。",
+"de": "Keine Seite mit Anmerkungen gefunden."
+},
+"1841": {
+"t": "{1} 页",
+"de": "{1} Seite(n)"
+},
+"1842": {
+"t": "高（150 dpi，画质好）",
+"de": "Hoch (150 dpi, gute Qualität)"
+},
+"1843": {
+"t": "中（110 dpi）",
+"de": "Mittel (110 dpi)"
+},
+"1844": {
+"t": "强（72 dpi，文件最小）",
+"de": "Stark (72 dpi, kleinste Datei)"
+},
+"1845": {
+"t": "缩小文件大小的副本",
+"de": "Kopie mit reduzierter Dateigröße"
+},
+"1846": {
+"t": "压缩副本",
+"de": "Reduzierte Kopie"
+},
+"1847": {
+"t": "已缩小 {1} 张图片",
+"de": "{1} Bild(er) verkleinert"
+},
+"1848": {
+"t": "裁剪后的副本",
+"de": "Beschnittene Kopie"
+},
+"1849": {
+"t": "没有页面被裁剪",
+"de": "keine Seite war zugeschnitten"
+},
+"1850": {
+"t": "已裁剪 {1} 页",
+"de": "{1} Seite(n) beschnitten"
+},
+"1851": {
+"t": "再次输入密码",
+"de": "Passwort wiederholen"
+},
+"1852": {
+"t": "只能使用此密码打开该副本。原件保持不变。",
+"de": "Die Kopie lässt sich nur mit diesem Passwort öffnen. Das Original bleibt unverändert."
+},
+"1853": {
+"t": "密码保护的副本",
+"de": "Passwortgeschützte Kopie"
+},
+"1854": {
+"t": "已保护",
+"de": "geschützt"
+},
+"1855": {
+"t": "主屏幕不支持快捷方式。",
+"de": "Der Startbildschirm unterstützt keine Verknüpfungen."
+},
+"1856": {
+"t": "无法创建快捷方式。",
+"de": "Verknüpfung konnte nicht angelegt werden."
+},
+"1857": {
+"t": "已保存",
+"de": "Gespeichert"
+},
+"1858": {
+"t": "墨迹",
+"de": "TINTE"
+},
+"1859": {
+"t": "文字高亮",
+"de": "TEXTMARKIERUNG"
+},
+"1860": {
+"t": "类型",
+"de": "Typ"
+},
+"1861": {
+"t": "边框颜色",
+"de": "Randfarbe"
+},
+"1862": {
+"t": "背景颜色",
+"de": "Hintergrundfarbe"
+},
+"1863": {
+"t": "填充颜色",
+"de": "Füllfarbe"
+},
+"1864": {
+"t": "文字大小",
+"de": "Textgröße"
+},
+"1865": {
+"t": "压感",
+"de": "Druck"
+},
+"1866": {
+"t": "+ 添加字体…",
+"de": "+ Schrift hinzufügen …"
+},
+"1867": {
+"t": "水平对齐",
+"de": "Horizontale Ausrichtung"
+},
+"1868": {
+"t": "居中",
+"de": "Mitte"
+},
+"1869": {
+"t": "垂直对齐",
+"de": "Vertikale Ausrichtung"
+},
+"1870": {
+"t": "图标选择",
+"de": "Symbolauswahl"
+},
+"1871": {
+"t": "仅擦除墨迹",
+"de": "Nur Tinte löschen"
+},
+"1872": {
+"t": "像素",
+"de": "Pixel"
+},
+"1873": {
+"t": "墨迹擦除模式",
+"de": "Tintenradiermodus"
+},
+"1874": {
+"t": "线条样式",
+"de": "Strichstil"
+},
+"1875": {
+"t": "实线",
+"de": "Durchgezogen"
+},
+"1876": {
+"t": "虚线",
+"de": "Gestrichelt"
+},
+"1877": {
+"t": "线条起点",
+"de": "Linienanfang"
+},
+"1878": {
+"t": "线条终点",
+"de": "Linienende"
+},
+"1879": {
+"t": "日期格式",
+"de": "Datumsformat"
+},
+"1880": {
+"t": "扩展文字格式",
+"de": "Erweitertes Textformat"
+},
+"1881": {
+"t": "粗体",
+"de": "Fett"
+},
+"1882": {
+"t": "斜体",
+"de": "Kursiv"
+},
+"1883": {
+"t": "下划线",
+"de": "Unterstrichen"
+},
+"1884": {
+"t": "字体样式",
+"de": "Schriftstil"
+},
+"1885": {
+"t": "更多设置",
+"de": "Weitere Einstellungen"
+},
+"1886": {
+"t": "预设 {1}",
+"de": "Voreinstellung {1}"
+},
+"1887": {
+"t": "预设",
+"de": "Voreinstellungen"
+},
+"1888": {
+"t": "无",
+"de": "Ohne"
+},
+"1889": {
+"t": "开放箭头",
+"de": "Offener Pfeil"
+},
+"1890": {
+"t": "闭合箭头",
+"de": "Geschlossener Pfeil"
+},
+"1891": {
+"t": "开放箭头（反向）",
+"de": "Offener Pfeil (umgekehrt)"
+},
+"1892": {
+"t": "闭合箭头（反向）",
+"de": "Geschlossener Pfeil (umgekehrt)"
+},
+"1893": {
+"t": "横线",
+"de": "Querstrich"
+},
+"1894": {
+"t": "菱形",
+"de": "Raute"
+},
+"1895": {
+"t": "方形",
+"de": "Quadrat"
+},
+"1896": {
+"t": "斜线",
+"de": "Schrägstrich"
+},
+"1897": {
+"t": "无颜色",
+"de": "Keine Farbe"
+},
+"1898": {
+"t": "将当前颜色加入收藏",
+"de": "Aktuelle Farbe zu Favoriten"
+},
+"1899": {
+"t": "十六进制颜色值",
+"de": "Hex-Farbwert"
+},
+"1901": {
+"t": "开/关工具栏、键盘快捷键、全屏、屏幕常亮、新文件保存位置、阅读模式数据",
+"de": "Werkzeugleiste ein/aus, Tastaturkürzel, Vollbild, Schlafsperre, Speicherort neuer Dateien, Lesemodus-Daten"
+},
+"1902": {
+"t": "单行工具栏",
+"de": "Einzeilige Symbolleiste"
+},
+"1903": {
+"t": "工具显示在一行中（关闭：双行）。",
+"de": "Werkzeuge in einer Zeile (aus: zweizeilig)."
+},
+"1904": {
+"t": "全屏模式",
+"de": "Vollbildmodus"
+},
+"1905": {
+"t": "以全屏打开文档；点按后会显示工具栏。",
+"de": "Dokumente im Vollbild öffnen; Leisten erscheinen nach einem Tipp."
+},
+"1906": {
+"t": "屏幕常亮",
+"de": "Bildschirm-Schlafsperre"
+},
+"1907": {
+"t": "阅读时屏幕保持亮起。",
+"de": "Bildschirm bleibt beim Lesen eingeschaltet."
+},
+"1908": {
+"t": "记住上次页面",
+"de": "Letzte Seite merken"
+},
+"1909": {
+"t": "在上次阅读的位置打开文档。",
+"de": "Dokumente an der zuletzt gelesenen Stelle öffnen."
+},
+"1910": {
+"t": "功能提示",
+"de": "Funktionstipps"
+},
+"1911": {
+"t": "在底部显示简短的操作提示和确认信息。",
+"de": "Kurze Bedienhinweise und Bestätigungen unten einblenden."
+},
+"1912": {
+"t": "工具栏和操作",
+"de": "Werkzeugleisten und Bedienung"
+},
+"1913": {
+"t": "显示/隐藏工具栏",
+"de": "Werkzeugleiste ein-/ausblenden"
+},
+"1914": {
+"t": "开：阅读器显示工具栏。关：仅显示“视图”。在阅读器中，也可通过顶部的工具栏名称切换。",
+"de": "An: Der Leser zeigt die Werkzeugleiste. Aus: nur „Ansicht“. Im Leser auch über den Leistennamen oben umschaltbar."
+},
+"1915": {
+"t": "阅读模式滚动条",
+"de": "Scrollleiste im Lesemodus"
+},
+"1916": {
+"t": "在阅读模式中也在右侧边缘显示圆形滚动手柄（V22 及之前为默认）。",
+"de": "Runden Scroll-Griff am rechten Rand auch im Lesemodus zeigen (bis V22 Standard)."
+},
+"1917": {
+"t": "连接键盘时的快捷键概览（在阅读器中也可使用 Ctrl + /）。",
+"de": "Übersicht für eine angeschlossene Tastatur (im Leser auch mit Strg + /)."
+},
+"1918": {
+"t": "新文件保存位置",
+"de": "Speicherort neuer Dateien"
+},
+"1919": {
+"t": "默认位置",
+"de": "Standardspeicherort"
+},
+"1920": {
+"t": "选择文件夹",
+"de": "Ordner wählen"
+},
+"1921": {
+"t": "适用于副本、提取和拆分的页面、合并的和新建的 PDF、“导出含注释的页面”以及图片转 PDF。高亮导出有单独的保存位置（注释 › 高亮导出）。",
+"de": "Gilt für Kopien, extrahierte und aufgeteilte Seiten, zusammengeführte und neue PDFs, „Exportiere annotierte Seiten“ und Bilder als PDF. Der Export der Markierungen hat einen eigenen Speicherort (Anmerkungen › Export der Markierungen)."
+},
+"1922": {
+"t": "访问所有文件",
+"de": "Zugriff auf alle Dateien"
+},
+"1923": {
+"t": "准备阅读模式",
+"de": "Lesemodus vorbereiten"
+},
+"1924": {
+"t": "阅读模式数据文件夹",
+"de": "Ordner für Lesemodus-Daten"
+},
+"1925": {
+"t": "将阅读模式数据重新存放在应用存储中",
+"de": "Lesemodus-Daten wieder im App-Speicher ablegen"
+},
+"1926": {
+"t": "已保存在文件夹中的数据会保留在原处。",
+"de": "Bereits im Ordner gespeicherte Daten bleiben dort liegen."
+},
+"1927": {
+"t": "准备过程会读取所有页面的文字并在后台运行——期间页面视图仍可使用。结果会被保存：下次打开同一 PDF（即使重启应用后）时，阅读模式可立即使用。30 页以内的 PDF 始终会在打开时立即准备。",
+"de": "Die Vorbereitung liest den Text aller Seiten und läuft im Hintergrund – die Seitenansicht ist währenddessen benutzbar. Das Ergebnis bleibt gespeichert: Beim nächsten Öffnen derselben PDF (auch nach einem Neustart der App) ist der Lesemodus sofort da. PDFs bis 30 Seiten werden immer gleich beim Öffnen vorbereitet."
+},
+"1928": {
+"t": "删除阅读模式数据",
+"de": "Lesemodus-Daten löschen"
+},
+"1929": {
+"t": "下次使用时，阅读模式将重新从 PDF 生成（应用存储和所选文件夹）。",
+"de": "Der Lesemodus wird beim nächsten Gebrauch neu aus der PDF erzeugt (App-Speicher und gewählter Ordner)."
+},
+"1930": {
+"t": "首次保存前创建备份副本",
+"de": "Sicherungskopie vor dem ersten Speichern"
+},
+"1931": {
+"t": "每次会话会将原始 PDF 复制到应用存储一次（保留最近 15 份）。",
+"de": "Die Original-PDF wird je Sitzung einmal in den App-Speicher kopiert (die letzten 15 bleiben)."
+},
+"1932": {
+"t": "关于",
+"de": "Info"
+},
+"1934": {
+"t": "个性化",
+"de": "Individuelle Anpassung"
+},
+"1935": {
+"t": "页面视图和阅读模式中的工具栏、选择菜单和扩展菜单（⋮）",
+"de": "Werkzeugleisten, Auswahlmenüs und erweiterte Menüs (⋮) in Seitenansicht und Lesemodus"
+},
+"1936": {
+"t": "工具栏",
+"de": "Werkzeugleisten"
+},
+"1937": {
+"t": "编辑和排序工具栏，创建自定义工具栏，单行或双行。",
+"de": "Leisten bearbeiten und sortieren, eigene Leisten anlegen, ein- oder zweizeilig."
+},
+"1938": {
+"t": "反转工具栏顺序",
+"de": "Reihenfolge der Werkzeugleiste umkehren"
+},
+"1939": {
+"t": "开：手形图标在最右侧，移动手柄（6 个点）在最左侧，中间的工具按相反顺序排列。也可通过移动手柄的菜单切换。",
+"de": "An: Hand-Symbol ganz rechts, Verschiebe-Griff (6 Punkte) ganz links, die Werkzeuge dazwischen in umgekehrter Folge. Auch über das Menü des Verschiebe-Griffs umschaltbar."
+},
+"1940": {
+"t": "页面视图中的菜单",
+"de": "Menüs in der Seitenansicht"
+},
+"1941": {
+"t": "自定义页面视图选择菜单…",
+"de": "Auswahlmenü Seitenansicht anpassen …"
+},
+"1942": {
+"t": "选中文字时显示的菜单按钮：长按并拖动以排序、添加、移除。",
+"de": "Knöpfe des Menüs bei ausgewähltem Text: per Halten und Ziehen sortieren, hinzufügen, entfernen."
+},
+"1943": {
+"t": "自定义页面视图扩展菜单…",
+"de": "Erweitertes Menü Seitenansicht anpassen …"
+},
+"1944": {
+"t": "选择菜单中“⋮”后的命令：长按并拖动以排序、添加、移除。",
+"de": "Befehle hinter „⋮“ im Auswahlmenü: per Halten und Ziehen sortieren, hinzufügen, entfernen."
+},
+"1945": {
+"t": "阅读模式中的菜单",
+"de": "Menüs im Lesemodus"
+},
+"1946": {
+"t": "自定义阅读模式选择菜单…",
+"de": "Auswahlmenü Lesemodus anpassen …"
+},
+"1947": {
+"t": "在阅读模式中选中文字时显示的菜单按钮：长按并拖动以排序、添加、移除。",
+"de": "Knöpfe des Menüs bei ausgewähltem Text im Lesemodus: per Halten und Ziehen sortieren, hinzufügen, entfernen."
+},
+"1948": {
+"t": "自定义阅读模式扩展菜单…",
+"de": "Erweitertes Menü Lesemodus anpassen …"
+},
+"1949": {
+"t": "阅读模式选择菜单中“⋮”后的命令。",
+"de": "Befehle hinter „⋮“ im Auswahlmenü des Lesemodus."
+},
+"1950": {
+"t": "页面视图模式、翻页、“附件”标签页、阅读模式、背景",
+"de": "Seitenansichtsmodus, Umblättern, Reiter „Anhänge“, Lesemodus, Hintergrund"
+},
+"1951": {
+"t": "页面视图模式",
+"de": "Seitenansichtsmodus"
+},
+"1952": {
+"t": "触摸时翻页",
+"de": "Seite bei Berührung umblättern"
+},
+"1953": {
+"t": "在逐页显示且工具栏可见时，点按边缘即可翻页。默认情况下，点按会切换全屏。",
+"de": "Bei seitenweiser Anzeige mit sichtbaren Leisten blättert ein Tipp am Rand. Standardmäßig schaltet Tippen das Vollbild um."
+},
+"1954": {
+"t": "手绘笔画平滑",
+"de": "Bildglättung von Freihandstrichen"
+},
+"1955": {
+"t": "以平滑圆润的曲线显示手绘内容（关闭：精确的点）。",
+"de": "Freihandzeichnungen weich gerundet anzeigen (aus: exakte Stützpunkte)."
+},
+"1956": {
+"t": "始终显示“附件”标签页",
+"de": "Reiter „Anhänge“ immer zeigen"
+},
+"1957": {
+"t": "关：仅当 PDF 含附件时，才会显示“附件”标签页（位于书签、大纲、注释旁）。",
+"de": "Aus: Der Reiter „Anhänge“ (neben Lesezeichen, Gliederung, Anmerkungen) erscheint nur bei PDFs mit Anhängen."
+},
+"1958": {
+"t": "打开时提示附件",
+"de": "Beim Öffnen auf Anhänge hinweisen"
+},
+"1959": {
+"t": "开：打开含附件的 PDF 时，底部会短暂显示“此 PDF 包含…查看”。关（默认）：不提示；附件位于“附件”标签页。",
+"de": "An: Beim Öffnen einer PDF mit Anhängen erscheint unten kurz „Diese PDF enthält … Anzeigen“. Aus (Standard): kein Hinweis; die Anhänge stehen im Reiter „Anhänge“."
+},
+"1960": {
+"t": "阅读模式",
+"de": "Lesemodus"
+},
+"1961": {
+"t": "字号（sp）——也可双指缩放",
+"de": "Schriftgröße (sp) – auch mit zwei Fingern zoomen"
+},
+"1962": {
+"t": "行距（%）",
+"de": "Zeilenabstand (%)"
+},
+"1963": {
+"t": "页边距（dp）",
+"de": "Seitenrand (dp)"
+},
+"1964": {
+"t": "两端对齐",
+"de": "Blocksatz"
+},
+"1965": {
+"t": "PDF 中的图片显示在文字中的原位置。点按：全屏并可缩放（缩略图：展开）。",
+"de": "Bilder der PDF an ihrer Stelle im Text. Antippen: Vollbild mit Zoom (Miniaturen: aufklappen)."
+},
+"1966": {
+"t": "图片大小",
+"de": "Bildgröße"
+},
+"1967": {
+"t": "图片大小百分比（用于“可按百分比调整”）",
+"de": "Bildgröße in Prozent (bei „Regelbar in Prozent“)"
+},
+"1968": {
+"t": "标签栏",
+"de": "Tableiste"
+},
+"1969": {
+"t": "显示标签栏",
+"de": "Tableiste anzeigen"
+},
+"1970": {
+"t": "启用后，标签栏会显示在阅读器中。否则，可通过右上角带数字的方框访问标签页。",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar."
+},
+"1971": {
+"t": "编辑、作者、测量、导出",
+"de": "Bearbeitung, Autor, Messen, Export"
+},
+"1972": {
+"t": "连续编辑",
+"de": "Kontinuierliche Bearbeitung"
+},
+"1973": {
+"t": "添加注释后工具保持启用。关闭：返回“翻页”。",
+"de": "Nach einer Anmerkung bleibt das Werkzeug aktiv. Aus: zurück zu „Blättern“."
+},
+"1974": {
+"t": "自动选中注释",
+"de": "Annotationen automatisch auswählen"
+},
+"1975": {
+"t": "新创建的形状会被选中，以便立即调整样式和大小。",
+"de": "Neu erstellte Formen werden ausgewählt, damit Stil und Größe sofort angepasst werden können."
+},
+"1976": {
+"t": "链接的网站模板…",
+"de": "Website-Vorlagen für Links …"
+},
+"1977": {
+"t": "链接工具的已保存地址（在链接对话框的 ▾ 模板下）：添加、编辑、删除。",
+"de": "Gespeicherte Adressen für das Link-Werkzeug (im Link-Dialog unter ▾ Vorlagen): anlegen, ändern, löschen."
+},
+"1978": {
+"t": "链接颜色…",
+"de": "Linkfarben …"
+},
+"1979": {
+"t": "文字链接的文字颜色：网站（默认蓝色）和 PDF 内页面（默认紫色）。",
+"de": "Textfarbe der Text-Links: Website (Standard Blau) und Seite im PDF (Standard Lila)."
+},
+"1980": {
+"t": "直接在页面上书写文字",
+"de": "Text direkt auf der Seite schreiben"
+},
+"1981": {
+"t": "“插入文字”和“编辑文字”不使用输入卡片：直接在原位输入文字，点按其他位置即保存。在卡片中用 ↙ 切换，在页面上用 ↖ 切换。“直接插入文字”工具始终直接书写。",
+"de": "„Text einfügen“ und „Text bearbeiten“ ohne Eingabekarte: Text an der Stelle tippen, woanders tippen speichert. In der Karte mit ↙, auf der Seite mit ↖ umschaltbar. Das Werkzeug „Text direkt einfügen“ schreibt immer direkt."
+},
+"1982": {
+"t": "复制注释文字",
+"de": "Anmerkungstext kopieren"
+},
+"1983": {
+"t": "选中高亮时，将注释文字而非高亮文字复制到剪贴板（关闭：高亮文字）。",
+"de": "Bei ausgewählten Markierungen den Anmerkungstext statt des markierten Textes in die Zwischenablage kopieren (aus: markierter Text)."
+},
+"1984": {
+"t": "将注释的文字复制到备注",
+"de": "Annotierten Text in Notiz kopieren"
+},
+"1985": {
+"t": "高亮的文字会自动写入注释的备注中。",
+"de": "Der Text der Markierung steht automatisch in der Notiz der Anmerkung."
+},
+"1986": {
+"t": "智能吸附",
+"de": "Intelligentes Einrasten"
+},
+"1987": {
+"t": "直线和箭头按 15° 步进吸附；形状吸附到文字行和页边。",
+"de": "Linien und Pfeile rasten in 15°-Schritten ein; Formen an Textzeilen und Seitenrändern."
+},
+"1988": {
+"t": "将表单字段对齐到文字行",
+"de": "Formularfelder an Textzeilen ausrichten"
+},
+"1989": {
+"t": "移动时，表单字段会吸附到同一行中两段文字之间（行高、与前后文字的间距）；红线显示该行。",
+"de": "Beim Verschieben rastet ein Formularfeld zwischen zwei Textteilen derselben Zeile ein (Höhe der Zeile, Abstand zum Text davor bzw. danach); eine rote Linie zeigt die Zeile."
+},
+"1990": {
+"t": "新荧光笔的不透明度（%）",
+"de": "Deckkraft neuer Textmarker (%)"
+},
+"1991": {
+"t": "注释作者",
+"de": "Anmerkungsautor"
+},
+"1992": {
+"t": "自动保存到 PDF 文件",
+"de": "Automatisch in die PDF-Datei speichern"
+},
+"1993": {
+"t": "将更改写入 PDF，关闭标签页和切换到后台时也会写入。关闭：更改保留在应用中。可通过菜单手动保存。",
+"de": "Schreibt Änderungen in die PDF, auch beim Tab-Schließen und beim Wechsel in den Hintergrund. Aus: Änderungen bleiben in der App. Manuell speichern ist über das Menü möglich."
+},
+"1994": {
+"t": "语言学习荧光笔（词汇、引文、短语）",
+"de": "Sprachlern-Textmarker (Vokabel, Zitat, Redewendung)"
+},
+"1995": {
+"t": "三种用于语言学习的荧光笔。词汇荧光笔：备注为高亮单词的原形（法语，例如 s'étale → s'étaler）。引文荧光笔：备注为原样的高亮文字。短语荧光笔：与引文荧光笔相同，但短语使用独立的颜色。每个工具都有固定的颜色，只能在此处更改。",
+"de": "Drei Textmarker zum Sprachenlernen. Vokabel-Textmarker: Die Notiz wird die Grundform des markierten Wortes (Französisch, z. B. s'étale → s'étaler). Zitat-Textmarker: Die Notiz ist der markierte Text, unverändert. Redewendungs-Textmarker: wie der Zitat-Textmarker, mit eigener Farbe für Redewendungen. Jedes Werkzeug hat eine feste Farbe, die nur hier geändert wird."
+},
+"1996": {
+"t": "词汇荧光笔颜色",
+"de": "Farbe des Vokabel-Textmarkers"
+},
+"1997": {
+"t": "引文荧光笔颜色",
+"de": "Farbe des Zitat-Textmarkers"
+},
+"1998": {
+"t": "短语荧光笔颜色",
+"de": "Farbe des Redewendungs-Textmarkers"
+},
+"1999": {
+"t": "其他文字工具的备注",
+"de": "Notiz der übrigen Textwerkzeuge"
+},
+"2000": {
+"t": "在线查询原形",
+"de": "Grundform online nachschlagen"
+},
+"2001": {
+"t": "词汇荧光笔和“将备注转换为原形”：离线词典不认识的单词，会到法语 Wiktionary 查询（仅发送该单词）。",
+"de": "Vokabel-Textmarker und „Notiz in Grundform umwandeln“: Wörter, die das Offline-Wörterbuch nicht kennt, im französischen Wiktionary nachschlagen (nur das Wort wird gesendet)."
+},
+"2002": {
+"t": "法语离线词典（约 250 000 个词形）：Michal Boleslav Měchura 的“Lemmatization Lists”（ODbL）和 simplemma（MIT）。",
+"de": "Offline-Wörterbuch für Französisch (rund 250 000 Wortformen): „Lemmatization Lists“ von Michal Boleslav Měchura (ODbL) und simplemma (MIT)."
+},
+"2003": {
+"t": "测量",
+"de": "Messen"
+},
+"2004": {
+"t": "比例 1 : …",
+"de": "Maßstab 1 : …"
+},
+"2005": {
+"t": "1 = 原始大小，100 = 比例 1:100 的图纸",
+"de": "1 = Originalgröße, 100 = Plan im Maßstab 1:100"
+},
+"2006": {
+"t": "注释导出版式",
+"de": "Gestaltung des Anmerkungsexports"
+},
+"2007": {
+"t": "导出内容第一页顶部的标题行。",
+"de": "Titelzeile oben auf der ersten Seite des Exports."
+},
+"2008": {
+"t": "文字上方带分隔线的注释编号和类型。",
+"de": "Nummer und Art der Anmerkung mit Trennlinie über dem Text."
+},
+"2009": {
+"t": "关闭：无页面标题，注释连续编号。",
+"de": "Aus: keine Seitenüberschriften, Anmerkungen durchgehend nummeriert."
+},
+"2010": {
+"t": "高亮导出",
+"de": "Export der Markierungen"
+},
+"2011": {
+"t": "“导出高亮”的保存位置",
+"de": "Speicherort für „Markierungen exportieren“"
+},
+"2012": {
+"t": "选择导出文件夹",
+"de": "Exportordner wählen"
+},
+"2013": {
+"t": "文件名后缀",
+"de": "Zusatz zum Dateinamen"
+},
+"2014": {
+"t": "新大纲条目的默认文字、自定义模板、展开、合并时的大纲",
+"de": "Standardtext neuer Gliederungspunkte, eigene Vorlagen, Aufklappen, Gliederung beim Zusammenführen"
+},
+"2015": {
+"t": "创建大纲条目时的默认文字",
+"de": "Standardtext bei Gliederungserstellung"
+},
+"2016": {
+"t": "自定义模板…",
+"de": "Eigene Vorlagen …"
+},
+"2017": {
+"t": "保持展开",
+"de": "Aufgeklappt lassen"
+},
+"2018": {
+"t": "点按子条目后，下次打开大纲时其父条目保持展开。关闭：大纲再次以折叠状态打开。",
+"de": "Nach dem Antippen eines Unterpunktes bleibt sein Oberpunkt beim nächsten Öffnen der Gliederung aufgeklappt. Aus: Die Gliederung öffnet wieder eingeklappt."
+},
+"2019": {
+"t": "颜色：每个顶级大纲条目都有自己的颜色（在大纲中为深色）。其子条目使用相同的基础色，每下一级更浅——在大纲中以及作为页面概览中的页码。",
+"de": "Farben: Jeder Gliederungspunkt der obersten Ebene hat eine eigene Farbe (in der Gliederung dunkel). Seine Unterpunkte haben dieselbe Grundfarbe, mit jedem weiteren Unterpunkt heller – in der Gliederung und als Seitenzahl in der Seitenübersicht."
+},
+"2020": {
+"t": "合并时的大纲行为",
+"de": "Gliederungsverhalten bei Zusammenführen"
+},
+"2021": {
+"t": "合并后 PDF 的大纲",
+"de": "Gliederung der zusammengeführten PDF"
+},
+"2022": {
+"t": "对于使用顶级条目的选项，每个条目都会跳转到其文件的开头；文件自身的大纲作为子条目显示在其下方。",
+"de": "Bei den Optionen mit obersten Gliederungspunkten springt jeder Punkt an den Anfang seiner Datei; die Gliederung der Datei steht als Unterpunkte darunter."
+},
+"2023": {
+"t": "触控笔作为笔、手指、高亮模式、默认触控笔工具",
+"de": "Stift als Stift, Finger, Markiermodus, Standardstiftwerkzeug"
+},
+"2024": {
+"t": "触控笔作为笔",
+"de": "Stift als Stift"
+},
+"2025": {
+"t": "触控笔无需按住按键即可高亮和绘制——在阅读模式中也是如此。手指用于滚动和缩放。",
+"de": "Der Stift markiert und zeichnet ohne Gedrückthalten – auch im Lesemodus. Der Finger scrollt und zoomt."
+},
+"2026": {
+"t": "用手指绘制",
+"de": "Mit dem Finger zeichnen"
+},
+"2027": {
+"t": "选中工具后，手指也可绘制/高亮（此时用两根手指滚动）。",
+"de": "Ist ein Werkzeug gewählt, zeichnet/markiert auch der Finger (Scrollen dann mit zwei Fingern)."
+},
+"2028": {
+"t": "默认触控笔工具",
+"de": "Standardstiftwerkzeug"
+},
+"2029": {
+"t": "触控笔工具",
+"de": "Werkzeug des Stifts"
+},
+"2030": {
+"t": "按住触控笔按键",
+"de": "Stifttaste gedrückt halten"
+},
+"2031": {
+"t": "短按触控笔按键",
+"de": "Stifttaste kurz drücken"
+},
+"2032": {
+"t": "触控笔悬停在屏幕上方时短按。如果在三星设备上打开的是 Air Command，请在三星设置的“S Pen”下关闭通过按键打开 Air Command。",
+"de": "Kurz drücken, während der Stift über dem Bildschirm schwebt. Öffnet sich auf Samsung-Geräten stattdessen Air Command, in den Samsung-Einstellungen unter „S Pen“ das Öffnen von Air Command per Taste ausschalten."
+},
+"2033": {
+"t": "防误触",
+"de": "Handballen ignorieren"
+},
+"2034": {
+"t": "触控笔接触屏幕时，会忽略手指触摸。",
+"de": "Fingerberührungen werden ignoriert, solange der Stift aufliegt."
+},
+"2035": {
+"t": "高亮模式",
+"de": "Markiermodus"
+},
+"2036": {
+"t": "拖动手柄时显示放大镜",
+"de": "Lupe beim Ziehen der Anfasser"
+},
+"2037": {
+"t": "放大显示触控笔/手指下方的文字。",
+"de": "Zeigt den Text unter dem Stift/Finger vergrößert an."
+},
+"2038": {
+"t": "用手指高亮",
+"de": "Mit dem Finger markieren"
+},
+"2039": {
+"t": "长按并拖动同样可以高亮。",
+"de": "Lange drücken und ziehen markiert ebenfalls."
+},
+"2040": {
+"t": "对齐到单词边界",
+"de": "An Wortgrenzen ausrichten"
+},
+"2041": {
+"t": "被部分覆盖的单词会被完整高亮。",
+"de": "Angeschnittene Wörter werden ganz markiert."
+},
+"2042": {
+"t": "包含标点符号",
+"de": "Satzzeichen mitnehmen"
+},
+"2043": {
+"t": "紧贴边缘的句号、问号/感叹号和引号也会一并高亮。",
+"de": "Punkt, Frage-/Ausrufezeichen und Anführungszeichen direkt am Rand werden mitmarkiert."
+},
+"2044": {
+"t": "合并重叠的高亮",
+"de": "Überlappende Markierungen zusammenführen"
+},
+"2045": {
+"t": "颜色相同：合并为一个高亮。颜色不同：被覆盖的部分改为新颜色。",
+"de": "Gleiche Farbe: zu einer Markierung vereinen. Andere Farbe: überdeckten Teil umfärben."
+},
+"2046": {
+"t": "手指长按",
+"de": "Finger lange drücken"
+},
+"2047": {
+"t": "分享设置",
+"de": "Einstellungen zum Teilen"
+},
+"2048": {
+"t": "目标应用（ChatGPT、Claude、Gemini）以及“发送到 AI 应用（带提示词）”、“发送到 AI 应用（不带提示词）”和“仅复制 AI 提示词”的文字、模板、用于高亮文字的应用",
+"de": "Ziel-App (ChatGPT, Claude, Gemini) und Texte für „An KI-App senden (mit Auftrag)“, „An KI-App senden (ohne Auftrag)“ und „Nur KI-Auftrag kopieren“, Vorlagen, Apps für markierten Text"
+},
+"2049": {
+"t": "AI 应用",
+"de": "KI-App"
+},
+"2050": {
+"t": "“发送到 AI 应用（带提示词）”发送到",
+"de": "„An KI-App senden (mit Auftrag)“ geht an"
+},
+"2051": {
+"t": "“发送到 AI 应用（不带提示词）”发送到",
+"de": "„An KI-App senden (ohne Auftrag)“ geht an"
+},
+"2052": {
+"t": "文字",
+"de": "Texte"
+},
+"2053": {
+"t": "“发送到 AI 应用（带提示词）”的文字",
+"de": "Text für „An KI-App senden (mit Auftrag)“"
+},
+"2054": {
+"t": "“发送到 AI 应用（不带提示词）”的文字",
+"de": "Text für „An KI-App senden (ohne Auftrag)“"
+},
+"2055": {
+"t": "该文字会出现在所选应用（ChatGPT、Claude 或 Gemini）新对话的输入框中，同时也保留在剪贴板中——如果应用未接收，直接粘贴即可。留空 = 仅文件，不带文字。两处文字均可选择模板。",
+"de": "Der Text erscheint im Eingabefeld des neuen Chats der gewählten App (ChatGPT, Claude oder Gemini) und liegt zusätzlich in der Zwischenablage – übernimmt eine App ihn nicht, einfach einfügen. Leer = nur die Datei, kein Text. Vorlagen stehen in beiden Texten zur Auswahl."
+},
+"2056": {
+"t": "将高亮文字发送到应用",
+"de": "Markierten Text an Apps senden"
+},
+"2057": {
+"t": "管理应用…",
+"de": "Apps verwalten …"
+},
+"2058": {
+"t": "所选应用（例如“询问 ChatGPT”、“询问 Claude”、“询问 Gemini”、DeepL）显示在选择菜单的“⋮”下。点按会将高亮文字传递给该应用，并在其中直接打开。",
+"de": "Die gewählten Apps (z. B. „ChatGPT fragen“, „Claude fragen“, „Frag Gemini“, DeepL) stehen im Auswahlmenü unter „⋮“. Antippen übergibt den markierten Text an die App, die ihn direkt öffnet."
+},
+"2059": {
+"t": "“仅复制 AI 提示词”的文字",
+"de": "Text für „Nur KI-Auftrag kopieren“"
+},
+"2060": {
+"t": "该按钮仅将此文字复制到剪贴板——不会打开任何应用，也不会分享文件。此处的模板仅适用于该按钮。",
+"de": "Der Knopf kopiert nur diesen Text in die Zwischenablage – es öffnet sich keine App und es wird keine Datei geteilt. Die Vorlagen hier gelten nur für diesen Knopf."
+},
+"2061": {
+"t": "目标语言、服务商（DeepL、Mistral、Google 翻译）",
+"de": "Zielsprache, Anbieter (DeepL, Mistral, Google Übersetzer)"
+},
+"2062": {
+"t": "目标语言",
+"de": "Zielsprache"
+},
+"2063": {
+"t": "服务商",
+"de": "Anbieter"
+},
+"2064": {
+"t": "DeepL API 密钥",
+"de": "DeepL-API-Schlüssel"
+},
+"2065": {
+"t": "仅用于 DeepL：可在 deepl.com/pro-api 获取免费密钥（DeepL API Free）。",
+"de": "Nur für DeepL: kostenloser Schlüssel unter deepl.com/pro-api (DeepL API Free)."
+},
+"2066": {
+"t": "免费，无需信用卡：console.mistral.ai → 创建账户，通过短信验证手机号 →“API Keys”→ 创建密钥并粘贴到此处。",
+"de": "Kostenlos ohne Kreditkarte: console.mistral.ai → Konto anlegen, Telefonnummer per SMS bestätigen → „API Keys“ → Schlüssel erstellen und hier einfügen."
+},
+"2067": {
+"t": "顺序：所选服务商，然后是 Mistral，再然后是 Google 翻译。如果缺少密钥或配额已用完，会自动由下一个接手。Mistral 使用 AI 翻译（通常比 Google 更自然）；在免费方案中，Mistral 可能会使用这些文字来改进其模型（可在 Mistral 账户中关闭）。卢森堡语始终由 Google 翻译。",
+"de": "Reihenfolge: gewählter Anbieter, dann Mistral, dann Google Übersetzer. Fehlt ein Schlüssel oder ist ein Kontingent erschöpft, übernimmt automatisch der nächste. Mistral übersetzt mit KI (meist natürlicher als Google); im kostenlosen Plan darf Mistral die Texte zur Verbesserung seiner Modelle nutzen (abschaltbar im Mistral-Konto). Luxemburgisch übersetzt immer Google."
+},
+"2068": {
+"t": "翻译需要联网。只传输所选文字，绝不传输 PDF。",
+"de": "Übersetzen braucht eine Internetverbindung. Übertragen wird nur der ausgewählte Text, nie die PDF."
+},
+"2069": {
+"t": "AI 助手",
+"de": "KI-Assistent"
+},
+"2070": {
+"t": "就文档提问、总结为备注、自动生成大纲——服务商（Mistral、Gemini）、密钥、模型、语言",
+"de": "Fragen an das Dokument, Zusammenfassen als Notiz, Gliederung automatisch – Anbieter (Mistral, Gemini), Schlüssel, Modell, Sprache"
+},
+"2071": {
+"t": "与“翻译”使用相同的密钥。免费，无需信用卡：console.mistral.ai → 创建账户，通过短信验证手机号 →“API Keys”→ 创建密钥并粘贴到此处。",
+"de": "Derselbe Schlüssel wie bei „Übersetzen“. Kostenlos ohne Kreditkarte: console.mistral.ai → Konto anlegen, Telefonnummer per SMS bestätigen → „API Keys“ → Schlüssel erstellen und hier einfügen."
+},
+"2072": {
+"t": "Mistral 模型",
+"de": "Mistral-Modell"
+},
+"2073": {
+"t": "免费，无需信用卡：aistudio.google.com → 使用 Google 账户登录 →“Get API key”→ 创建密钥并粘贴到此处。当 Mistral 拒绝时（例如免费配额用完，错误 402），由 Gemini 回答。",
+"de": "Kostenlos ohne Kreditkarte: aistudio.google.com → mit Google-Konto anmelden → „Get API key“ → Schlüssel erstellen und hier einfügen. Gemini antwortet, wenn Mistral ablehnt (z. B. kostenloses Kontingent aufgebraucht, Fehler 402)."
+},
+"2074": {
+"t": "Gemini 模型",
+"de": "Gemini-Modell"
+},
+"2075": {
+"t": "回答和总结的语言",
+"de": "Sprache der Antworten und Zusammenfassungen"
+},
+"2076": {
+"t": "每次发送前确认",
+"de": "Vor jedem Senden bestätigen"
+},
+"2077": {
+"t": "否则仅在第一次提示。",
+"de": "Sonst nur ein Hinweis beim ersten Mal."
+},
+"2078": {
+"t": "总结为备注",
+"de": "Zusammenfassen als Notiz"
+},
+"2079": {
+"t": "自定义附加指令",
+"de": "Eigene Zusatzanweisung"
+},
+"2080": {
+"t": "会附加到每次总结中，例如“另外列出最重要的词汇及其翻译。”",
+"de": "Wird jeder Zusammenfassung mitgegeben, z. B. „Nenne zusätzlich die wichtigsten Vokabeln mit Übersetzung.“"
+},
+"2081": {
+"t": "调用方式：⋮ › AI 助手，在大纲中（长按条目，或在大纲编辑器中选择“总结”），或在选中文字的选择菜单中。备注（紫色便签）位于该部分的开头，并会显示在注释列表和注释导出中。",
+"de": "Aufruf: ⋮ › KI-Assistent, in der Gliederung (Eintrag lange drücken bzw. „Zusammenfassen“ im Gliederungseditor) oder im Auswahlmenü für markierten Text. Die Notiz (violette Haftnotiz) steht am Anfang des Abschnitts und erscheint in der Anmerkungsliste und im Anmerkungsexport."
+},
+"2082": {
+"t": "用 AI 优化",
+"de": "Mit KI verfeinern"
+},
+"2083": {
+"t": "关闭：仅在设备上识别标题（字号、粗体、编号）——不发送任何内容。开启：由 Mistral 整理识别出的标题行。",
+"de": "Aus: Überschriften nur auf dem Gerät erkennen (Schriftgröße, Fettdruck, Nummerierung) – es wird nichts gesendet. An: Mistral ordnet die erkannten Überschriftenzeilen."
+},
+"2084": {
+"t": "清除所有文档的提问历史",
+"de": "Fragenverlauf aller Dokumente löschen"
+},
+"2085": {
+"t": "隐私",
+"de": "Datenschutz"
+},
+"2086": {
+"t": "只发送 PDF 中的文字（提问时为所选范围，大型文档则为相关段落），绝不发送文件。在免费的 Mistral 方案中，Mistral 默认可能使用请求来改进其模型；可在 Mistral 控制台的“Privacy”下关闭。在免费的 Gemini 方案中，Google 可能使用输入内容来改进其产品；人工也可能阅读这些内容。两种免费方案都有配额（Mistral：月度配额用完时出现错误 402）。此处无法使用 Claude 或 ChatGPT 订阅（它们的接口单独计费）；为此提供了“交给 ChatGPT/Claude”。",
+"de": "Gesendet wird nur Text aus der PDF (beim Fragen der gewählte Bereich bzw. bei großen Dokumenten die passenden Stellen), nie die Datei. Im kostenlosen Mistral-Tarif darf Mistral Anfragen standardmäßig zur Verbesserung seiner Modelle nutzen; abschaltbar in der Mistral-Konsole unter „Privacy“. Im kostenlosen Gemini-Tarif darf Google Eingaben zur Verbesserung seiner Produkte nutzen; auch Menschen können sie lesen. Beide kostenlosen Tarife haben Kontingente (Mistral: Fehler 402, wenn das Monatskontingent aufgebraucht ist). Claude- oder ChatGPT-Abos lassen sich hier nicht nutzen (deren Schnittstellen werden getrennt abgerechnet); dafür gibt es „An ChatGPT/Claude übergeben“."
+},
+"2087": {
+"t": "朗读语言",
+"de": "Sprache der Sprachausgabe"
+},
+"2088": {
+"t": "调试日志",
+"de": "Debug-Protokoll"
+},
+"2089": {
+"t": "日志记录开/关，查看日志（故障排查）",
+"de": "Protokollierung ein/aus, Protokolle ansehen (Fehlersuche)"
+},
+"2090": {
+"t": "日志记录",
+"de": "Protokollierung"
+},
+"2091": {
+"t": "查看日志…",
+"de": "Protokolle ansehen …"
+},
+"2092": {
+"t": "查看、复制或分享应用的运行记录（故障排查）",
+"de": "Ablauf der App ansehen, kopieren oder teilen (Fehlersuche)"
+},
+"2093": {
+"t": "搜索文件（名称）",
+"de": "Dateien suchen (Name)"
+},
+"2094": {
+"t": "清除搜索词",
+"de": "Suchbegriff löschen"
+},
+"2095": {
+"t": "上一个匹配项",
+"de": "Vorheriger Treffer"
+},
+"2096": {
+"t": "下一个匹配项",
+"de": "Nächster Treffer"
+},
+"2097": {
+"t": "匹配列表",
+"de": "Trefferliste"
+},
+"2098": {
+"t": "显示/隐藏工具栏（全屏）",
+"de": "Leisten aus-/einblenden (Vollbild)"
+},
+"2099": {
+"t": "点按各点",
+"de": "Punkte antippen"
+},
+"2100": {
+"t": "暂停/继续",
+"de": "Pause/Weiter"
+},
+"2101": {
+"t": "1.0×",
+"de": "1,0×"
+},
+"2102": {
+"t": "停止朗读",
+"de": "Vorlesen beenden"
+},
+"2103": {
+"t": "停止播放",
+"de": "Wiedergabe beenden"
+},
+"2104": {
+"t": "搜索设置",
+"de": "Einstellungen durchsuchen"
+},
+"2105": {
+"t": "颜色",
+"de": "Farben"
+},
+"2106": {
+"t": "按章节整理（标题 + 链接、书签）",
+"de": "Nach Abschnitten gliedern (Titel + Link, Lesezeichen)"
+},
+"2107": {
+"t": "每个章节另起一页",
+"de": "Jeder Abschnitt auf neuer Seite"
+},
+"2108": {
+"t": "边缘色条",
+"de": "Farbbalken am Rand"
+},
+"2109": {
+"t": "包含我自己的备注",
+"de": "Eigene Notizen übernehmen"
+},
+"2110": {
+"t": "显示来源页码",
+"de": "Seitenzahl der Quelle angeben"
+},
+"2111": {
+"t": "还没有注释。\n\n用触控笔划过文字即可高亮——或用手指长按某个单词。",
+"de": "Noch keine Anmerkungen.\n\nZiehe den Stift über den Text, um ihn zu markieren – oder drücke mit dem Finger lange auf ein Wort."
+},
+"2112": {
+"t": "荧光笔 ▾",
+"de": "Textmarker ▾"
+},
+"2113": {
+"t": "更多高亮操作",
+"de": "Weitere Markierungsaktionen"
+},
+"2114": {
+"t": "备注（高亮文字——可自由编辑）",
+"de": "Notiz (markierter Text – frei bearbeitbar)"
+},
+"2115": {
+"t": "手柄",
+"de": "Anfasser"
+},
+"2116": {
+"t": "触控笔工具",
+"de": "Stift-Werkzeug"
+},
+"2117": {
+"t": "触控笔自动高亮（手指滚动）",
+"de": "Stift markiert automatisch (Finger scrollt)"
+},
+"2118": {
+"t": "手指：长按并拖动即可高亮",
+"de": "Finger: lange drücken und ziehen markiert"
+},
+"2119": {
+"t": "较早的日志",
+"de": "Ältere Protokolle"
+},
+"2120": {
+"t": "网格/列表",
+"de": "Raster/Liste"
+},
+"2121": {
+"t": "排序…",
+"de": "Sortieren …"
+},
+"2122": {
+"t": "按文件类型筛选…",
+"de": "Dateityp filtern …"
+},
+"2123": {
+"t": "预览大小…",
+"de": "Vorschaugröße …"
+},
+"2124": {
+"t": "新建文件夹…",
+"de": "Neuer Ordner …"
+},
+"2125": {
+"t": "新建空白 PDF…",
+"de": "Neue leere PDF …"
+},
+"2126": {
+"t": "将图片转换为 PDF…",
+"de": "Bilder in PDF umwandeln …"
+},
+"2127": {
+"t": "合并 PDF…",
+"de": "PDFs zusammenführen …"
+},
+"2128": {
+"t": "访问所有文件…",
+"de": "Zugriff auf alle Dateien …"
+},
+"2129": {
+"t": "应用设置",
+"de": "App-Einstellungen"
+},
+"2130": {
+"t": "退出",
+"de": "Beenden"
+},
+"2131": {
+"t": "筛选",
+"de": "Filter"
+},
+"2132": {
+"t": "有注释",
+"de": "Mit Anmerkungen"
+},
+"2133": {
+"t": "无注释",
+"de": "Ohne Anmerkungen"
+},
+"2134": {
+"t": "总结当前章节",
+"de": "Aktuelles Kapitel zusammenfassen"
+},
+"2135": {
+"t": "总结章节…",
+"de": "Kapitel zusammenfassen …"
+},
+"2136": {
+"t": "完全相同的副本",
+"de": "Identische Kopie"
+},
+"2137": {
+"t": "拼合副本",
+"de": "Abgeflachte Kopie"
+},
+"2138": {
+"t": "永久裁剪的副本",
+"de": "Dauerhaft beschnittene Kopie"
+},
+"2139": {
+"t": "在其他应用中打开",
+"de": "In anderer App öffnen"
+},
+"2140": {
+"t": "导出含注释的页面",
+"de": "Exportiere annotierte Seiten"
+},
+"2141": {
+"t": "整理页面（移动、旋转、删除、裁剪…）",
+"de": "Seiten organisieren (verschieben, drehen, löschen, zuschneiden …)"
+},
+"2142": {
+"t": "插入页面（空白、来自 PDF、来自图片）…",
+"de": "Seiten einfügen (leer, aus PDF, aus Bild) …"
+},
+"2143": {
+"t": "提取页面（新建 PDF）…",
+"de": "Seiten extrahieren (neue PDF) …"
+},
+"2144": {
+"t": "与其他 PDF 合并…",
+"de": "Mit anderen PDFs zusammenführen …"
+},
+"2145": {
+"t": "编辑大纲…",
+"de": "Gliederung bearbeiten …"
+},
+"2146": {
+"t": "填写、签名、涂黑",
+"de": "Ausfüllen, Unterschreiben, Redigieren"
+},
+"2147": {
+"t": "管理签名…",
+"de": "Unterschriften verwalten …"
+},
+"2148": {
+"t": "管理图章…",
+"de": "Stempel verwalten …"
+},
+"2149": {
+"t": "填写表单（下一个字段）",
+"de": "Formular ausfüllen (nächstes Feld)"
+},
+"2150": {
+"t": "拼合表单字段…",
+"de": "Formularfelder fixieren (flatten) …"
+},
+"2151": {
+"t": "永久应用涂黑…",
+"de": "Schwärzungen dauerhaft anwenden …"
+},
+"2152": {
+"t": "显示设置",
+"de": "Anzeigeeinstellungen"
+},
+"2153": {
+"t": "添加到主屏幕",
+"de": "Zum Startbildschirm hinzufügen"
+},
+"2154": {
+"t": "为此页添加书签…",
+"de": "Lesezeichen für diese Seite setzen …"
+},
+"2155": {
+"t": "带筛选的注释列表",
+"de": "Anmerkungsliste mit Filtern"
+},
+"2156": {
+"t": "页面概览",
+"de": "Seitenübersicht"
+},
+"2157": {
+"t": "图层（OCG）",
+"de": "Ebenen (OCG)"
+},
+"2158": {
+"t": "撤销页面更改",
+"de": "Seitenänderung rückgängig"
+},
+"2159": {
+"t": "粘贴注释",
+"de": "Anmerkung einfügen"
+},
+"2160": {
+"t": "立即保存到 PDF",
+"de": "Jetzt in die PDF speichern"
+},
+"2161": {
+"t": "触控笔自动高亮",
+"de": "Stift markiert automatisch"
+},
+"2162": {
+"t": "打开另一个 PDF（新标签页）",
+"de": "Weitere PDF öffnen (neuer Tab)"
+},
+"2163": {
+"t": "关闭此标签页",
+"de": "Diesen Tab schließen"
+},
+"2164": {
+"t": "文件浏览器",
+"de": "Dateibrowser"
+},
+"2165": {
+"t": "橡皮擦（删除高亮）",
+"de": "Radierer (Markierungen löschen)"
+},
+"2166": {
+"t": "滚动",
+"de": "Scrollen"
+},
+"2167": {
+"t": "选择文字（选择菜单）",
+"de": "Text auswählen (Auswahlmenü)"
+},
+"2168": {
+"t": "网页搜索（Google）",
+"de": "Websuche (Google)"
+},
+"2169": {
+"t": "无特殊功能",
+"de": "Keine besondere Funktion"
+},
+"2170": {
+"t": "橡皮擦 开/关",
+"de": "Radierer ein/aus"
+},
+"2171": {
+"t": "触控笔：翻页 ↔ 高亮",
+"de": "Stift: Blättern ↔ Markieren"
+},
+"2172": {
+"t": "为所选内容添加下划线",
+"de": "Auswahl unterstreichen"
+},
+"2173": {
+"t": "为所选内容添加删除线",
+"de": "Auswahl durchstreichen"
+},
+"2174": {
+"t": "在网上搜索所选内容（Google）",
+"de": "Auswahl im Web suchen (Google)"
+},
+"2175": {
+"t": "翻译所选内容",
+"de": "Auswahl übersetzen"
+},
+"2176": {
+"t": "无功能",
+"de": "Keine Funktion"
+},
+"2177": {
+"t": "自动：Mistral，被拒绝时用 Gemini",
+"de": "Automatisch: Mistral, bei Ablehnung Gemini"
+},
+"2178": {
+"t": "仅 Mistral",
+"de": "Nur Mistral"
+},
+"2179": {
+"t": "仅 Google Gemini",
+"de": "Nur Google Gemini"
+},
+"2180": {
+"t": "自动（当前 Flash，否则 Flash-Lite）",
+"de": "Automatisch (aktuelles Flash, sonst Flash-Lite)"
+},
+"2181": {
+"t": "Gemini 3.8 Flash",
+"de": "Gemini 3.8 Flash"
+},
+"2182": {
+"t": "Gemini 3.6 Flash",
+"de": "Gemini 3.6 Flash"
+},
+"2183": {
+"t": "Gemini 3.5 Flash-Lite",
+"de": "Gemini 3.5 Flash-Lite"
+},
+"2184": {
+"t": "自动（方案允许的最佳模型）",
+"de": "Automatisch (bestes Modell, das der Plan erlaubt)"
+},
+"2185": {
+"t": "1 级",
+"de": "1 Ebene"
+},
+"2186": {
+"t": "2 级",
+"de": "2 Ebenen"
+},
+"2187": {
+"t": "3 级",
+"de": "3 Ebenen"
+},
+"2188": {
+"t": "DeepL（需要免费 API 密钥）",
+"de": "DeepL (kostenloser API-Schlüssel nötig)"
+},
+"2189": {
+"t": "Mistral AI（免费密钥，无需信用卡）",
+"de": "Mistral KI (kostenloser Schlüssel, ohne Kreditkarte)"
+},
+"2190": {
+"t": "Google 翻译（免费，无需密钥）",
+"de": "Google Übersetzer (kostenlos, ohne Schlüssel)"
+},
+"2191": {
+"t": "保持原样",
+"de": "Unverändert übernehmen"
+},
+"2192": {
+"t": "不保留任何大纲（删除现有大纲）",
+"de": "Keine Gliederung übernehmen (vorhandene löschen)"
+},
+"2193": {
+"t": "每个文件一个顶级条目（文件名），其大纲在其下",
+"de": "Je Datei ein oberster Punkt mit Dateinamen, darunter ihre Gliederung"
+},
+"2194": {
+"t": "同上，前面加编号（“01. 文件名”）",
+"de": "Wie oben, mit Nummer davor („01. Dateiname“)"
+},
+"2195": {
+"t": "同上，仅编号（“01”、“02”…）",
+"de": "Wie oben, nur die Nummer („01“, „02“ …)"
+},
+"2199": {
+"t": "原始（占页面宽度的比例与 PDF 中一致）",
+"de": "Original (Anteil an der Seitenbreite wie in der PDF)"
+},
+"2200": {
+"t": "适应（栏宽）",
+"de": "Angepasst (Spaltenbreite)"
+},
+"2201": {
+"t": "可展开的缩略图预览（点按展开）",
+"de": "Erweiterbare Miniaturvorschau (antippen klappt auf)"
+},
+"2202": {
+"t": "可按原始大小的百分比调整",
+"de": "Regelbar in Prozent der Originalgröße"
+},
+"2203": {
+"t": "无衬线",
+"de": "Serifenlos"
+},
+"2204": {
+"t": "衬线",
+"de": "Mit Serifen"
+},
+"2205": {
+"t": "每次询问",
+"de": "Jedes Mal fragen"
+},
+"2206": {
+"t": "固定文件夹",
+"de": "Fester Ordner"
+},
+"2207": {
+"t": "原 PDF 旁（需要“访问所有文件”）",
+"de": "Neben der Original-PDF (braucht „Zugriff auf alle Dateien“)"
+},
+"2208": {
+"t": "手柄：先预选，再用手柄放大/缩小范围",
+"de": "Anfasser: vormarkieren, dann Bereich mit Anfassern vergrößern/verkleinern"
+},
+"2209": {
+"t": "划选：用触控笔划过文字即刻高亮（同 V1）",
+"de": "Strich: Stift über den Text ziehen markiert sofort (wie V1)"
+},
+"2210": {
+"t": "选择文字（复制、高亮、朗读…）",
+"de": "Text auswählen (Kopieren, Markieren, Vorlesen …)"
+},
+"2211": {
+"t": "立即高亮（同 V1）",
+"de": "Sofort markieren (wie V1)"
+},
+"2212": {
+"t": "词汇荧光笔",
+"de": "Vokabel-Textmarker"
+},
+"2213": {
+"t": "引文荧光笔",
+"de": "Zitat-Textmarker"
+},
+"2214": {
+"t": "智能荧光笔（也适用于扫描件）",
+"de": "Intelligenter Textmarker (auch Scans)"
+},
+"2215": {
+"t": "钢笔（手绘）",
+"de": "Stift (Freihand)"
+},
+"2216": {
+"t": "多边形",
+"de": "Polygon"
+},
+"2217": {
+"t": "卢森堡语（如有引擎）",
+"de": "Luxemburgisch (falls Engine vorhanden)"
+},
+"2218": {
+"t": "保留上次选择的工具",
+"de": "Zuletzt gewähltes Werkzeug behalten"
+},
+"2219": {
+"t": "固定工具（下方）",
+"de": "Festes Werkzeug (unten)"
+},
+"2226": {
+"t": "自动：仅在首次安装后 24 小时内",
+"de": "Automatisch: nur 24 Stunden nach der Erstinstallation"
+},
+"2227": {
+"t": "始终开启",
+"de": "Immer an"
+},
+"2228": {
+"t": "关闭",
+"de": "Aus"
+},
+"2229": {
+"t": "高亮文字（原有模式）",
+"de": "Markierter Text (bisheriger Modus)"
+},
+"2230": {
+"t": "单词的原形（同“将备注转换为原形”）",
+"de": "Grundform des Wortes (wie „Notiz in Grundform umwandeln“)"
+},
+"2231": {
+"t": "首次切换到阅读模式时",
+"de": "Beim ersten Wechsel in den Lesemodus"
+},
+"2232": {
+"t": "打开文件时立即（同 V32 及之前）",
+"de": "Gleich beim Öffnen der Datei (wie bis V32)"
+},
+"2233": {
+"t": "注释",
+"de": "Annotieren"
+},
+"2234": {
+"t": "填写和签名",
+"de": "Ausfüllen und Unterschreiben"
+},
+"2235": {
+"t": "准备表单",
+"de": "Formular vorbereiten"
+},
+"2236": {
+"t": "笔",
+"de": "Stifte"
+},
+"2237": {
+"t": "转换",
+"de": "Konvertieren"
+},
+"2238": {
+"t": "说明",
+"de": "Erklärung"
+},
+"2239": {
+"t": "无衬线",
+"de": "Sans"
+},
+"2240": {
+"t": "衬线",
+"de": "Serif"
+},
+"2241": {
+"t": "等宽",
+"de": "Mono"
+},
+"2242": {
+"t": "无衬线粗体",
+"de": "Sans fett"
+},
+"2243": {
+"t": "无衬线斜体",
+"de": "Sans kursiv"
+},
+"2244": {
+"t": "衬线斜体",
+"de": "Serif kursiv"
+},
+"2245": {
+"t": "钢笔",
+"de": "Stift   ⟦Name des Zeichenwerkzeugs: pen (drawing tool), not the stylus device⟧"
+},
+"2246": {
+"t": "圆点",
+"de": "Punkt   ⟦Name des Werkzeugs, das einen Punkt ● setzt: dot (fill mark)⟧"
+},
+"2247": {
+"t": "中文",
+"de": "Chinesisch"
+},
+"2248": {
+"t": "印地语",
+"de": "Hindi"
+},
+"2249": {
+"t": "阿拉伯语",
+"de": "Arabisch"
+},
+"2250": {
+"t": "孟加拉语",
+"de": "Bengalisch"
+},
+"2251": {
+"t": "俄语",
+"de": "Russisch"
+},
+"2252": {
+"t": "乌尔都语",
+"de": "Urdu"
+},
+"2253": {
+"t": "不支持该语言",
+"de": "Sprache nicht unterstützt"
+},
+"2254": {
+"t": "每份 PDF 两种视图",
+"de": "Zwei Ansichten für jede PDF"
+},
+"2255": {
+"t": "在阅读模式下，文字像电子书一样自动重排——字号、行距和颜色均可自由选择。页面视图则显示原始页面。点按顶部的按钮即可随时在两者之间切换，并保留当前位置。",
+"de": "Im Lesemodus fließt der Text wie in einem E-Book – Schriftgröße, Zeilenabstand und Farben sind frei wählbar. Die Seitenansicht zeigt die Originalseiten. Mit dem Knopf oben wechselt man jederzeit zwischen beiden; die Stelle bleibt erhalten."
+},
+"2256": {
+"t": "高亮——阅读模式下也可以",
+"de": "Markieren – auch im Lesemodus"
+},
+"2257": {
+"t": "用触控笔在文字上划过即可立即高亮，手指仍可滚动。没有触控笔？长按一个词并选择“高亮”。高亮的文字会自动保存为该注释的备注。所有高亮都是真正的 PDF 注释，其他 PDF 应用也能显示。",
+"de": "Mit einem Stift über den Text fahren markiert ihn sofort; der Finger scrollt weiter. Ohne Stift: lange auf ein Wort drücken und „Markieren“ wählen. Der markierte Text steht automatisch als Notiz in der Anmerkung. Alle Markierungen sind echte PDF-Anmerkungen, die auch andere PDF-Programme anzeigen."
+},
+"2258": {
+"t": "页面工具",
+"de": "Werkzeuge für die Seite"
+},
+"2259": {
+"t": "页面视图提供用于注释、绘制、填写和签名、准备表单、测量、涂黑和转换的工具栏。工具栏菜单中的“说明”标签页介绍了每个工具；每个工具栏都可以编辑。",
+"de": "In der Seitenansicht stehen Leisten zum Annotieren, Zeichnen, Ausfüllen und Unterschreiben, für Formulare, zum Messen, Schwärzen und Konvertieren bereit. Der Reiter „Erklärung“ im Leistenmenü beschreibt jedes Werkzeug; jede Leiste lässt sich bearbeiten."
+},
+"2260": {
+"t": "页面、大纲、文件",
+"de": "Seiten, Gliederung, Dateien"
+},
+"2261": {
+"t": "可以移动、旋转、删除、裁剪和插入页面，合并或拆分 PDF。大纲（PDF 的书签）可以编辑，也可以自动创建。主页上的工具箱汇集了各种文件工具。",
+"de": "Seiten lassen sich verschieben, drehen, löschen, zuschneiden und einfügen, PDFs zusammenführen oder aufteilen. Die Gliederung (die Lesezeichen der PDF) kann bearbeitet oder automatisch erstellt werden. Der Werkzeugkasten auf der Startseite bündelt die Dateiwerkzeuge."
+},
+"2262": {
+"t": "翻译和 AI——仅在需要时使用",
+"de": "Übersetzen und KI – nur auf Wunsch"
+},
+"2263": {
+"t": "本应用可离线使用。只有“翻译”和 AI 助手会将文字发送到互联网——绝不发送文件。AI 助手需要您自己从 Mistral 或 Google Gemini 获取的免费密钥（设置 › AI 助手）。",
+"de": "Die App arbeitet offline. Nur „Übersetzen“ und der KI-Assistent senden Text ins Internet – nie die Datei. Der KI-Assistent braucht einen eigenen, kostenlosen Schlüssel von Mistral oder Google Gemini (Einstellungen › KI-Assistent)."
+},
+"2264": {
+"t": "跳过",
+"de": "Überspringen"
+},
+"2265": {
+"t": "下一步",
+"de": "Weiter   ⟦button: next page⟧"
+},
+"2266": {
+"t": "开始使用",
+"de": "Los geht's   ⟦button that closes the introduction and starts the app: \"Get started\"⟧"
+},
+"2267": {
+"t": "选择语言",
+"de": "Sprache wählen"
+},
+"2268": {
+"t": "设置",
+"de": "Einrichten"
+},
+"2269": {
+"t": "我使用触控笔",
+"de": "Ich benutze einen Stift"
+},
+"2270": {
+"t": "开：触控笔高亮和绘制，手指滚动。关：手指用所选工具绘制；此时用双指滚动。",
+"de": "Ein: Der Stift markiert und zeichnet, der Finger scrollt. Aus: Der Finger zeichnet mit dem gewählten Werkzeug; gescrollt wird dann mit zwei Fingern."
+},
+"2271": {
+"t": "语言学习工具",
+"de": "Sprachlern-Werkzeuge"
+},
+"2272": {
+"t": "用于词汇、引文和短语的荧光笔，以及带隐藏答案的方框。",
+"de": "Textmarker für Vokabeln, Zitate und Redewendungen sowie Kästchen mit verdeckter Lösung."
+},
+"2273": {
+"t": "将 PDF 发送到 AI 应用",
+"de": "PDF an KI-Apps senden"
+},
+"2274": {
+"t": "将当前打开的 PDF 连同已保存的提示词一起交给 ChatGPT、Claude 或 Gemini 的菜单项。",
+"de": "Menüpunkte, die die geöffnete PDF mit einem gespeicherten Auftrag an ChatGPT, Claude oder Gemini übergeben."
+},
+"2275": {
+"t": "以上所有内容之后都可以在设置中更改。",
+"de": "Alles lässt sich später in den Einstellungen ändern."
+},
+"2276": {
+"t": "入门",
+"de": "Erste Schritte"
+},
+"2277": {
+"t": "打开 PDF：在主页上通过“文件”、“最近”或加号按钮——或在其他应用中使用“打开方式”。",
+"de": "PDF öffnen: auf der Startseite über „Dateien“, „Neueste“ oder das Plus-Symbol – oder aus einer anderen App mit „Öffnen mit“."
+},
+"2278": {
+"t": "工具栏顶部的按钮用于在阅读模式和页面视图之间切换。",
+"de": "Zwischen Lesemodus und Seitenansicht wechselt der Knopf oben in der Leiste."
+},
+"2279": {
+"t": "点按文档中部可隐藏或再次显示工具栏（全屏）。",
+"de": "Ein Tipp in die Mitte des Dokuments blendet die Leisten aus und wieder ein (Vollbild)."
+},
+"2280": {
+"t": "右上角的 ⋮ 菜单包含分享、导出、打印、编辑页面和设置。",
+"de": "Das Menü ⋮ oben rechts enthält Teilen, Exportieren, Drucken, Seiten bearbeiten und die Einstellungen."
+},
+"2281": {
+"t": "文字会重新排版。双指缩放可更改字号；更多选项在“视图”中。",
+"de": "Der Text wird neu umbrochen. Zwei Finger ändern die Schriftgröße; weitere Optionen stehen unter „Ansicht“."
+},
+"2282": {
+"t": "PDF 中的图片会显示在文字中的相应位置；点按可全屏查看。",
+"de": "Bilder der PDF erscheinen an ihrer Stelle im Text; Antippen zeigt sie im Vollbild."
+},
+"2283": {
+"t": "没有文本层的 PDF（扫描件）会在页面视图中打开。不包含文字识别（OCR）功能。",
+"de": "PDFs ohne Textebene (Scans) öffnen in der Seitenansicht. Eine Texterkennung (OCR) ist nicht enthalten."
+},
+"2284": {
+"t": "使用触控笔：在文字上划过。使用手指：长按，调整选区，然后点按“高亮”。",
+"de": "Mit dem Stift: über den Text ziehen. Mit dem Finger: lange drücken, Auswahl anpassen, „Markieren“ antippen."
+},
+"2285": {
+"t": "高亮模式“手柄”：点按一个词，然后拖动手柄。高亮模式“笔画”：触控笔划过即立即高亮。",
+"de": "Markiermodus „Anfasser“: Wort antippen, dann die Griffe ziehen. Markiermodus „Strich“: Der Stiftzug markiert sofort."
+},
+"2286": {
+"t": "点按高亮会打开其菜单：颜色、类型、备注、复制、翻译、删除。",
+"de": "Eine Markierung antippen öffnet ihr Menü: Farbe, Art, Notiz, Kopieren, Übersetzen, Löschen."
+},
+"2287": {
+"t": "所有注释的列表位于侧边栏；可在此筛选和导出。",
+"de": "Die Liste aller Anmerkungen steht in der Seitenleiste; dort lässt sie sich filtern und exportieren."
+},
+"2288": {
+"t": "工具栏：注释、绘制、填写和签名、准备表单、插入、测量、笔、涂黑、转换、收藏、全部。",
+"de": "Leisten: Annotieren, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2289": {
+"t": "连点两次某个工具（或长按）可打开其样式：颜色、不透明度、线宽和四个预设。",
+"de": "Ein Werkzeug zweimal antippen (oder lange drücken) öffnet seinen Stil: Farbe, Deckkraft, Strichstärke und vier Voreinstellungen."
+},
+"2290": {
+"t": "每个工具栏末尾的“编辑工具栏”可添加、移除或重新排序工具；也可以创建自己的工具栏。",
+"de": "„Werkzeugleiste bearbeiten“ am Ende jeder Leiste fügt Werkzeuge hinzu, entfernt oder sortiert sie; eigene Leisten sind möglich."
+},
+"2291": {
+"t": "“说明”标签页会显示每个工具的功能、操作方法和设置。",
+"de": "Der Reiter „Erklärung“ zeigt zu jedem Werkzeug Funktion, Bedienung und Einstellungen."
+},
+"2292": {
+"t": "表单和签名",
+"de": "Formulare und Unterschrift"
+},
+"2293": {
+"t": "点按现有表单字段即可填写。“准备表单”可创建新字段，或识别书写线和方框。",
+"de": "Vorhandene Formularfelder antippen und ausfüllen. „Formular vorbereiten“ legt neue Felder an oder erkennt Schreiblinien und Kästchen."
+},
+"2294": {
+"t": "可以绘制、键入或导入签名并重复使用；还可以添加图章、日期、对勾和叉号。",
+"de": "Unterschriften zeichnen, tippen oder als Bild übernehmen und wiederverwenden; Stempel, Datum, Häkchen und Kreuze setzen."
+},
+"2295": {
+"t": "将文字、区域、整页或搜索结果标记为待涂黑。只有点按“应用”才会将内容从 PDF 中永久移除。",
+"de": "Text, Bereiche, ganze Seiten oder Suchtreffer zum Schwärzen vormerken. Erst „ANWENDEN“ entfernt den Inhalt endgültig aus der PDF."
+},
+"2296": {
+"t": "页面和大纲",
+"de": "Seiten und Gliederung"
+},
+"2297": {
+"t": "页面概览（网格图标）：移动、旋转、删除、复制、插入、裁剪、提取页面。",
+"de": "Seitenübersicht (Raster-Symbol): Seiten verschieben, drehen, löschen, duplizieren, einfügen, zuschneiden, extrahieren."
+},
+"2298": {
+"t": "编辑大纲：添加、重命名、移动条目并设置颜色；导出章节，或将章节连同其页面一起删除。",
+"de": "Gliederung bearbeiten: Punkte anlegen, umbenennen, verschieben, färben; Kapitel exportieren oder samt Seiten löschen."
+},
+"2299": {
+"t": "主页上的工具箱：合并和拆分 PDF，将图片转换为 PDF，更改元数据，设置密码保护。",
+"de": "Werkzeugkasten auf der Startseite: PDFs zusammenführen und aufteilen, Bilder in PDF umwandeln, Metadaten ändern, Passwortschutz setzen."
+},
+"2300": {
+"t": "转换和导出",
+"de": "Konvertieren und Exportieren"
+},
+"2301": {
+"t": "将 PDF 转换为 Word、PowerPoint、Excel、JPG、PNG、PDF/A 和 HTML——全部在设备上完成。",
+"de": "PDF zu Word, PowerPoint, Excel, JPG, PNG, PDF/A und HTML – alles auf dem Gerät."
+},
+"2302": {
+"t": "“将高亮导出为 PDF”会把所有高亮的段落汇总到一份单独的 PDF 中。",
+"de": "„Markierungen als PDF exportieren“ sammelt alle markierten Stellen in einer eigenen PDF."
+},
+"2303": {
+"t": "可查看、播放和导出 PDF 的附件；DjVu 文件在打开时会被转换。",
+"de": "Anhänge der PDF anzeigen, abspielen und exportieren; DjVu-Dateien werden beim Öffnen umgewandelt."
+},
+"2304": {
+"t": "翻译和 AI 助手",
+"de": "Übersetzen und KI-Assistent"
+},
+"2305": {
+"t": "选择文字并点按“翻译”。目标语言和服务商可在设置中选择。",
+"de": "Text auswählen und „Übersetzen“ antippen. Zielsprache und Anbieter stehen in den Einstellungen."
+},
+"2306": {
+"t": "AI 助手：向文档提问并获得带页码出处的回答，将摘要保存为备注，自动创建大纲。",
+"de": "KI-Assistent: Fragen an das Dokument mit Seitenbelegen, Zusammenfassungen als Notiz, Gliederung automatisch erstellen."
+},
+"2307": {
+"t": "只发送文字，绝不发送文件。AI 助手需要您自己的密钥（设置 › AI 助手）。",
+"de": "Gesendet wird nur Text, nie die Datei. Für den KI-Assistenten ist ein eigener Schlüssel nötig (Einstellungen › KI-Assistent)."
+},
+"2308": {
+"t": "附加模块和语言",
+"de": "Zusatzmodule und Sprache"
+},
+"2309": {
+"t": "语言学习工具和“将 PDF 发送到 AI 应用”可在 设置 › 个性化 › 附加模块 中开启或关闭。",
+"de": "Die Sprachlern-Werkzeuge und „PDF an KI-Apps senden“ lassen sich unter Einstellungen › Individuelle Anpassung › Zusatzmodule ein- und ausschalten."
+},
+"2310": {
+"t": "界面语言位于 设置 › 常规。",
+"de": "Die Sprache der Oberfläche steht unter Einstellungen › Allgemein."
+},
+"2311": {
+"t": "遇到问题时",
+"de": "Wenn etwas nicht klappt"
+},
+"2312": {
+"t": "无法保存：文件是在没有写入权限的情况下打开的——请选择“确认文件”或允许“访问所有文件”。",
+"de": "Speichern nicht möglich: Die Datei wurde ohne Schreibrecht geöffnet – „Datei bestätigen“ wählen oder „Zugriff auf alle Dateien“ erlauben."
+},
+"2313": {
+"t": "调试日志（设置 › 调试日志）可按需记录应用的运行情况，并可分享。",
+"de": "Das Debug-Protokoll (Einstellungen › Debug-Protokoll) zeichnet auf Wunsch auf, was die App tut, und lässt sich teilen."
+},
+"2314": {
+"t": "帮助和功能概览",
+"de": "Hilfe und Funktionsübersicht"
+},
+"2315": {
+"t": "{1} · 版本 {2}",
+"de": "{1} · Version {2}"
+},
+"2316": {
+"t": "显示简介",
+"de": "Einführung zeigen"
+},
+"2317": {
+"t": "更改语言",
+"de": "Sprache ändern"
+},
+"2318": {
+"t": "应用将重新启动，以便所有文字以新语言显示。未保存的更改已保存。",
+"de": "Die App wird neu gestartet, damit alle Texte in der neuen Sprache erscheinen. Offene Änderungen sind gespeichert."
+},
+"2319": {
+"t": "重新启动",
+"de": "Neu starten"
+},
+"2320": {
+"t": "这是我的注释概览（PDF）。请总结最重要的要点，并按主题归类。",
+"de": "Hier ist eine Übersicht meiner Anmerkungen als PDF. Fasse die wichtigsten Punkte zusammen und ordne sie nach Themen.   ⟦default prompt that the user sends to an AI app together with a PDF⟧"
+},
+"2321": {
+"t": "请将这份 PDF 中的注释翻译成中文，并把结果返回给我。",
+"de": "Übersetze die Anmerkungen in dieser PDF ins Deutsche und gib mir das Ergebnis zurück.   ⟦default prompt for an AI app. Replace \"ins Deutsche\" by the name of YOUR target language (e.g. \"into English\" in the English version)⟧"
+},
+"2322": {
+"t": "界面语言",
+"de": "Sprache der Oberfläche"
+},
+"2324": {
+"t": "应用的功能及其所在位置——按区域整理。",
+"de": "Was die App kann und wo es steht – nach Bereichen geordnet."
+},
+"2325": {
+"t": "再次查看首次启动时的简短介绍。",
+"de": "Die kurze Einführung vom ersten Start noch einmal ansehen."
+},
+"2326": {
+"t": "附加模块",
+"de": "Zusatzmodule"
+},
+"2327": {
+"t": "用于词汇、引文和短语的荧光笔、“将备注转换为原形”以及“隐藏答案（Spoiler）”工具（带隐藏答案的方框）。关闭后，它们不会出现在任何工具栏和菜单中；已有的注释会保留。",
+"de": "Textmarker für Vokabeln, Zitate und Redewendungen, „Notiz in Grundform umwandeln“ und das Werkzeug „Verdeckte Lösung (Spoiler)“ (Kästchen mit verdeckter Lösung). Ausgeschaltet erscheinen sie in keiner Leiste und in keinem Menü; vorhandene Anmerkungen bleiben erhalten."
+},
+"2328": {
+"t": "菜单项“发送到 AI 应用（带提示词）”、“发送到 AI 应用（不带提示词）”和“仅复制 AI 提示词”，以及注释导出中的“AI 应用”按钮。它们会将当前打开的 PDF 连同已保存的文字一起交给 ChatGPT、Claude 或 Gemini。",
+"de": "Die Menüpunkte „An KI-App senden (mit Auftrag)“, „An KI-App senden (ohne Auftrag)“ und „Nur KI-Auftrag kopieren“ sowie die Taste „KI-App“ im Anmerkungsexport. Sie übergeben die geöffnete PDF mit einem gespeicherten Text an ChatGPT, Claude oder Gemini."
+},
+"2329": {
+"t": "开源许可",
+"de": "Open-Source-Lizenzen"
+},
+"2330": {
+"t": "相机：拍摄纸质页面并插入到当前页之后。",
+"de": "Kamera: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2331": {
+"t": "点按会打开相机应用拍摄一张照片。之后页面会显示出来供检查（向左旋转、向右旋转、删除），“保存”将其插入。如需更多页面，请再次点按该工具。",
+"de": "Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen."
+},
+"2332": {
+"t": "无设置——图像质量与相机应用输出一致（JPEG）",
+"de": "Keine Einstellungen – Bildqualität wie von der Kamera-App geliefert (JPEG)"
+},
+"2333": {
+"t": "可通过箭头撤销。",
+"de": "Rückgängig über den Pfeil."
+}
+}

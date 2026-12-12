@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/log_choose" android:title="Ältere Protokolle" app:showAsAction="never" />
+    <item android:id="@+id/log_share" android:title="Teilen" android:icon="@drawable/ic_share" app:showAsAction="ifRoom" />
+    <item android:id="@+id/log_save" android:title="In Download speichern" android:icon="@drawable/ic_save" app:showAsAction="ifRoom" />
+    <item android:id="@+id/log_copy" android:title="Kopieren" android:icon="@drawable/ic_copy" app:showAsAction="ifRoom" />
+</menu>

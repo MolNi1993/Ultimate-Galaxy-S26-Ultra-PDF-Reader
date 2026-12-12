@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/recent_layout" android:title="Liste">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/recent_list" android:title="Liste" />
+                <item android:id="@+id/recent_grid" android:title="Raster" />
+            </group>
+        </menu>
+    </item>
+    <item android:id="@+id/action_clear_recents" android:title="Löschen" />
+    <item android:title="Filter">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:id="@+id/recent_filter_all" android:title="Alle Dateien" />
+                <item android:id="@+id/recent_filter_marked" android:title="Mit Anmerkungen" />
+                <item android:id="@+id/recent_filter_unmarked" android:title="Ohne Anmerkungen" />
+            </group>
+        </menu>
+    </item>
+</menu>

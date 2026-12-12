@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="12dp">
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="?attr/textInputOutlinedStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dateiname"
+            app:suffixText=".pdf">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/exName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:singleLine="true" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/exColorsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Farben"
+            android:textAppearance="?attr/textAppearanceLabelLarge" />
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/exColors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <CheckBox android:id="@+id/exByArticle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Nach Artikeln gliedern (Titel + Link, Lesezeichen)" />
+        <CheckBox android:id="@+id/exNewPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Jeder Artikel auf neuer Seite" />
+        <CheckBox android:id="@+id/exBars" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Farbbalken am Rand" />
+        <CheckBox android:id="@+id/exNotes" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eigene Notizen übernehmen" />
+        <CheckBox android:id="@+id/exPages" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Seitenzahl der Quelle angeben" />
+        <TextView
+            android:id="@+id/exTarget"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="?attr/textAppearanceBodySmall" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="pen_button_labels">
+        <item>Radierer (Markierungen löschen)</item>
+        <item>Scrollen</item>
+        <item>Markierten Text kopieren</item>
+        <item>Text auswählen (Auswahlmenü)</item>
+        <item>Unterstreichen</item>
+        <item>Durchstreichen</item>
+        <item>Websuche (Google)</item>
+        <item>Übersetzen</item>
+        <item>Keine besondere Funktion</item>
+    </string-array>
+    <string-array name="pen_button_values">
+        <item>erase</item>
+        <item>scroll</item>
+        <item>copy</item>
+        <item>select</item>
+        <item>underline</item>
+        <item>strike</item>
+        <item>search</item>
+        <item>translate</item>
+        <item>none</item>
+    </string-array>
+    <!-- V23: S-Pen-Taste kurz drücken (Stift über dem Bildschirm) – bezogen auf die aktuelle Auswahl -->
+    <string-array name="pen_click_labels">
+        <item>Radierer ein/aus</item>
+        <item>Stift: Blättern ↔ Markieren</item>
+        <item>Markierten Text kopieren</item>
+        <item>Nächster Stiftzug wählt Text aus</item>
+        <item>Auswahl unterstreichen</item>
+        <item>Auswahl durchstreichen</item>
+        <item>Auswahl im Web suchen (Google)</item>
+        <item>Auswahl übersetzen</item>
+        <item>Keine Funktion</item>
+    </string-array>
+    <string-array name="translate_labels">
+        <item>Deutsch</item><item>Französisch</item><item>Englisch</item>
+        <item>Portugiesisch</item><item>Italienisch</item><item>Spanisch</item><item>Niederländisch</item>
+        <item>Chinesisch</item><item>Hindi</item><item>Arabisch</item><item>Bengalisch</item><item>Russisch</item><item>Urdu</item>
+        <item>Luxemburgisch</item>
+    </string-array>
+    <string-array name="translate_values">
+        <item>de</item><item>fr</item><item>en</item><item>pt</item><item>it</item><item>es</item><item>nl</item>
+        <item>zh</item><item>hi</item><item>ar</item><item>bn</item><item>ru</item><item>ur</item>
+        <item>lb</item>
+    </string-array>
+    <!-- V46: KI-Assistent -->
+    <string-array name="ki_provider_labels">
+        <item>Automatisch: Mistral, bei Ablehnung Gemini</item>
+        <item>Nur Mistral</item>
+        <item>Nur Google Gemini</item>
+    </string-array>
+    <string-array name="ki_provider_values">
+        <item>auto</item><item>mistral</item><item>gemini</item>
+    </string-array>
+    <string-array name="ki_gemini_model_labels">
+        <item>Automatisch (aktuelles Flash, sonst Flash-Lite)</item>
+        <item>Gemini 3.8 Flash</item>
+        <item>Gemini 3.6 Flash</item>
+        <item>Gemini 3.5 Flash-Lite</item>
+    </string-array>
+    <string-array name="ki_gemini_model_values">
+        <item>auto</item><item>gemini-3.8-flash</item><item>gemini-3.6-flash</item><item>gemini-3.5-flash-lite</item>
+    </string-array>
+    <string-array name="ki_model_labels">
+        <item>Automatisch (bestes Modell, das der Plan erlaubt)</item>
+        <item>Mistral Large (beste Qualität)</item>
+        <item>Mistral Medium (ausgewogen)</item>
+        <item>Mistral Small (am schnellsten)</item>
+    </string-array>
+    <string-array name="ki_model_values">
+        <item>auto</item><item>mistral-large-latest</item><item>mistral-medium-latest</item><item>mistral-small-latest</item>
+    </string-array>
+    <string-array name="ki_lang_labels">
+        <item>Deutsch</item><item>Französisch</item><item>Englisch</item><item>Sprache des Dokuments</item>
+        <item>Spanisch</item><item>Portugiesisch</item><item>Italienisch</item><item>Niederländisch</item>
+        <item>Chinesisch</item><item>Hindi</item><item>Arabisch</item><item>Bengalisch</item><item>Russisch</item><item>Urdu</item>
+        <item>Luxemburgisch</item>
+    </string-array>
+    <string-array name="ki_lang_values">
+        <item>de</item><item>fr</item><item>en</item><item>doc</item>
+        <item>es</item><item>pt</item><item>it</item><item>nl</item>
+        <item>zh</item><item>hi</item><item>ar</item><item>bn</item><item>ru</item><item>ur</item>
+        <item>lb</item>
+    </string-array>
+    <string-array name="ki_len_labels">
+        <item>3 Sätze</item><item>Stichpunkte</item><item>Ausführlich</item>
+    </string-array>
+    <string-array name="ki_len_values">
+        <item>short</item><item>bullets</item><item>long</item>
+    </string-array>
+    <string-array name="ki_depth_labels">
+        <item>1 Ebene</item><item>2 Ebenen</item><item>3 Ebenen</item>
+    </string-array>
+    <string-array name="ki_depth_values">
+        <item>1</item><item>2</item><item>3</item>
+    </string-array>
+    <string-array name="translate_provider_labels">
+        <item>DeepL (kostenloser API-Schlüssel nötig)</item>
+        <item>Mistral KI (kostenloser Schlüssel, ohne Kreditkarte)</item>
+        <item>Google Übersetzer (kostenlos, ohne Schlüssel)</item>
+    </string-array>
+    <string-array name="translate_provider_values">
+        <item>deepl</item><item>mistral</item><item>google</item>
+    </string-array>
+    <string-array name="theme_labels">
+        <item>Wie das System</item>
+        <item>Hell</item>
+        <item>Dunkel</item>
+        <item>Sepia</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+        <item>sepia</item>
+    </string-array>
+    <!-- V45 (Punkt 4): Gliederung beim Zusammenführen -->
+    <string-array name="merge_outline_labels">
+        <item>Unverändert übernehmen</item>
+        <item>Keine Gliederung übernehmen (vorhandene löschen)</item>
+        <item>Je Datei ein oberster Punkt mit Dateinamen, darunter ihre Gliederung</item>
+        <item>Wie oben, mit Nummer davor („01. Dateiname“)</item>
+        <item>Wie oben, nur die Nummer („01“, „02“ …)</item>
+    </string-array>
+    <string-array name="merge_outline_values">
+        <item>keep</item>
+        <item>none</item>
+        <item>files</item>
+        <item>files_num</item>
+        <item>num</item>
+    </string-array>
+    <!-- V43: Ziel-App der KI-Knöpfe -->
+    <string-array name="ai_app_labels">
+        <item>ChatGPT</item>
+        <item>Claude</item>
+        <item>Gemini</item>
+    </string-array>
+    <string-array name="ai_app_values">
+        <item>chatgpt</item>
+        <item>claude</item>
+        <item>gemini</item>
+    </string-array>
+    <!-- V42: Bildgröße im Lesemodus -->
+    <string-array name="image_size_labels">
+        <item>Original (Anteil an der Seitenbreite wie in der PDF)</item>
+        <item>Angepasst (Spaltenbreite)</item>
+        <item>Erweiterbare Miniaturvorschau (antippen klappt auf)</item>
+        <item>Regelbar in Prozent der Originalgröße</item>
+    </string-array>
+    <string-array name="image_size_values">
+        <item>original</item>
+        <item>fit</item>
+        <item>thumb</item>
+        <item>percent</item>
+    </string-array>
+    <string-array name="font_labels">
+        <item>Serifenlos</item>
+        <item>Mit Serifen</item>
+    </string-array>
+    <string-array name="font_values">
+        <item>sans</item>
+        <item>serif</item>
+    </string-array>
+    <string-array name="export_target_labels">
+        <item>Jedes Mal fragen</item>
+        <item>Fester Ordner</item>
+        <item>Neben der Original-PDF (braucht „Zugriff auf alle Dateien“)</item>
+    </string-array>
+    <string-array name="export_target_values">
+        <item>ask</item>
+        <item>folder</item>
+        <item>beside</item>
+    </string-array>
+    <string-array name="mark_mode_labels">
+        <item>Anfasser: vormarkieren, dann Bereich mit Anfassern vergrößern/verkleinern</item>
+        <item>Strich: Stift über den Text ziehen markiert sofort (wie V1)</item>
+    </string-array>
+    <string-array name="mark_mode_values">
+        <item>handles</item>
+        <item>stroke</item>
+    </string-array>
+    <string-array name="longpress_labels">
+        <item>Text auswählen (Kopieren, Markieren, Vorlesen …)</item>
+        <item>Sofort markieren (wie V1)</item>
+    </string-array>
+    <string-array name="longpress_values">
+        <item>select</item>
+        <item>mark</item>
+    </string-array>
+    <string-array name="pen_tool_labels">
+        <item>Textmarker</item>
+        <item>Vokabel-Textmarker (V)</item>
+        <item>Original-Textmarker (O)</item>
+        <item>Unterstreichen</item>
+        <item>Durchstreichen</item>
+        <item>Wellenlinie</item>
+        <item>Intelligenter Textmarker (auch Scans)</item>
+        <item>Stift (Freihand)</item>
+        <item>Marker (Freihand)</item>
+        <item>Radierer</item>
+        <item>Rechteck</item>
+        <item>Ellipse</item>
+        <item>Linie</item>
+        <item>Pfeil</item>
+        <item>Polygon</item>
+        <item>Polylinie</item>
+        <item>Wolke</item>
+        <item>Textfeld</item>
+        <item>Notiz</item>
+        <item>Einfügehinweis</item>
+    </string-array>
+    <string-array name="pen_tool_values">
+        <item>HIGHLIGHT</item>
+        <item>VOCAB</item>
+        <item>ORIGINAL</item>
+        <item>UNDERLINE</item>
+        <item>STRIKEOUT</item>
+        <item>SQUIGGLY</item>
+        <item>SMART</item>
+        <item>PEN</item>
+        <item>MARKER</item>
+        <item>ERASER</item>
+        <item>RECT</item>
+        <item>ELLIPSE</item>
+        <item>LINE</item>
+        <item>ARROW</item>
+        <item>POLYGON</item>
+        <item>POLYLINE</item>
+        <item>CLOUD</item>
+        <item>TEXTBOX</item>
+        <item>NOTE</item>
+        <item>CARET</item>
+    </string-array>
+    <string-array name="view_labels">
+        <item>Lesemodus (Reflow)</item>
+        <item>Seitenansicht</item>
+    </string-array>
+    <string-array name="view_values">
+        <item>reflow</item>
+        <item>page</item>
+    </string-array>
+    <string-array name="tts_lang_labels">
+        <item>Deutsch</item>
+        <item>Französisch</item>
+        <item>Englisch</item>
+        
+        <item>Niederländisch</item>
+        <item>Italienisch</item>
+        <item>Spanisch</item>
+        <item>Portugiesisch</item>
+        <item>Chinesisch</item><item>Hindi</item><item>Arabisch</item><item>Bengalisch</item><item>Russisch</item><item>Urdu</item>
+        <item>Luxemburgisch (falls Engine vorhanden)</item>
+    </string-array>
+    <string-array name="tts_lang_values">
+        <item>de</item>
+        <item>fr</item>
+        <item>en</item>
+        
+        <item>nl</item>
+        <item>it</item>
+        <item>es</item>
+        <item>pt</item>
+        <item>zh</item><item>hi</item><item>ar</item><item>bn</item><item>ru</item><item>ur</item>
+        <item>lb</item>
+    </string-array>
+    <string-array name="pen_mode_labels">
+        <item>Zuletzt gewähltes Werkzeug behalten</item>
+        <item>Festes Werkzeug (unten)</item>
+    </string-array>
+    <string-array name="pen_mode_values">
+        <item>last</item>
+        <item>fixed</item>
+    </string-array>
+    <string-array name="measure_units">
+        <item>mm</item><item>cm</item><item>m</item><item>in</item><item>ft</item><item>pt</item>
+    </string-array>
+    <!-- V25: Debug-Protokoll -->
+    <string-array name="debug_log_labels">
+        <item>Automatisch: nur 24 Stunden nach der Erstinstallation</item>
+        <item>Immer an</item>
+        <item>Aus</item>
+    </string-array>
+    <string-array name="debug_log_values">
+        <item>auto</item>
+        <item>on</item>
+        <item>off</item>
+    </string-array>
+    <!-- V27: Anmerkung beim Markieren -->
+    <string-array name="note_mode_labels">
+        <item>Markierter Text (bisheriger Modus)</item>
+        <item>Als Vokabel: Grundform des Wortes (wie „Zu Vokabel umwandeln“)</item>
+    </string-array>
+    <string-array name="note_mode_values">
+        <item>text</item>
+        <item>vocab</item>
+    </string-array>
+    <!-- V29: Farben des Vokabel-Textmarkers (Prefs.PALETTE) -->
+    <string-array name="palette_labels">
+        <item>Gelb</item>
+        <item>Grün</item>
+        <item>Hellblau</item>
+        <item>Rosa</item>
+        <item>Orange</item>
+        <item>Rot</item>
+        <item>Lila</item>
+    </string-array>
+    <string-array name="palette_values">
+        <item>-256</item>
+        <item>-8591268</item>
+        <item>-10041601</item>
+        <item>-29992</item>
+        <item>-20416</item>
+        <item>-41892</item>
+        <item>-4289281</item>
+    </string-array>
+    <!-- V32: Standardtext neuer Gliederungspunkte (eigene Vorlagen ergänzt die App zur Laufzeit) -->
+    <string-array name="outline_template_labels">
+        <item>Kein Text</item>
+        <item>Seite + Nummer (wie bisher, z. B. „Seite 13“)</item>
+        <item>Laufende Nummer (z. B. „05. “)</item>
+        <item>Kapitel + Nummer (z. B. „Kapitel 5“)</item>
+        <item>Überschrift der Seite</item>
+    </string-array>
+    <string-array name="outline_template_values">
+        <item>none</item><item>page</item><item>number</item><item>chapter</item><item>heading</item>
+    </string-array>
+    <!-- V33 (Punkt 4) -->
+    <string-array name="reflow_when_labels">
+        <item>Beim ersten Wechsel in den Lesemodus</item>
+        <item>Gleich beim Öffnen der Datei (wie bis V32)</item>
+    </string-array>
+    <string-array name="reflow_when_values">
+        <item>first</item>
+        <item>open</item>
+    </string-array>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_undo" android:title="Rückgängig" app:showAsAction="always" />
+    <item android:id="@+id/action_view_mode" android:title="Ansichtsmodus" app:showAsAction="always" />
+    <item android:id="@+id/action_tabs" android:title="Registerkarten" app:showAsAction="always" />
+    <item android:id="@+id/action_more" android:title="Mehr" app:showAsAction="always" />
+</menu>
