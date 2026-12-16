@@ -237,7 +237,7 @@ class ConvertUi(private val a: ReaderActivity) {
                 return@launch
             }
             DebugLog.i("${t.label}: $file umgewandelt (${tmp.length()} B, ${pages.size} Seite(n)) ${info ?: ""}")
-            target(file, mime(t)) { out, done ->
+            target(t, file, mime(t)) { out, done ->
                 a.lifecycleScope.launch {
                     try {
                         withContext(Dispatchers.IO) { try { out.use { o -> tmp.inputStream().use { it.copyTo(o) } } } finally { tmp.delete() } }
@@ -254,10 +254,10 @@ class ConvertUi(private val a: ReaderActivity) {
     }
 
     /** Ziel einer Datei: Testausgabe, fester Standardordner oder Dateiauswahl. Liefert den Ausgabestrom. */
-    private fun target(name: String, mime: String, use: (OutputStream, () -> Unit) -> Unit) {
+    private fun target(t: Tool, name: String, mime: String, use: (OutputStream, () -> Unit) -> Unit) {
         testOutput?.let { f -> val file = f(name); val o = file.outputStream(); use(o) { o.close() }; return }
-        val dir = if (Prefs(a).saveTarget == "folder") SaveTarget.directDir(a, a.session?.source?.path) else null
-        val uri: Uri? = try { dir?.createFile(mime, name)?.uri } catch (_: Exception) { null }
+        // V49 (Punkt 13): Speicherort je Werkzeug (Einstellungen › Speicherorte festlegen)
+        val uri: Uri? = StorePlaces.direct(a, t, name, mime, a.session?.source?.path)
         if (uri != null) { open(uri, name, use); return }
         a.createAnyDocument(name, mime) { u -> open(u, name, use) }
     }
@@ -327,14 +327,15 @@ class ConvertUi(private val a: ReaderActivity) {
                         val fn = "${s.source.baseName}_S${p + 1}.${ext(t)}"
                         withContext(Dispatchers.IO) {
                             if (plain != null) File(plain, fn).writeBytes(img.jpeg)
-                            else { val df = dir?.createFile(mime(t), fn) ?: throw IllegalStateException(tr("Datei {1} nicht anlegbar", fn)); a.contentResolver.openOutputStream(df.uri, "wt")!!.use { it.write(img.jpeg) } }
+                            else if (dir == null) { val u = StorePlaces.media(a, fn, mime(t)) ?: throw IllegalStateException(tr("Datei {1} nicht anlegbar", fn)); a.contentResolver.openOutputStream(u, "w")!!.use { it.write(img.jpeg) } }
+                            else { val df = dir.createFile(mime(t), fn) ?: throw IllegalStateException(tr("Datei {1} nicht anlegbar", fn)); a.contentResolver.openOutputStream(df.uri, "wt")!!.use { it.write(img.jpeg) } }
                         }
                         names.add(fn)
                     }
                     bar.dismiss()
                     lastFiles = names; lastResult = tr("{1} Bilder", names.size)
                     DebugLog.i("${t.label}: ${names.size} Bilder (${name})")
-                    Snackbar.make(a.pages, tr("{1}: {2} Bilder gespeichert ({3})", t.label, names.size, dir?.name ?: plain?.name ?: ""), 6000).show()
+                    Snackbar.make(a.pages, tr("{1}: {2} Bilder gespeichert ({3})", t.label, names.size, dir?.name ?: plain?.name ?: StorePlaces.where(a, t)), 6000).show()
                 } catch (e: Exception) {
                     bar.dismiss(); DebugLog.e(t.label, e)
                     MaterialAlertDialogBuilder(a).setTitle(tr("{1} fehlgeschlagen", t.label)).setMessage(e.message ?: e.toString()).setPositiveButton("OK", null).show()
@@ -342,7 +343,9 @@ class ConvertUi(private val a: ReaderActivity) {
             }
         }
         testOutput?.let { f -> write(null, f("ordner").apply { mkdirs() }); return }
-        val dir = SaveTarget.directDir(a, s.source.path)
+        // V49 (Punkt 13): Speicherort je Werkzeug; „Galerie“ schreibt jedes Bild nach Bilder/<App-Ordner>
+        if (StorePlaces.mode(a, t) == StorePlaces.MEDIA) { write(null, null); return }
+        val dir = StorePlaces.directDir(a, t, s.source.path)
         if (dir != null) { write(dir, null); return }
         a.folderPicked = { tree -> DocumentFile.fromTreeUri(a, tree)?.let { write(it, null) } }
         a.pickFolder.launch(null)

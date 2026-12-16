@@ -163,6 +163,15 @@
         <item>sans</item>
         <item>serif</item>
     </string-array>
+    <!-- V49 (Punkt 1b) -->
+    <string-array name="merge_name_labels">
+        <item>Nach Dateinamen fragen</item>
+        <item>Sofort zusammenführen</item>
+    </string-array>
+    <string-array name="merge_name_values">
+        <item>ask</item>
+        <item>direct</item>
+    </string-array>
     <string-array name="export_target_labels">
         <item>Jedes Mal fragen</item>
         <item>Fester Ordner</item>

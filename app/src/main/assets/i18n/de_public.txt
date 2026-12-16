@@ -1104,8 +1104,6 @@ KI-App
 
 
 
-
-
 Vokabel-Textmarker: Notiz = Grundform des Wortes (Französisch)
 Zitat-Textmarker: Notiz = markierter Text, unverändert
 Redewendungs-Textmarker: Notiz = markierter Text, eigene Farbe
@@ -1376,8 +1374,6 @@ Vorlagen für „Nur KI-Auftrag kopieren“
 
 
 
-
-
 Verdeckte Lösung bearbeiten
 
 
@@ -1551,9 +1547,7 @@ Mit dem Stift über den Text ziehen (Tippen = ein Wort), dann „Link zu einer W
 
 
 
-
 Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein.
-
 
 
 
@@ -1699,20 +1693,9 @@ Verdeckte Lösung (Spoiler)
 
 
 
-
 Gelb (klassisch)
 
 Als Notiz (Original = Übersetzung)
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -1981,9 +1964,6 @@ Vokabel-Textmarker und „Notiz in Grundform umwandeln“: Wörter, die das Offl
 
 
 
-
-
-
 Der Stift markiert und zeichnet ohne Gedrückthalten – auch im Lesemodus. Der Finger scrollt und zoomt.
 
 
@@ -2007,7 +1987,6 @@ Kurz drücken, während der Stift über dem Bildschirm schwebt. Öffnet sich auf
 
 
 
-Ziel-App (ChatGPT, Claude, Gemini) und Texte für „An KI-App senden (mit Auftrag)“, „An KI-App senden (ohne Auftrag)“ und „Nur KI-Auftrag kopieren“, Vorlagen, Apps für markierten Text
 
 „An KI-App senden (mit Auftrag)“ geht an
 „An KI-App senden (ohne Auftrag)“ geht an
@@ -2019,9 +1998,6 @@ Text für „An KI-App senden (ohne Auftrag)“
 
 
 Text für „Nur KI-Auftrag kopieren“
-
-
-
 
 
 
@@ -2275,11 +2251,161 @@ Textmarker für Vokabeln, Zitate und Redewendungen sowie Kästchen mit verdeckte
 
 
 
-
 Textmarker für Vokabeln, Zitate und Redewendungen, „Notiz in Grundform umwandeln“ und das Werkzeug „Verdeckte Lösung (Spoiler)“ (Kästchen mit verdeckter Lösung). Ausgeschaltet erscheinen sie in keiner Leiste und in keinem Menü; vorhandene Anmerkungen bleiben erhalten.
 Die Menüpunkte „An KI-App senden (mit Auftrag)“, „An KI-App senden (ohne Auftrag)“ und „Nur KI-Auftrag kopieren“ sowie die Taste „KI-App“ im Anmerkungsexport. Sie übergeben die geöffnete PDF mit einem gespeicherten Text an ChatGPT, Claude oder Gemini.
 
-
 Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Funktionsmarker: Notiz in Grundform umwandeln
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 

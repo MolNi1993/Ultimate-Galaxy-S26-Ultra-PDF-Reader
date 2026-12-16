@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "Undo with the arrow.",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: drag to the desired spot, tap outside to set it. Double-tap to edit again.",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "Back to toolbar",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "Detach from group",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "Resize",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "No text in the swept area.",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} is not installed – the text is on the clipboard.",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "Base form: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "No highlights in the swept text.",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "Select multiple …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "Clear list",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "Delete all files …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "Tap items to select them",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "Clear list?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "All entries will disappear from “Processed”. The files themselves are kept.",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "Delete 1 file?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "Delete {1} files?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nThis can’t be undone.",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{1} of {2} deleted",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "Remove from list",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "No camera app for videos found.",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "Video",
+"de": "Video"
+},
+"2355": {
+"t": "Extract",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "Extract & delete",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "Page overview “⋮” menu",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "“⋮” menu when editing pages",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "All {1} commands",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{1} of {2} commands",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "Drag to reorder",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "Name of the merged PDF",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "Toolbars: Annotate, Function markers, Draw, Fill & Sign, Prepare form, Insert, Measure, Pens, Redact, Convert, Favorites, All.",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "Function markers: sweep the stylus over text – on release it is translated, shared, summarized, read aloud, copied, searched … No highlight is left on the text.",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "Triple-tap a tool to detach it from the toolbar: it floats freely over the document. Double-tap: move, resize, or return it to the toolbar with ✕.",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "Insert text by voice (Annotate toolbar): speak instead of typing – offline in German, French or English; the recording is embedded too.",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "“Extract & delete” (Page overview › Edit › ⋮) saves pages as a new PDF and removes them, along with their outline entries and bookmarks, from this PDF.",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "Snip as JPEG, PNG or PDF (also in reading mode) and screen recording as video; where files are saved is set under Settings › Set save locations.",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "Only pages of this document can be extracted and deleted.",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "Tap “Done” first, then extract and delete.",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 page extracted and deleted",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1} pages extracted and deleted",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – new PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: tap a spot and speak",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "Record video: tap a spot",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "Audio: tap a spot and choose a file",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "Video: tap a spot and choose a file",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: drag a frame",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "Screen recording not possible: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "Screen recording",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "Screen recording in progress",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "Tapping “Exit” saves the video.",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "no permission",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "The screen recording is empty (too short?).",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "Also record microphone",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "The system will ask whether to record the entire screen or just one app. To stop: tap the red dot at the top, tap the tool again, or use “Exit” in the notification.",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "Screen recording saved: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "Stop screen recording",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "Version {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "Granted",
+"de": "Erteilt"
+},
+"2391": {
+"t": "Not granted",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} saved: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "Same as new files (General)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "Next to the original PDF",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "Gallery (Movies/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "Gallery (Pictures/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "Fixed folder: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "Fixed folder (not chosen yet)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Movies/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Pictures/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "Take picture: photograph paper pages and insert them after the current page.",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "Take picture: scan paper pages and insert them after the current page.",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "Snip as PNG: save an area of the screen as a lossless image.",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "Snip as PDF: save an area of the screen as a single-page PDF.",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "Choose the mode at the bottom: Rectangle (drag a frame), Free (draw an outline; everything outside turns white) or Images (embedded images on the visible pages are outlined – tap to save the image at original resolution). Also works in reading mode (Rectangle or Free). The message afterwards offers “Share”.",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "Save location – Settings › Set save locations",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "Screen recording: record the screen as video – like the system’s screen recorder.",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "Tap, choose whether to also record microphone audio, and confirm the system prompt (entire screen or just one app). A red dot with the time at the top of the reader shows the recording in progress; tap it or tap the tool again to stop. Outside the app, the notification stops the recording.",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "Microphone – selectable at start",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "The system does not record the sound of other apps, only the microphone.",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "Like “Insert text”, but the text comes from voice input.",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "Like “Insert text directly”, but the text comes from voice input.",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "Tap a spot (or drag a frame) and speak; ■ stops recording. Speech recognition runs offline on the device (German, French, English; choose the language at the bottom of the recording bar). The recognized text appears for review as with “Insert text”. The recording itself is embedded in the PDF as an audio attachment next to the text.",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "Voice input language – in the recording bar",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "Allow the microphone the first time. Long recordings take a few seconds to recognize.",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "Record video: record a video with the camera and embed it as an attachment on the page.",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "Tap a spot; the camera app records the video. A film icon then appears at the spot – tap it: Open, Export, Style, Delete. The video also appears in the “Attachments” tab.",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "Videos make the PDF large – short recordings are better.",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "Audio: embed an audio file from the device on the page.",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "Video: embed a video file from the device on the page.",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "Tap a spot and choose the file. Tapping the icon: Play or Open, Export, Style, Delete. The file also appears in the “Attachments” tab.",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "Translate marker: instantly translate the swept text.",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "Share marker: share the swept text with an app.",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "Summarize marker: summarize the swept text with the AI assistant.",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "Ask AI marker: ask the AI assistant questions about the swept text.",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "Marker that passes the swept text directly to the {1} AI app.",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "Read-aloud marker: read aloud starting from the swept text.",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "Copy marker: copy the swept text to the clipboard.",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "Web search marker: search the web for the swept text.",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "Vocabulary marker: convert highlights in the swept area to vocabulary (base form); without a highlight, show the base form.",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "Flatten marker: permanently embed highlights in the swept area into the page.",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "Sweep the stylus over text – like selecting text. The function runs on release; no highlight is left on the text. Tapping a word acts on that word. In reading mode and page view; with a finger if “Draw with finger” is on.",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "Like all tools, function markers can be added to Favorites or placed freely on the screen by triple-tapping.",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "Insert text by voice",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "Insert text directly by voice",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "Record video",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "Take picture",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "Snip as PNG",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "Snip as PDF",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "Function marker: Translate",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "Function marker: Share",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "Function marker: Summarize (AI)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "Function marker: Ask AI",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "Function marker: Ask ChatGPT",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "Function marker: Ask Claude",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "Function marker: Ask Gemini",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "Function marker: Read aloud",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "Function marker: Copy text to clipboard",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "Function marker: Web search",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "Function marker: Convert note to base form",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "Function marker: Flatten",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "Auto",
+"de": "Auto"
+},
+"2454": {
+"t": "Voice input needs microphone permission.",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "Speech recognition is not available on this device – please type.",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "Voice input language",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "Done – recognize text",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "Speak …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "Voice input",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "Recognizing …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "No recording – nothing said?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "Nothing recognized – you can type the text.",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "Show explanations in settings",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "Show short explanatory texts below the settings.",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "Save location",
+"de": "Speicherort"
+},
+"2466": {
+"t": "Choose save location",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "Reading mode data location",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "Reset reading mode data location",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "Page overview menus",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "Customize page overview “⋮” menu …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "Page labels, Extract pages, Split PDF, Delete pages from chapter: show, hide, reorder.",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "Customize “⋮” menu when editing pages …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "Duplicate, Rotate, Move, Crop, Extract, Extract & delete, Labels, Selection: show, hide, reorder.",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "When enabled, the tab bar appears in the viewer. Otherwise tabs are reachable via the numbered box at the top right. Long file names are shortened when space is tight (at least 6 characters); file extensions are never shown.",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "“Ask for file name”: the name appears for editing before merging. If the save location asks every time anyway, the file picker shows the name.",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "Set save locations",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "New files",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "Export highlights",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "Reading mode data",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "Files from tools (Convert)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "“Same as new files” follows the location under “New files”. “Gallery” saves images under Pictures and videos under Movies (app folder).",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "Translate & read aloud",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "Ask for file name",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "Merge immediately",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "Save location – Settings › Set save locations (default: Movies/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "Function markers",
+"de": "Funktionsmarker"
 }
 }

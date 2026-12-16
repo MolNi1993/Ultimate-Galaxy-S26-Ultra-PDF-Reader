@@ -7888,7 +7888,7 @@
 "de": "Export der Markierungen"
 },
 "2011": {
-"t": "“হাইলাইট এক্সপোর্ট করুন”-এর সংরক্ষণ স্থান",
+"t": "“হাইলাইট এক্সপোর্ট”-এর সংরক্ষণ স্থান",
 "de": "Speicherort für „Markierungen exportieren“"
 },
 "2012": {
@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "তীর দিয়ে আনডু করুন।",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: পছন্দের জায়গায় টেনে আনুন, ঠিক করতে বাইরে আলতো চাপুন। আবার সম্পাদনা করতে ডাবল-ট্যাপ করুন।",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "টুলবারে ফিরিয়ে নিন",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "গ্রুপ থেকে আলাদা করুন",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "আকার বদলান",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "সোয়াইপ করা অংশে কোনো লেখা নেই।",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} ইনস্টল করা নেই – লেখা ক্লিপবোর্ডে আছে।",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "মূল রূপ: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "সোয়াইপ করা লেখায় কোনো হাইলাইট নেই।",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "একাধিক বেছে নিন …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "তালিকা খালি করুন",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "সব ফাইল মুছুন …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "বেছে নিতে এন্ট্রিতে আলতো চাপুন",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "তালিকা খালি করবেন?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "সব এন্ট্রি “প্রক্রিয়াকৃত” থেকে সরে যাবে। ফাইলগুলো থেকে যাবে।",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "1টি ফাইল মুছবেন?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "{1}টি ফাইল মুছবেন?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nএটি আগের অবস্থায় ফেরানো যাবে না।",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{2}টির মধ্যে {1}টি মুছে গেছে",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "তালিকা থেকে সরান",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "ভিডিওর জন্য কোনো ক্যামেরা অ্যাপ পাওয়া যায়নি।",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "ভিডিও",
+"de": "Video"
+},
+"2355": {
+"t": "এক্সট্র্যাক্ট",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "এক্সট্র্যাক্ট ও মুছুন",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "পৃষ্ঠা ওভারভিউয়ের “⋮” মেনু",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "পৃষ্ঠা সম্পাদনার সময় “⋮” মেনু",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "সব {1}টি কমান্ড",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{2}টির মধ্যে {1}টি কমান্ড",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "সাজাতে টেনে আনুন",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "মার্জ করা PDF-এর নাম",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "টুলবার: টীকা যোগ করুন, ফাংশন মার্কার, আঁকুন, পূরণ ও স্বাক্ষর, ফর্ম প্রস্তুত করুন, সন্নিবেশ করুন, পরিমাপ, কলম, রিড্যাক্ট, রূপান্তর করুন, প্রিয়, সব।",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "ফাংশন মার্কার: স্টাইলাস দিয়ে লেখার ওপর দিয়ে টানুন – ছাড়লে তা অনুবাদ, শেয়ার, সারসংক্ষেপ, পড়ে শোনানো, কপি, অনুসন্ধান ইত্যাদি হয় … লেখায় কোনো হাইলাইট থাকে না।",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "কোনো টুলে তিনবার দ্রুত আলতো চাপলে সেটি টুলবার থেকে আলাদা হয়: নথির ওপর ভেসে থাকে। ডাবল-ট্যাপ করে সরান, আকার বদলান বা ✕ দিয়ে টুলবারে ফিরিয়ে দিন।",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "কথা বলে লেখা যোগ করুন (টীকা যোগ করুন টুলবার): টাইপের বদলে বলুন – জার্মান, ফরাসি বা ইংরেজিতে অফলাইনে; রেকর্ডিংও সঙ্গে এমবেড হয়।",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "“এক্সট্র্যাক্ট ও মুছুন” (পৃষ্ঠা ওভারভিউ › সম্পাদনা › ⋮) পৃষ্ঠাগুলো নতুন PDF হিসেবে সংরক্ষণ করে এবং আউটলাইন এন্ট্রি ও বুকমার্কসহ এই PDF থেকে সরিয়ে দেয়।",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "অংশ JPEG, PNG বা PDF হিসেবে (পড়ার মোডেও) এবং স্ক্রিন রেকর্ডিং ভিডিও হিসেবে; কোথায় সংরক্ষণ হবে তা সেটিংস › সংরক্ষণের স্থান ঠিক করুন-এ আছে।",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "শুধু এই নথির পৃষ্ঠা এক্সট্র্যাক্ট ও মোছা যায়।",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "আগে “সম্পন্ন” চাপুন, তারপর এক্সট্র্যাক্ট ও মুছুন।",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1টি পৃষ্ঠা এক্সট্র্যাক্ট করে মোছা হয়েছে",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1}টি পৃষ্ঠা এক্সট্র্যাক্ট করে মোছা হয়েছে",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – নতুন PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: কোনো জায়গায় আলতো চাপুন ও বলুন",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "ভিডিও রেকর্ড করুন: কোনো জায়গায় আলতো চাপুন",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "অডিও: কোনো জায়গায় আলতো চাপুন ও ফাইল বেছে নিন",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "ভিডিও: কোনো জায়গায় আলতো চাপুন ও ফাইল বেছে নিন",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: ফ্রেম টেনে আনুন",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "স্ক্রিন রেকর্ডিং সম্ভব হয়নি: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "স্ক্রিন রেকর্ডিং",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "স্ক্রিন রেকর্ডিং চলছে",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "“প্রস্থান করুন”-এ আলতো চাপলে ভিডিও সংরক্ষিত হয়।",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "অনুমতি নেই",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "স্ক্রিন রেকর্ডিং খালি (খুব ছোট?)।",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "মাইক্রোফোনও রেকর্ড করুন",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "সিস্টেম এখনই জিজ্ঞাসা করবে পুরো স্ক্রিন নাকি শুধু একটি অ্যাপ রেকর্ড হবে। শেষ করতে: ওপরের লাল বিন্দুতে আলতো চাপুন, টুলটিতে আবার আলতো চাপুন বা বিজ্ঞপ্তিতে “প্রস্থান করুন” চাপুন।",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "স্ক্রিন রেকর্ডিং সংরক্ষিত হয়েছে: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "স্ক্রিন রেকর্ডিং শেষ করুন",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "সংস্করণ {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "দেওয়া হয়েছে",
+"de": "Erteilt"
+},
+"2391": {
+"t": "দেওয়া হয়নি",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} সংরক্ষিত: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "নতুন ফাইলের মতো (সাধারণ)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "আসল PDF-এর পাশে",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "গ্যালারি (Movies/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "গ্যালারি (Pictures/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "নির্দিষ্ট ফোল্ডার: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "নির্দিষ্ট ফোল্ডার (এখনও বাছা হয়নি)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Movies/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Pictures/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "ছবি তুলুন: কাগজের পৃষ্ঠার ছবি তুলে বর্তমান পৃষ্ঠার পরে যোগ করুন।",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "ছবি তুলুন: কাগজের পৃষ্ঠা স্ক্যান করে বর্তমান পৃষ্ঠার পরে যোগ করুন।",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "অংশ PNG হিসেবে: স্ক্রিনের একটি অংশ লসলেস ছবি হিসেবে সংরক্ষণ করুন।",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "অংশ PDF হিসেবে: স্ক্রিনের একটি অংশ এক পৃষ্ঠার PDF হিসেবে সংরক্ষণ করুন।",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "নিচে মোড বেছে নিন: আয়তক্ষেত্র (ফ্রেম টেনে আনুন), মুক্ত (রূপরেখা আঁকুন, বাইরের অংশ সাদা হয়ে যায়) বা ছবি (দৃশ্যমান পৃষ্ঠার এমবেড করা ছবিগুলোর চারপাশে রেখা দেখা যায় – আলতো চাপলে ছবিটি মূল রেজোলিউশনে সংরক্ষিত হয়)। পড়ার মোডেও কাজ করে (আয়তক্ষেত্র বা মুক্ত)। এরপর আসা বার্তায় “শেয়ার করুন” আছে।",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "সংরক্ষণের স্থান – সেটিংস › সংরক্ষণের স্থান ঠিক করুন",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "স্ক্রিন রেকর্ডিং: স্ক্রিন ভিডিও হিসেবে রেকর্ড করুন – সিস্টেমের স্ক্রিন রেকর্ডারের মতো।",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "আলতো চাপুন, মাইক্রোফোনের শব্দও রেকর্ড হবে কি না বেছে নিন এবং সিস্টেমের প্রশ্ন নিশ্চিত করুন (পুরো স্ক্রিন বা শুধু একটি অ্যাপ)। রিডারের ওপরে সময়সহ একটি লাল বিন্দু চলমান রেকর্ডিং দেখায়; সেটিতে বা টুলটিতে আবার আলতো চাপলে রেকর্ডিং শেষ হয়। অ্যাপের বাইরে বিজ্ঞপ্তি দিয়ে রেকর্ডিং শেষ করা যায়।",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "মাইক্রোফোন – শুরুতে বাছাই করা যায়",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "সিস্টেম অন্য অ্যাপের শব্দ রেকর্ড করে না, শুধু মাইক্রোফোনের শব্দ।",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "“লেখা যোগ করুন”-এর মতো, তবে লেখা আসে ভয়েস ইনপুট থেকে।",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "“সরাসরি লেখা যোগ করুন”-এর মতো, তবে লেখা আসে ভয়েস ইনপুট থেকে।",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "কোনো জায়গায় আলতো চাপুন (বা ফ্রেম টেনে আনুন) ও বলুন; ■ রেকর্ডিং বন্ধ করে। স্পিচ রিকগনিশন ডিভাইসেই অফলাইনে চলে (জার্মান, ফরাসি, ইংরেজি; ভাষা রেকর্ডিং বারের নিচে বেছে নেওয়া যায়)। শনাক্ত করা লেখা “লেখা যোগ করুন”-এর মতো যাচাইয়ের জন্য দেখানো হয়। রেকর্ডিংটি নিজে লেখার পাশে অডিও সংযুক্তি হিসেবে PDF-এ এমবেড হয়।",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "ভয়েস ইনপুটের ভাষা – রেকর্ডিং বারে",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "প্রথমবার মাইক্রোফোনের অনুমতি দিন। দীর্ঘ রেকর্ডিং শনাক্ত করতে কয়েক সেকেন্ড লাগে।",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "ভিডিও রেকর্ড করুন: ক্যামেরা দিয়ে ভিডিও রেকর্ড করে পৃষ্ঠায় সংযুক্তি হিসেবে এমবেড করুন।",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "কোনো জায়গায় আলতো চাপুন; ক্যামেরা অ্যাপ ভিডিও রেকর্ড করে। এরপর সেখানে একটি ফিল্ম আইকন দেখা যায় – আলতো চাপুন: খুলুন, এক্সপোর্ট, স্টাইল, মুছুন। ভিডিওটি “সংযুক্তি” ট্যাবেও দেখা যায়।",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "ভিডিও PDF-কে বড় করে – ছোট রেকর্ডিং ভালো।",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "অডিও: ডিভাইস থেকে একটি অডিও ফাইল পৃষ্ঠায় এমবেড করুন।",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "ভিডিও: ডিভাইস থেকে একটি ভিডিও ফাইল পৃষ্ঠায় এমবেড করুন।",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "কোনো জায়গায় আলতো চাপুন ও ফাইল বেছে নিন। আইকনে আলতো চাপলে: চালান বা খুলুন, এক্সপোর্ট, স্টাইল, মুছুন। ফাইলটি “সংযুক্তি” ট্যাবেও দেখা যায়।",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "অনুবাদ মার্কার: সোয়াইপ করা লেখা সঙ্গে সঙ্গে অনুবাদ করুন।",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "শেয়ার মার্কার: সোয়াইপ করা লেখা কোনো অ্যাপে শেয়ার করুন।",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "সারসংক্ষেপ মার্কার: সোয়াইপ করা লেখা AI সহকারী দিয়ে সারসংক্ষেপ করুন।",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "AI জিজ্ঞাসা মার্কার: সোয়াইপ করা লেখা নিয়ে AI সহকারীকে প্রশ্ন করুন।",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "সোয়াইপ করা লেখা সরাসরি {1} AI অ্যাপে পাঠায় এমন মার্কার।",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "পড়ে শোনানোর মার্কার: সোয়াইপ করা লেখা থেকে শুরু করে পড়ে শোনান।",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "কপি মার্কার: সোয়াইপ করা লেখা ক্লিপবোর্ডে কপি করুন।",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "ওয়েব সার্চ মার্কার: সোয়াইপ করা লেখা ওয়েবে খুঁজুন।",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "শব্দ মার্কার: সোয়াইপ করা অংশের হাইলাইটগুলোকে শব্দভান্ডারে (মূল রূপ) বদলান; হাইলাইট না থাকলে মূল রূপ দেখান।",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "ফ্ল্যাটেন মার্কার: সোয়াইপ করা অংশের হাইলাইট স্থায়ীভাবে পৃষ্ঠায় এমবেড করুন।",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "স্টাইলাস দিয়ে লেখার ওপর দিয়ে টানুন – লেখা নির্বাচনের মতো। ছাড়লে ফাংশন চলে; লেখায় কোনো হাইলাইট থাকে না। কোনো শব্দে আলতো চাপলে সেই শব্দে কাজ হয়। পড়ার মোড ও পৃষ্ঠা ভিউতে; “আঙুল দিয়ে আঁকুন” চালু থাকলে আঙুল দিয়েও।",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "সব টুলের মতো ফাংশন মার্কারও প্রিয়তে রাখা যায় বা তিনবার আলতো চেপে স্ক্রিনে যেখানে খুশি রাখা যায়।",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "কথা বলে লেখা যোগ করুন",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "কথা বলে সরাসরি লেখা যোগ করুন",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "ভিডিও রেকর্ড করুন",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "ছবি তুলুন",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "অংশ PNG হিসেবে",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "অংশ PDF হিসেবে",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "ফাংশন মার্কার: অনুবাদ করুন",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "ফাংশন মার্কার: শেয়ার করুন",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "ফাংশন মার্কার: সারসংক্ষেপ (AI)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "ফাংশন মার্কার: AI-কে জিজ্ঞাসা করুন",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "ফাংশন মার্কার: ChatGPT-কে জিজ্ঞাসা করুন",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "ফাংশন মার্কার: Claude-কে জিজ্ঞাসা করুন",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "ফাংশন মার্কার: Gemini-কে জিজ্ঞাসা করুন",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "ফাংশন মার্কার: পড়ে শোনান",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "ফাংশন মার্কার: লেখা ক্লিপবোর্ডে কপি করুন",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "ফাংশন মার্কার: ওয়েব সার্চ",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "ফাংশন মার্কার: নোটকে মূল রূপে বদলান",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "ফাংশন মার্কার: ফ্ল্যাটেন",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "অটো",
+"de": "Auto"
+},
+"2454": {
+"t": "মাইক্রোফোনের অনুমতি ছাড়া ভয়েস ইনপুট হবে না।",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "এই ডিভাইসে স্পিচ রিকগনিশন উপলভ্য নেই – অনুগ্রহ করে টাইপ করুন।",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "ভয়েস ইনপুটের ভাষা",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "সম্পন্ন – লেখা শনাক্ত করুন",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "বলুন …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "ভয়েস ইনপুট",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "শনাক্ত করা হচ্ছে …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "কোনো রেকর্ডিং নেই – কিছু বলা হয়নি?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "কিছু শনাক্ত হয়নি – লেখাটি টাইপ করা যাবে।",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "সেটিংসে ব্যাখ্যা দেখান",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "সেটিংসের নিচে ছোট ব্যাখ্যা দেখান।",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "সংরক্ষণের স্থান",
+"de": "Speicherort"
+},
+"2466": {
+"t": "সংরক্ষণের স্থান বেছে নিন",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "পড়ার মোডের ডেটার সংরক্ষণের স্থান",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "পড়ার মোডের ডেটার সংরক্ষণের স্থান রিসেট করুন",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "পৃষ্ঠা ওভারভিউয়ের মেনু",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "পৃষ্ঠা ওভারভিউয়ের “⋮” মেনু কাস্টমাইজ করুন …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "পৃষ্ঠার লেবেল বদলান, পৃষ্ঠা এক্সট্র্যাক্ট করুন, PDF ভাগ করুন, অধ্যায় থেকে পৃষ্ঠা মুছুন: দেখান বা লুকান, ক্রম সাজান।",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "পৃষ্ঠা সম্পাদনার সময় “⋮” মেনু কাস্টমাইজ করুন …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "ডুপ্লিকেট করুন, ঘোরান, সরান, ক্রপ করুন, এক্সট্র্যাক্ট, এক্সট্র্যাক্ট ও মুছুন, লেবেল, নির্বাচন: দেখান বা লুকান, ক্রম সাজান।",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "চালু থাকলে ভিউয়ারে ট্যাব বার দেখা যায়। নইলে ওপরে ডানদিকের সংখ্যাযুক্ত বাক্স দিয়ে ট্যাবে যাওয়া যায়। জায়গা কম হলে লম্বা ফাইলের নাম ছোট করা হয় (কমপক্ষে 6 অক্ষর), ফাইলের এক্সটেনশন কখনও দেখানো হয় না।",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "“ফাইলের নাম জিজ্ঞাসা করুন”: মার্জ করার আগে নামটি বদলানোর জন্য দেখানো হয়। সংরক্ষণের স্থান যদি প্রতিবারই জিজ্ঞাসা করে, তাহলে ফাইল বাছাইয়ে নামটি থাকে।",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "সংরক্ষণের স্থান ঠিক করুন",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "নতুন ফাইল",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "হাইলাইট এক্সপোর্ট",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "পড়ার মোডের ডেটা",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "টুলের ফাইল (রূপান্তর করুন)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "“নতুন ফাইলের মতো” “নতুন ফাইল”-এর সংরক্ষণের স্থান অনুসরণ করে। “গ্যালারি” ছবি Pictures-এ ও ভিডিও Movies-এ (অ্যাপের ফোল্ডার) সংরক্ষণ করে।",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "অনুবাদ ও পড়ে শোনানো",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "ফাইলের নাম জিজ্ঞাসা করুন",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "সঙ্গে সঙ্গে মার্জ করুন",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "সংরক্ষণের স্থান – সেটিংস › সংরক্ষণের স্থান ঠিক করুন (ডিফল্ট: Movies/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "ফাংশন মার্কার",
+"de": "Funktionsmarker"
 }
 }

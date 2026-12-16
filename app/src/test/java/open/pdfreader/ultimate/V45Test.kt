@@ -143,7 +143,7 @@ class V45Test {
         val custom = root.findPreference<PreferenceGroup>("s_custom")!!
         assertEquals("Individuelle Anpassung", custom.title.toString())
         val cats = (0 until custom.preferenceCount).map { custom.getPreference(it) as PreferenceCategory }
-        assertEquals(listOf("Werkzeugleisten", "Menüs in der Seitenansicht", "Menüs im Lesemodus", "Zusatzmodule"), cats.map { it.title.toString() })   // V48: Zusatzmodule am Ende
+        assertEquals(listOf("Werkzeugleisten", "Menüs in der Seitenansicht", "Menüs im Lesemodus", "Menüs der Seitenübersicht", "Zusatzmodule"), cats.map { it.title.toString() })   // V49: Menüs der Seitenübersicht   // V48: Zusatzmodule am Ende
         fun keys(c: PreferenceCategory) = (0 until c.preferenceCount).map { c.getPreference(it).key }
         assertEquals(listOf("toolbars_edit", "toolbar_reversed"), keys(cats[0]))
         assertEquals(listOf("selmenu_page_edit", "selmore_page_edit"), keys(cats[1]))

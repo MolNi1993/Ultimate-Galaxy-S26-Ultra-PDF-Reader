@@ -16,7 +16,7 @@ object Modules {
     /** PDF mit gespeichertem Auftrag an eine KI-App übergeben (Menü ⋮, Anmerkungsexport). */
     const val AI_SHARE = "module_ai_share"
 
-    private val LEARN_TOOLS = setOf(Tool.VOCAB, Tool.ORIGINAL, Tool.EXPRESSION, Tool.SPOILER)
+    private val LEARN_TOOLS = setOf(Tool.VOCAB, Tool.ORIGINAL, Tool.EXPRESSION, Tool.SPOILER, Tool.F_VOCAB)
 
     @Volatile var learn = true; private set
     @Volatile var aiShare = true; private set

@@ -635,6 +635,8 @@
 "key": "Audio",
 "src": [
 "core/Shapes.kt",
+"ui/MediaInsert.kt",
+"ui/Tools.kt",
 "ui/V40Ui.kt"
 ],
 "pdf": false,
@@ -1973,7 +1975,8 @@
 "key": "Keine",
 "src": [
 "ui/AttachmentsEditor.kt",
-"ui/Dialogs.kt"
+"ui/Dialogs.kt",
+"ui/ToolHelp.kt"
 ],
 "pdf": false,
 "dead": false
@@ -2048,6 +2051,7 @@
 "key": "Datei konnte nicht gelesen werden.",
 "src": [
 "ui/AttachmentsEditor.kt",
+"ui/MediaInsert.kt",
 "ui/V38Dialogs.kt"
 ],
 "pdf": false,
@@ -2160,7 +2164,8 @@
 "src": [
 "ui/AttachmentsEditor.kt",
 "ui/AudioRecorderUi.kt",
-"ui/OutlineEditor.kt"
+"ui/OutlineEditor.kt",
+"ui/VoiceTextUi.kt"
 ],
 "pdf": false,
 "dead": false
@@ -2555,7 +2560,8 @@
 "id": 298,
 "key": "Aufnehmen",
 "src": [
-"ui/AudioRecorderUi.kt"
+"ui/AudioRecorderUi.kt",
+"ui/VoiceTextUi.kt"
 ],
 "pdf": false,
 "dead": false
@@ -2585,7 +2591,8 @@
 "id": 301,
 "key": "Aufnahme beenden",
 "src": [
-"ui/AudioRecorderUi.kt"
+"ui/AudioRecorderUi.kt",
+"ui/VoiceTextUi.kt"
 ],
 "pdf": false,
 "dead": false
@@ -2594,7 +2601,8 @@
 "id": 302,
 "key": "Mikrofon nicht verfügbar.",
 "src": [
-"ui/AudioRecorderUi.kt"
+"ui/AudioRecorderUi.kt",
+"ui/VoiceTextUi.kt"
 ],
 "pdf": false,
 "dead": false
@@ -3591,7 +3599,7 @@
 "key": "Auswahl aufheben",
 "src": [
 "ui/Dialogs.kt",
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -4473,6 +4481,8 @@
 "key": "Dateiname",
 "src": [
 "ui/Dialogs.kt",
+"ui/MergeName.kt",
+"res/xml/settings.xml",
 "res/layout/dialog_export.xml"
 ],
 "pdf": false,
@@ -5026,6 +5036,7 @@
 "key": "Zurücksetzen",
 "src": [
 "ui/DocumentPanel.kt",
+"ui/MenuCustom.kt",
 "ui/Organizer.kt"
 ],
 "pdf": false,
@@ -5850,10 +5861,10 @@
 "id": 651,
 "key": "Kopieren",
 "src": [
+"ui/FuncMarkers.kt",
 "ui/KiAssist.kt",
 "ui/ReaderActivity.kt",
-"ui/SelMenu.kt",
-"ui/TranslateSheet.kt"
+"ui/SelMenu.kt"
 ],
 "pdf": false,
 "dead": false
@@ -5889,6 +5900,7 @@
 "id": 655,
 "key": "Kopiert",
 "src": [
+"ui/FuncMarkers.kt",
 "ui/KiAssist.kt",
 "ui/LogActivity.kt",
 "ui/ReaderActivity.kt"
@@ -5982,7 +5994,8 @@
 "id": 665,
 "key": "Starten",
 "src": [
-"ui/KiAssist.kt"
+"ui/KiAssist.kt",
+"ui/ScreenRecord.kt"
 ],
 "pdf": false,
 "dead": false
@@ -6852,10 +6865,10 @@
 "id": 759,
 "key": "Teilen",
 "src": [
+"ui/FuncMarkers.kt",
 "ui/MainActivity.kt",
 "ui/ReaderActivity.kt",
-"ui/SelMenu.kt",
-"ui/SnapshotUi.kt"
+"ui/SelMenu.kt"
 ],
 "pdf": false,
 "dead": false
@@ -6930,7 +6943,7 @@
 "key": "Duplizieren",
 "src": [
 "ui/MainActivity.kt",
-"ui/Organizer.kt",
+"ui/MenuCustom.kt",
 "ui/ReaderActivity.kt",
 "ui/V4Dialogs.kt"
 ],
@@ -7258,7 +7271,9 @@
 "id": 803,
 "key": "Zusammenführen",
 "src": [
-"ui/MainActivity.kt"
+"ui/MainActivity.kt",
+"ui/MergeName.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -7295,15 +7310,6 @@
 {
 "id": 807,
 "key": "★ Favorit",
-"src": [
-"ui/MainActivity.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 808,
-"key": "Zusammengefuehrt.pdf",
 "src": [
 "ui/MainActivity.kt"
 ],
@@ -8404,7 +8410,7 @@
 "id": 928,
 "key": "Gegen den Uhrzeigersinn drehen",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8413,7 +8419,7 @@
 "id": 929,
 "key": "Um 180° drehen",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8422,7 +8428,7 @@
 "id": 930,
 "key": "Nach vorn verschieben",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8431,7 +8437,7 @@
 "id": 931,
 "key": "Nach hinten verschieben",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8440,16 +8446,7 @@
 "id": 932,
 "key": "Zuschneiden …",
 "src": [
-"ui/Organizer.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 933,
-"key": "Extrahieren (neue PDF) …",
-"src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8458,7 +8455,7 @@
 "id": 934,
 "key": "Seitenbeschriftungen ändern …",
 "src": [
-"ui/Organizer.kt",
+"ui/MenuCustom.kt",
 "res/menu/reader.xml"
 ],
 "pdf": false,
@@ -8468,7 +8465,7 @@
 "id": 935,
 "key": "Alle auswählen",
 "src": [
-"ui/Organizer.kt",
+"ui/MenuCustom.kt",
 "ui/RedactSearch.kt"
 ],
 "pdf": false,
@@ -8505,7 +8502,7 @@
 "id": 939,
 "key": "Seiten extrahieren …",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -8514,7 +8511,7 @@
 "id": 940,
 "key": "PDF aufteilen …",
 "src": [
-"ui/Organizer.kt",
+"ui/MenuCustom.kt",
 "res/menu/reader.xml"
 ],
 "pdf": false,
@@ -8524,7 +8521,7 @@
 "id": 941,
 "key": "Seiten aus Kapitel löschen …",
 "src": [
-"ui/Organizer.kt"
+"ui/MenuCustom.kt"
 ],
 "pdf": false,
 "dead": false
@@ -9058,6 +9055,7 @@
 "id": 1000,
 "key": "Zusammengefuehrt",
 "src": [
+"ui/MainActivity.kt",
 "ui/Organizer.kt"
 ],
 "pdf": false,
@@ -10675,6 +10673,7 @@
 "id": 1178,
 "key": "Keine Grundform gefunden",
 "src": [
+"ui/FuncMarkers.kt",
 "ui/ReaderActivity.kt"
 ],
 "pdf": false,
@@ -11662,7 +11661,8 @@
 "id": 1284,
 "key": "neben der Original-PDF",
 "src": [
-"ui/SaveTarget.kt"
+"ui/SaveTarget.kt",
+"ui/StorePlaces.kt"
 ],
 "pdf": false,
 "dead": false
@@ -12836,24 +12836,7 @@
 "id": 1411,
 "key": "Speichern nicht möglich.",
 "src": [
-"ui/SnapshotUi.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1412,
-"key": "{1} gespeichert: Bilder/PDF Reader ({2}×{3})",
-"src": [
-"ui/SnapshotUi.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1413,
-"key": "Bild teilen",
-"src": [
+"ui/ScreenRecord.kt",
 "ui/SnapshotUi.kt"
 ],
 "pdf": false,
@@ -14437,15 +14420,6 @@
 "dead": false
 },
 {
-"id": 1590,
-"key": "Kamera: Papierseiten scannen und hinter der aktuellen Seite einfügen.",
-"src": [
-"ui/ToolHelp.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 1591,
 "key": "Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein.",
 "src": [
@@ -14475,15 +14449,6 @@
 {
 "id": 1594,
 "key": "Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern.",
-"src": [
-"ui/ToolHelp.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1595,
-"key": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Gespeichert wird in Bilder/PDF Reader, mit „Teilen“ im Hinweis.",
 "src": [
 "ui/ToolHelp.kt"
 ],
@@ -15612,19 +15577,11 @@
 "dead": false
 },
 {
-"id": 1719,
-"key": "Kamera",
-"src": [
-"ui/Tools.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 1720,
 "key": "Ausschnitt als JPEG",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15633,7 +15590,8 @@
 "id": 1721,
 "key": "PDF zu Word",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15642,7 +15600,8 @@
 "id": 1722,
 "key": "PDF zu PowerPoint",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15651,7 +15610,8 @@
 "id": 1723,
 "key": "PDF zu Excel",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15660,7 +15620,8 @@
 "id": 1724,
 "key": "PDF zu JPG",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15669,7 +15630,8 @@
 "id": 1725,
 "key": "PDF zu PNG",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15678,7 +15640,8 @@
 "id": 1726,
 "key": "PDF zu PDF/A",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -15687,7 +15650,8 @@
 "id": 1727,
 "key": "PDF zu HTML",
 "src": [
-"ui/Tools.kt"
+"ui/Tools.kt",
+"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -17248,15 +17212,6 @@
 "dead": false
 },
 {
-"id": 1901,
-"key": "Werkzeugleiste ein/aus, Tastaturkürzel, Vollbild, Schlafsperre, Speicherort neuer Dateien, Lesemodus-Daten",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 1902,
 "key": "Einzeilige Symbolleiste",
 "src": [
@@ -17411,24 +17366,6 @@
 "dead": false
 },
 {
-"id": 1919,
-"key": "Standardspeicherort",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1920,
-"key": "Ordner wählen",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 1921,
 "key": "Gilt für Kopien, extrahierte und aufgeteilte Seiten, zusammengeführte und neue PDFs, „Exportiere annotierte Seiten“ und Bilder als PDF. Der Export der Markierungen hat einen eigenen Speicherort (Anmerkungen › Export der Markierungen).",
 "src": [
@@ -17449,24 +17386,6 @@
 {
 "id": 1923,
 "key": "Lesemodus vorbereiten",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1924,
-"key": "Ordner für Lesemodus-Daten",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1925,
-"key": "Lesemodus-Daten wieder im App-Speicher ablegen",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -17539,15 +17458,6 @@
 {
 "id": 1934,
 "key": "Individuelle Anpassung",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1935,
-"key": "Werkzeugleisten, Auswahlmenüs und erweiterte Menüs (⋮) in Seitenansicht und Lesemodus",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -17675,15 +17585,6 @@
 {
 "id": 1949,
 "key": "Befehle hinter „⋮“ im Auswahlmenü des Lesemodus.",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1950,
-"key": "Seitenansichtsmodus, Umblättern, Reiter „Anhänge“, Lesemodus, Hintergrund",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -17845,35 +17746,8 @@
 "dead": false
 },
 {
-"id": 1968,
-"key": "Tableiste",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 1969,
 "key": "Tableiste anzeigen",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1970,
-"key": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar.",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 1971,
-"key": "Bearbeitung, Autor, Messen, Export",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -18242,26 +18116,8 @@
 "dead": false
 },
 {
-"id": 2012,
-"key": "Exportordner wählen",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 2013,
 "key": "Zusatz zum Dateinamen",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 2014,
-"key": "Standardtext neuer Gliederungspunkte, eigene Vorlagen, Aufklappen, Gliederung beim Zusammenführen",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -18334,15 +18190,6 @@
 {
 "id": 2022,
 "key": "Bei den Optionen mit obersten Gliederungspunkten springt jeder Punkt an den Anfang seiner Datei; die Gliederung der Datei steht als Unterpunkte darunter.",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 2023,
-"key": "Stift als Stift, Finger, Markiermodus, Standardstiftwerkzeug",
 "src": [
 "res/xml/settings.xml"
 ],
@@ -18567,15 +18414,6 @@
 "dead": false
 },
 {
-"id": 2048,
-"key": "Ziel-App (ChatGPT, Claude, Gemini) und Texte für „Zu KI mit Übersetzungsbefehl“, „Mit KI teilen“ und „Nur KI-Vorlagetext kopieren“, Vorlagen, Apps für markierten Text",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 2049,
 "key": "KI-App",
 "src": [
@@ -18684,15 +18522,6 @@
 "dead": false
 },
 {
-"id": 2061,
-"key": "Zielsprache, Anbieter (DeepL, Mistral, Google Übersetzer)",
-"src": [
-"res/xml/settings.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 2062,
 "key": "Zielsprache",
 "src": [
@@ -18761,15 +18590,6 @@
 "src": [
 "res/xml/settings.xml",
 "res/menu/reader.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 2070,
-"key": "Fragen an das Dokument, Zusammenfassen als Notiz, Gliederung automatisch – Anbieter (Mistral, Gemini), Schlüssel, Modell, Sprache",
-"src": [
-"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -18935,15 +18755,6 @@
 "res/layout/activity_log.xml",
 "res/menu/main.xml",
 "res/menu/reader.xml"
-],
-"pdf": false,
-"dead": false
-},
-{
-"id": 2089,
-"key": "Protokollierung ein/aus, Protokolle ansehen (Fehlersuche)",
-"src": [
-"res/xml/settings.xml"
 ],
 "pdf": false,
 "dead": false
@@ -19314,6 +19125,7 @@
 "id": 2130,
 "key": "Beenden",
 "src": [
+"ui/ScreenRecord.kt",
 "res/menu/main.xml",
 "res/menu/reader.xml"
 ],
@@ -19963,6 +19775,7 @@
 "id": 2205,
 "key": "Jedes Mal fragen",
 "src": [
+"ui/StorePlaces.kt",
 "res/values/arrays.xml:export_target_labels"
 ],
 "pdf": false,
@@ -19972,6 +19785,7 @@
 "id": 2206,
 "key": "Fester Ordner",
 "src": [
+"ui/StorePlaces.kt",
 "res/values/arrays.xml:export_target_labels"
 ],
 "pdf": false,
@@ -20673,15 +20487,6 @@
 "dead": false
 },
 {
-"id": 2288,
-"key": "Leisten: Annotieren, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.",
-"src": [
-"ui/Onboarding.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 2289,
 "key": "Ein Werkzeug zweimal antippen (oder lange drücken) öffnet seinen Stil: Farbe, Deckkraft, Strichstärke und vier Voreinstellungen.",
 "src": [
@@ -21045,15 +20850,6 @@
 "dead": false
 },
 {
-"id": 2330,
-"key": "Kamera: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.",
-"src": [
-"ui/ToolHelp.kt"
-],
-"pdf": false,
-"dead": false
-},
-{
 "id": 2331,
 "key": "Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen.",
 "src": [
@@ -21076,6 +20872,1379 @@
 "key": "Rückgängig über den Pfeil.",
 "src": [
 "ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2334,
+"key": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten.",
+"src": [
+"ui/FloatingTools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2335,
+"key": "Zurück in die Werkzeugleiste",
+"src": [
+"ui/FloatingTools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2336,
+"key": "Aus der Gruppe lösen",
+"src": [
+"ui/FloatingTools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2337,
+"key": "Größe ändern",
+"src": [
+"ui/FloatingTools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2338,
+"key": "Kein Text im überstrichenen Bereich.",
+"src": [
+"ui/FuncMarkers.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2339,
+"key": "{1} ist nicht installiert – der Text liegt in der Zwischenablage.",
+"src": [
+"ui/FuncMarkers.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2340,
+"key": "Grundform: {1}",
+"src": [
+"ui/FuncMarkers.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2341,
+"key": "Keine Markierungen im überstrichenen Text.",
+"src": [
+"ui/FuncMarkers.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2342,
+"key": "Mehrere auswählen …",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2343,
+"key": "Liste leeren",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2344,
+"key": "Alle Dateien löschen …",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2345,
+"key": "Einträge antippen, um sie auszuwählen",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2346,
+"key": "Liste leeren?",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2347,
+"key": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten.",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2348,
+"key": "1 Datei löschen?",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2349,
+"key": "{1} Dateien löschen?",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2350,
+"key": "\n\nDas lässt sich nicht rückgängig machen.",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2351,
+"key": "{1} von {2} gelöscht",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2352,
+"key": "Aus Liste entfernen",
+"src": [
+"ui/MainActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2353,
+"key": "Keine Kamera-App für Videos gefunden.",
+"src": [
+"ui/MediaInsert.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2354,
+"key": "Video",
+"src": [
+"ui/MediaInsert.kt",
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2355,
+"key": "Extrahieren",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2356,
+"key": "Extrahieren & löschen",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2357,
+"key": "Menü „⋮“ der Seitenübersicht",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2358,
+"key": "Menü „⋮“ beim Bearbeiten der Seiten",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2359,
+"key": "Alle {1} Befehle",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2360,
+"key": "{1} von {2} Befehlen",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2361,
+"key": "Ziehen zum Sortieren",
+"src": [
+"ui/MenuCustom.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2362,
+"key": "Name der zusammengeführten PDF",
+"src": [
+"ui/MergeName.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2363,
+"key": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2364,
+"key": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2365,
+"key": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2366,
+"key": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2367,
+"key": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2368,
+"key": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen.",
+"src": [
+"ui/Onboarding.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2369,
+"key": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen.",
+"src": [
+"ui/Organizer.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2370,
+"key": "Erst „Fertig“ tippen, dann extrahieren und löschen.",
+"src": [
+"ui/Organizer.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2371,
+"key": "1 Seite extrahiert und gelöscht",
+"src": [
+"ui/Organizer.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2372,
+"key": "{1} Seiten extrahiert und gelöscht",
+"src": [
+"ui/Organizer.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2373,
+"key": "{1} – neue PDF: {2}",
+"src": [
+"ui/Organizer.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2374,
+"key": "{1}: Stelle antippen und sprechen",
+"src": [
+"ui/ReaderActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2375,
+"key": "Video aufnehmen: Stelle antippen",
+"src": [
+"ui/ReaderActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2376,
+"key": "Audio: Stelle antippen und Datei wählen",
+"src": [
+"ui/ReaderActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2377,
+"key": "Video: Stelle antippen und Datei wählen",
+"src": [
+"ui/ReaderActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2378,
+"key": "{1}: Rahmen aufziehen",
+"src": [
+"ui/ReaderActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2379,
+"key": "Bildschirmaufnahme nicht möglich: {1}",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2380,
+"key": "Bildschirmaufnahme",
+"src": [
+"ui/ScreenRecord.kt",
+"ui/Tools.kt",
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2381,
+"key": "Bildschirmaufnahme läuft",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2382,
+"key": "Tippen auf „Beenden“ speichert das Video.",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2383,
+"key": "keine Freigabe",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2384,
+"key": "Die Bildschirmaufnahme ist leer (zu kurz?).",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2385,
+"key": "Mikrofon mit aufnehmen",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2386,
+"key": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung.",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2387,
+"key": "Bildschirmaufnahme gespeichert: {1}",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2388,
+"key": "Bildschirmaufnahme beenden",
+"src": [
+"ui/ScreenRecord.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2389,
+"key": "Version {1} ({2})",
+"src": [
+"ui/SettingsActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2390,
+"key": "Erteilt",
+"src": [
+"ui/SettingsActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2391,
+"key": "Nicht erteilt",
+"src": [
+"ui/SettingsActivity.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2392,
+"key": "{1} gespeichert: {2} ({3}×{4})",
+"src": [
+"ui/SnapshotUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2393,
+"key": "Wie neue Dateien (Allgemein)",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2394,
+"key": "Neben der Original-PDF",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2395,
+"key": "Galerie (Filme/{1})",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2396,
+"key": "Galerie (Bilder/{1})",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2397,
+"key": "Fester Ordner: {1}",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2398,
+"key": "Fester Ordner (noch nicht gewählt)",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2399,
+"key": "Filme/{1}",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2400,
+"key": "Bilder/{1}",
+"src": [
+"ui/StorePlaces.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2401,
+"key": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2402,
+"key": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2403,
+"key": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2404,
+"key": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2405,
+"key": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2406,
+"key": "Speicherort – Einstellungen › Speicherorte festlegen",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2407,
+"key": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2408,
+"key": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2409,
+"key": "Mikrofon – beim Start wählbar",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2411,
+"key": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2412,
+"key": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2413,
+"key": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2414,
+"key": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2415,
+"key": "Sprache der Spracheingabe – in der Aufnahmeleiste",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2416,
+"key": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2417,
+"key": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2418,
+"key": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2419,
+"key": "Videos machen die PDF groß – kurze Aufnahmen sind besser.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2420,
+"key": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2421,
+"key": "Video: eine Videodatei vom Gerät auf der Seite einbetten.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2422,
+"key": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2423,
+"key": "Übersetzungsmarker: überstrichenen Text sofort übersetzen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2424,
+"key": "Teilen-Marker: überstrichenen Text an eine App teilen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2425,
+"key": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2426,
+"key": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2427,
+"key": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2428,
+"key": "Vorlese-Marker: ab dem überstrichenen Text vorlesen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2429,
+"key": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2430,
+"key": "Websuche-Marker: überstrichenen Text im Internet suchen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2431,
+"key": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2432,
+"key": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2433,
+"key": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2434,
+"key": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren.",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2435,
+"key": "Text per Sprache einfügen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2436,
+"key": "Text per Sprache direkt einfügen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2437,
+"key": "Video aufnehmen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2438,
+"key": "Bild aufnehmen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2439,
+"key": "Ausschnitt als PNG",
+"src": [
+"ui/Tools.kt",
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2440,
+"key": "Ausschnitt als PDF",
+"src": [
+"ui/Tools.kt",
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2441,
+"key": "Funktionsmarker: Übersetzen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2442,
+"key": "Funktionsmarker: Teilen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2443,
+"key": "Funktionsmarker: Zusammenfassen (KI)",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2444,
+"key": "Funktionsmarker: KI fragen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2445,
+"key": "Funktionsmarker: ChatGPT fragen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2446,
+"key": "Funktionsmarker: Claude fragen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2447,
+"key": "Funktionsmarker: Gemini fragen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2448,
+"key": "Funktionsmarker: Vorlesen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2449,
+"key": "Funktionsmarker: Text in Zwischenablage kopieren",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2450,
+"key": "Funktionsmarker: Websuche",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2451,
+"key": "Funktionsmarker: Zu Vokabel umwandeln",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2452,
+"key": "Funktionsmarker: Abflachen",
+"src": [
+"ui/Tools.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2453,
+"key": "Auto",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2454,
+"key": "Ohne Mikrofon-Erlaubnis keine Spracheingabe.",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2455,
+"key": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen.",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2456,
+"key": "Sprache der Spracheingabe",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2457,
+"key": "Fertig – Text erkennen",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2458,
+"key": "Sprechen …",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2459,
+"key": "Spracheingabe",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2460,
+"key": "Wird erkannt …",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2461,
+"key": "Keine Aufnahme – nichts gesprochen?",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2462,
+"key": "Nichts erkannt – der Text kann getippt werden.",
+"src": [
+"ui/VoiceTextUi.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2463,
+"key": "Erklärungen in den Einstellungen anzeigen",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2464,
+"key": "Unter den Einstellungen kurze Erklärungstexte zeigen.",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2465,
+"key": "Speicherort",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2466,
+"key": "Speicherort wählen",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2467,
+"key": "Speicherort der Lesemodus-Daten",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2468,
+"key": "Speicherort der Lesemodus-Daten zurücksetzen",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2469,
+"key": "Menüs der Seitenübersicht",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2470,
+"key": "Menü „⋮“ der Seitenübersicht anpassen …",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2471,
+"key": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren.",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2472,
+"key": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2473,
+"key": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren.",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2474,
+"key": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt.",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2475,
+"key": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen.",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2476,
+"key": "Speicherorte festlegen",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2477,
+"key": "Neue Dateien",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2478,
+"key": "Markierungen exportieren",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2479,
+"key": "Lesemodus-Daten",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2480,
+"key": "Dateien aus Werkzeugen (Konvertieren)",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2481,
+"key": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App).",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2482,
+"key": "Übersetzen & Vorlesen",
+"src": [
+"res/xml/settings.xml"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2483,
+"key": "Nach Dateinamen fragen",
+"src": [
+"res/values/arrays.xml:merge_name_labels"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2484,
+"key": "Sofort zusammenführen",
+"src": [
+"res/values/arrays.xml:merge_name_labels"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2485,
+"key": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})",
+"src": [
+"ui/ToolHelp.kt"
+],
+"pdf": false,
+"dead": false
+},
+{
+"id": 2486,
+"key": "Funktionsmarker",
+"src": [
+"extra"
 ],
 "pdf": false,
 "dead": false

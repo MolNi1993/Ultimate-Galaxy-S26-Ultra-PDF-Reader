@@ -188,6 +188,32 @@ object FileStore {
         }.toString()).apply()
     }
 
+    /** V49 (Punkt 2): „Verarbeitet“ leeren (die Dateien selbst bleiben). */
+    fun clearProcessed(ctx: Context) { sp(ctx).edit().putString("processed", "[]").apply() }
+
+    /** V49 (Punkt 2): mehrere Einträge auf einmal aus „Verarbeitet“ entfernen. */
+    fun removeProcessed(ctx: Context, l: Collection<DocSource>) {
+        sp(ctx).edit().putString("processed", JSONArray().apply {
+            processed(ctx).filter { p -> l.none { same(it, p.source) } }.forEach { put(JSONObject().put("source", it.source.toJson()).put("label", it.label).put("time", it.time)) }
+        }.toString()).apply()
+    }
+
+    /**
+     * V49 (Punkt 18): Gibt es die Datei noch? true/false; null = nicht sicher feststellbar (dann bleibt der Eintrag).
+     * [quick] = nur Prüfungen ohne Anbieter-Abfrage (Pfad, file://).
+     */
+    fun exists(ctx: Context, s: DocSource, quick: Boolean = false): Boolean? {
+        if (s.uri.scheme == "file") return s.uri.path?.let { File(it).exists() }
+        s.path?.takeIf { DocSource.hasAllFiles() }?.let { p -> val f = File(p); if (f.exists()) return true; if (s.uri.scheme != "content") return false }
+        if (quick || s.uri.scheme != "content") return null
+        return try {
+            ctx.contentResolver.query(s.uri, arrayOf(android.provider.OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c -> c.moveToFirst() } ?: false
+        } catch (_: java.io.FileNotFoundException) { false }
+        catch (_: IllegalArgumentException) { false }
+        catch (_: SecurityException) { null }
+        catch (_: Exception) { null }
+    }
+
     fun removeProcessed(ctx: Context, s: DocSource) {
         sp(ctx).edit().putString("processed", JSONArray().apply {
             processed(ctx).filter { !same(it.source, s) }.forEach { put(JSONObject().put("source", it.source.toJson()).put("label", it.label).put("time", it.time)) }

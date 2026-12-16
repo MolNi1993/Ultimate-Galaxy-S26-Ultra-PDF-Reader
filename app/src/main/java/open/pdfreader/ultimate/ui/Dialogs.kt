@@ -226,7 +226,7 @@ class Dialogs(private val a: ReaderActivity) {
         Tool.TEXTBOX, Tool.CALLOUT -> setOf(F.COLOR, F.OPACITY, F.WIDTH, F.FILL, F.TEXT)
         Tool.NOTE, Tool.CARET -> setOf(F.COLOR)
         Tool.ERASER -> setOf(F.WIDTH)
-        Tool.TEXT, Tool.TEXT_INLINE, Tool.COMB, Tool.DATE -> setOf(F.TEXT)
+        Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.COMB, Tool.DATE -> setOf(F.TEXT)
         Tool.CHECK, Tool.CROSS, Tool.DOT -> setOf(F.COLOR, F.OPACITY)
         Tool.IMAGE -> setOf(F.OPACITY)
         Tool.STAMP -> setOf(F.COLOR, F.OPACITY)
@@ -236,12 +236,15 @@ class Dialogs(private val a: ReaderActivity) {
         // V38
         Tool.LINK -> setOf(F.COLOR, F.WIDTH)
         Tool.SOUND, Tool.AUDIO_BTN -> setOf(F.COLOR)
-        Tool.ATTACH -> setOf(F.COLOR, F.OPACITY)
+        Tool.ATTACH, Tool.AUDIO_FILE, Tool.VIDEO_FILE, Tool.VIDEO_REC -> setOf(F.COLOR, F.OPACITY)
         Tool.FIELD_TEXT -> setOf(F.TEXT)
         Tool.REDACT_PAGE, Tool.REDACT_SEARCH -> emptySet()
         // V39: Text-Link (Farben unter Einstellungen › Anmerkungen), Kamera, Ausschnitt, Erkennen, Konvertieren – kein Stil
         Tool.TEXT_LINK, Tool.CAMERA, Tool.SNAPSHOT, Tool.FIELD_DETECT, Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG,
         Tool.TO_PDFA, Tool.TO_HTML -> emptySet()
+        // V49: Ausschnitt als PNG/PDF, Bildschirmaufnahme und Funktionsmarker – kein Stil
+        Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF, Tool.SCREEN_REC, Tool.F_TRANSLATE, Tool.F_SHARE, Tool.F_SUMMARY, Tool.F_ASK_KI, Tool.F_CHATGPT,
+        Tool.F_CLAUDE, Tool.F_GEMINI, Tool.F_SPEAK, Tool.F_COPY, Tool.F_WEB, Tool.F_VOCAB, Tool.F_FLATTEN -> emptySet()
         Tool.SIGFIELD, Tool.SELECT, Tool.MULTI, Tool.LASSO, Tool.FIELD_CHECK, Tool.FIELD_RADIO, Tool.FIELD_LIST -> emptySet()
     }
 

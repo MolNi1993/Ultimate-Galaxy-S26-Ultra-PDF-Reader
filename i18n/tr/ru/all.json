@@ -7888,7 +7888,7 @@
 "de": "Export der Markierungen"
 },
 "2011": {
-"t": "Место сохранения для «Экспортировать выделения»",
+"t": "Место сохранения для «Экспорт выделений»",
 "de": "Speicherort für „Markierungen exportieren“"
 },
 "2012": {
@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "Отмена – стрелкой.",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: перетащите в нужное место, коснитесь вне инструмента, чтобы закрепить. Двойное касание: снова изменить.",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "Вернуть на панель инструментов",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "Убрать из группы",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "Изменить размер",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "В выделенной области нет текста.",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} не установлено – текст в буфере обмена.",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "Начальная форма: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "В выделенном тексте нет выделений.",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "Выбрать несколько …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "Очистить список",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "Удалить все файлы …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "Нажимайте на элементы, чтобы выбрать их",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "Очистить список?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "Все записи исчезнут из раздела «Обработанные». Сами файлы останутся.",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "Удалить 1 файл?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "Удалить файлы ({1})?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nЭто действие нельзя отменить.",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "Удалено: {1} из {2}",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "Убрать из списка",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "Не найдено приложение камеры для видео.",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "Видео",
+"de": "Video"
+},
+"2355": {
+"t": "Извлечь",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "Извлечь и удалить",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "Меню «⋮» обзора страниц",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "Меню «⋮» при редактировании страниц",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "Все команды ({1})",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "Команд: {1} из {2}",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "Перетащите, чтобы изменить порядок",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "Имя объединённого PDF",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "Панели: Аннотирование, Маркеры функций, Рисовать, Заполнить и подписать, Подготовка формы, Вставить, Измерение, Ручки, Вымарать, Конвертация, Избранное, Все.",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "Маркеры функций: проведите стилусом по тексту – при отрыве стилуса он переводится, отправляется, кратко пересказывается, читается вслух, копируется, ищется … Выделение на тексте не остаётся.",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "Трижды быстро коснитесь инструмента, чтобы открепить его от панели: он свободно парит над документом. Двойное касание: переместить, изменить размер или вернуть на панель кнопкой ✕.",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "Вставить текст голосом (панель «Аннотирование»): говорите вместо набора – офлайн на немецком, французском или английском; запись тоже встраивается.",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "«Извлечь и удалить» (Обзор страниц › Изменить › ⋮) сохраняет страницы как новый PDF и удаляет их вместе с пунктами оглавления и закладками из этого PDF.",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "Фрагмент в JPEG, PNG или PDF (также в режиме чтения) и запись экрана как видео; место сохранения задаётся в разделе Настройки › Задать места сохранения.",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "Извлекать и удалять можно только страницы этого документа.",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "Сначала нажмите «Готово», затем извлекайте и удаляйте.",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 страница извлечена и удалена",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "Страниц извлечено и удалено: {1}",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – новый PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: коснитесь места и говорите",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "Снять видео: коснитесь места",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "Аудио: коснитесь места и выберите файл",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "Видео: коснитесь места и выберите файл",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: проведите рамку",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "Запись экрана невозможна: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "Запись экрана",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "Идёт запись экрана",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "Нажмите «Выход», чтобы сохранить видео.",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "нет разрешения",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "Запись экрана пуста (слишком короткая?).",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "Записывать также микрофон",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "Сейчас система спросит, записывать весь экран или только одно приложение. Чтобы остановить: коснитесь красной точки вверху, снова коснитесь инструмента или нажмите «Выход» в уведомлении.",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "Запись экрана сохранена: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "Остановить запись экрана",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "Версия {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "Предоставлено",
+"de": "Erteilt"
+},
+"2391": {
+"t": "Не предоставлено",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} сохранён: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "Как новые файлы (Общие)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "Рядом с исходным PDF",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "Галерея (Фильмы/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "Галерея (Изображения/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "Постоянная папка: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "Постоянная папка (ещё не выбрана)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Фильмы/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Изображения/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "Снять изображение: сфотографируйте бумажные страницы и вставьте их после текущей страницы.",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "Снять изображение: отсканируйте бумажные страницы и вставьте их после текущей страницы.",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "Фрагмент в PNG: сохраните область экрана как изображение без потерь.",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "Фрагмент в PDF: сохраните область экрана как одностраничный PDF.",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "Выберите режим внизу: Прямоугольник (проведите рамку), Произвольно (обведите контур, всё снаружи станет белым) или Изображения (встроенные изображения на видимых страницах обводятся – коснитесь, чтобы сохранить изображение в исходном разрешении). Работает и в режиме чтения (Прямоугольник или Произвольно). В сообщении после этого есть «Поделиться».",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "Место сохранения – Настройки › Задать места сохранения",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "Запись экрана: записывайте экран как видео – как системная запись экрана.",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "Коснитесь, выберите, записывать ли также звук с микрофона, и подтвердите запрос системы (весь экран или только одно приложение). Красная точка со временем вверху окна чтения показывает идущую запись; коснитесь её или снова коснитесь инструмента, чтобы остановить. Вне приложения запись останавливается кнопкой в уведомлении.",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "Микрофон – выбирается при запуске",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "Звук других приложений система не записывает, только микрофон.",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "Как «Вставить текст», но текст берётся из голосового ввода.",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "Как «Вставить текст напрямую», но текст берётся из голосового ввода.",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "Коснитесь места (или проведите рамку) и говорите; ■ останавливает запись. Распознавание речи работает офлайн на устройстве (немецкий, французский, английский; язык выбирается внизу панели записи). Распознанный текст появляется для проверки, как у «Вставить текст». Сама запись встраивается в PDF как аудиовложение рядом с текстом.",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "Язык голосового ввода – на панели записи",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "При первом использовании разрешите доступ к микрофону. Распознавание длинных записей занимает несколько секунд.",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "Снять видео: снимите видео камерой и встройте его на страницу как вложение.",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "Коснитесь места; видео снимает приложение камеры. После этого на этом месте появится значок фильма – коснитесь его: Открыть, Экспортировать, Стиль, Удалить. Видео также отображается на вкладке «Вложения».",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "Видео увеличивают размер PDF – лучше снимать короткие ролики.",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "Аудио: встройте на страницу аудиофайл с устройства.",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "Видео: встройте на страницу видеофайл с устройства.",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "Коснитесь места и выберите файл. Касание значка: Воспроизвести или Открыть, Экспортировать, Стиль, Удалить. Файл также отображается на вкладке «Вложения».",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "Маркер перевода: мгновенно переводит выделенный проведением текст.",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "Маркер «Поделиться»: отправляет выделенный проведением текст в приложение.",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "Маркер краткого пересказа: кратко пересказывает выделенный проведением текст с помощью ИИ-ассистента.",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "Маркер вопроса к ИИ: позволяет задать ИИ-ассистенту вопросы о выделенном проведением тексте.",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "Маркер, который передаёт выделенный проведением текст прямо в ИИ-приложение {1}.",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "Маркер чтения вслух: читает вслух начиная с выделенного проведением текста.",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "Маркер копирования: копирует выделенный проведением текст в буфер обмена.",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "Маркер поиска: ищет выделенный проведением текст в интернете.",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "Маркер слов: преобразует выделения в выбранной области в слова (начальная форма); если выделения нет, показывает начальную форму.",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "Маркер «Свести»: окончательно встраивает выделения в выбранной области в страницу.",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "Проведите стилусом по тексту – как при выборе текста. При отрыве стилуса выполняется функция; выделение на тексте не остаётся. Касание слова действует на это слово. В режиме чтения и в режиме страниц; пальцем – если включено «Рисовать пальцем».",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "Маркеры функций, как и все инструменты, можно добавить в «Избранное» или свободно разместить на экране тройным касанием.",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "Вставить текст голосом",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "Вставить текст напрямую голосом",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "Снять видео",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "Снять изображение",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "Фрагмент в PNG",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "Фрагмент в PDF",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "Маркер функции: Перевести",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "Маркер функции: Поделиться",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "Маркер функции: Кратко пересказать (ИИ)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "Маркер функции: Спросить ИИ",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "Маркер функции: Спросить ChatGPT",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "Маркер функции: Спросить Claude",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "Маркер функции: Спросить Gemini",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "Маркер функции: Читать вслух",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "Маркер функции: Копировать текст в буфер обмена",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "Маркер функции: Поиск в интернете",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "Маркер функции: Преобразовать заметку в начальную форму",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "Маркер функции: Свести",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "Авто",
+"de": "Auto"
+},
+"2454": {
+"t": "Без разрешения на микрофон голосовой ввод невозможен.",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "Распознавание речи на этом устройстве недоступно – вводите текст вручную.",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "Язык голосового ввода",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "Готово – распознать текст",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "Говорите …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "Голосовой ввод",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "Распознавание …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "Нет записи – ничего не сказано?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "Ничего не распознано – текст можно ввести вручную.",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "Показывать пояснения в настройках",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "Показывать под настройками краткие пояснения.",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "Место сохранения",
+"de": "Speicherort"
+},
+"2466": {
+"t": "Выбрать место сохранения",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "Место сохранения данных режима чтения",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "Сбросить место сохранения данных режима чтения",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "Меню обзора страниц",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "Настроить меню «⋮» обзора страниц …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "Метки страниц, Извлечь страницы, Разделить PDF, Удалить страницы главы: показать, скрыть, изменить порядок.",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "Настроить меню «⋮» при редактировании страниц …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "Дублировать, Повернуть, Переместить, Обрезать, Извлечь, Извлечь и удалить, Метки, Выбор: показать, скрыть, изменить порядок.",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "Если включено, в окне просмотра появляется панель вкладок. Иначе к вкладкам можно перейти через квадрат с цифрой вверху справа. Длинные имена файлов сокращаются при нехватке места (не меньше 6 символов), расширения файлов не показываются никогда.",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "«Спрашивать имя файла»: перед объединением появляется имя, которое можно изменить. Если место сохранения и так спрашивается каждый раз, имя указывается при выборе файла.",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "Задать места сохранения",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "Новые файлы",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "Экспорт выделений",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "Данные режима чтения",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "Файлы из инструментов (Конвертация)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "«Как новые файлы» совпадает с местом сохранения в разделе «Новые файлы». «Галерея» сохраняет изображения в «Изображения», видео – в «Фильмы» (папка приложения).",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "Перевод и чтение вслух",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "Спрашивать имя файла",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "Объединить сразу",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "Место сохранения – Настройки › Задать места сохранения (по умолчанию: Фильмы/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "Маркеры функций",
+"de": "Funktionsmarker"
 }
 }

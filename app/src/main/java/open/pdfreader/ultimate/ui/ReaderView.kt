@@ -31,6 +31,8 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
         val penHighlights: Boolean
         val penErases: Boolean get() = false
         val selectingRedaction: Boolean get() = false
+        /** V49: Finger überstreicht Text (Funktionsmarker bei „Mit dem Finger zeichnen“). */
+        val fingerSelectsText: Boolean get() = false
         val fingerLongPress: Boolean
         val penButtonAction: String
         /** V23: Stift setzt auf (Taste gedrückt?) – vor dem Zug. */
@@ -58,12 +60,15 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
         fun longPressSelects(): Boolean = false
         fun onLongPressSelect(offset: Int) {}
         fun hasSelectedMark(): Boolean = false
+        /** V49 (Punkt 4): Ausschnitt im Lesemodus – 0 Rechteck, 1 frei, sonst aus (-1). */
+        fun readSnapshotMode(): Int = -1
+        fun onReadSnapshot(rect: android.graphics.RectF, lasso: FloatArray?) {}
     }
 
     /** Anfasser: which 0 = Anfang, 1 = Ende; (cx, cy) Mittelpunkt des Tropfens, (tx, ty) Textpunkt, auf den er zeigt. */
     data class Handle(val which: Int, val cx: Float, val cy: Float, val tx: Float, val ty: Float)
 
-    private enum class Owner { NONE, PEN, PEN_SCROLL, FINGER, FINGER_DRAW, IGNORE, HANDLE }
+    private enum class Owner { NONE, PEN, PEN_SCROLL, FINGER, FINGER_DRAW, IGNORE, HANDLE, SNAP }
     private enum class PenMode { PENDING, DRAW, ERASE, SCROLL }
 
     var host: Host? = null
@@ -148,6 +153,52 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
     override fun dispatchDraw(c: android.graphics.Canvas) {
         if (!holdingScreen()) { getLocationOnScreen(screenLoc); hasScreenLoc = isLaidOut && width > 0 }
         super.dispatchDraw(c)
+        // V49 (Punkt 4): Rahmen bzw. Umriss des Ausschnitts
+        if (snapPts.size >= 4) {
+            val path = android.graphics.Path()
+            if (snapRect) { val r = snapBox(); path.addRect(r, android.graphics.Path.Direction.CW) }
+            else { path.moveTo(snapPts[0], snapPts[1]); var k = 2; while (k + 1 < snapPts.size) { path.lineTo(snapPts[k], snapPts[k + 1]); k += 2 }; path.close() }
+            c.drawPath(path, snapFill); c.drawPath(path, snapLine)
+        }
+    }
+
+    // ---------------------------------------------------------------- V49 (Punkt 4): Ausschnitt im Lesemodus
+    private val snapPts = ArrayList<Float>()
+    private var snapRect = true
+    private val snapLine = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply {
+        style = android.graphics.Paint.Style.STROKE; strokeWidth = 2f * resources.displayMetrics.density; color = 0xFF23A6E0.toInt()
+        pathEffect = android.graphics.DashPathEffect(floatArrayOf(8f * resources.displayMetrics.density, 5f * resources.displayMetrics.density), 0f)
+    }
+    private val snapFill = android.graphics.Paint().apply { style = android.graphics.Paint.Style.FILL; color = 0x2223A6E0 }
+    private fun snapBox() = android.graphics.RectF(minOf(snapPts[0], snapPts[snapPts.size - 2]), minOf(snapPts[1], snapPts[snapPts.size - 1]),
+        maxOf(snapPts[0], snapPts[snapPts.size - 2]), maxOf(snapPts[1], snapPts[snapPts.size - 1]))
+
+    private fun handleSnap(ev: MotionEvent) {
+        val h = host ?: return
+        when (ev.actionMasked) {
+            MotionEvent.ACTION_DOWN -> {
+                stopScroll(); parent?.requestDisallowInterceptTouchEvent(true)
+                snapRect = h.readSnapshotMode() != 1
+                snapPts.clear(); snapPts.add(ev.x); snapPts.add(ev.y); snapPts.add(ev.x); snapPts.add(ev.y); invalidate()
+            }
+            MotionEvent.ACTION_MOVE -> {
+                if (snapRect) { snapPts[snapPts.size - 2] = ev.x; snapPts[snapPts.size - 1] = ev.y }
+                else if (hypot(ev.x - snapPts[snapPts.size - 2], ev.y - snapPts[snapPts.size - 1]) > 3 * density) { snapPts.add(ev.x); snapPts.add(ev.y) }
+                invalidate()
+            }
+            MotionEvent.ACTION_UP -> {
+                val box = if (snapRect) snapBox() else {
+                    var x0 = Float.MAX_VALUE; var y0 = Float.MAX_VALUE; var x1 = -Float.MAX_VALUE; var y1 = -Float.MAX_VALUE
+                    var k = 0; while (k + 1 < snapPts.size) { x0 = minOf(x0, snapPts[k]); x1 = maxOf(x1, snapPts[k]); y0 = minOf(y0, snapPts[k + 1]); y1 = maxOf(y1, snapPts[k + 1]); k += 2 }
+                    android.graphics.RectF(x0, y0, x1, y1)
+                }
+                val lasso = if (snapRect) null else snapPts.toFloatArray()
+                snapPts.clear(); invalidate()
+                owner = Owner.NONE
+                if (box.width() > 8 * density && box.height() > 8 * density) h.onReadSnapshot(box, lasso) else h.onReadSnapshot(android.graphics.RectF(), null)
+            }
+            MotionEvent.ACTION_CANCEL -> { snapPts.clear(); invalidate(); owner = Owner.NONE }
+        }
     }
 
     /**
@@ -205,6 +256,8 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
             val grab = if (!isPen && h.palmRejection && stylusActive) null
                 else h.handles().filter { hypot(it.cx - ev.x, it.cy - ev.y) < rad }.minByOrNull { hypot(it.cx - ev.x, it.cy - ev.y) }
             owner = when {
+                // V49 (Punkt 4): Ausschnitt (Stift oder Finger, ein Finger)
+                h.readSnapshotMode() >= 0 && grab == null && ev.pointerCount == 1 -> Owner.SNAP
                 grab != null -> Owner.HANDLE
                 isPen && button && h.penButtonAction == "scroll" -> Owner.PEN_SCROLL
                 isPen && button && (h.penButtonAction in PenButton.TEXT || PenButton.markTool(h.penButtonAction) != null) -> Owner.PEN
@@ -212,7 +265,7 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
                 isPen && (h.penHighlights || h.penErases || tool == MotionEvent.TOOL_TYPE_ERASER) -> Owner.PEN
                 isPen && button && h.penButtonAction == "erase" -> Owner.PEN
                 !isPen && h.palmRejection && stylusActive -> Owner.IGNORE
-                !isPen && h.selectingRedaction -> Owner.FINGER_DRAW
+                !isPen && (h.selectingRedaction || h.fingerSelectsText) -> Owner.FINGER_DRAW
                 else -> Owner.FINGER
             }
             h.log(tr("Berührung: {1}{2} → {3} (x={4}, y={5}, Druck {6})", toolName(tool), if (button) tr(" + Stifttaste") else "", owner.name.lowercase(), ev.x.toInt(), ev.y.toInt(), "%.2f".format(ev.pressure)))
@@ -232,6 +285,7 @@ class ReaderView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = 
             Owner.IGNORE -> { if (action == MotionEvent.ACTION_UP || action == MotionEvent.ACTION_CANCEL) owner = Owner.NONE; true }
             Owner.FINGER_DRAW -> { handleFingerDraw(ev); true }
             Owner.HANDLE -> { handleHandle(ev); true }
+            Owner.SNAP -> { if (ev.pointerCount > 1) { snapPts.clear(); invalidate(); owner = Owner.IGNORE } else handleSnap(ev); true }
             else -> handleFinger(ev)
         }
     }

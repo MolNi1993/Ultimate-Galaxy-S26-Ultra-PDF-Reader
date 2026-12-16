@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "तीर से पूर्ववत करें।",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: इच्छित जगह पर खींचें, तय करने के लिए बाहर टैप करें। दोबारा संपादित करने के लिए डबल टैप करें।",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "टूलबार में वापस",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "समूह से अलग करें",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "आकार बदलें",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "ऊपर से फेरे गए हिस्से में कोई टेक्स्ट नहीं है।",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} इंस्टॉल नहीं है – टेक्स्ट क्लिपबोर्ड पर है।",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "मूल रूप: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "ऊपर से फेरे गए टेक्स्ट में कोई हाइलाइट नहीं है।",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "कई चुनें …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "सूची खाली करें",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "सभी फ़ाइलें हटाएं …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "चुनने के लिए आइटम पर टैप करें",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "सूची खाली करें?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "सभी प्रविष्टियां “प्रोसेस किए गए” से हट जाएंगी। फ़ाइलें ज्यों की त्यों रहेंगी।",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "1 फ़ाइल हटाएं?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "{1} फ़ाइलें हटाएं?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nइसे पहले जैसा नहीं किया जा सकता।",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{2} में से {1} हटाई गईं",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "सूची से हटाएं",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "वीडियो के लिए कोई कैमरा ऐप नहीं मिला।",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "वीडियो",
+"de": "Video"
+},
+"2355": {
+"t": "निकालें",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "निकालें और हटाएं",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "पेज ओवरव्यू का “⋮” मेनू",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "पेज संपादित करते समय का “⋮” मेनू",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "सभी {1} कमांड",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{2} में से {1} कमांड",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "क्रम बदलने के लिए खींचें",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "मर्ज की गई PDF का नाम",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "टूलबार: एनोटेट करें, फ़ंक्शन मार्कर, ड्रॉ करें, भरें और हस्ताक्षर करें, फ़ॉर्म तैयार करें, जोड़ें, मापन, पेन, रिडैक्ट करें, कन्वर्ट करें, पसंदीदा, सभी।",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "फ़ंक्शन मार्कर: टेक्स्ट के ऊपर स्टाइलस फेरें – छोड़ते ही वह अनुवादित, साझा, सारांशित, ज़ोर से पढ़ा, कॉपी या खोजा जाता है … टेक्स्ट पर कोई हाइलाइट नहीं बचता।",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "किसी टूल पर तीन बार जल्दी टैप करने से वह टूलबार से अलग हो जाता है: वह दस्तावेज़ के ऊपर खुला तैरता है। डबल टैप करें: ले जाएं, आकार बदलें या ✕ से टूलबार में वापस भेजें।",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "बोलकर टेक्स्ट जोड़ें (एनोटेट करें टूलबार): टाइप करने के बजाय बोलें – जर्मन, फ़्रेंच या अंग्रेज़ी में ऑफ़लाइन; रिकॉर्डिंग भी एम्बेड हो जाती है।",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "“निकालें और हटाएं” (पेज ओवरव्यू › संपादित करें › ⋮) पेजों को नई PDF के रूप में सहेजता है और उन्हें उनके आउटलाइन आइटम और बुकमार्क सहित इस PDF से हटा देता है।",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "JPEG, PNG या PDF के रूप में स्निप (रीडिंग मोड में भी) और वीडियो के रूप में स्क्रीन रिकॉर्डिंग; कहां सहेजा जाए, यह सेटिंग › सहेजने की जगहें तय करें में तय होता है।",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "केवल इसी दस्तावेज़ के पेज निकाले और हटाए जा सकते हैं।",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "पहले “हो गया” दबाएं, फिर निकालें और हटाएं।",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 पेज निकाला और हटाया गया",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1} पेज निकाले और हटाए गए",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – नई PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: किसी जगह पर टैप करें और बोलें",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "वीडियो रिकॉर्ड करें: किसी जगह पर टैप करें",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "ऑडियो: किसी जगह पर टैप करें और फ़ाइल चुनें",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "वीडियो: किसी जगह पर टैप करें और फ़ाइल चुनें",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: फ़्रेम खींचें",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "स्क्रीन रिकॉर्डिंग संभव नहीं: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "स्क्रीन रिकॉर्डिंग",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "स्क्रीन रिकॉर्डिंग जारी है",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "“बाहर निकलें” पर टैप करने से वीडियो सहेजा जाता है।",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "अनुमति नहीं मिली",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "स्क्रीन रिकॉर्डिंग खाली है (बहुत छोटी?)।",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "माइक्रोफ़ोन भी रिकॉर्ड करें",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "सिस्टम अभी पूछेगा कि पूरी स्क्रीन रिकॉर्ड करनी है या सिर्फ़ एक ऐप। रोकने के लिए: ऊपर के लाल बिंदु पर टैप करें, टूल पर दोबारा टैप करें या सूचना में “बाहर निकलें” चुनें।",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "स्क्रीन रिकॉर्डिंग सहेजी गई: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "स्क्रीन रिकॉर्डिंग रोकें",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "संस्करण {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "दी गई",
+"de": "Erteilt"
+},
+"2391": {
+"t": "नहीं दी गई",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} सहेजा गया: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "नई फ़ाइलों जैसा (सामान्य)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "मूल PDF के बगल में",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "गैलरी (Movies/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "गैलरी (Pictures/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "तय फ़ोल्डर: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "तय फ़ोल्डर (अभी चुना नहीं गया)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Movies/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Pictures/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "छवि लें: कागज़ के पेजों की फ़ोटो लें और उन्हें मौजूदा पेज के बाद जोड़ें।",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "छवि लें: कागज़ के पेज स्कैन करें और उन्हें मौजूदा पेज के बाद जोड़ें।",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "PNG के रूप में स्निप: स्क्रीन के किसी हिस्से को बिना गुणवत्ता खोए इमेज के रूप में सहेजें।",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "PDF के रूप में स्निप: स्क्रीन के किसी हिस्से को एक पेज की PDF के रूप में सहेजें।",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "नीचे मोड चुनें: आयत (फ़्रेम खींचें), मुक्त (रूपरेखा बनाएं, बाहर का हिस्सा सफ़ेद हो जाता है) या छवियां (दिख रहे पेजों की एम्बेड की गई इमेज पर घेरा बनता है – टैप करने पर इमेज मूल रिज़ॉल्यूशन में सहेजी जाती है)। रीडिंग मोड में भी काम करता है (आयत या मुक्त)। बाद में आने वाले संदेश में “साझा करें” का विकल्प मिलता है।",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "सहेजने की जगह – सेटिंग › सहेजने की जगहें तय करें",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "स्क्रीन रिकॉर्डिंग: स्क्रीन को वीडियो के रूप में रिकॉर्ड करें – सिस्टम की स्क्रीन रिकॉर्डिंग की तरह।",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "टैप करें, चुनें कि माइक्रोफ़ोन की आवाज़ भी रिकॉर्ड हो या नहीं, और सिस्टम का सवाल स्वीकार करें (पूरी स्क्रीन या सिर्फ़ एक ऐप)। रीडर में ऊपर समय के साथ लाल बिंदु जारी रिकॉर्डिंग दिखाता है; उस पर टैप करने या टूल पर दोबारा टैप करने से वह रुक जाती है। ऐप के बाहर सूचना से रिकॉर्डिंग रोकी जाती है।",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "माइक्रोफ़ोन – शुरू करते समय चुना जा सकता है",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "दूसरे ऐप्स की आवाज़ सिस्टम रिकॉर्ड नहीं करता, सिर्फ़ माइक्रोफ़ोन की।",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "“टेक्स्ट जोड़ें” की तरह, लेकिन टेक्स्ट बोलकर आता है।",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "“सीधे टेक्स्ट जोड़ें” की तरह, लेकिन टेक्स्ट बोलकर आता है।",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "किसी जगह पर टैप करें (या फ़्रेम खींचें) और बोलें; ■ से रिकॉर्डिंग रुकती है। वॉइस पहचान डिवाइस पर ऑफ़लाइन चलती है (जर्मन, फ़्रेंच, अंग्रेज़ी; भाषा रिकॉर्डिंग बार में नीचे चुनी जा सकती है)। पहचाना गया टेक्स्ट जांचने के लिए “टेक्स्ट जोड़ें” की तरह दिखता है। रिकॉर्डिंग खुद टेक्स्ट के बगल में ऑडियो अटैचमेंट के रूप में PDF में एम्बेड होती है।",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "वॉइस इनपुट की भाषा – रिकॉर्डिंग बार में",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "पहली बार माइक्रोफ़ोन की अनुमति दें। लंबी रिकॉर्डिंग को पहचानने में कुछ सेकंड लगते हैं।",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "वीडियो रिकॉर्ड करें: कैमरे से वीडियो रिकॉर्ड करें और उसे पेज पर अटैचमेंट के रूप में एम्बेड करें।",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "किसी जगह पर टैप करें; कैमरा ऐप वीडियो रिकॉर्ड करता है। उसके बाद उस जगह पर फ़िल्म का आइकन दिखता है – उस पर टैप करें: खोलें, निर्यात करें, स्टाइल, हटाएं। वीडियो “अटैचमेंट” टैब में भी दिखता है।",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "वीडियो से PDF बड़ी हो जाती है – छोटी रिकॉर्डिंग बेहतर हैं।",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "ऑडियो: डिवाइस की कोई ऑडियो फ़ाइल पेज पर एम्बेड करें।",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "वीडियो: डिवाइस की कोई वीडियो फ़ाइल पेज पर एम्बेड करें।",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "किसी जगह पर टैप करें और फ़ाइल चुनें। आइकन पर टैप करने पर: चलाएं या खोलें, निर्यात करें, स्टाइल, हटाएं। फ़ाइल “अटैचमेंट” टैब में भी दिखती है।",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "अनुवाद मार्कर: ऊपर से फेरे गए टेक्स्ट का तुरंत अनुवाद करें।",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "साझा करें मार्कर: ऊपर से फेरे गए टेक्स्ट को किसी ऐप के साथ साझा करें।",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "सारांश मार्कर: ऊपर से फेरे गए टेक्स्ट का AI असिस्टेंट से सारांश बनाएं।",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "AI से पूछें मार्कर: ऊपर से फेरे गए टेक्स्ट के बारे में AI असिस्टेंट से सवाल पूछें।",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "ऐसा मार्कर जो ऊपर से फेरे गए टेक्स्ट को सीधे AI ऐप {1} को सौंपता है।",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "ज़ोर से पढ़ें मार्कर: ऊपर से फेरे गए टेक्स्ट से आगे ज़ोर से पढ़ें।",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "कॉपी मार्कर: ऊपर से फेरे गए टेक्स्ट को क्लिपबोर्ड पर कॉपी करें।",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "वेब खोज मार्कर: ऊपर से फेरे गए टेक्स्ट को इंटरनेट पर खोजें।",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "शब्द मार्कर: ऊपर से फेरे गए हिस्से के हाइलाइट को शब्दावली (मूल रूप) में बदलें; हाइलाइट न होने पर मूल रूप दिखाएं।",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "फ़्लैटन मार्कर: ऊपर से फेरे गए हिस्से के हाइलाइट को पेज में पक्के तौर पर एम्बेड करें।",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "स्टाइलस को टेक्स्ट के ऊपर फेरें – जैसे टेक्स्ट चुनते समय। छोड़ते ही फ़ंक्शन चलता है; टेक्स्ट पर कोई हाइलाइट नहीं बचता। किसी शब्द पर टैप करने से वह उसी शब्द पर लागू होता है। रीडिंग मोड और पेज व्यू में; “उंगली से ड्रॉ करें” चालू होने पर उंगली से भी।",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "फ़ंक्शन मार्कर को बाकी टूल की तरह पसंदीदा में रखा जा सकता है या तीन बार टैप करके स्क्रीन पर कहीं भी रखा जा सकता है।",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "बोलकर टेक्स्ट जोड़ें",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "बोलकर सीधे टेक्स्ट जोड़ें",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "वीडियो रिकॉर्ड करें",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "छवि लें",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "PNG के रूप में स्निप",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "PDF के रूप में स्निप",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "फ़ंक्शन मार्कर: अनुवाद करें",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "फ़ंक्शन मार्कर: साझा करें",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "फ़ंक्शन मार्कर: सारांश बनाएं (AI)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "फ़ंक्शन मार्कर: AI से पूछें",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "फ़ंक्शन मार्कर: ChatGPT से पूछें",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "फ़ंक्शन मार्कर: Claude से पूछें",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "फ़ंक्शन मार्कर: Gemini से पूछें",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "फ़ंक्शन मार्कर: ज़ोर से पढ़ें",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "फ़ंक्शन मार्कर: टेक्स्ट क्लिपबोर्ड पर कॉपी करें",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "फ़ंक्शन मार्कर: वेब खोज",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "फ़ंक्शन मार्कर: नोट को मूल रूप में बदलें",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "फ़ंक्शन मार्कर: फ़्लैटन करें",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "ऑटो",
+"de": "Auto"
+},
+"2454": {
+"t": "अनुमति के बिना वॉइस इनपुट नहीं चलेगा।",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "इस डिवाइस पर वॉइस पहचान उपलब्ध नहीं है – कृपया टाइप करें।",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "वॉइस इनपुट की भाषा",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "हो गया – टेक्स्ट पहचानें",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "बोलें …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "वॉइस इनपुट",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "पहचाना जा रहा है …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "कोई रिकॉर्डिंग नहीं – कुछ बोला नहीं?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "कुछ पहचाना नहीं गया – टेक्स्ट टाइप किया जा सकता है।",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "सेटिंग में स्पष्टीकरण दिखाएं",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "सेटिंग के नीचे छोटे स्पष्टीकरण दिखाएं।",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "सहेजने की जगह",
+"de": "Speicherort"
+},
+"2466": {
+"t": "सहेजने की जगह चुनें",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "रीडिंग मोड डेटा की जगह",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "रीडिंग मोड डेटा की जगह रीसेट करें",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "पेज ओवरव्यू के मेनू",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "पेज ओवरव्यू का “⋮” मेनू अनुकूलित करें …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "पेज लेबल बदलें, पेज निकालें, PDF को बांटें, चैप्टर के पेज हटाएं: दिखाएं, छिपाएं, क्रम बदलें।",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "पेज संपादित करते समय का “⋮” मेनू अनुकूलित करें …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "डुप्लिकेट करें, घुमाएं, ले जाएं, क्रॉप करें, निकालें, निकालें और हटाएं, लेबल, चयन: दिखाएं, छिपाएं, क्रम बदलें।",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "चालू होने पर रीडर में टैब बार दिखता है। नहीं तो टैब ऊपर दाईं ओर संख्या वाले बॉक्स से मिलते हैं। जगह कम होने पर लंबे फ़ाइल नाम छोटे कर दिए जाते हैं (कम से कम 6 अक्षर), फ़ाइल एक्सटेंशन कभी नहीं दिखाए जाते।",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "“फ़ाइल नाम पूछें”: मर्ज करने से पहले नाम बदलने के लिए दिखता है। अगर सहेजने की जगह वैसे भी हर बार पूछती है, तो फ़ाइल चुनने की स्क्रीन नाम दिखाती है।",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "सहेजने की जगहें तय करें",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "नई फ़ाइलें",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "हाइलाइट निर्यात करें",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "रीडिंग मोड डेटा",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "टूल की फ़ाइलें (कन्वर्ट करें)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "“नई फ़ाइलों जैसा” “नई फ़ाइलें” की जगह का पालन करता है। “गैलरी” इमेज को Pictures में और वीडियो को Movies में (ऐप का फ़ोल्डर) सहेजती है।",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "अनुवाद करें और ज़ोर से पढ़ें",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "फ़ाइल नाम पूछें",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "तुरंत मर्ज करें",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "सहेजने की जगह – सेटिंग › सहेजने की जगहें तय करें (डिफ़ॉल्ट: Movies/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "फ़ंक्शन मार्कर",
+"de": "Funktionsmarker"
 }
 }

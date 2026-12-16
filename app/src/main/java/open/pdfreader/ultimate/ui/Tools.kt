@@ -52,6 +52,9 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
     TEXT(tr("Text einfügen"), shape = ShapeKind.FREETEXT),
     /** V36 (Xodo): Text direkt auf der Seite schreiben – ohne Eingabekarte, startet immer in diesem Modus. */
     TEXT_INLINE(tr("Text direkt einfügen"), shape = ShapeKind.FREETEXT),
+    /** V49 (Punkt 14): wie „Text einfügen“ bzw. „Text direkt einfügen“, der Text kommt aus der Spracheingabe (offline). */
+    TEXT_VOICE(tr("Text per Sprache einfügen"), shape = ShapeKind.FREETEXT),
+    TEXT_INLINE_VOICE(tr("Text per Sprache direkt einfügen"), shape = ShapeKind.FREETEXT),
     /** V17 (Xodo „Ausfüllen und Unterschreiben“): einzeiliger Text mit einstellbarem Zeichenabstand (für Kammfelder). */
     COMB(tr("Text mit Zeichenabstand"), shape = ShapeKind.FREETEXT),
     /** V17: Datum per Kalender einsetzen (Format wählbar). */
@@ -61,6 +64,9 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
     CROSS(tr("Kreuz"), shape = ShapeKind.STAMP),
     DOT(trc("Werkzeug", "Punkt"), shape = ShapeKind.STAMP),
     IMAGE(tr("Bild"), shape = ShapeKind.IMAGE),
+    /** V49 (Punkt 18): Audio- bzw. Videodatei vom Gerät an der Stelle einbetten (wie „Bild“). */
+    AUDIO_FILE(tr("Audio"), shape = ShapeKind.ATTACH),
+    VIDEO_FILE(tr("Video"), shape = ShapeKind.ATTACH),
     STAMP(tr("Stempel"), shape = ShapeKind.STAMP),
     SIGNATURE(tr("Unterschrift"), shape = ShapeKind.SIGNATURE),
     SIGFIELD(tr("Unterschriftsfeld")),
@@ -75,6 +81,8 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
     LINK("Link", shape = ShapeKind.LINK),
     /** V38 (Video 9): Audio aufnehmen und als Ton-Anmerkung einfügen. */
     SOUND(tr("Audio aufnehmen"), shape = ShapeKind.SOUND),
+    /** V49 (Punkt 16): Video mit der Kamera aufnehmen und als Anhang an der Stelle einbetten. */
+    VIDEO_REC(tr("Video aufnehmen"), shape = ShapeKind.ATTACH),
     /** V38 (Video 8): Datei als Anhang (Büroklammer) einfügen. */
     ATTACH(tr("Anhang"), shape = ShapeKind.ATTACH),
     /** V40 (Punkt 10): Schaltfläche, die beim Antippen ein verknüpftes Audio (Anhang der PDF oder Datei) abspielt. */
@@ -82,9 +90,15 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
     /** V39 (Punkt 3): Link in vorhandenen Text – Text markieren, Ziel wählen; der Text wird blau (Website) bzw. lila (Seite). */
     TEXT_LINK(tr("Text-Link")),
     /** V39 (Videos 5a/5b): Dokument scannen und die Seiten hinter der aktuellen Seite einfügen. */
-    CAMERA(tr("Kamera")),
-    /** V39 (Punkt 7): Bildschirmbereich (Rechteck, frei, eingebettetes Bild) als JPEG speichern. */
-    SNAPSHOT(tr("Ausschnitt als JPEG")),
+    /** V49 (Punkt 16): bisher „Kamera“. */
+    CAMERA(tr("Bild aufnehmen")),
+    /** V39 (Punkt 7): Bildschirmbereich (Rechteck, frei, eingebettetes Bild) als JPEG speichern. V49 (Punkt 4): auch im Lesemodus. */
+    SNAPSHOT(tr("Ausschnitt als JPEG"), pageOnly = false),
+    /** V49 (Punkt 15): dasselbe als PNG bzw. als PDF. */
+    SNAPSHOT_PNG(tr("Ausschnitt als PNG"), pageOnly = false),
+    SNAPSHOT_PDF(tr("Ausschnitt als PDF"), pageOnly = false),
+    /** V49 (Punkt 17): Bildschirm aufnehmen wie die Bildschirmaufnahme des Systems (MediaProjection). */
+    SCREEN_REC(tr("Bildschirmaufnahme"), pageOnly = false),
     /** V39 (Video 6): Formularfelder in einer nicht ausfüllbaren PDF erkennen (Linien, Kästchen, Unterstriche). */
     FIELD_DETECT(tr("Formularfelder erkennen"), pageOnly = false),
     // V39 (Video 6): Leiste „Konvertieren“ – alles offline auf dem Gerät
@@ -104,13 +118,36 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
     MEASURE_DIST(tr("Distanz"), shape = ShapeKind.LINE),
     MEASURE_PERIM(tr("Umfang"), shape = ShapeKind.POLYLINE),
     MEASURE_AREA(tr("Fläche"), shape = ShapeKind.POLYGON),
+    // V49 (Punkt 3): Funktionsmarker – Text wie beim Auswählen überstreichen, beim Loslassen läuft die Funktion; keine Markierung
+    F_TRANSLATE(tr("Funktionsmarker: Übersetzen"), pageOnly = false),
+    F_SHARE(tr("Funktionsmarker: Teilen"), pageOnly = false),
+    F_SUMMARY(tr("Funktionsmarker: Zusammenfassen (KI)"), pageOnly = false),
+    F_ASK_KI(tr("Funktionsmarker: KI fragen"), pageOnly = false),
+    F_CHATGPT(tr("Funktionsmarker: ChatGPT fragen"), pageOnly = false),
+    F_CLAUDE(tr("Funktionsmarker: Claude fragen"), pageOnly = false),
+    F_GEMINI(tr("Funktionsmarker: Gemini fragen"), pageOnly = false),
+    F_SPEAK(tr("Funktionsmarker: Vorlesen"), pageOnly = false),
+    F_COPY(tr("Funktionsmarker: Text in Zwischenablage kopieren"), pageOnly = false),
+    F_WEB(tr("Funktionsmarker: Websuche"), pageOnly = false),
+    F_VOCAB(tr("Funktionsmarker: Zu Vokabel umwandeln"), pageOnly = false),
+    F_FLATTEN(tr("Funktionsmarker: Abflachen"), pageOnly = false),
     MULTI(tr("Mehrfachauswahl")),
     /** V17 (Xodo „Lasso“): Anmerkungen mit freier Umrandung auswählen. */
     LASSO(tr("Lasso-Auswahl")),
     SELECT(tr("Auswählen"), pageOnly = false);
 
     val isText get() = markType != null
-    val followsText get() = isText || this == REDACT || this == TEXT_LINK
+    val followsText get() = isText || this == REDACT || this == TEXT_LINK || isFunc
+    /** V49 (Punkt 3): Funktionsmarker (Text überstreichen → Funktion, keine Markierung). */
+    val isFunc get() = name.startsWith("F_")
+    /** V49 (Punkte 4, 15): Ausschnitt als JPEG, PNG oder PDF. */
+    val isSnapshot get() = this == SNAPSHOT || this == SNAPSHOT_PNG || this == SNAPSHOT_PDF
+    /** V49 (Punkt 14): Text per Spracheingabe. */
+    val isVoice get() = this == TEXT_VOICE || this == TEXT_INLINE_VOICE
+    /** V49: Werkzeuge, die wie „Text einfügen“ ein Textfeld ohne Rahmen anlegen. */
+    val isPlainText get() = this == TEXT || this == TEXT_INLINE || isVoice
+    /** V49 (Punkte 16, 18): Video aufnehmen, Audio- und Videodatei einfügen (Stelle antippen). */
+    val isMediaInsert get() = this == VIDEO_REC || this == AUDIO_FILE || this == VIDEO_FILE
     /** V14: Werkzeuge, die Punkt für Punkt gesetzt werden. */
     val isPoly get() = this == POLYGON || this == POLYLINE || this == CLOUD || this == MEASURE_PERIM || this == MEASURE_AREA
     /** V17: Ausfüllzeichen (antippen setzt ✓, ✗ oder ●). */
@@ -124,13 +161,13 @@ enum class Tool(val label: String, val markType: MarkType? = null, val shape: Sh
      * Xodo) – Zeichnen, Textmarkieren und Formen bleiben dem S-Pen vorbehalten (Finger blättert), außer
      * „Mit dem Finger zeichnen“ ist eingeschaltet.
      */
-    val fingerOk get() = isFormField || this == LINK || this == ATTACH || this == SOUND || this == SNAPSHOT || this == REDACT_AREA ||
+    val fingerOk get() = isFormField || this == LINK || this == ATTACH || this == SOUND || isSnapshot || this == REDACT_AREA || isMediaInsert || isVoice ||
         this == IMAGE || this == STAMP || this == NOTE || this == TEXTBOX || this == TEXT || this == TEXT_INLINE || this == COMB ||
         this == DATE || this == CHECK || this == CROSS || this == DOT || this == AUDIO_BTN || this == SIGNATURE || this == SIGFIELD
     /** V14: Messwerkzeug → Art der Messung. */
     val measure: String? get() = when (this) { MEASURE_DIST -> "dist"; MEASURE_PERIM -> "perim"; MEASURE_AREA -> "area"; else -> null }
     /** V38: Werkzeuge, die beim Antippen sofort einen Dialog öffnen (Seitenredaktion, Schwärzung durch Suche) statt aktiv zu bleiben. */
-    val isAction get() = this == REDACT_PAGE || this == REDACT_SEARCH || this == CAMERA || this == FIELD_DETECT || isConvert
+    val isAction get() = this == REDACT_PAGE || this == REDACT_SEARCH || this == CAMERA || this == FIELD_DETECT || isConvert || this == SCREEN_REC
     /** V39: Umwandeln (Leiste „Konvertieren“). */
     val isConvert get() = this == TO_WORD || this == TO_PPT || this == TO_EXCEL || this == TO_JPG || this == TO_PNG || this == TO_PDFA || this == TO_HTML
     /** V38: zum Schwärzen gehörende Werkzeuge (Leiste „Redigieren“ mit ANWENDEN). */
@@ -201,7 +238,7 @@ data class ToolStyle(
             Tool.TEXTBOX -> ToolStyle(Color.rgb(21, 101, 192), 1f, 1f, fill = Color.rgb(255, 253, 231), fontSize = 12f, textColor = Color.rgb(13, 71, 161))
             Tool.NOTE -> ToolStyle(Color.rgb(255, 193, 7), 1f, 0f)
             Tool.CARET -> ToolStyle(Color.rgb(229, 57, 53), 1f, 0f)
-            Tool.TEXT, Tool.TEXT_INLINE -> ToolStyle(Color.BLACK, 1f, 0f, fill = null, fontSize = 12f, textColor = Color.BLACK)
+            Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE -> ToolStyle(Color.BLACK, 1f, 0f, fill = null, fontSize = 12f, textColor = Color.BLACK)
             Tool.STAMP -> ToolStyle(Color.rgb(198, 40, 40), 1f, 2f)
             Tool.SIGNATURE -> ToolStyle(Color.rgb(13, 71, 161), 1f, 1.6f)
             Tool.REDACT -> ToolStyle(Color.BLACK, 1f, 0f, fill = Color.WHITE, textColor = Color.BLACK)
@@ -209,7 +246,7 @@ data class ToolStyle(
             Tool.REDACT_AREA -> ToolStyle(0xFFE44234.toInt(), 1f, 1.5f, fill = Color.BLACK, textColor = Color.WHITE)
             Tool.LINK -> ToolStyle(0xFF4E7DE9.toInt(), 1f, 1f)
             Tool.TEXT_LINK -> ToolStyle(LinkColors.WEB, 1f, 0f)
-            Tool.ATTACH -> ToolStyle(0xFF4E7DE9.toInt(), 1f, 1f)
+            Tool.ATTACH, Tool.AUDIO_FILE, Tool.VIDEO_FILE, Tool.VIDEO_REC -> ToolStyle(0xFF4E7DE9.toInt(), 1f, 1f)
             Tool.SOUND -> ToolStyle(0xFFE44234.toInt(), 1f, 1f)
             Tool.AUDIO_BTN -> ToolStyle(0xFF1E88E5.toInt(), 1f, 1f)
             // V38 (Video 2): Formular-Textfeld wie Xodo – Textfarbe, Textgröße, Schriftart
@@ -229,20 +266,25 @@ object Toolbars {
     // Einfügen, Messen, Stifte, Redigieren, Favoriten); „Alle“ und eigene Leisten folgen.
     val BUILTIN = listOf(
         // V16: Reihenfolge wie Xodo „Annotieren“
-        Toolbar("Annotieren", listOf(Tool.SMART_PEN, Tool.SMART, Tool.HIGHLIGHT, Tool.VOCAB, Tool.ORIGINAL, Tool.EXPRESSION, Tool.MARKER, Tool.UNDERLINE, Tool.PEN, Tool.TEXT, Tool.TEXT_INLINE, Tool.STRIKEOUT,
-            Tool.SQUIGGLY, Tool.NOTE, Tool.ERASER, Tool.CALLOUT, Tool.MULTI), true),
+        Toolbar("Annotieren", listOf(Tool.SMART_PEN, Tool.SMART, Tool.HIGHLIGHT, Tool.VOCAB, Tool.ORIGINAL, Tool.EXPRESSION, Tool.MARKER, Tool.UNDERLINE, Tool.PEN, Tool.TEXT, Tool.TEXT_INLINE,
+            Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.STRIKEOUT, Tool.SQUIGGLY, Tool.NOTE, Tool.ERASER, Tool.CALLOUT, Tool.MULTI), true),
+        // V49 (Punkt 3): Funktionsmarker
+        Toolbar("Funktionsmarker", listOf(Tool.F_TRANSLATE, Tool.F_SHARE, Tool.F_SUMMARY, Tool.F_ASK_KI, Tool.F_CHATGPT, Tool.F_CLAUDE, Tool.F_GEMINI,
+            Tool.F_SPEAK, Tool.F_COPY, Tool.F_WEB, Tool.F_VOCAB, Tool.F_FLATTEN), true),
         // V17: Reihenfolge wie Xodo „Zeichnen“ bzw. „Ausfüllen und Unterschreiben“
         Toolbar("Zeichnen", listOf(Tool.PEN, Tool.ERASER, Tool.RECT, Tool.ELLIPSE, Tool.POLYGON, Tool.CLOUD, Tool.LINE, Tool.ARROW, Tool.POLYLINE, Tool.MULTI, Tool.LASSO), true),
         Toolbar("Ausfüllen und Unterschreiben", listOf(Tool.SIGNATURE, Tool.TEXT, Tool.COMB, Tool.DATE, Tool.CHECK, Tool.CROSS, Tool.DOT, Tool.STAMP, Tool.MULTI), true),
         Toolbar("Formular vorbereiten", listOf(Tool.FIELD_TEXT, Tool.FIELD_CHECK, Tool.FIELD_RADIO, Tool.FIELD_LIST, Tool.SIGFIELD, Tool.FIELD_DETECT), true),
         Toolbar("Einfügen", listOf(Tool.IMAGE, Tool.STAMP, Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXTBOX, Tool.CALLOUT, Tool.NOTE, Tool.SPOILER, Tool.CARET, Tool.SIGNATURE,
-            Tool.LINK, Tool.TEXT_LINK, Tool.SOUND, Tool.ATTACH, Tool.AUDIO_BTN, Tool.CAMERA), true),
+            Tool.LINK, Tool.TEXT_LINK, Tool.SOUND, Tool.ATTACH, Tool.AUDIO_BTN, Tool.CAMERA, Tool.AUDIO_FILE, Tool.VIDEO_FILE, Tool.VIDEO_REC), true),
         Toolbar("Messen", listOf(Tool.MEASURE_DIST, Tool.MEASURE_PERIM, Tool.MEASURE_AREA, Tool.ERASER), true),
         Toolbar("Stifte", listOf(Tool.SMART_PEN, Tool.PEN, Tool.MARKER, Tool.HIGHLIGHT, Tool.VOCAB, Tool.ORIGINAL, Tool.EXPRESSION, Tool.ERASER), true),
         // V38 (Videos 3 und 5): Textschwärzung, Bereichs-, Seitenredaktion, Schwärzung durch Suche; vorn „ANWENDEN“
         Toolbar("Redigieren", listOf(Tool.REDACT, Tool.REDACT_AREA, Tool.REDACT_PAGE, Tool.REDACT_SEARCH, Tool.ERASER), true),
         // V39 (Video 6): Konvertieren wie Xodo, dazu „Ausschnitt als JPEG“ (Punkt 7)
-        Toolbar("Konvertieren", listOf(Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG, Tool.TO_PDFA, Tool.TO_HTML, Tool.SNAPSHOT), true),
+        // V49 (Punkte 15, 17): Ausschnitt als PNG/PDF, Bildschirmaufnahme
+        Toolbar("Konvertieren", listOf(Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG, Tool.TO_PDFA, Tool.TO_HTML, Tool.SNAPSHOT,
+            Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF, Tool.SCREEN_REC), true),
         Toolbar("Alle", Tool.entries.filter { it != Tool.SELECT }, true),
     )
     const val FAVORITES = "Favoriten"
@@ -336,7 +378,7 @@ object Slots {
 
     // V31: Vokabel- und Original-Textmarker haben feste Farben – keine Farbvoreinstellungen
     fun has(t: Tool) = t in setOf(Tool.HIGHLIGHT, Tool.UNDERLINE, Tool.STRIKEOUT, Tool.SQUIGGLY, Tool.SMART, Tool.SMART_PEN, Tool.MARKER, Tool.PEN,
-        Tool.RECT, Tool.SPOILER, Tool.ELLIPSE, Tool.LINE, Tool.ARROW, Tool.POLYGON, Tool.POLYLINE, Tool.CLOUD, Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXTBOX, Tool.CALLOUT,
+        Tool.RECT, Tool.SPOILER, Tool.ELLIPSE, Tool.LINE, Tool.ARROW, Tool.POLYGON, Tool.POLYLINE, Tool.CLOUD, Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.TEXTBOX, Tool.CALLOUT,
         Tool.NOTE, Tool.CARET, Tool.ERASER, Tool.MEASURE_DIST, Tool.MEASURE_PERIM, Tool.MEASURE_AREA, Tool.COMB, Tool.DATE,
         Tool.REDACT_AREA, Tool.LINK, Tool.ATTACH, Tool.SOUND, Tool.AUDIO_BTN, Tool.FIELD_TEXT)
     /** V17: Formen wie Xodo (Rot, Grün, Blau, Ocker). */
@@ -346,7 +388,7 @@ object Slots {
         val b = ToolStyle.default(t)
         return when (t) {
             Tool.HIGHLIGHT, Tool.SMART, Tool.MARKER -> MARKERS.map { b.copy(color = it) }
-            Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXTBOX, Tool.CALLOUT, Tool.COMB, Tool.DATE -> LINES.map { b.copy(textColor = it, color = if (t == Tool.TEXT || t == Tool.TEXT_INLINE || t == Tool.COMB || t == Tool.DATE) it else b.color) }
+            Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.TEXTBOX, Tool.CALLOUT, Tool.COMB, Tool.DATE -> LINES.map { b.copy(textColor = it, color = if (t.isPlainText || t == Tool.COMB || t == Tool.DATE) it else b.color) }
             Tool.RECT, Tool.ELLIPSE, Tool.POLYGON, Tool.CLOUD -> SHAPES.map { b.copy(color = it) }
             Tool.SPOILER -> listOf(0xFF00CC63.toInt(), 0xFF1E88E5.toInt(), 0xFFFFB040.toInt(), 0xFF9E9E9E.toInt()).map { b.copy(color = it, fill = it) }
             Tool.NOTE -> listOf(b.copy(color = 0xFFFECC44.toInt(), icon = "Comment"), b.copy(color = CYAN, icon = "Star"),
@@ -669,20 +711,82 @@ class ToolGlyph(private val tool: Tool, private val accent: Int, private val tin
                 c.drawRoundRect(RectF(11f, 14f, 17.5f, 19f), 2.5f, 2.5f, p); c.drawRoundRect(RectF(15.5f, 14f, 22f, 19f), 2.5f, 2.5f, p)
                 c.restore()
             }
-            // V39: Kamera
+            // V39: Kamera (V49: „Bild aufnehmen“)
             Tool.CAMERA -> {
                 p.color = tint; p.strokeWidth = 1.7f
                 path.reset(); path.moveTo(3f, 8f); path.lineTo(7.5f, 8f); path.lineTo(9f, 5.5f); path.lineTo(15f, 5.5f); path.lineTo(16.5f, 8f); path.lineTo(21f, 8f)
                 path.lineTo(21f, 19f); path.lineTo(3f, 19f); path.close(); c.drawPath(path, p)
                 f.color = accent; c.drawCircle(12f, 13.2f, 3.4f, f); c.drawCircle(12f, 13.2f, 3.4f, p)
             }
-            // V39: Ausschnitt – gestrichelter Rahmen mit Schere-Ecken
-            Tool.SNAPSHOT -> {
+            // V39: Ausschnitt – gestrichelter Rahmen mit Schere-Ecken; V49 (Punkt 15): PNG und PDF mit Kürzel
+            Tool.SNAPSHOT, Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF -> {
                 p.color = tint; p.strokeWidth = 1.6f; p.pathEffect = android.graphics.DashPathEffect(floatArrayOf(2.5f, 2f), 0f)
                 c.drawRect(4f, 6f, 20f, 18f, p); p.pathEffect = null
                 p.strokeWidth = 2.2f
                 c.drawLine(2f, 4f, 7f, 4f, p); c.drawLine(2f, 4f, 2f, 9f, p); c.drawLine(22f, 20f, 17f, 20f, p); c.drawLine(22f, 20f, 22f, 15f, p)
-                f.color = accent; c.drawCircle(12f, 12f, 2.4f, f)
+                if (tool == Tool.SNAPSHOT) { f.color = accent; c.drawCircle(12f, 12f, 2.4f, f) }
+                else {
+                    f.color = if (tool == Tool.SNAPSHOT_PDF) 0xFFB71C1C.toInt() else accent
+                    c.drawRoundRect(RectF(5.5f, 8.5f, 18.5f, 15.5f), 1.5f, 1.5f, f)
+                    val tp = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE; textAlign = Paint.Align.CENTER; typeface = android.graphics.Typeface.DEFAULT_BOLD; textSize = 5.4f }
+                    c.drawText(if (tool == Tool.SNAPSHOT_PDF) "PDF" else "PNG", 12f, 14f, tp)
+                }
+            }
+            // V49 (Punkt 17): Bildschirmaufnahme – Bildschirm mit rotem Aufnahmepunkt
+            Tool.SCREEN_REC -> {
+                p.color = tint; p.strokeWidth = 1.6f
+                c.drawRoundRect(RectF(6f, 2.5f, 18f, 21.5f), 2.5f, 2.5f, p); c.drawLine(10.5f, 19f, 13.5f, 19f, p)
+                f.color = 0xFFE44234.toInt(); c.drawCircle(12f, 11f, 3.6f, f)
+            }
+            // V49 (Punkt 16): Video aufnehmen – Kamera mit Aufnahmepunkt; (Punkt 18) Video – Filmstreifen
+            Tool.VIDEO_REC, Tool.VIDEO_FILE -> {
+                p.color = tint; p.strokeWidth = 1.6f
+                if (tool == Tool.VIDEO_REC) {
+                    c.drawRoundRect(RectF(2.5f, 7f, 15.5f, 17f), 2f, 2f, p)
+                    path.reset(); path.moveTo(15.5f, 10.5f); path.lineTo(21.5f, 7.5f); path.lineTo(21.5f, 16.5f); path.lineTo(15.5f, 13.5f); c.drawPath(path, p)
+                    f.color = 0xFFE44234.toInt(); c.drawCircle(9f, 12f, 2.6f, f)
+                } else {
+                    c.drawRoundRect(RectF(3f, 4f, 21f, 20f), 1.5f, 1.5f, p)
+                    c.drawLine(7f, 4f, 7f, 20f, p); c.drawLine(17f, 4f, 17f, 20f, p)
+                    for (yy in listOf(7f, 12f, 17f)) { c.drawLine(3f, yy, 7f, yy, p); c.drawLine(17f, yy, 21f, yy, p) }
+                    f.color = accent; path.reset(); path.moveTo(10f, 9f); path.lineTo(14.5f, 12f); path.lineTo(10f, 15f); path.close(); c.drawPath(path, f)
+                }
+            }
+            // V49 (Punkt 18): Audio – Note mit Schallwelle
+            Tool.AUDIO_FILE -> {
+                p.color = tint; p.strokeWidth = 1.7f
+                c.drawLine(10f, 17f, 10f, 4f, p); c.drawLine(10f, 4f, 16f, 6f, p)
+                f.color = accent; c.drawOval(RectF(4.5f, 14.5f, 10.5f, 19.5f), f)
+                c.drawArc(RectF(13f, 10f, 19f, 20f), -60f, 120f, false, p); c.drawArc(RectF(13f, 7f, 23f, 23f), -50f, 100f, false, p)
+            }
+            // V49 (Punkt 14): Text per Sprache – „T“ mit Mikrofon (direkt: mit Schreibmarke)
+            Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE -> {
+                p.color = accent; p.strokeWidth = 2.4f; c.drawLine(2f, 4.5f, 12f, 4.5f, p); c.drawLine(7f, 4.5f, 7f, 17f, p)
+                if (tool == Tool.TEXT_INLINE_VOICE) { p.color = tint; p.strokeWidth = 1.3f; c.drawLine(10.5f, 10f, 10.5f, 17f, p) }
+                f.color = tint; c.drawRoundRect(RectF(15f, 8f, 19.5f, 16f), 2.25f, 2.25f, f)
+                p.color = tint; p.strokeWidth = 1.4f
+                c.drawArc(RectF(13f, 10.5f, 21.5f, 18.5f), 0f, 180f, false, p); c.drawLine(17.25f, 18.5f, 17.25f, 21.5f, p); c.drawLine(14.5f, 21.5f, 20f, 21.5f, p)
+            }
+            // V49 (Punkt 3): Funktionsmarker – Symbol der Funktion über einem Marker-Strich
+            Tool.F_TRANSLATE, Tool.F_SHARE, Tool.F_SUMMARY, Tool.F_ASK_KI, Tool.F_SPEAK, Tool.F_COPY, Tool.F_WEB, Tool.F_FLATTEN -> {
+                f.color = 0xFF23A6E0.toInt(); f.alpha = 150; c.drawRoundRect(RectF(2f, 18.5f, 22f, 23f), 1.5f, 1.5f, f); f.alpha = 255
+                val ic = when (tool) { Tool.F_TRANSLATE -> Ic.TRANSLATE; Tool.F_SHARE -> Ic.SHARE; Tool.F_SUMMARY -> Ic.KI_SUMMARY; Tool.F_ASK_KI -> Ic.KI_ASK
+                    Tool.F_SPEAK -> Ic.SPEAKER; Tool.F_COPY -> Ic.COPY; Tool.F_WEB -> Ic.WEB; else -> Ic.FLATTEN }
+                c.save(); c.translate(3f, 0f); c.scale(0.75f, 0.75f)
+                LineIcon(ctx, ic, tint, 24f).apply { setBounds(0, 0, 24, 24) }.draw(c)
+                c.restore()
+            }
+            Tool.F_CHATGPT, Tool.F_CLAUDE, Tool.F_GEMINI, Tool.F_VOCAB -> {
+                f.color = 0xFF23A6E0.toInt(); f.alpha = 150; c.drawRoundRect(RectF(2f, 18.5f, 22f, 23f), 1.5f, 1.5f, f); f.alpha = 255
+                p.color = tint; p.strokeWidth = 1.5f
+                if (tool == Tool.F_VOCAB) c.drawRoundRect(RectF(3f, 2f, 21f, 16f), 2f, 2f, p)
+                else {
+                    path.reset(); path.addRoundRect(RectF(2.5f, 2f, 21.5f, 13.5f), 3f, 3f, Path.Direction.CW); path.moveTo(7f, 13.5f); path.lineTo(6f, 17f); path.lineTo(10.5f, 13.5f)
+                    c.drawPath(path, p)
+                }
+                val lab = when (tool) { Tool.F_CHATGPT -> "GPT"; Tool.F_CLAUDE -> "Cl"; Tool.F_GEMINI -> "Ge"; else -> "V→" }
+                val tp = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = tint; textAlign = Paint.Align.CENTER; typeface = android.graphics.Typeface.DEFAULT_BOLD; textSize = if (lab.length >= 3) 6.4f else 8f }
+                c.drawText(lab, 12f, if (tool == Tool.F_VOCAB) 11.8f else 10.6f, tp)
             }
             // V39: Formularfelder erkennen – Formular mit Zauberstab-Funken
             Tool.FIELD_DETECT -> {

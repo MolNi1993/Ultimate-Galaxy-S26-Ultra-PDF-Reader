@@ -17,3 +17,4 @@ Mono
 Sans fett
 Sans kursiv
 Serif kursiv
+Funktionsmarker

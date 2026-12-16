@@ -142,7 +142,9 @@ class MainActivity : AppCompatActivity() {
         tb.navigationIcon = LineIcon(this, Ic.SLIDERS, Xo.TEXT, 26f)
         tb.navigationContentDescription = tr("Dateioptionen")
         tb.setNavigationOnClickListener { anchor ->
-            if (nav == 0 && tabs.selectedTabPosition == 0) recentOptions(anchor).show() else optionsSheet()
+            if (nav == 0 && tabs.selectedTabPosition == 0) recentOptions(anchor).show()
+            else if (nav == 0 && tabs.selectedTabPosition == 3) processedOptions(anchor)
+            else optionsSheet()
         }
         tb.setOnMenuItemClickListener { onMenu(it.itemId); true }
         for (t in listOf(tr("Neueste"), tr("Favoriten"), tr("Alle Dateien"), tr("Verarbeitet"))) tabs.addTab(tabs.newTab().setText(t))
@@ -210,7 +212,12 @@ class MainActivity : AppCompatActivity() {
         empty.visibility = View.GONE
         when (tab) {
             0 -> {
-                val recent = Recents.list(this)
+                // V49 (Punkt 18): nicht mehr vorhandene Dateien erscheinen nicht mehr (still entfernen)
+                val stored = Recents.list(this)
+                val goneR = stored.filter { FileStore.exists(this, it.source, quick = true) == false }
+                goneR.forEach { Recents.remove(this, it.source) }
+                val recent = stored.filter { it !in goneR }
+                verifyLater(0, recent.map { it.source })
                 entries = recent.filter { entry ->
                     match(entry.source.name) && when (recentFilter) {
                         R.id.recent_filter_marked -> entry.marks > 0
@@ -267,11 +274,80 @@ class MainActivity : AppCompatActivity() {
                 }
             }
             else -> {
-                entries = FileStore.processed(this).filter { match(it.source.name) }.map { Entry(null, it.source, meta = "${it.label} · ${df.format(Date(it.time))}") }
+                // V49 (Punkt 18): nicht mehr vorhandene Dateien erscheinen nicht mehr (still entfernen)
+                val all = FileStore.processed(this)
+                val gone = all.filter { FileStore.exists(this, it.source, quick = true) == false }.map { it.source }
+                if (gone.isNotEmpty()) FileStore.removeProcessed(this, gone)
+                val left = all.filter { p -> gone.none { it === p.source } }
+                verifyLater(3, left.map { it.source })
+                entries = left.filter { match(it.source.name) }.map { Entry(null, it.source, meta = "${it.label} · ${df.format(Date(it.time))}") }
                 if (entries.isEmpty()) emptyText(tr("Hier erscheinen Dateien, die die App erstellt hat (Export, Zusammenführen, Aufteilen, Extrahieren, Kopien, neue PDFs)."))
             }
         }
         render()
+    }
+
+    /** V49 (Punkt 18): Inhalts-Adressen im Hintergrund prüfen; fehlende Dateien still aus der Liste nehmen. */
+    private var verifyJob: kotlinx.coroutines.Job? = null
+    private fun verifyLater(tab: Int, sources: List<DocSource>) {
+        verifyJob?.cancel()
+        val todo = sources.filter { FileStore.exists(this, it, quick = true) == null }
+        if (todo.isEmpty()) return
+        verifyJob = lifecycleScope.launch {
+            val gone = withContext(Dispatchers.IO) { todo.filter { FileStore.exists(this@MainActivity, it) == false } }
+            if (gone.isEmpty() || tabs.selectedTabPosition != tab) return@launch
+            DebugLog.i("Nicht mehr vorhanden, aus der Liste entfernt: ${gone.size}")
+            if (tab == 0) gone.forEach { Recents.remove(this@MainActivity, it) } else FileStore.removeProcessed(this@MainActivity, gone)
+            reloadKeepingScroll()
+        }
+    }
+
+    /** V49 (Punkt 2): Menü des Reiters „Verarbeitet“ – mehrere auswählen, Liste leeren, alle Dateien löschen. */
+    private fun processedOptions(anchor: View) {
+        val pm = PopupMenu(this, anchor)
+        pm.menu.add(0, 1, 0, tr("Mehrere auswählen …"))
+        pm.menu.add(0, 2, 1, tr("Liste leeren"))
+        pm.menu.add(0, 3, 2, tr("Alle Dateien löschen …"))
+        val empty = FileStore.processed(this).isEmpty()
+        for (i in 0 until pm.menu.size()) pm.menu.getItem(i).isEnabled = !empty
+        pm.setOnMenuItemClickListener { mi ->
+            when (mi.itemId) {
+                1 -> { entries.firstOrNull()?.let { selected.add(it.key) }; list.adapter?.notifyDataSetChanged(); updateSelBar()
+                    snack(tr("Einträge antippen, um sie auszuwählen")) }
+                2 -> MaterialAlertDialogBuilder(this).setTitle(tr("Liste leeren?"))
+                    .setMessage(tr("Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."))
+                    .setNegativeButton(tr("Abbrechen"), null)
+                    .setPositiveButton(tr("Leeren")) { _, _ -> FileStore.clearProcessed(this); selected.clear(); reload() }.show()
+                3 -> deleteProcessed(entries.toList())
+            }
+            true
+        }
+        pm.show()
+    }
+
+    /** V49 (Punkt 2): Dateien aus „Verarbeitet“ löschen (nach Rückfrage) und aus der Liste nehmen. */
+    private fun deleteProcessed(es: List<Entry>) {
+        if (es.isEmpty()) return
+        MaterialAlertDialogBuilder(this).setTitle(if (es.size == 1) tr("1 Datei löschen?") else tr("{1} Dateien löschen?", es.size))
+            .setMessage(es.take(6).joinToString("\n") { "• " + it.name } + (if (es.size > 6) "\n…" else "") + tr("\n\nDas lässt sich nicht rückgängig machen."))
+            .setNegativeButton(tr("Abbrechen"), null)
+            .setPositiveButton(tr("Löschen")) { _, _ ->
+                lifecycleScope.launch {
+                    val done = withContext(Dispatchers.IO) { es.filter { e -> deleteSource(e) } }
+                    FileStore.removeProcessed(this@MainActivity, es.mapNotNull { it.src })
+                    selected.clear(); reload()
+                    snack(if (done.size == es.size) tr("{1} gelöscht", done.size) else tr("{1} von {2} gelöscht", done.size, es.size))
+                }
+            }.show()
+    }
+
+    /** Datei hinter einem Eintrag löschen (Pfad oder Inhalts-Adresse). */
+    private fun deleteSource(e: Entry): Boolean {
+        e.localFile?.let { if (FileStore.delete(it)) return true }
+        val u = e.src?.uri ?: return false
+        return try { android.provider.DocumentsContract.deleteDocument(contentResolver, u) } catch (_: Exception) {
+            try { contentResolver.delete(u, null, null) > 0 } catch (ex: Exception) { DebugLog.w("Löschen ${e.name}: $ex"); false }
+        }
     }
 
     /** V45 (Punkt 5): neu laden, ohne an den Anfang der Liste zu springen. */
@@ -599,6 +675,11 @@ class MainActivity : AppCompatActivity() {
             b(tr("Duplizieren")) { val n = sel.count { FileStore.duplicate(it.localFile!!) != null }; selected.clear(); snack(tr("{1} dupliziert", n)); reload() }
             b(tr("Löschen")) { confirmDelete(sel) }
         }
+        // V49 (Punkt 2): im Reiter „Verarbeitet“ mehrere auf einmal aus der Liste nehmen bzw. löschen
+        if (tabs.selectedTabPosition == 3) {
+            b(tr("Aus Liste entfernen")) { FileStore.removeProcessed(this, sel.mapNotNull { it.src }); selected.clear(); reload() }
+            if (!(FileStore.canBrowse() && sel.all { it.localFile != null })) b(tr("Löschen")) { deleteProcessed(sel) }
+        }
         b(tr("★ Favorit")) { sel.forEach { FileStore.setInList(this, favList.takeIf { tabs.selectedTabPosition == 1 } ?: FileStore.DEFAULT_LIST, srcOf(it), true) }; selected.clear(); reload() }
         b("✕") { selected.clear(); render() }
     }
@@ -610,7 +691,12 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun mergeNow(es: List<Entry>) {
-        createDocument(tr("Zusammengefuehrt.pdf")) { uri ->
+        // V49 (Punkt 1): erst nach dem Dateinamen fragen (abschaltbar unter Einstellungen › Zusammenführen)
+        MergeName.ask(this, tr("Zusammengefuehrt")) { base -> mergeTo(es, "$base.pdf") }
+    }
+
+    private fun mergeTo(es: List<Entry>, fileName: String) {
+        createDocument(fileName) { uri ->
             lifecycleScope.launch {
                 try {
                     val pairs = es.mapNotNull { e -> localCopy(e)?.let { it to e.name } }

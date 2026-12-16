@@ -209,7 +209,7 @@ class XodoSheet(private val a: ReaderActivity) {
             Tool.RECT, Tool.ELLIPSE, Tool.POLYGON, Tool.CLOUD -> listOf(R.COLOR, R.FILL, R.WIDTH, R.OPACITY, R.DASH) + presets
             // V34: Spoiler – Farbe (Rand und Fläche) und Deckkraft
             Tool.SPOILER -> listOf(R.COLOR, R.OPACITY) + presets
-            Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXTBOX, Tool.CALLOUT -> listOf(R.TEXTCOLOR, R.BORDER, R.BACKGROUND, R.WIDTH, R.TEXTSIZE, R.OPACITY, R.FONT) +
+            Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.TEXTBOX, Tool.CALLOUT -> listOf(R.TEXTCOLOR, R.BORDER, R.BACKGROUND, R.WIDTH, R.TEXTSIZE, R.OPACITY, R.FONT) +
                 (if (target.get().rich) emptyList() else listOf(R.HALIGN, R.VALIGN)) + R.RICH + presets
             // V17 (Xodo „Ausfüllen und Unterschreiben“)
             Tool.COMB -> listOf(R.TEXTCOLOR, R.BORDER, R.FILL, R.WIDTH, R.TEXTSIZE, R.OPACITY, R.FONT, R.SPACING) + presets
@@ -854,10 +854,10 @@ class XodoSheet(private val a: ReaderActivity) {
                     ShapeData.with(dashData, "ls" to st.lineStart.takeIf { it != "None" }, "le" to st.lineEnd))
                 Tool.POLYLINE -> mk(ShapeKind.POLYLINE, floatArrayOf(cx - 62 * u, cy + 22 * u, cx - 30 * u, cy - 10 * u, cx + 30 * u, cy - 10 * u, cx + 62 * u, cy - 26 * u),
                     ShapeData.with(dashData, "ls" to st.lineStart.takeIf { it != "None" }, "le" to st.lineEnd.takeIf { it != "None" }))
-                Tool.COMB, Tool.DATE, Tool.TEXT, Tool.TEXT_INLINE -> {
+                Tool.COMB, Tool.DATE, Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE -> {
                     val txt = "Abcde"
                     val data = ShapeData.with("", "spacing" to (if (t == Tool.COMB) st.spacing.toDouble() else null),
-                        "ha" to (if (t == Tool.TEXT || t == Tool.TEXT_INLINE) st.hAlign else 1), "va" to (if (t == Tool.TEXT || t == Tool.TEXT_INLINE) st.vAlign else 1),
+                        "ha" to (if (t.isPlainText) st.hAlign else 1), "va" to (if (t.isPlainText) st.vAlign else 1),
                         "rich" to (if (st.rich) 1 else null), "b" to (if (st.rich && st.bold) 1 else null), "i" to (if (st.rich && st.italic) 1 else null), "u" to (if (st.rich && st.underline) 1 else null))
                     mk(ShapeKind.FREETEXT, floatArrayOf(cx - 80 * u, cy - 26 * u, cx + 80 * u, cy + 26 * u), data, txt)
                 }

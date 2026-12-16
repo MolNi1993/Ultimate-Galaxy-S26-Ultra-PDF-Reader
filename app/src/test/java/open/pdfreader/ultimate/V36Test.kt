@@ -215,7 +215,13 @@ class V36Test {
         assertEquals(sh.fontSize * sc, field.textSize, 0.6f)
         field.setText("hjk"); idle(200)
         val toggle = a.inlineText.toggle!!
-        assertTrue("↖ rechts neben dem Text", toggle.x > field.x)
+        // V49 (Punkt 5): ↖ 1 cm links unterhalb des Eingabefelds, ohne Platz links 1 cm darüber
+        val cm = android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_MM, 10f, a.resources.displayMetrics)
+        val size = 40f * a.resources.displayMetrics.density
+        val fieldH = maxOf(field.height, field.minHeight)
+        val leftBelow = toggle.x + size <= field.x - cm + 1f && toggle.y >= field.y + fieldH + cm - 1f
+        val above = toggle.y + size <= field.y - cm + 1f
+        assertTrue("↖ abseits der Schreibstelle (${toggle.x},${toggle.y} / ${field.x},${field.y})", leftBelow || above)
         assertEquals(InlineText.TO_CARD_DESC, toggle.contentDescription)
         shot(a.window.decorView, "v36_04_text_direkt.png")
 

@@ -5425,13 +5425,6 @@
 "changed": false
 },
 {
-"id": 808,
-"de": "Zusammengefuehrt.pdf",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 809,
 "de": "Zusammengeführt",
 "pdf": false,
@@ -6281,13 +6274,6 @@
 {
 "id": 932,
 "de": "Zuschneiden …",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 933,
-"de": "Extrahieren (neue PDF) …",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -9632,20 +9618,6 @@
 "changed": false
 },
 {
-"id": 1412,
-"de": "{1} gespeichert: Bilder/PDF Reader ({2}×{3})",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1413,
-"de": "Bild teilen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 1414,
 "de": "kein Ausgabestrom",
 "pdf": false,
@@ -10871,13 +10843,6 @@
 "changed": false
 },
 {
-"id": 1590,
-"de": "Kamera: Papierseiten scannen und hinter der aktuellen Seite einfügen.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 1591,
 "de": "Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein.",
 "pdf": false,
@@ -10901,13 +10866,6 @@
 {
 "id": 1594,
 "de": "Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1595,
-"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Gespeichert wird in Bilder/PDF Reader, mit „Teilen“ im Hinweis.",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -11769,13 +11727,6 @@
 {
 "id": 1718,
 "de": "Audio aufnehmen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1719,
-"de": "Kamera",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13041,13 +12992,6 @@
 "changed": false
 },
 {
-"id": 1901,
-"de": "Werkzeugleiste ein/aus, Tastaturkürzel, Vollbild, Schlafsperre, Speicherort neuer Dateien, Lesemodus-Daten",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 1902,
 "de": "Einzeilige Symbolleiste",
 "pdf": false,
@@ -13167,20 +13111,6 @@
 "changed": false
 },
 {
-"id": 1919,
-"de": "Standardspeicherort",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1920,
-"de": "Ordner wählen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 1921,
 "de": "Gilt für Kopien, extrahierte und aufgeteilte Seiten, zusammengeführte und neue PDFs, „Exportiere annotierte Seiten“ und Bilder als PDF. Der Export der Markierungen hat einen eigenen Speicherort (Anmerkungen › Export der Markierungen).",
 "pdf": false,
@@ -13197,20 +13127,6 @@
 {
 "id": 1923,
 "de": "Lesemodus vorbereiten",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1924,
-"de": "Ordner für Lesemodus-Daten",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1925,
-"de": "Lesemodus-Daten wieder im App-Speicher ablegen",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13267,13 +13183,6 @@
 {
 "id": 1934,
 "de": "Individuelle Anpassung",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1935,
-"de": "Werkzeugleisten, Auswahlmenüs und erweiterte Menüs (⋮) in Seitenansicht und Lesemodus",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13372,13 +13281,6 @@
 {
 "id": 1949,
 "de": "Befehle hinter „⋮“ im Auswahlmenü des Lesemodus.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1950,
-"de": "Seitenansichtsmodus, Umblättern, Reiter „Anhänge“, Lesemodus, Hintergrund",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13503,29 +13405,8 @@
 "changed": false
 },
 {
-"id": 1968,
-"de": "Tableiste",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 1969,
 "de": "Tableiste anzeigen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1970,
-"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 1971,
-"de": "Bearbeitung, Autor, Messen, Export",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13811,22 +13692,8 @@
 "changed": false
 },
 {
-"id": 2012,
-"de": "Exportordner wählen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 2013,
 "de": "Zusatz zum Dateinamen",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 2014,
-"de": "Standardtext neuer Gliederungspunkte, eigene Vorlagen, Aufklappen, Gliederung beim Zusammenführen",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -13883,13 +13750,6 @@
 {
 "id": 2022,
 "de": "Bei den Optionen mit obersten Gliederungspunkten springt jeder Punkt an den Anfang seiner Datei; die Gliederung der Datei steht als Unterpunkte darunter.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 2023,
-"de": "Stift als Stift, Finger, Markiermodus, Standardstiftwerkzeug",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -14063,13 +13923,6 @@
 "changed": false
 },
 {
-"id": 2048,
-"de": "Ziel-App (ChatGPT, Claude, Gemini) und Texte für „An KI-App senden (mit Auftrag)“, „An KI-App senden (ohne Auftrag)“ und „Nur KI-Auftrag kopieren“, Vorlagen, Apps für markierten Text",
-"pdf": false,
-"dead": false,
-"changed": true
-},
-{
 "id": 2049,
 "de": "KI-App",
 "pdf": false,
@@ -14154,13 +14007,6 @@
 "changed": false
 },
 {
-"id": 2061,
-"de": "Zielsprache, Anbieter (DeepL, Mistral, Google Übersetzer)",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 2062,
 "de": "Zielsprache",
 "pdf": false,
@@ -14212,13 +14058,6 @@
 {
 "id": 2069,
 "de": "KI-Assistent",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 2070,
-"de": "Fragen an das Dokument, Zusammenfassen als Notiz, Gliederung automatisch – Anbieter (Mistral, Gemini), Schlüssel, Modell, Sprache",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -14345,13 +14184,6 @@
 {
 "id": 2088,
 "de": "Debug-Protokoll",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
-"id": 2089,
-"de": "Protokollierung ein/aus, Protokolle ansehen (Fehlersuche)",
 "pdf": false,
 "dead": false,
 "changed": false
@@ -15680,13 +15512,6 @@
 "changed": false
 },
 {
-"id": 2288,
-"de": "Leisten: Annotieren, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 2289,
 "de": "Ein Werkzeug zweimal antippen (oder lange drücken) öffnet seinen Stil: Farbe, Deckkraft, Strichstärke und vier Voreinstellungen.",
 "pdf": false,
@@ -15967,13 +15792,6 @@
 "changed": false
 },
 {
-"id": 2330,
-"de": "Kamera: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.",
-"pdf": false,
-"dead": false,
-"changed": false
-},
-{
 "id": 2331,
 "de": "Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Links drehen, Rechts drehen, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen.",
 "pdf": false,
@@ -15990,6 +15808,1070 @@
 {
 "id": 2333,
 "de": "Rückgängig über den Pfeil.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2334,
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2335,
+"de": "Zurück in die Werkzeugleiste",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2336,
+"de": "Aus der Gruppe lösen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2337,
+"de": "Größe ändern",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2338,
+"de": "Kein Text im überstrichenen Bereich.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2339,
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2340,
+"de": "Grundform: {1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2341,
+"de": "Keine Markierungen im überstrichenen Text.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2342,
+"de": "Mehrere auswählen …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2343,
+"de": "Liste leeren",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2344,
+"de": "Alle Dateien löschen …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2345,
+"de": "Einträge antippen, um sie auszuwählen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2346,
+"de": "Liste leeren?",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2347,
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2348,
+"de": "1 Datei löschen?",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2349,
+"de": "{1} Dateien löschen?",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2350,
+"de": "\n\nDas lässt sich nicht rückgängig machen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2351,
+"de": "{1} von {2} gelöscht",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2352,
+"de": "Aus Liste entfernen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2353,
+"de": "Keine Kamera-App für Videos gefunden.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2354,
+"de": "Video",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2355,
+"de": "Extrahieren",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2356,
+"de": "Extrahieren & löschen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2357,
+"de": "Menü „⋮“ der Seitenübersicht",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2358,
+"de": "Menü „⋮“ beim Bearbeiten der Seiten",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2359,
+"de": "Alle {1} Befehle",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2360,
+"de": "{1} von {2} Befehlen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2361,
+"de": "Ziehen zum Sortieren",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2362,
+"de": "Name der zusammengeführten PDF",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2363,
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2364,
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2365,
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2366,
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2367,
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2368,
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2369,
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2370,
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2371,
+"de": "1 Seite extrahiert und gelöscht",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2372,
+"de": "{1} Seiten extrahiert und gelöscht",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2373,
+"de": "{1} – neue PDF: {2}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2374,
+"de": "{1}: Stelle antippen und sprechen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2375,
+"de": "Video aufnehmen: Stelle antippen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2376,
+"de": "Audio: Stelle antippen und Datei wählen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2377,
+"de": "Video: Stelle antippen und Datei wählen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2378,
+"de": "{1}: Rahmen aufziehen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2379,
+"de": "Bildschirmaufnahme nicht möglich: {1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2380,
+"de": "Bildschirmaufnahme",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2381,
+"de": "Bildschirmaufnahme läuft",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2382,
+"de": "Tippen auf „Beenden“ speichert das Video.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2383,
+"de": "keine Freigabe",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2384,
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?).",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2385,
+"de": "Mikrofon mit aufnehmen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2386,
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2387,
+"de": "Bildschirmaufnahme gespeichert: {1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2388,
+"de": "Bildschirmaufnahme beenden",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2389,
+"de": "Version {1} ({2})",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2390,
+"de": "Erteilt",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2391,
+"de": "Nicht erteilt",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2392,
+"de": "{1} gespeichert: {2} ({3}×{4})",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2393,
+"de": "Wie neue Dateien (Allgemein)",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2394,
+"de": "Neben der Original-PDF",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2395,
+"de": "Galerie (Filme/{1})",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2396,
+"de": "Galerie (Bilder/{1})",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2397,
+"de": "Fester Ordner: {1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2398,
+"de": "Fester Ordner (noch nicht gewählt)",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2399,
+"de": "Filme/{1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2400,
+"de": "Bilder/{1}",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2401,
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2402,
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2403,
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2404,
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2405,
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2406,
+"de": "Speicherort – Einstellungen › Speicherorte festlegen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2407,
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2408,
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2409,
+"de": "Mikrofon – beim Start wählbar",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2411,
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2412,
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2413,
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2414,
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2415,
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2416,
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2417,
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2418,
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2419,
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2420,
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2421,
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2422,
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2423,
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2424,
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2425,
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2426,
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2427,
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2428,
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2429,
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2430,
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2431,
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2432,
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2433,
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2434,
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2435,
+"de": "Text per Sprache einfügen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2436,
+"de": "Text per Sprache direkt einfügen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2437,
+"de": "Video aufnehmen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2438,
+"de": "Bild aufnehmen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2439,
+"de": "Ausschnitt als PNG",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2440,
+"de": "Ausschnitt als PDF",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2441,
+"de": "Funktionsmarker: Übersetzen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2442,
+"de": "Funktionsmarker: Teilen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2443,
+"de": "Funktionsmarker: Zusammenfassen (KI)",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2444,
+"de": "Funktionsmarker: KI fragen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2445,
+"de": "Funktionsmarker: ChatGPT fragen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2446,
+"de": "Funktionsmarker: Claude fragen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2447,
+"de": "Funktionsmarker: Gemini fragen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2448,
+"de": "Funktionsmarker: Vorlesen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2449,
+"de": "Funktionsmarker: Text in Zwischenablage kopieren",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2450,
+"de": "Funktionsmarker: Websuche",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2451,
+"de": "Funktionsmarker: Notiz in Grundform umwandeln",
+"pdf": false,
+"dead": false,
+"changed": true
+},
+{
+"id": 2452,
+"de": "Funktionsmarker: Abflachen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2453,
+"de": "Auto",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2454,
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2455,
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2456,
+"de": "Sprache der Spracheingabe",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2457,
+"de": "Fertig – Text erkennen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2458,
+"de": "Sprechen …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2459,
+"de": "Spracheingabe",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2460,
+"de": "Wird erkannt …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2461,
+"de": "Keine Aufnahme – nichts gesprochen?",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2462,
+"de": "Nichts erkannt – der Text kann getippt werden.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2463,
+"de": "Erklärungen in den Einstellungen anzeigen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2464,
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2465,
+"de": "Speicherort",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2466,
+"de": "Speicherort wählen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2467,
+"de": "Speicherort der Lesemodus-Daten",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2468,
+"de": "Speicherort der Lesemodus-Daten zurücksetzen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2469,
+"de": "Menüs der Seitenübersicht",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2470,
+"de": "Menü „⋮“ der Seitenübersicht anpassen …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2471,
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2472,
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2473,
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2474,
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2475,
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen.",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2476,
+"de": "Speicherorte festlegen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2477,
+"de": "Neue Dateien",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2478,
+"de": "Markierungen exportieren",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2479,
+"de": "Lesemodus-Daten",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2480,
+"de": "Dateien aus Werkzeugen (Konvertieren)",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2481,
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App).",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2482,
+"de": "Übersetzen & Vorlesen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2483,
+"de": "Nach Dateinamen fragen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2484,
+"de": "Sofort zusammenführen",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2485,
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})",
+"pdf": false,
+"dead": false,
+"changed": false
+},
+{
+"id": 2486,
+"de": "Funktionsmarker",
 "pdf": false,
 "dead": false,
 "changed": false

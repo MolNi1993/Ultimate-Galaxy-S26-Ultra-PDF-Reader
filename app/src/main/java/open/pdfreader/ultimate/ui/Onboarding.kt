@@ -245,21 +245,26 @@ class HelpActivity : AppCompatActivity() {
                 tr("Eine Markierung antippen öffnet ihr Menü: Farbe, Art, Notiz, Kopieren, Übersetzen, Löschen."),
                 tr("Die Liste aller Anmerkungen steht in der Seitenleiste; dort lässt sie sich filtern und exportieren.")),
             tr("Werkzeugleisten") to listOf(
-                tr("Leisten: Annotieren, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."),
+                tr("Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."),
+                tr("Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."),
+                tr("Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."),
                 tr("Ein Werkzeug zweimal antippen (oder lange drücken) öffnet seinen Stil: Farbe, Deckkraft, Strichstärke und vier Voreinstellungen."),
                 tr("„Werkzeugleiste bearbeiten“ am Ende jeder Leiste fügt Werkzeuge hinzu, entfernt oder sortiert sie; eigene Leisten sind möglich."),
                 tr("Der Reiter „Erklärung“ zeigt zu jedem Werkzeug Funktion, Bedienung und Einstellungen.")),
             tr("Formulare und Unterschrift") to listOf(
                 tr("Vorhandene Formularfelder antippen und ausfüllen. „Formular vorbereiten“ legt neue Felder an oder erkennt Schreiblinien und Kästchen."),
-                tr("Unterschriften zeichnen, tippen oder als Bild übernehmen und wiederverwenden; Stempel, Datum, Häkchen und Kreuze setzen.")),
+                tr("Unterschriften zeichnen, tippen oder als Bild übernehmen und wiederverwenden; Stempel, Datum, Häkchen und Kreuze setzen."),
+                tr("Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet.")),
             tr("Schwärzen") to listOf(
                 tr("Text, Bereiche, ganze Seiten oder Suchtreffer zum Schwärzen vormerken. Erst „ANWENDEN“ entfernt den Inhalt endgültig aus der PDF.")),
             tr("Seiten und Gliederung") to listOf(
                 tr("Seitenübersicht (Raster-Symbol): Seiten verschieben, drehen, löschen, duplizieren, einfügen, zuschneiden, extrahieren."),
                 tr("Gliederung bearbeiten: Punkte anlegen, umbenennen, verschieben, färben; Kapitel exportieren oder samt Seiten löschen."),
-                tr("Werkzeugkasten auf der Startseite: PDFs zusammenführen und aufteilen, Bilder in PDF umwandeln, Metadaten ändern, Passwortschutz setzen.")),
+                tr("Werkzeugkasten auf der Startseite: PDFs zusammenführen und aufteilen, Bilder in PDF umwandeln, Metadaten ändern, Passwortschutz setzen."),
+                tr("„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF.")),
             tr("Konvertieren und Exportieren") to listOf(
                 tr("PDF zu Word, PowerPoint, Excel, JPG, PNG, PDF/A und HTML – alles auf dem Gerät."),
+                tr("Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."),
                 tr("„Markierungen als PDF exportieren“ sammelt alle markierten Stellen in einer eigenen PDF."),
                 tr("Anhänge der PDF anzeigen, abspielen und exportieren; DjVu-Dateien werden beim Öffnen umgewandelt.")),
             tr("Übersetzen und KI-Assistent") to listOf(

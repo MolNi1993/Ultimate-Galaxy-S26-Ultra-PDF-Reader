@@ -773,7 +773,6 @@ Mover
 {1} movidos
 {1} duplicados
 ★ Favorito
-Combinado.pdf
 Combinado
 “{1}” creado
 Error al combinar: {1}
@@ -896,7 +895,6 @@ Girar 180°
 Mover hacia delante
 Mover hacia atrás
 Recortar …
-Extraer (PDF nuevo) …
 Cambiar etiquetas de página …
 Seleccionar todo
  (copia)
@@ -1374,8 +1372,6 @@ Dibuja un contorno alrededor del área
 Toca una imagen con borde.
 No se pudo leer la imagen.
 No se puede guardar.
-{1} guardado: Imágenes/PDF Reader ({2}×{3})
-Compartir imagen
 sin flujo de salida
 Solución
 Editar solución oculta
@@ -1551,12 +1547,10 @@ Colores: Ajustes › Anotaciones › “Colores de enlace” (predeterminados az
 Color de un enlace concreto: menú rápido › Color
 Plantillas de sitios web: igual que en la herramienta de enlace
 En el PDF es un enlace normal sobre las líneas de texto; otros programas también lo siguen.
-Cámara: escanea páginas de papel y las inserta tras la página actual.
 Al tocar se abre el escáner de documentos (Servicios de Google Play): sitúa la página en el marco; “Captura automática” dispara sola y “Manual” con el disparador. Después recorta, gira, filtros, limpiar; más páginas con +. “Continuar” muestra las páginas para revisarlas (Girar a la izquierda, Girar a la derecha, Eliminar) y “GUARDAR” las inserta.
 Sin ajustes: calidad de imagen tal como la entrega el escáner (JPEG)
 Sin Servicios de Play se abre la app de cámara para una sola foto. Se puede deshacer con la flecha.
 Recorte como JPEG: guarda un área de la pantalla como imagen.
-Elige el modo abajo: Rectángulo (dibuja un marco), Libre (dibuja un contorno; lo de fuera se vuelve blanco) o Imágenes (se enmarcan las imágenes incrustadas de las páginas visibles; al tocar una se guarda en su resolución original). Se guarda en Imágenes/PDF Reader, con “Compartir” en el aviso.
 Modo: Rectángulo, Libre o Imágenes (barra inferior)
 Rectángulo y Libre se guardan con la resolución de pantalla, tal como se ven (con anotaciones).
 Detectar campos de formulario: convierte un formulario no rellenable en rellenable.
@@ -1680,7 +1674,6 @@ Censura de área
 Censura de página
 Censura por búsqueda
 Grabar audio
-Cámara
 Recorte como JPEG
 PDF a Word
 PDF a PowerPoint
@@ -1861,7 +1854,6 @@ Barra oblicua
 Sin color
 Añadir color actual a favoritos
 Valor de color hexadecimal
-Mostrar/ocultar barra de herramientas, atajos de teclado, pantalla completa, bloqueo de suspensión, ubicación de archivos nuevos, datos del modo de lectura
 Barra de herramientas de una fila
 Herramientas en una sola fila (desactivado: dos filas).
 Modo de pantalla completa
@@ -1879,13 +1871,9 @@ Barra de desplazamiento en el modo de lectura
 Mostrar también en el modo de lectura el control de desplazamiento redondo del borde derecho (predeterminado hasta V22).
 Resumen para un teclado conectado (en el lector, también con Ctrl + /).
 Ubicación de archivos nuevos
-Ubicación predeterminada
-Elegir carpeta
 Se aplica a copias, páginas extraídas y divididas, PDF combinados y nuevos, “Exportar páginas anotadas” e imágenes como PDF. La exportación de resaltados tiene su propia ubicación (Anotaciones › Exportación de resaltados).
 Acceso a todos los archivos
 Preparar modo de lectura
-Carpeta de datos del modo de lectura
-Volver a guardar los datos del modo de lectura en el almacenamiento de la app
 Los datos ya guardados en la carpeta permanecen allí.
 La preparación lee el texto de todas las páginas y se ejecuta en segundo plano; mientras tanto, la vista de página se puede usar. El resultado se conserva: la próxima vez que abras el mismo PDF (incluso tras reiniciar la app), el modo de lectura estará disponible al instante. Los PDF de hasta 30 páginas se preparan siempre al abrirlos.
 Eliminar datos del modo de lectura
@@ -1894,7 +1882,6 @@ Copia de seguridad antes del primer guardado
 El PDF original se copia una vez por sesión en el almacenamiento de la app (se conservan las últimas 15).
 Información
 Personalización
-Barras de herramientas, menús de selección y menús ampliados (⋮) en la vista de página y el modo de lectura
 Barras de herramientas
 Editar y ordenar barras, crear barras propias, de una o dos filas.
 Invertir el orden de la barra de herramientas
@@ -1909,7 +1896,6 @@ Personalizar menú de selección del modo de lectura …
 Botones del menú con texto seleccionado en el modo de lectura: ordenar, añadir y quitar manteniendo pulsado y arrastrando.
 Personalizar menú ampliado del modo de lectura …
 Comandos tras “⋮” en el menú de selección del modo de lectura.
-Modo de la vista de página, pasar página, pestaña “Adjuntos”, modo de lectura, fondo
 Modo de la vista de página
 Pasar de página al tocar
 En la vista página a página con las barras visibles, tocar en el borde pasa de página. De forma predeterminada, tocar activa o desactiva la pantalla completa.
@@ -1927,10 +1913,7 @@ Texto justificado
 Imágenes del PDF en su lugar dentro del texto. Tocar: pantalla completa con zoom (miniaturas: expandir).
 Tamaño de imagen
 Tamaño de imagen en porcentaje (con “Ajustable en porcentaje”)
-Barra de pestañas
 Mostrar barra de pestañas
-Si está activada, la barra de pestañas aparece en el visor. Si no, se accede a las pestañas con el recuadro con el número, arriba a la derecha.
-Edición, autor, medir, exportar
 Edición continua
 Tras una anotación, la herramienta sigue activa. Desactivado: vuelve a “Paso de página”.
 Seleccionar anotaciones automáticamente
@@ -1971,9 +1954,7 @@ Número y tipo de anotación con línea separadora sobre el texto.
 Desactivado: sin encabezados de página y anotaciones numeradas de forma continua.
 Exportación de resaltados
 Ubicación para “Exportar resaltados”
-Elegir carpeta de exportación
 Sufijo del nombre de archivo
-Texto predeterminado de los nuevos puntos del esquema, plantillas propias, expansión, esquema al combinar
 Texto predeterminado al crear el esquema
 Plantillas propias …
 Mantener expandido
@@ -1982,7 +1963,6 @@ Colores: cada punto de primer nivel del esquema tiene un color propio (oscuro en
 Comportamiento del esquema al combinar
 Esquema del PDF combinado
 En las opciones con puntos de primer nivel, cada punto salta al inicio de su archivo; el esquema del archivo queda debajo como subpuntos.
-Lápiz óptico como lápiz, dedo, modo de resaltado, herramienta predeterminada del lápiz óptico
 Lápiz óptico como lápiz
 El lápiz óptico resalta y dibuja sin mantener pulsado ningún botón, también en el modo de lectura. El dedo desplaza y hace zoom.
 Dibujar con el dedo
@@ -2007,7 +1987,6 @@ Combinar resaltados superpuestos
 Mismo color: se unen en un solo resaltado. Otro color: se cambia el color de la parte cubierta.
 Pulsación larga con el dedo
 Ajustes para compartir
-App de destino (ChatGPT, Claude, Gemini) y textos para “Enviar a app de IA (con instrucción)”, “Enviar a app de IA (sin instrucción)” y “Copiar solo la instrucción de IA”, plantillas, apps para texto resaltado
 App de IA
 “Enviar a app de IA (con instrucción)” se envía a
 “Enviar a app de IA (sin instrucción)” se envía a
@@ -2020,7 +1999,6 @@ Administrar apps …
 Las apps elegidas (p. ej., “Preguntar a ChatGPT”, “Preguntar a Claude”, “Preguntar a Gemini”, DeepL) aparecen en el menú de selección, en “⋮”. Al tocar, el texto resaltado se pasa a la app, que lo abre directamente.
 Texto para “Copiar solo la instrucción de IA”
 El botón solo copia este texto al portapapeles: no se abre ninguna app ni se comparte ningún archivo. Las plantillas de aquí solo valen para este botón.
-Idioma de destino, proveedor (DeepL, Mistral, Traductor de Google)
 Idioma de destino
 Proveedor
 Clave de API de DeepL
@@ -2029,7 +2007,6 @@ Gratis y sin tarjeta de crédito: console.mistral.ai → crea una cuenta, confir
 Orden: el proveedor elegido, después Mistral y después Traductor de Google. Si falta una clave o se agota una cuota, el siguiente toma el relevo automáticamente. Mistral traduce con IA (normalmente más natural que Google); en el plan gratuito, Mistral puede usar los textos para mejorar sus modelos (se puede desactivar en la cuenta de Mistral). El luxemburgués siempre lo traduce Google.
 Traducir requiere conexión a Internet. Solo se transmite el texto seleccionado, nunca el PDF.
 Asistente de IA
-Preguntas sobre el documento, resumir como nota, esquema automático: proveedor (Mistral, Gemini), clave, modelo, idioma
 La misma clave que en “Traducir”. Gratis y sin tarjeta de crédito: console.mistral.ai → crea una cuenta, confirma el número de teléfono por SMS → “API Keys” → crea una clave y pégala aquí.
 Modelo de Mistral
 Gratis y sin tarjeta de crédito: aistudio.google.com → inicia sesión con una cuenta de Google → “Get API key” → crea una clave y pégala aquí. Gemini responde cuando Mistral rechaza la solicitud (p. ej., cuota gratuita agotada, error 402).
@@ -2048,7 +2025,6 @@ Privacidad
 Solo se envía texto del PDF (al preguntar, el área elegida o, en documentos grandes, los fragmentos adecuados), nunca el archivo. En el plan gratuito de Mistral, esta puede usar las solicitudes de forma predeterminada para mejorar sus modelos; se puede desactivar en la consola de Mistral, en “Privacy”. En el plan gratuito de Gemini, Google puede usar los datos introducidos para mejorar sus productos; también personas pueden leerlos. Ambos planes gratuitos tienen cuotas (Mistral: error 402 cuando se agota la cuota mensual). Las suscripciones a Claude o ChatGPT no se pueden usar aquí (sus interfaces se facturan por separado); para eso existe “Pasar a ChatGPT/Claude”.
 Idioma de la salida de voz
 Registro de depuración
-Activar/desactivar registro, ver registros (búsqueda de errores)
 Registro
 Ver registros …
 Ver, copiar o compartir el funcionamiento de la app (búsqueda de errores)
@@ -2238,7 +2214,6 @@ Con el lápiz óptico: pasa sobre el texto. Con el dedo: mantén pulsado, ajusta
 Modo de resaltado “Asas”: toca una palabra y arrastra las asas. Modo de resaltado “Trazo”: el trazo del lápiz óptico resalta al instante.
 Al tocar un resaltado se abre su menú: color, tipo, nota, copiar, traducir, eliminar.
 La lista de todas las anotaciones está en la barra lateral; allí se puede filtrar y exportar.
-Barras: Anotar, Dibujar, Rellenar y firmar, Preparar formulario, Insertar, Medir, Lápices, Censurar, Convertir, Favoritos, Todos.
 Tocar una herramienta dos veces (o mantenerla pulsada) abre su estilo: color, opacidad, grosor de trazo y cuatro ajustes preestablecidos.
 “Editar barra de herramientas”, al final de cada barra, añade, quita u ordena herramientas; también puedes crear tus propias barras.
 La pestaña “Explicación” muestra de cada herramienta su función, su uso y sus ajustes.
@@ -2279,7 +2254,158 @@ Módulos adicionales
 Resaltadores para vocabulario, citas y expresiones, “Convertir nota a forma base” y la herramienta “Solución oculta (spoiler)” (recuadro con respuesta oculta). Si se desactivan, no aparecen en ninguna barra ni menú; las anotaciones existentes se conservan.
 Los elementos de menú “Enviar a app de IA (con instrucción)”, “Enviar a app de IA (sin instrucción)” y “Copiar solo la instrucción de IA”, y el botón “App de IA” de la exportación de anotaciones. Entregan el PDF abierto a ChatGPT, Claude o Gemini junto con un texto guardado.
 Licencias de código abierto
-Cámara: fotografía páginas de papel y las inserta tras la página actual.
 Al tocar se abre la app de cámara para una foto. Después aparece la página para revisarla (Girar a la izquierda, Girar a la derecha, Eliminar) y “GUARDAR” la inserta. Para más páginas, vuelve a tocar la herramienta.
 Sin ajustes: calidad de imagen tal como la entrega la app de cámara (JPEG)
 Se puede deshacer con la flecha.
+{1}: arrastra hasta el lugar deseado y toca fuera para fijarlo. Toca dos veces para volver a editarlo.
+Volver a la barra de herramientas
+Sacar del grupo
+Cambiar tamaño
+No hay texto en la zona recorrida.
+{1} no está instalada: el texto está en el portapapeles.
+Forma base: {1}
+No hay resaltados en el texto recorrido.
+Seleccionar varios …
+Vaciar lista
+Eliminar todos los archivos …
+Toca las entradas para seleccionarlas
+¿Vaciar la lista?
+Todas las entradas desaparecerán de “Procesados”. Los archivos se conservan.
+¿Eliminar 1 archivo?
+¿Eliminar {1} archivos?
+\n\nEsta acción no se puede deshacer.
+{1} de {2} eliminados
+Quitar de la lista
+No se encontró ninguna app de cámara para vídeo.
+Video
+Extraer
+Extraer y eliminar
+Menú “⋮” del resumen de páginas
+Menú “⋮” al editar páginas
+Todos los comandos ({1})
+{1} de {2} comandos
+Arrastra para ordenar
+Nombre del PDF combinado
+Barras: Anotar, Marcadores de función, Dibujar, Rellenar y firmar, Preparar formulario, Insertar, Medir, Lápices, Censurar, Convertir, Favoritos, Todos.
+Marcadores de función: pasa el lápiz óptico sobre el texto; al soltar se traduce, comparte, resume, lee en voz alta, copia, busca … El texto no queda resaltado.
+Toca una herramienta tres veces rápido para sacarla de la barra: flota libremente sobre el documento. Toca dos veces: mover, cambiar el tamaño o devolverla a la barra con ✕.
+Insertar texto por voz (barra Anotar): habla en lugar de escribir, sin conexión, en alemán, francés o inglés; la grabación también se incrusta.
+“Extraer y eliminar” (Resumen de páginas › Editar › ⋮) guarda páginas como PDF nuevo y las quita de este PDF junto con sus puntos del esquema y marcadores.
+Recorte como JPEG, PNG o PDF (también en el modo de lectura) y grabación de pantalla como video; la ubicación de guardado se define en Ajustes › Definir ubicaciones de guardado.
+Solo se pueden extraer y eliminar páginas de este documento.
+Pulsa primero “Listo” y después extrae y elimina.
+1 página extraída y eliminada
+{1} páginas extraídas y eliminadas
+{1} – PDF nuevo: {2}
+{1}: toca un punto y habla
+Grabar video: toca un punto
+Audio: toca un punto y elige un archivo
+Video: toca un punto y elige un archivo
+{1}: arrastra un marco
+No se puede grabar la pantalla: {1}
+Grabación de pantalla
+Grabación de pantalla en curso
+Al tocar “Salir” se guarda el video.
+sin autorización
+La grabación de pantalla está vacía (¿demasiado corta?).
+Grabar también el micrófono
+El sistema preguntará si se graba toda la pantalla o solo una app. Para detener: toca el punto rojo de arriba, toca de nuevo la herramienta o usa “Salir” en la notificación.
+Grabación de pantalla guardada: {1}
+Detener grabación de pantalla
+Versión {1} ({2})
+Concedido
+No concedido
+{1} guardado: {2} ({3}×{4})
+Como archivos nuevos (General)
+Junto al PDF original
+Galería (Movies/{1})
+Galería (Pictures/{1})
+Carpeta fija: {1}
+Carpeta fija (aún sin elegir)
+Movies/{1}
+Pictures/{1}
+Tomar imagen: fotografía páginas de papel y las inserta tras la página actual.
+Tomar imagen: escanea páginas de papel y las inserta tras la página actual.
+Recorte como PNG: guarda un área de la pantalla como imagen sin pérdida.
+Recorte como PDF: guarda un área de la pantalla como PDF de una página.
+Elige abajo el modo: Rectángulo (arrastra un marco), Libre (dibuja un contorno; lo de fuera se vuelve blanco) o Imágenes (se enmarcan las imágenes incrustadas de las páginas visibles; al tocar una se guarda con la resolución original). También funciona en el modo de lectura (Rectángulo o Libre). El aviso posterior ofrece “Compartir”.
+Ubicación – Ajustes › Definir ubicaciones de guardado
+Grabación de pantalla: graba la pantalla como video, igual que el grabador de pantalla del sistema.
+Toca, elige si se graba también el sonido del micrófono y confirma el aviso del sistema (toda la pantalla o solo una app). Arriba en el lector, un punto rojo con la hora indica que se está grabando; tócalo o toca de nuevo la herramienta para detener. Fuera de la app, la notificación detiene la grabación.
+Micrófono – se elige al empezar
+El sistema no graba el sonido de otras apps, solo el micrófono.
+Como “Insertar texto”, pero el texto procede de la entrada de voz.
+Como “Insertar texto directamente”, pero el texto procede de la entrada de voz.
+Toca un punto (o arrastra un marco) y habla; ■ detiene la grabación. El reconocimiento de voz funciona sin conexión en el dispositivo (alemán, francés, inglés; el idioma se elige abajo en la barra de grabación). El texto reconocido aparece para revisarlo, como en “Insertar texto”. La grabación se incrusta en el PDF como adjunto de audio junto al texto.
+Idioma de la entrada de voz – en la barra de grabación
+Permite el micrófono la primera vez. Las grabaciones largas tardan unos segundos en reconocerse.
+Grabar video: graba un video con la cámara y lo incrusta como adjunto en la página.
+Toca un punto; la app de cámara graba el video. Después aparece en ese punto un icono de película: tócalo para Abrir, Exportar, Estilo o Eliminar. El video también aparece en la pestaña “Adjuntos”.
+Los videos hacen pesado el PDF: es mejor grabar clips cortos.
+Audio: incrusta en la página un archivo de audio del dispositivo.
+Video: incrusta en la página un archivo de video del dispositivo.
+Toca un punto y elige el archivo. Al tocar el icono: Reproducir o Abrir, Exportar, Estilo, Eliminar. El archivo también aparece en la pestaña “Adjuntos”.
+Marcador de traducción: traduce al instante el texto recorrido.
+Marcador de compartir: comparte el texto recorrido con una app.
+Marcador de resumen: resume el texto recorrido con el asistente de IA.
+Marcador de preguntas a la IA: haz preguntas al asistente de IA sobre el texto recorrido.
+Marcador que pasa el texto recorrido directamente a la app de IA {1}.
+Marcador de lectura en voz alta: lee en voz alta a partir del texto recorrido.
+Marcador de copia: copia el texto recorrido en el portapapeles.
+Marcador de búsqueda web: busca el texto recorrido en Internet.
+Marcador de vocabulario: convierte los resaltados de la zona recorrida en vocabulario (forma base); sin resaltado, muestra la forma base.
+Marcador de acoplar: incrusta de forma permanente en la página los resaltados de la zona recorrida.
+Pasa el lápiz óptico sobre el texto, como al seleccionarlo. Al soltar se ejecuta la función; el texto no queda resaltado. Tocar una palabra actúa sobre esa palabra. En el modo de lectura y en la vista de página; con el dedo, si “Dibujar con el dedo” está activado.
+Como todas las herramientas, los marcadores de función se pueden añadir a Favoritos o colocar libremente en la pantalla tocándolos tres veces.
+Insertar texto por voz
+Insertar texto directamente por voz
+Grabar video
+Tomar imagen
+Recorte como PNG
+Recorte como PDF
+Marcador de función: Traducir
+Marcador de función: Compartir
+Marcador de función: Resumir (IA)
+Marcador de función: Preguntar a la IA
+Marcador de función: Preguntar a ChatGPT
+Marcador de función: Preguntar a Claude
+Marcador de función: Preguntar a Gemini
+Marcador de función: Leer en voz alta
+Marcador de función: Copiar texto al portapapeles
+Marcador de función: Búsqueda web
+Marcador de función: Convertir nota a forma base
+Marcador de función: Acoplar
+Auto
+Sin permiso de micrófono no hay entrada de voz.
+Reconocimiento de voz no disponible en este dispositivo: escribe el texto.
+Idioma de la entrada de voz
+Listo: reconocer texto
+Habla …
+Entrada de voz
+Reconociendo …
+Sin grabación: ¿no se dijo nada?
+No se reconoció nada: puedes escribir el texto.
+Mostrar explicaciones en los ajustes
+Mostrar breves textos explicativos bajo los ajustes.
+Ubicación
+Elegir ubicación
+Ubicación de los datos del modo de lectura
+Restablecer la ubicación de los datos del modo de lectura
+Menús del resumen de páginas
+Personalizar menú “⋮” del resumen de páginas …
+Etiquetas de página, Extraer páginas, Dividir PDF, Eliminar páginas del capítulo: mostrar, ocultar, ordenar.
+Personalizar menú “⋮” al editar páginas …
+Duplicar, Girar, Mover, Recortar, Extraer, Extraer y eliminar, Etiquetas, Selección: mostrar, ocultar, ordenar.
+Si está activado, la barra de pestañas aparece en el visor. Si no, se accede a las pestañas con el recuadro numerado de arriba a la derecha. Los nombres de archivo largos se acortan si falta espacio (mínimo 6 caracteres) y las extensiones nunca se muestran.
+“Preguntar el nombre del archivo”: antes de combinar aparece el nombre para poder cambiarlo. Si la ubicación ya se pregunta cada vez, el selector de archivos muestra el nombre.
+Definir ubicaciones de guardado
+Archivos nuevos
+Exportar resaltados
+Datos del modo de lectura
+Archivos de herramientas (Convertir)
+“Como archivos nuevos” sigue la ubicación de “Archivos nuevos”. “Galería” guarda las imágenes en Pictures y los videos en Movies (carpeta de la app).
+Traducir y leer en voz alta
+Preguntar el nombre del archivo
+Combinar de inmediato
+Ubicación – Ajustes › Definir ubicaciones de guardado (predeterminado: Movies/{1})
+Marcadores de función

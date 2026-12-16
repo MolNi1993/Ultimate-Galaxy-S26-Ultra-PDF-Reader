@@ -773,7 +773,6 @@ Mover
 {1} movido(s)
 {1} duplicado(s)
 ★ Favorito
-Mesclado.pdf
 Mesclado
 “{1}” criado
 Falha ao mesclar: {1}
@@ -896,7 +895,6 @@ Girar 180°
 Mover para frente
 Mover para trás
 Recortar …
-Extrair (novo PDF) …
 Alterar rótulos de página …
 Selecionar tudo
  (cópia)
@@ -1374,8 +1372,6 @@ Desenhe um contorno em volta da área
 Toque em uma imagem contornada.
 Não foi possível ler a imagem.
 Não é possível salvar.
-{1} salvo: Imagens/PDF Reader ({2}×{3})
-Compartilhar imagem
 sem fluxo de saída
 Resposta
 Editar resposta oculta
@@ -1551,12 +1547,10 @@ Cores – Configurações › Anotações › “Cores dos links” (padrão azu
 Cor de um link individual – menu rápido › Cor
 Modelos de site – como na ferramenta de link
 No PDF, um link normal sobre as linhas de texto; outros programas também o seguem.
-Câmera: digitalize páginas de papel e insira-as depois da página atual.
 Tocar abre o scanner de documentos (Serviços do Google Play): posicione a página no quadro – “Captura automática” dispara sozinha, “Manual” com o botão de disparo. Depois recorte, gire, aplique filtro e limpe; adicione mais páginas com +. “Continuar” mostra as páginas para conferência (Girar à esquerda, Girar à direita, Excluir), “SALVAR” as insere.
 Sem configurações – qualidade da imagem como entregue pelo scanner (JPEG)
 Sem os Serviços do Google Play, o app de câmera abre para uma única foto. Desfazer pela seta.
 Recorte como JPEG: salve uma área da tela como imagem.
-Escolha o modo na parte de baixo: Retângulo (arraste um quadro), Livre (desenhe um contorno; o que fica fora vira branco) ou Imagens (imagens incorporadas das páginas visíveis são contornadas – tocar salva a imagem na resolução original). Salvo em Imagens/PDF Reader, com “Compartilhar” no aviso.
 Modo – Retângulo, Livre ou Imagens (barra inferior)
 Retângulo e Livre salvam na resolução da tela, como você vê (com anotações).
 Detectar campos de formulário: torna preenchível um formulário que não é preenchível.
@@ -1680,7 +1674,6 @@ Tarja de área
 Tarja de página
 Tarja por pesquisa
 Gravar áudio
-Câmera
 Recorte como JPEG
 PDF para Word
 PDF para PowerPoint
@@ -1861,7 +1854,6 @@ Barra inclinada
 Sem cor
 Adicionar cor atual aos favoritos
 Valor hexadecimal da cor
-Barra de ferramentas ativada/desativada, atalhos de teclado, tela cheia, bloqueio de suspensão, local de salvamento de novos arquivos, dados do modo de leitura
 Barra de ferramentas de uma linha
 Ferramentas em uma linha (desativado: duas linhas).
 Modo de tela cheia
@@ -1879,13 +1871,9 @@ Barra de rolagem no modo de leitura
 Mostrar a alça de rolagem redonda na borda direita também no modo de leitura (padrão até a V22).
 Visão geral para um teclado conectado (no leitor, também com Ctrl + /).
 Local de salvamento de novos arquivos
-Local de salvamento padrão
-Escolher pasta
 Vale para cópias, páginas extraídas e divididas, PDFs mesclados e novos, “Exportar páginas anotadas” e imagens como PDF. A exportação dos destaques tem um local próprio (Anotações › Exportação dos destaques).
 Acesso a todos os arquivos
 Preparar modo de leitura
-Pasta dos dados do modo de leitura
-Guardar dados do modo de leitura novamente no armazenamento do app
 Os dados já salvos na pasta permanecem lá.
 A preparação lê o texto de todas as páginas e roda em segundo plano – a visualização de página pode ser usada nesse meio-tempo. O resultado fica salvo: na próxima vez que você abrir o mesmo PDF (mesmo após reiniciar o app), o modo de leitura já estará pronto. PDFs de até 30 páginas são sempre preparados já na abertura.
 Excluir dados do modo de leitura
@@ -1894,7 +1882,6 @@ Cópia de segurança antes do primeiro salvamento
 O PDF original é copiado uma vez por sessão para o armazenamento do app (as últimas 15 são mantidas).
 Informações
 Personalização
-Barras de ferramentas, menus de seleção e menus estendidos (⋮) na visualização de página e no modo de leitura
 Barras de ferramentas
 Editar e ordenar barras, criar barras próprias, de uma ou duas linhas.
 Inverter a ordem da barra de ferramentas
@@ -1909,7 +1896,6 @@ Personalizar menu de seleção do modo de leitura …
 Botões do menu com texto selecionado no modo de leitura: ordene, adicione e remova mantendo pressionado e arrastando.
 Personalizar menu estendido do modo de leitura …
 Comandos atrás de “⋮” no menu de seleção do modo de leitura.
-Modo de visualização de página, virar páginas, guia “Anexos”, modo de leitura, fundo
 Modo de visualização de página
 Virar página ao tocar
 Na exibição página a página com as barras visíveis, um toque na borda vira a página. Por padrão, tocar alterna a tela cheia.
@@ -1927,10 +1913,7 @@ Texto justificado
 Imagens do PDF no lugar delas no texto. Tocar: tela cheia com zoom (miniaturas: expandir).
 Tamanho da imagem
 Tamanho da imagem em porcentagem (em “Ajustável em porcentagem”)
-Barra de guias
 Mostrar barra de guias
-Quando ativada, a barra de guias aparece no visualizador. Caso contrário, as guias ficam acessíveis pela caixinha com o número no canto superior direito.
-Edição, autor, medição, exportação
 Edição contínua
 Depois de uma anotação, a ferramenta continua ativa. Desativado: volta para “Virar páginas”.
 Selecionar anotações automaticamente
@@ -1971,9 +1954,7 @@ Número e tipo da anotação com linha separadora acima do texto.
 Desativado: sem títulos de página, anotações numeradas em sequência.
 Exportação dos destaques
 Local de salvamento para “Exportar destaques”
-Escolher pasta de exportação
 Sufixo do nome do arquivo
-Texto padrão de novos itens da estrutura de tópicos, modelos próprios, expandir, estrutura de tópicos ao mesclar
 Texto padrão ao criar a estrutura de tópicos
 Modelos próprios …
 Manter expandida
@@ -1982,7 +1963,6 @@ Cores: cada item de nível superior da estrutura de tópicos tem uma cor própri
 Comportamento da estrutura de tópicos ao mesclar
 Estrutura de tópicos do PDF mesclado
 Nas opções com itens de nível superior, cada item leva ao início do seu arquivo; a estrutura de tópicos do arquivo fica abaixo, como subitens.
-Caneta stylus como caneta, dedo, modo de destaque, ferramenta padrão da caneta stylus
 Caneta stylus como caneta
 A caneta stylus destaca e desenha sem precisar manter pressionado – também no modo de leitura. O dedo rola e dá zoom.
 Desenhar com o dedo
@@ -2007,7 +1987,6 @@ Mesclar destaques sobrepostos
 Mesma cor: unir em um só destaque. Outra cor: recolorir a parte coberta.
 Toque longo do dedo
 Configurações de compartilhamento
-App de destino (ChatGPT, Claude, Gemini) e textos para “Enviar para app de IA (com comando)”, “Enviar para app de IA (sem comando)” e “Copiar só o comando de IA”, modelos, apps para texto destacado
 App de IA
 “Enviar para app de IA (com comando)” vai para
 “Enviar para app de IA (sem comando)” vai para
@@ -2020,7 +1999,6 @@ Gerenciar apps …
 Os apps escolhidos (p. ex. “Perguntar ao ChatGPT”, “Perguntar ao Claude”, “Perguntar ao Gemini”, DeepL) ficam no menu de seleção, em “⋮”. Tocar envia o texto destacado ao app, que o abre diretamente.
 Texto para “Copiar só o comando de IA”
 O botão copia apenas este texto para a área de transferência – nenhum app é aberto e nenhum arquivo é compartilhado. Os modelos aqui valem somente para este botão.
-Idioma de destino, provedor (DeepL, Mistral, Google Tradutor)
 Idioma de destino
 Provedor
 Chave de API do DeepL
@@ -2029,7 +2007,6 @@ Grátis e sem cartão de crédito: console.mistral.ai → criar conta, confirmar
 Ordem: provedor escolhido, depois Mistral, depois Google Tradutor. Se faltar uma chave ou uma cota se esgotar, o próximo assume automaticamente. O Mistral traduz com IA (em geral mais natural que o Google); no plano gratuito, o Mistral pode usar os textos para melhorar seus modelos (pode ser desativado na conta Mistral). Luxemburguês é sempre traduzido pelo Google.
 Traduzir exige conexão com a internet. Somente o texto selecionado é transmitido, nunca o PDF.
 Assistente de IA
-Perguntas sobre o documento, resumo como nota, estrutura de tópicos automática – provedor (Mistral, Gemini), chave, modelo, idioma
 A mesma chave de “Traduzir”. Grátis e sem cartão de crédito: console.mistral.ai → criar conta, confirmar o número de telefone por SMS → “API Keys” → criar a chave e colá-la aqui.
 Modelo Mistral
 Grátis e sem cartão de crédito: aistudio.google.com → entrar com a conta Google → “Get API key” → criar a chave e colá-la aqui. O Gemini responde quando o Mistral recusa (p. ex. cota gratuita esgotada, erro 402).
@@ -2048,7 +2025,6 @@ Privacidade
 Somente o texto do PDF é enviado (nas perguntas, o trecho escolhido ou, em documentos grandes, as passagens relevantes), nunca o arquivo. No plano gratuito do Mistral, ele pode usar as solicitações por padrão para melhorar seus modelos; pode ser desativado no console do Mistral, em “Privacy”. No plano gratuito do Gemini, o Google pode usar as entradas para melhorar seus produtos; pessoas também podem lê-las. Ambos os planos gratuitos têm cotas (Mistral: erro 402 quando a cota mensal se esgota). Assinaturas do Claude ou do ChatGPT não podem ser usadas aqui (as interfaces delas são cobradas separadamente); para isso existe “Enviar para ChatGPT/Claude”.
 Idioma da leitura em voz alta
 Registro de depuração
-Ativar/desativar registro, ver registros (solução de problemas)
 Registro
 Ver registros …
 Ver, copiar ou compartilhar o funcionamento do app (solução de problemas)
@@ -2238,7 +2214,6 @@ Com a caneta stylus: passe sobre o texto. Com o dedo: pressione e segure, ajuste
 Modo de destaque “Alças”: toque em uma palavra e arraste as alças. Modo de destaque “Traço”: o traço da caneta stylus destaca na hora.
 Tocar em um destaque abre o menu dele: cor, tipo, nota, copiar, traduzir, excluir.
 A lista de todas as anotações fica na barra lateral; lá é possível filtrá-la e exportá-la.
-Barras: Anotar, Desenhar, Preencher e assinar, Preparar formulário, Inserir, Medir, Canetas, Tarjar, Converter, Favoritos, Todas.
 Toque duas vezes em uma ferramenta (ou pressione e segure) para abrir o estilo dela: cor, opacidade, espessura do traço e quatro predefinições.
 “Editar barra de ferramentas” no fim de cada barra adiciona, remove ou reordena ferramentas; também é possível criar barras próprias.
 A guia “Explicação” mostra, para cada ferramenta, a função, o uso e as configurações.
@@ -2279,7 +2254,158 @@ Módulos adicionais
 Marca-textos para vocabulário, citações e expressões, “Converter nota em forma básica” e a ferramenta “Resposta oculta (spoiler)” (caixa com resposta oculta). Quando desativados, não aparecem em nenhuma barra nem menu; as anotações existentes são mantidas.
 Os itens de menu “Enviar para app de IA (com comando)”, “Enviar para app de IA (sem comando)” e “Copiar só o comando de IA”, além do botão “App de IA” na exportação de anotações. Eles passam o PDF aberto com um texto salvo ao ChatGPT, Claude ou Gemini.
 Licenças de código aberto
-Câmera: fotografe páginas de papel e insira-as depois da página atual.
 Tocar abre o app de câmera para uma foto. Depois a página aparece para conferência (Girar à esquerda, Girar à direita, Excluir); “SALVAR” a insere. Para mais páginas, toque novamente na ferramenta.
 Sem configurações – qualidade da imagem como entregue pelo app de câmera (JPEG)
 Desfazer pela seta.
+{1}: arraste até o local desejado e toque fora para fixar. Toque duas vezes para editar de novo.
+Voltar à barra de ferramentas
+Separar do grupo
+Redimensionar
+Nenhum texto na área percorrida.
+{1} não está instalado – o texto está na área de transferência.
+Forma básica: {1}
+Nenhum destaque no texto percorrido.
+Selecionar vários …
+Limpar lista
+Excluir todos os arquivos …
+Toque nos itens para selecioná-los
+Limpar lista?
+Todos os itens desaparecerão de “Processados”. Os arquivos em si são mantidos.
+Excluir 1 arquivo?
+Excluir {1} arquivos?
+\n\nEsta ação não pode ser desfeita.
+{1} de {2} excluídos
+Remover da lista
+Nenhum app de câmera para vídeos encontrado.
+Vídeo
+Extrair
+Extrair e excluir
+Menu “⋮” da visão geral de páginas
+Menu “⋮” ao editar páginas
+Todos os {1} comandos
+{1} de {2} comandos
+Arraste para reordenar
+Nome do PDF mesclado
+Barras: Anotar, Marcadores de função, Desenhar, Preencher e assinar, Preparar formulário, Inserir, Medir, Canetas, Tarjar, Converter, Favoritos, Todos.
+Marcadores de função: passe a caneta stylus sobre o texto – ao soltar, ele é traduzido, compartilhado, resumido, lido em voz alta, copiado, pesquisado … Nenhum destaque fica no texto.
+Toque três vezes rapidamente em uma ferramenta para soltá-la da barra: ela flutua livremente sobre o documento. Toque duas vezes: mover, redimensionar ou voltar à barra com ✕.
+Inserir texto por voz (barra Anotar): fale em vez de digitar – offline em alemão, francês ou inglês; a gravação também é incorporada.
+“Extrair e excluir” (Visão geral de páginas › Editar › ⋮) salva páginas como um novo PDF e as remove deste PDF, junto com os itens da estrutura de tópicos e os marcadores.
+Recorte como JPEG, PNG ou PDF (também no modo de leitura) e gravação de tela como vídeo; o local onde os arquivos são salvos fica em Configurações › Definir locais de salvamento.
+Somente páginas deste documento podem ser extraídas e excluídas.
+Toque primeiro em “Concluído” e depois extraia e exclua.
+1 página extraída e excluída
+{1} páginas extraídas e excluídas
+{1} – novo PDF: {2}
+{1}: toque em um ponto e fale
+Gravar vídeo: toque em um ponto
+Áudio: toque em um ponto e escolha um arquivo
+Vídeo: toque em um ponto e escolha um arquivo
+{1}: arraste um quadro
+Gravação de tela indisponível: {1}
+Gravação de tela
+Gravação de tela em andamento
+Tocar em “Sair” salva o vídeo.
+sem permissão
+A gravação de tela está vazia (muito curta?).
+Gravar também o microfone
+O sistema perguntará em seguida se deve gravar a tela inteira ou apenas um app. Para parar: toque no ponto vermelho no alto, toque na ferramenta de novo ou use “Sair” na notificação.
+Gravação de tela salva: {1}
+Parar gravação de tela
+Versão {1} ({2})
+Concedida
+Não concedida
+{1} salvo: {2} ({3}×{4})
+Como novos arquivos (Geral)
+Ao lado do PDF original
+Galeria (Filmes/{1})
+Galeria (Imagens/{1})
+Pasta fixa: {1}
+Pasta fixa (ainda não escolhida)
+Filmes/{1}
+Imagens/{1}
+Tirar foto: fotografe páginas de papel e insira-as após a página atual.
+Tirar foto: digitalize páginas de papel e insira-as após a página atual.
+Recorte como PNG: salve uma área da tela como imagem sem perdas.
+Recorte como PDF: salve uma área da tela como PDF de uma página.
+Escolha o modo na parte inferior: Retângulo (arraste um quadro), Livre (desenhe um contorno; o que fica fora fica branco) ou Imagens (as imagens incorporadas nas páginas visíveis são contornadas – toque para salvar a imagem na resolução original). Também funciona no modo de leitura (Retângulo ou Livre). O aviso depois oferece “Compartilhar”.
+Local de salvamento – Configurações › Definir locais de salvamento
+Gravação de tela: grave a tela como vídeo – como o gravador de tela do sistema.
+Toque, escolha se o áudio do microfone também será gravado e confirme a solicitação do sistema (tela inteira ou apenas um app). No alto do leitor, um ponto vermelho com o tempo mostra a gravação em andamento; tocar nele ou tocar na ferramenta de novo a encerra. Fora do app, a notificação encerra a gravação.
+Microfone – selecionável ao iniciar
+O sistema não grava o som de outros apps, somente o microfone.
+Como “Inserir texto”, mas o texto vem da entrada por voz.
+Como “Inserir texto direto”, mas o texto vem da entrada por voz.
+Toque em um ponto (ou arraste um quadro) e fale; ■ encerra a gravação. O reconhecimento de fala funciona offline no dispositivo (alemão, francês, inglês; escolha o idioma na parte inferior da barra de gravação). O texto reconhecido aparece para revisão como em “Inserir texto”. A própria gravação é incorporada ao PDF como anexo de áudio ao lado do texto.
+Idioma da entrada por voz – na barra de gravação
+Permita o microfone na primeira vez. Gravações longas levam alguns segundos para serem reconhecidas.
+Gravar vídeo: grave um vídeo com a câmera e incorpore-o como anexo na página.
+Toque em um ponto; o app de câmera grava o vídeo. Depois, um ícone de filme aparece no local – toque nele: Abrir, Exportar, Estilo, Excluir. O vídeo também aparece na aba “Anexos”.
+Vídeos deixam o PDF grande – gravações curtas são melhores.
+Áudio: incorpore na página um arquivo de áudio do dispositivo.
+Vídeo: incorpore na página um arquivo de vídeo do dispositivo.
+Toque em um ponto e escolha o arquivo. Tocar no ícone: Reproduzir ou Abrir, Exportar, Estilo, Excluir. O arquivo também aparece na aba “Anexos”.
+Marcador de tradução: traduz na hora o texto percorrido.
+Marcador de compartilhamento: compartilha o texto percorrido com um app.
+Marcador de resumo: resume o texto percorrido com o assistente de IA.
+Marcador de pergunta à IA: faça perguntas ao assistente de IA sobre o texto percorrido.
+Marcador que envia o texto percorrido diretamente ao app de IA {1}.
+Marcador de leitura em voz alta: lê em voz alta a partir do texto percorrido.
+Marcador de cópia: copia o texto percorrido para a área de transferência.
+Marcador de pesquisa na web: pesquisa o texto percorrido na internet.
+Marcador de vocabulário: converte os destaques da área percorrida em vocabulário (forma básica); sem destaque, mostra a forma básica.
+Marcador de achatamento: incorpora definitivamente na página os destaques da área percorrida.
+Passe a caneta stylus sobre o texto – como ao selecionar texto. A função é executada ao soltar; nenhum destaque fica no texto. Tocar em uma palavra atua sobre ela. No modo de leitura e na visualização de página; com o dedo, se “Desenhar com o dedo” estiver ativado.
+Como todas as ferramentas, os marcadores de função podem ser adicionados aos Favoritos ou colocados livremente na tela com um toque triplo.
+Inserir texto por voz
+Inserir texto direto por voz
+Gravar vídeo
+Tirar foto
+Recorte como PNG
+Recorte como PDF
+Marcador de função: Traduzir
+Marcador de função: Compartilhar
+Marcador de função: Resumir (IA)
+Marcador de função: Perguntar à IA
+Marcador de função: Perguntar ao ChatGPT
+Marcador de função: Perguntar ao Claude
+Marcador de função: Perguntar ao Gemini
+Marcador de função: Ler em voz alta
+Marcador de função: Copiar texto para a área de transferência
+Marcador de função: Pesquisa na web
+Marcador de função: Converter nota em forma básica
+Marcador de função: Achatar
+Auto
+Sem permissão de microfone, não há entrada por voz.
+Reconhecimento de fala indisponível neste dispositivo – digite o texto.
+Idioma da entrada por voz
+Concluído – reconhecer texto
+Fale …
+Entrada por voz
+Reconhecendo …
+Sem gravação – nada foi dito?
+Nada reconhecido – você pode digitar o texto.
+Mostrar explicações nas configurações
+Mostrar textos explicativos curtos abaixo das configurações.
+Local de salvamento
+Escolher local de salvamento
+Local dos dados do modo de leitura
+Redefinir local dos dados do modo de leitura
+Menus da visão geral de páginas
+Personalizar menu “⋮” da visão geral de páginas …
+Rótulos de página, Extrair páginas, Dividir PDF, Excluir páginas do capítulo: mostrar, ocultar, reordenar.
+Personalizar menu “⋮” ao editar páginas …
+Duplicar, Girar, Mover, Recortar, Extrair, Extrair e excluir, Rótulos, Seleção: mostrar, ocultar, reordenar.
+Quando ativada, a barra de abas aparece no visualizador. Caso contrário, as abas ficam acessíveis pela caixa numerada no canto superior direito. Nomes de arquivo longos são abreviados quando falta espaço (no mínimo 6 caracteres); as extensões nunca são exibidas.
+“Perguntar o nome do arquivo”: o nome aparece para edição antes de mesclar. Se o local de salvamento já perguntar sempre, o seletor de arquivos mostra o nome.
+Definir locais de salvamento
+Novos arquivos
+Exportar destaques
+Dados do modo de leitura
+Arquivos das ferramentas (Converter)
+“Como novos arquivos” segue o local em “Novos arquivos”. “Galeria” salva imagens em Imagens e vídeos em Filmes (pasta do app).
+Traduzir e ler em voz alta
+Perguntar o nome do arquivo
+Mesclar imediatamente
+Local de salvamento – Configurações › Definir locais de salvamento (padrão: Filmes/{1})
+Marcadores de função

@@ -185,6 +185,8 @@ class V4Dialogs(val a: ReaderActivity) {
             // V38: Anhang (Video 8), Audio aufnehmen (Video 9)
             Tool.ATTACH -> a.v38.placeAttachment(page, at)
             Tool.SOUND -> a.recorder.start(page, at)
+            // V49 (Punkte 16, 18)
+            Tool.VIDEO_REC, Tool.AUDIO_FILE, Tool.VIDEO_FILE -> a.mediaInsert.place(tool, page, at)
             // V40 (Punkt 10)
             Tool.AUDIO_BTN -> a.v40.placeAudioButton(page, rect, at)
             // V17 (Xodo „Ausfüllen und Unterschreiben“)

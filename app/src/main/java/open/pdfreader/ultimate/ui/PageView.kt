@@ -654,7 +654,7 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
                 !pen && h.palmRejection() && stylusActive -> G.IGNORE
                 pen && button && tool == Tool.ERASER -> G.TOOL
                 pen && button && tool == null -> G.NAV
-                tool == Tool.MULTI || tool == Tool.LASSO || tool == Tool.SNAPSHOT -> G.TOOL
+                tool == Tool.MULTI || tool == Tool.LASSO || tool?.isSnapshot == true -> G.TOOL
                 beginHandle(ev.x, ev.y) -> G.HANDLE
                 beginMove(ev.x, ev.y) -> G.EDIT_MOVE
                 tool != null && tool != Tool.SELECT -> G.TOOL
@@ -827,9 +827,9 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
 
     private fun toolDown(x: Float, y: Float) {
         val t = tool ?: return
-        if (t == Tool.MULTI || (t == Tool.SNAPSHOT && host?.snapshotMode() == 0)) { marquee = RectF(x, y, x, y); invalidate(); return }
-        if (t == Tool.LASSO || (t == Tool.SNAPSHOT && host?.snapshotMode() == 1)) { lasso.clear(); lasso.add(x); lasso.add(y); invalidate(); return }
-        if (t == Tool.SNAPSHOT) return
+        if (t == Tool.MULTI || (t.isSnapshot && host?.snapshotMode() == 0)) { marquee = RectF(x, y, x, y); invalidate(); return }
+        if (t == Tool.LASSO || (t.isSnapshot && host?.snapshotMode() == 1)) { lasso.clear(); lasso.add(x); lasso.add(y); invalidate(); return }
+        if (t.isSnapshot) return
         val hit = hitPage(x, y, nearest = t.isText) ?: run {
             if (t != Tool.REDACT && !t.isPoly) { g = G.NAV; tool = null }
             return
@@ -862,13 +862,13 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
 
     private fun toolMove(x: Float, y: Float) {
         val t = tool ?: return
-        if (t == Tool.SNAPSHOT && host?.snapshotMode() == 2) return
-        if (t == Tool.MULTI || (t == Tool.SNAPSHOT && host?.snapshotMode() == 0)) {
+        if (t.isSnapshot && host?.snapshotMode() == 2) return
+        if (t == Tool.MULTI || (t.isSnapshot && host?.snapshotMode() == 0)) {
             marquee = RectF(min(x, downX), min(y, downY), max(x, downX), max(y, downY))
             invalidate()
             return
         }
-        if (t == Tool.LASSO || t == Tool.SNAPSHOT) {
+        if (t == Tool.LASSO || t.isSnapshot) {
             val n = lasso.size
             if (n < 2 || hypot(x - lasso[n - 2], y - lasso[n - 1]) > 3 * d) { lasso.add(x); lasso.add(y); invalidate() }
             return
@@ -890,7 +890,9 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
                     val session = host?.session()
                     val span = if (t == Tool.REDACT) session?.redactionSpan(textAnchor, f) else session?.snapped(textAnchor, f)
                     val style = host?.style(t)
-                    textPreview = if (span != null && style != null) Triple(span, t.markType, style.color) else null
+                    // V49 (Punkt 3): Funktionsmarker zeigen die Auswahlfarbe
+                    textPreview = if (span != null && t.isFunc) Triple(span, MarkType.HIGHLIGHT, FuncMarkers.PREVIEW)
+                        else if (span != null && style != null) Triple(span, t.markType, style.color) else null
                     invalidate()
                 }
             }
@@ -911,8 +913,8 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
     private fun toolUp(x: Float, y: Float, pen: Boolean) {
         val t = tool ?: return
         val h = host ?: return
-        // V39 (Punkt 7): Ausschnitt als JPEG
-        if (t == Tool.SNAPSHOT) {
+        // V39 (Punkt 7): Ausschnitt als JPEG; V49 (Punkt 15): auch PNG und PDF
+        if (t.isSnapshot) {
             val mode = h.snapshotMode()
             val box = marquee; val pts = lasso.toFloatArray()
             marquee = null; lasso.clear(); invalidate()
@@ -975,7 +977,7 @@ class PageView @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? = nu
                 if (closeToFirst || dbl) finishPolygon()
                 else { polyPage = hp.first; polyTool = t; poly.add(u[0]); poly.add(u[1]); polyRedo.clear(); h.onPolyChanged() }
             }
-            t == Tool.IMAGE || t == Tool.STAMP || t == Tool.SIGNATURE || t.isFormField || t.fillMark != null || t == Tool.COMB || t == Tool.DATE || t == Tool.ATTACH || t == Tool.SOUND || t == Tool.AUDIO_BTN -> {
+            t == Tool.IMAGE || t == Tool.STAMP || t == Tool.SIGNATURE || t.isFormField || t.fillMark != null || t == Tool.COMB || t == Tool.DATE || t == Tool.ATTACH || t == Tool.SOUND || t == Tool.AUDIO_BTN || t.isMediaInsert -> {
                 val a = dragStart ?: return
                 val b = dragNow ?: a
                 val small = hypot((b[0] - a[0]) * userScale(p), (b[1] - a[1]) * userScale(p)) < 12 * d

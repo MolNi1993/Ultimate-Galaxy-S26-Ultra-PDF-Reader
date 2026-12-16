@@ -99,6 +99,9 @@
                 android:visibility="gone"
                 app:tabGravity="start"
                 app:tabMode="scrollable"
+                app:tabMinWidth="0dp"
+                app:tabPaddingStart="10dp"
+                app:tabPaddingEnd="10dp"
                 app:tabTextAppearance="@style/TextAppearance.Material3.LabelMedium" />
 
             <LinearLayout

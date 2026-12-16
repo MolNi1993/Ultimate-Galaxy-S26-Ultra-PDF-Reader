@@ -390,7 +390,7 @@ class V39Test {
         val a = open(f)
         val s = a.session!!
         assertTrue(waitUntil(60) { s.reflowReady })
-        assertEquals(listOf(Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG, Tool.TO_PDFA, Tool.TO_HTML, Tool.SNAPSHOT), Toolbars.byName(ctx, "Konvertieren").tools)
+        assertEquals(listOf(Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG, Tool.TO_PDFA, Tool.TO_HTML, Tool.SNAPSHOT, Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF, Tool.SCREEN_REC), Toolbars.byName(ctx, "Konvertieren").tools)
         val dir = File(ctx.cacheDir, "konvert").apply { deleteRecursively(); mkdirs() }
         ConvertUi.testOutput = { name -> File(dir, name) }
         // Seitenauswahl wie Xodo

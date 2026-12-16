@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <PreferenceScreen app:key="s_general" app:title="Allgemein" app:summary="Werkzeugleiste ein/aus, Tastaturkürzel, Vollbild, Schlafsperre, Speicherort neuer Dateien, Lesemodus-Daten">
+    <PreferenceScreen app:key="s_general" app:title="Allgemein">
         <PreferenceCategory app:title="Allgemein" app:iconSpaceReserved="false">
             <!-- V48: Sprache der Oberfläche (Einträge werden im Programm gesetzt) -->
             <ListPreference app:key="ui_language" app:iconSpaceReserved="false" app:persistent="false"
@@ -17,6 +17,10 @@
             <SwitchPreferenceCompat app:key="reader_notices" app:defaultValue="false" app:iconSpaceReserved="false"
                 app:title="Funktionstipps"
                 app:summary="Kurze Bedienhinweise und Bestätigungen unten einblenden." />
+            <!-- V49 (Punkt 12): Beschreibungstexte der Einstellungen (Standard: ausgeblendet) -->
+            <SwitchPreferenceCompat app:key="settings_descriptions" app:defaultValue="false" app:iconSpaceReserved="false"
+                app:title="Erklärungen in den Einstellungen anzeigen"
+                app:summary="Unter den Einstellungen kurze Erklärungstexte zeigen." />
         </PreferenceCategory>
         <PreferenceCategory app:title="Werkzeugleisten und Bedienung" app:iconSpaceReserved="false">
             <SwitchPreferenceCompat app:key="toolbar_visible" app:defaultValue="false" app:iconSpaceReserved="false"
@@ -30,9 +34,9 @@
         </PreferenceCategory>
         <PreferenceCategory app:title="Speicherort neuer Dateien" app:iconSpaceReserved="false">
             <ListPreference app:key="save_target" app:defaultValue="ask" app:iconSpaceReserved="false"
-                app:title="Standardspeicherort"
+                app:title="Speicherort"
                 app:entries="@array/export_target_labels" app:entryValues="@array/export_target_values" app:useSimpleSummaryProvider="true" />
-            <Preference app:key="save_folder_pick" app:iconSpaceReserved="false" app:title="Ordner wählen" />
+            <Preference app:key="save_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort wählen" />
             <Preference app:key="save_info" app:iconSpaceReserved="false" app:selectable="false"
                 app:summary="Gilt für Kopien, extrahierte und aufgeteilte Seiten, zusammengeführte und neue PDFs, „Exportiere annotierte Seiten“ und Bilder als PDF. Der Export der Markierungen hat einen eigenen Speicherort (Anmerkungen › Export der Markierungen)." />
         </PreferenceCategory>
@@ -41,8 +45,8 @@
             <ListPreference app:key="reflow_when" app:defaultValue="first" app:iconSpaceReserved="false"
                 app:title="Lesemodus vorbereiten"
                 app:entries="@array/reflow_when_labels" app:entryValues="@array/reflow_when_values" app:useSimpleSummaryProvider="true" />
-            <Preference app:key="reflow_folder_pick" app:iconSpaceReserved="false" app:title="Ordner für Lesemodus-Daten" />
-            <Preference app:key="reflow_folder_reset" app:iconSpaceReserved="false" app:title="Lesemodus-Daten wieder im App-Speicher ablegen"
+            <Preference app:key="reflow_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort der Lesemodus-Daten" />
+            <Preference app:key="reflow_folder_reset" app:iconSpaceReserved="false" app:title="Speicherort der Lesemodus-Daten zurücksetzen"
                 app:summary="Bereits im Ordner gespeicherte Daten bleiben dort liegen." />
             <Preference app:key="reflow_info" app:iconSpaceReserved="false" app:selectable="false"
                 app:summary="Die Vorbereitung liest den Text aller Seiten und läuft im Hintergrund – die Seitenansicht ist währenddessen benutzbar. Das Ergebnis bleibt gespeichert: Beim nächsten Öffnen derselben PDF (auch nach einem Neustart der App) ist der Lesemodus sofort da. PDFs bis 30 Seiten werden immer gleich beim Öffnen vorbereitet." />
@@ -62,7 +66,7 @@
         </PreferenceCategory>
     </PreferenceScreen>
     <!-- V45 (12/14): eigene Kategorie „Individuelle Anpassung“ -->
-    <PreferenceScreen app:key="s_custom" app:title="Individuelle Anpassung" app:summary="Werkzeugleisten, Auswahlmenüs und erweiterte Menüs (⋮) in Seitenansicht und Lesemodus">
+    <PreferenceScreen app:key="s_custom" app:title="Individuelle Anpassung">
         <PreferenceCategory app:title="Werkzeugleisten" app:iconSpaceReserved="false">
             <Preference app:key="toolbars_edit" app:iconSpaceReserved="false" app:title="Werkzeugleisten anpassen …"
                 app:summary="Leisten bearbeiten und sortieren, eigene Leisten anlegen, ein- oder zweizeilig." />
@@ -82,6 +86,13 @@
             <Preference app:key="selmore_read_edit" app:iconSpaceReserved="false" app:title="Erweitertes Menü Lesemodus anpassen …"
                 app:summary="Befehle hinter „⋮“ im Auswahlmenü des Lesemodus." />
         </PreferenceCategory>
+        <!-- V49 (Punkt 20): Menüs „⋮“ der Seitenübersicht -->
+        <PreferenceCategory app:key="cat_menu_pages" app:title="Menüs der Seitenübersicht" app:iconSpaceReserved="false">
+            <Preference app:key="menu_pages_custom" app:iconSpaceReserved="false" app:title="Menü „⋮“ der Seitenübersicht anpassen …"
+                app:summary="Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren." />
+            <Preference app:key="menu_pages_edit_custom" app:iconSpaceReserved="false" app:title="Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+                app:summary="Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren &amp; löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren." />
+        </PreferenceCategory>
         <!-- V48: Zusatzmodule – Spezialfunktionen als Ganzes ein- und ausschalten -->
         <PreferenceCategory app:key="cat_modules" app:title="Zusatzmodule" app:iconSpaceReserved="false">
             <SwitchPreferenceCompat app:key="module_learn" app:iconSpaceReserved="false"
@@ -92,7 +103,7 @@
                 app:summary="Die Menüpunkte „Zu KI mit Übersetzungsbefehl“, „Mit KI teilen“ und „Nur KI-Vorlagetext kopieren“ sowie die Taste „GPT“ im Anmerkungsexport. Sie übergeben die geöffnete PDF mit einem gespeicherten Text an ChatGPT, Claude oder Gemini." />
         </PreferenceCategory>
     </PreferenceScreen>
-    <PreferenceScreen app:key="s_view" app:title="Ansicht" app:summary="Seitenansichtsmodus, Umblättern, Reiter „Anhänge“, Lesemodus, Hintergrund">
+    <PreferenceScreen app:key="s_view" app:title="Ansicht">
         <PreferenceCategory app:title="Ansicht" app:iconSpaceReserved="false">
             <ListPreference app:key="default_view" app:defaultValue="reflow" app:iconSpaceReserved="false"
                 app:title="Seitenansichtsmodus" app:entries="@array/view_labels" app:entryValues="@array/view_values" app:useSimpleSummaryProvider="true" />
@@ -110,6 +121,12 @@
             <SwitchPreferenceCompat app:key="attachments_hint" app:defaultValue="false" app:iconSpaceReserved="false"
                 app:title="Beim Öffnen auf Anhänge hinweisen"
                 app:summary="An: Beim Öffnen einer PDF mit Anhängen erscheint unten kurz „Diese PDF enthält … Anzeigen“. Aus (Standard): kein Hinweis; die Anhänge stehen im Reiter „Anhänge“." />
+        </PreferenceCategory>
+        <!-- V49 (Punkt 11): bisher eigene Kategorie „Registerkarten“ -->
+        <PreferenceCategory app:key="cat_tabs" app:title="Registerkarten" app:iconSpaceReserved="false">
+            <SwitchPreferenceCompat app:key="show_tab_bar" app:defaultValue="false" app:iconSpaceReserved="false"
+                app:title="Tableiste anzeigen"
+                app:summary="Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt." />
         </PreferenceCategory>
         <PreferenceCategory app:title="Lesemodus" app:iconSpaceReserved="false">
             <SeekBarPreference app:key="text_size" app:defaultValue="20" app:min="12" android:max="40" app:iconSpaceReserved="false"
@@ -131,14 +148,7 @@
                 app:title="Bildgröße in Prozent (bei „Regelbar in Prozent“)" app:showSeekBarValue="true" />
         </PreferenceCategory>
     </PreferenceScreen>
-    <PreferenceScreen app:key="s_tabs" app:title="Registerkarten" app:summary="Tableiste">
-        <PreferenceCategory app:title="Registerkarten" app:iconSpaceReserved="false">
-            <SwitchPreferenceCompat app:key="show_tab_bar" app:defaultValue="false" app:iconSpaceReserved="false"
-                app:title="Tableiste anzeigen"
-                app:summary="Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar." />
-        </PreferenceCategory>
-    </PreferenceScreen>
-    <PreferenceScreen app:key="s_annot" app:title="Anmerkungen" app:summary="Bearbeitung, Autor, Messen, Export">
+    <PreferenceScreen app:key="s_annot" app:title="Anmerkungen">
         <PreferenceCategory app:title="Anmerkungen" app:iconSpaceReserved="false">
             <SwitchPreferenceCompat app:key="continuous_annot" app:defaultValue="true" app:iconSpaceReserved="false"
                 app:title="Kontinuierliche Bearbeitung"
@@ -212,13 +222,13 @@
         <PreferenceCategory app:title="Export der Markierungen" app:iconSpaceReserved="false">
             <ListPreference app:key="export_target" app:defaultValue="ask" app:iconSpaceReserved="false"
                 app:title="Speicherort für „Markierungen exportieren“" app:entries="@array/export_target_labels" app:entryValues="@array/export_target_values" app:useSimpleSummaryProvider="true" />
-            <Preference app:key="export_folder_pick" app:iconSpaceReserved="false" app:title="Exportordner wählen" />
+            <Preference app:key="export_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort wählen" />
             <EditTextPreference app:key="export_suffix" app:defaultValue="_Markierungen" app:iconSpaceReserved="false"
                 app:title="Zusatz zum Dateinamen" app:useSimpleSummaryProvider="true" />
         </PreferenceCategory>
     </PreferenceScreen>
     <!-- V32 (Punkte 2, 7): eigene Kategorie „Gliederung“ -->
-    <PreferenceScreen app:key="s_outline" app:title="Gliederung" app:summary="Standardtext neuer Gliederungspunkte, eigene Vorlagen, Aufklappen, Gliederung beim Zusammenführen">
+    <PreferenceScreen app:key="s_outline" app:title="Gliederung">
         <PreferenceCategory app:title="Gliederung" app:iconSpaceReserved="false">
             <ListPreference app:key="outline_title_template" app:defaultValue="none" app:iconSpaceReserved="false"
                 app:title="Standardtext bei Gliederungserstellung" app:entries="@array/outline_template_labels"
@@ -241,7 +251,55 @@
         </PreferenceCategory>
     </PreferenceScreen>
 
-    <PreferenceScreen app:key="s_pen" app:title="Stift" app:summary="Stift als Stift, Finger, Markiermodus, Standardstiftwerkzeug">
+    <!-- V49 (Punkt 1b): eigene Kategorie „Zusammenführen“ -->
+    <PreferenceScreen app:key="s_merge" app:title="Zusammenführen">
+        <PreferenceCategory app:title="Zusammenführen" app:iconSpaceReserved="false">
+            <ListPreference app:key="merge_name" app:defaultValue="ask" app:iconSpaceReserved="false"
+                app:title="Dateiname" app:entries="@array/merge_name_labels" app:entryValues="@array/merge_name_values"
+                app:useSimpleSummaryProvider="true" />
+            <Preference app:key="merge_name_info" app:iconSpaceReserved="false" app:selectable="false"
+                app:summary="„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen." />
+            <!-- Kopie aus „Gliederung“ (dieselbe Einstellung) -->
+            <ListPreference app:key="merge_outline" app:defaultValue="keep" app:iconSpaceReserved="false"
+                app:title="Gliederung der zusammengeführten PDF" app:entries="@array/merge_outline_labels" app:entryValues="@array/merge_outline_values"
+                app:useSimpleSummaryProvider="true" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <!-- V49 (Punkt 13): alle Speicherorte an einer Stelle; die bisherigen stehen weiterhin auch an ihrem alten Ort (dieselben Einstellungen) -->
+    <PreferenceScreen app:key="s_storage" app:title="Speicherorte festlegen">
+        <PreferenceCategory app:title="Neue Dateien" app:iconSpaceReserved="false">
+            <ListPreference app:key="save_target" app:defaultValue="ask" app:iconSpaceReserved="false"
+                app:title="Speicherort"
+                app:entries="@array/export_target_labels" app:entryValues="@array/export_target_values" app:useSimpleSummaryProvider="true" />
+            <Preference app:key="save_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort wählen" />
+        </PreferenceCategory>
+        <PreferenceCategory app:title="Markierungen exportieren" app:iconSpaceReserved="false">
+            <ListPreference app:key="export_target" app:defaultValue="ask" app:iconSpaceReserved="false"
+                app:title="Speicherort für „Markierungen exportieren“" app:entries="@array/export_target_labels" app:entryValues="@array/export_target_values" app:useSimpleSummaryProvider="true" />
+            <Preference app:key="export_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort wählen" />
+        </PreferenceCategory>
+        <PreferenceCategory app:title="Lesemodus-Daten" app:iconSpaceReserved="false">
+            <Preference app:key="reflow_folder_pick" app:iconSpaceReserved="false" app:title="Speicherort der Lesemodus-Daten" />
+            <Preference app:key="reflow_folder_reset" app:iconSpaceReserved="false" app:title="Speicherort der Lesemodus-Daten zurücksetzen" />
+        </PreferenceCategory>
+        <PreferenceCategory app:key="cat_store_tools" app:title="Dateien aus Werkzeugen (Konvertieren)" app:iconSpaceReserved="false">
+            <ListPreference app:key="store_TO_WORD" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu Word" />
+            <ListPreference app:key="store_TO_PPT" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu PowerPoint" />
+            <ListPreference app:key="store_TO_EXCEL" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu Excel" />
+            <ListPreference app:key="store_TO_JPG" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu JPG" />
+            <ListPreference app:key="store_TO_PNG" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu PNG" />
+            <ListPreference app:key="store_TO_PDFA" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu PDF/A" />
+            <ListPreference app:key="store_TO_HTML" app:iconSpaceReserved="false" app:persistent="false" app:title="PDF zu HTML" />
+            <ListPreference app:key="store_SNAPSHOT" app:iconSpaceReserved="false" app:persistent="false" app:title="Ausschnitt als JPEG" />
+            <ListPreference app:key="store_SNAPSHOT_PNG" app:iconSpaceReserved="false" app:persistent="false" app:title="Ausschnitt als PNG" />
+            <ListPreference app:key="store_SNAPSHOT_PDF" app:iconSpaceReserved="false" app:persistent="false" app:title="Ausschnitt als PDF" />
+            <ListPreference app:key="store_SCREEN_REC" app:iconSpaceReserved="false" app:persistent="false" app:title="Bildschirmaufnahme" />
+            <Preference app:key="store_info" app:iconSpaceReserved="false" app:selectable="false"
+                app:summary="„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)." />
+        </PreferenceCategory>
+    </PreferenceScreen>
+
+    <PreferenceScreen app:key="s_pen" app:title="Stift">
         <PreferenceCategory app:title="Stift" app:iconSpaceReserved="false">
             <SwitchPreferenceCompat app:key="pen_auto" app:defaultValue="true" app:iconSpaceReserved="false"
                 app:title="Stift als Stift"
@@ -292,7 +350,7 @@
         </PreferenceCategory>
     </PreferenceScreen>
     <!-- V25 (PDF 1): neuer Reiter zwischen „Stift“ und „Übersetzen“ -->
-    <PreferenceScreen app:key="s_share" app:title="Einstellungen zum Teilen" app:summary="Ziel-App (ChatGPT, Claude, Gemini) und Texte für „Zu KI mit Übersetzungsbefehl“, „Mit KI teilen“ und „Nur KI-Vorlagetext kopieren“, Vorlagen, Apps für markierten Text">
+    <PreferenceScreen app:key="s_share" app:title="Einstellungen zum Teilen">
         <!-- V43 (C): Ziel-App je Knopf -->
         <PreferenceCategory app:key="cat_ai_app" app:title="KI-App" app:iconSpaceReserved="false">
             <ListPreference app:key="ai_app_translate" app:defaultValue="chatgpt" app:iconSpaceReserved="false"
@@ -326,7 +384,8 @@
                 app:summary="Der Knopf kopiert nur diesen Text in die Zwischenablage – es öffnet sich keine App und es wird keine Datei geteilt. Die Vorlagen hier gelten nur für diesen Knopf." />
         </PreferenceCategory>
     </PreferenceScreen>
-    <PreferenceScreen app:key="s_translate" app:title="Übersetzen" app:summary="Zielsprache, Anbieter (DeepL, Mistral, Google Übersetzer)">
+    <!-- V49 (Punkt 9): „Vorlesen“ hatte nur eine Einstellung – jetzt „Übersetzen & Vorlesen“ -->
+    <PreferenceScreen app:key="s_translate" app:title="Übersetzen &amp; Vorlesen">
         <PreferenceCategory app:title="Übersetzen" app:iconSpaceReserved="false">
             <ListPreference app:key="translate_target" app:defaultValue="de" app:iconSpaceReserved="false"
                 app:title="Zielsprache" app:entries="@array/translate_labels" app:entryValues="@array/translate_values" app:useSimpleSummaryProvider="true" />
@@ -343,9 +402,13 @@
             <Preference app:key="translate_info" app:iconSpaceReserved="false" app:selectable="false"
                 app:summary="Übersetzen braucht eine Internetverbindung. Übertragen wird nur der ausgewählte Text, nie die PDF." />
         </PreferenceCategory>
+        <PreferenceCategory app:key="cat_tts" app:title="Vorlesen" app:iconSpaceReserved="false">
+            <ListPreference app:key="tts_lang" app:defaultValue="de" app:iconSpaceReserved="false"
+                app:title="Sprache der Sprachausgabe" app:entries="@array/tts_lang_labels" app:entryValues="@array/tts_lang_values" app:useSimpleSummaryProvider="true" />
+        </PreferenceCategory>
     </PreferenceScreen>
     <!-- V46: KI-Assistent (Mistral) -->
-    <PreferenceScreen app:key="s_ki" app:title="KI-Assistent" app:summary="Fragen an das Dokument, Zusammenfassen als Notiz, Gliederung automatisch – Anbieter (Mistral, Gemini), Schlüssel, Modell, Sprache">
+    <PreferenceScreen app:key="s_ki" app:title="KI-Assistent">
         <PreferenceCategory app:title="KI-Assistent" app:iconSpaceReserved="false">
             <ListPreference app:key="ki_provider" app:defaultValue="auto" app:iconSpaceReserved="false"
                 app:title="Anbieter" app:entries="@array/ki_provider_labels" app:entryValues="@array/ki_provider_values" app:useSimpleSummaryProvider="true" />
@@ -386,14 +449,8 @@
                 app:summary="Gesendet wird nur Text aus der PDF (beim Fragen der gewählte Bereich bzw. bei großen Dokumenten die passenden Stellen), nie die Datei. Im kostenlosen Mistral-Tarif darf Mistral Anfragen standardmäßig zur Verbesserung seiner Modelle nutzen; abschaltbar in der Mistral-Konsole unter „Privacy“. Im kostenlosen Gemini-Tarif darf Google Eingaben zur Verbesserung seiner Produkte nutzen; auch Menschen können sie lesen. Beide kostenlosen Tarife haben Kontingente (Mistral: Fehler 402, wenn das Monatskontingent aufgebraucht ist). Claude- oder ChatGPT-Abos lassen sich hier nicht nutzen (deren Schnittstellen werden getrennt abgerechnet); dafür gibt es „An ChatGPT/Claude übergeben“." />
         </PreferenceCategory>
     </PreferenceScreen>
-    <PreferenceScreen app:key="s_tts" app:title="Vorlesen" app:summary="Sprache der Sprachausgabe">
-        <PreferenceCategory app:title="Vorlesen" app:iconSpaceReserved="false">
-            <ListPreference app:key="tts_lang" app:defaultValue="de" app:iconSpaceReserved="false"
-                app:title="Sprache der Sprachausgabe" app:entries="@array/tts_lang_labels" app:entryValues="@array/tts_lang_values" app:useSimpleSummaryProvider="true" />
-        </PreferenceCategory>
-    </PreferenceScreen>
     <!-- V23 (PDF 8): Debug-Protokoll als Unterpunkt der App-Einstellungen; V25: abschaltbar, Standard nur 24 h nach der Erstinstallation -->
-    <PreferenceScreen app:key="s_debug" app:title="Debug-Protokoll" app:summary="Protokollierung ein/aus, Protokolle ansehen (Fehlersuche)">
+    <PreferenceScreen app:key="s_debug" app:title="Debug-Protokoll">
         <PreferenceCategory app:title="Debug-Protokoll" app:iconSpaceReserved="false">
             <ListPreference app:key="debug_log_mode" app:defaultValue="auto" app:iconSpaceReserved="false"
                 app:title="Protokollierung" app:entries="@array/debug_log_labels" app:entryValues="@array/debug_log_values" app:useSimpleSummaryProvider="true" />

@@ -250,7 +250,7 @@ class V20Test {
         // V45 (Punkt 12): „Werkzeugleisten anpassen …“ steht unter „Individuelle Anpassung“
         assertNull(g.findPreference<Preference>("toolbars_edit"))
         assertEquals("Tastaturkürzel", g.findPreference<Preference>("shortcuts")!!.title)
-        assertEquals("Standardspeicherort", g.findPreference<Preference>("save_target")!!.title)
+        assertEquals("Speicherort", g.findPreference<Preference>("save_target")!!.title)   // V49 (Punkt 7)
         assertNotNull(g.findPreference<Preference>("save_folder_pick"))
         shot(sa.window.decorView, "v20_04_einstellungen_allgemein.png")
         (g.findPreference<androidx.preference.SwitchPreferenceCompat>("toolbar_visible")!!).performClick(); idle(50)

@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "تیر سے کالعدم کریں۔",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: مطلوبہ جگہ پر گھسیٹیں، طے کرنے کے لیے باہر ٹیپ کریں۔ دوبارہ ترمیم کے لیے دو بار ٹیپ کریں۔",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "ٹول بار میں واپس",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "گروپ سے الگ کریں",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "سائز تبدیل کریں",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "پھیرے گئے حصے میں کوئی متن نہیں۔",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} انسٹال نہیں ہے – متن کلپ بورڈ میں ہے۔",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "بنیادی شکل: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "پھیرے گئے متن میں کوئی ہائی لائٹ نہیں۔",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "متعدد منتخب کریں …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "فہرست صاف کریں",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "تمام فائلیں حذف کریں …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "منتخب کرنے کے لیے اندراجات پر ٹیپ کریں",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "فہرست صاف کریں؟",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "تمام اندراجات “پروسیس شدہ” سے ہٹ جائیں گے۔ فائلیں خود محفوظ رہیں گی۔",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "1 فائل حذف کریں؟",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "{1} فائلیں حذف کریں؟",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nاسے واپس نہیں کیا جا سکتا۔",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{2} میں سے {1} حذف ہو گئیں",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "فہرست سے ہٹائیں",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "ویڈیو کے لیے کوئی کیمرہ ایپ نہیں ملی۔",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "ویڈیو",
+"de": "Video"
+},
+"2355": {
+"t": "نکالیں",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "نکالیں اور حذف کریں",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "صفحہ جائزہ کا “⋮” مینو",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "صفحات میں ترمیم کے دوران “⋮” مینو",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "تمام {1} کمانڈز",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{2} میں سے {1} کمانڈز",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "ترتیب بدلنے کے لیے گھسیٹیں",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "ضم شدہ PDF کا نام",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "ٹول بارز: تشریح کریں، فنکشن مارکرز، ڈرا کریں، بھریں اور دستخط کریں، فارم تیار کریں، داخل کریں، پیمائش، قلم، ریڈیکٹ، تبدیل کریں، پسندیدہ، سب۔",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "فنکشن مارکرز: اسٹائلس کو متن پر پھیریں – چھوڑتے ہی اس کا ترجمہ، شیئر، خلاصہ، بلند آواز سے پڑھنا، کاپی، تلاش وغیرہ ہو جاتا ہے … متن پر کوئی ہائی لائٹ نہیں رہتی۔",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "کسی ٹول پر تین بار تیزی سے ٹیپ کرنے سے وہ ٹول بار سے الگ ہو جاتا ہے: وہ دستاویز پر آزادانہ تیرتا ہے۔ دو بار ٹیپ کریں: منتقل کریں، سائز بدلیں یا ✕ سے ٹول بار میں واپس بھیجیں۔",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "آواز سے متن داخل کریں (ٹول بار تشریح کریں): ٹائپ کرنے کے بجائے بولیں – آف لائن جرمن، فرانسیسی یا انگریزی میں؛ ریکارڈنگ بھی شامل کر دی جاتی ہے۔",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "“نکالیں اور حذف کریں” (صفحہ جائزہ › ترمیم › ⋮) صفحات کو نئی PDF کے طور پر محفوظ کرتا ہے اور انہیں آؤٹ لائن اندراجات اور بُک مارکس سمیت اس PDF سے ہٹا دیتا ہے۔",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "JPEG ٹکڑا، PNG ٹکڑا یا PDF ٹکڑا (ریڈنگ موڈ میں بھی) اور ویڈیو کے طور پر اسکرین ریکارڈنگ؛ کہاں محفوظ ہو، یہ ترتیبات › محفوظ کرنے کے مقامات طے کریں میں طے ہوتا ہے۔",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "صرف اس دستاویز کے صفحات نکالے اور حذف کیے جا سکتے ہیں۔",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "پہلے “مکمل” پر ٹیپ کریں، پھر نکالیں اور حذف کریں۔",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 صفحہ نکال کر حذف کر دیا گیا",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1} صفحات نکال کر حذف کر دیے گئے",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – نئی PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: مقام پر ٹیپ کریں اور بولیں",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "ویڈیو ریکارڈ کریں: مقام پر ٹیپ کریں",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "آڈیو: مقام پر ٹیپ کریں اور فائل منتخب کریں",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "ویڈیو: مقام پر ٹیپ کریں اور فائل منتخب کریں",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: فریم کھینچیں",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "اسکرین ریکارڈنگ ممکن نہیں: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "اسکرین ریکارڈنگ",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "اسکرین ریکارڈنگ جاری ہے",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "“باہر نکلیں” پر ٹیپ کرنے سے ویڈیو محفوظ ہو جاتی ہے۔",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "اجازت نہیں",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "اسکرین ریکارڈنگ خالی ہے (بہت مختصر؟)۔",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "مائیکروفون بھی ریکارڈ کریں",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "سسٹم ابھی پوچھے گا کہ پوری اسکرین ریکارڈ کی جائے یا صرف ایک ایپ۔ روکنے کے لیے: اوپر سرخ نقطے پر ٹیپ کریں، ٹول پر دوبارہ ٹیپ کریں یا اطلاع میں “باہر نکلیں” استعمال کریں۔",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "اسکرین ریکارڈنگ محفوظ ہو گئی: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "اسکرین ریکارڈنگ روکیں",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "ورژن {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "عطا کی گئی",
+"de": "Erteilt"
+},
+"2391": {
+"t": "عطا نہیں کی گئی",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} محفوظ ہو گئی: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "نئی فائلوں کی طرح (عمومی)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "اصل PDF کے ساتھ",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "گیلری (فلمیں/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "گیلری (تصاویر/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "مقررہ فولڈر: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "مقررہ فولڈر (ابھی منتخب نہیں)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "فلمیں/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "تصاویر/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "تصویر لیں: کاغذی صفحات کی تصویر کھینچیں اور انہیں موجودہ صفحے کے بعد داخل کریں۔",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "تصویر لیں: کاغذی صفحات اسکین کریں اور انہیں موجودہ صفحے کے بعد داخل کریں۔",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "PNG ٹکڑا: اسکرین کے ایک حصے کو بغیر معیار کھوئے تصویر کے طور پر محفوظ کریں۔",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "PDF ٹکڑا: اسکرین کے ایک حصے کو ایک صفحے کی PDF کے طور پر محفوظ کریں۔",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "نیچے موڈ منتخب کریں: مستطیل (فریم کھینچیں)، آزاد (خاکہ بنائیں؛ باہر کا حصہ سفید ہو جاتا ہے) یا تصاویر (نظر آنے والے صفحات کی ایمبیڈ تصاویر پر خاکہ بنتا ہے – ٹیپ کرنے سے تصویر اصل ریزولوشن میں محفوظ ہوتی ہے)۔ ریڈنگ موڈ میں بھی کام کرتا ہے (مستطیل یا آزاد)۔ اس کے بعد آنے والا پیغام “شیئر کریں” پیش کرتا ہے۔",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "محفوظ کرنے کا مقام – ترتیبات › محفوظ کرنے کے مقامات طے کریں",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "اسکرین ریکارڈنگ: اسکرین کو ویڈیو کے طور پر ریکارڈ کریں – سسٹم کی اسکرین ریکارڈنگ کی طرح۔",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "ٹیپ کریں، منتخب کریں کہ مائیکروفون کی آواز بھی ریکارڈ ہو یا نہیں، اور سسٹم کا سوال تسلیم کریں (پوری اسکرین یا صرف ایک ایپ)۔ ریڈر میں اوپر وقت کے ساتھ سرخ نقطہ جاری ریکارڈنگ دکھاتا ہے؛ اس پر ٹیپ کرنے یا ٹول پر دوبارہ ٹیپ کرنے سے ریکارڈنگ رک جاتی ہے۔ ایپ سے باہر اطلاع ریکارڈنگ روکتی ہے۔",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "مائیکروفون – شروع میں منتخب کیا جا سکتا ہے",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "سسٹم دوسری ایپس کی آواز ریکارڈ نہیں کرتا، صرف مائیکروفون کی۔",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "“متن داخل کریں” کی طرح، لیکن متن آواز کے ذریعے آتا ہے۔",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "“متن براہِ راست داخل کریں” کی طرح، لیکن متن آواز کے ذریعے آتا ہے۔",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "مقام پر ٹیپ کریں (یا فریم کھینچیں) اور بولیں؛ ■ ریکارڈنگ روکتا ہے۔ آواز کی شناخت ڈیوائس پر آف لائن چلتی ہے (جرمن، فرانسیسی، انگریزی؛ زبان ریکارڈنگ بار میں نیچے منتخب کی جا سکتی ہے)۔ پہچانا گیا متن “متن داخل کریں” کی طرح جانچ کے لیے دکھایا جاتا ہے۔ ریکارڈنگ خود متن کے ساتھ آڈیو منسلکہ کے طور پر PDF میں ایمبیڈ ہوتی ہے۔",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "آواز سے داخل کرنے کی زبان – ریکارڈنگ بار میں",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "پہلی بار مائیکروفون کی اجازت دیں۔ لمبی ریکارڈنگ کی شناخت میں چند سیکنڈ لگتے ہیں۔",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "ویڈیو ریکارڈ کریں: کیمرے سے ویڈیو ریکارڈ کریں اور اسے صفحے پر منسلکہ کے طور پر ایمبیڈ کریں۔",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "مقام پر ٹیپ کریں؛ کیمرہ ایپ ویڈیو ریکارڈ کرتی ہے۔ اس کے بعد اس مقام پر فلم کی علامت نظر آتی ہے – اس پر ٹیپ کریں: کھولیں، ایکسپورٹ کریں، اسٹائل، حذف کریں۔ ویڈیو “منسلکات” ٹیب میں بھی نظر آتی ہے۔",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "ویڈیوز PDF کو بڑا کر دیتی ہیں – مختصر ریکارڈنگ بہتر ہیں۔",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "آڈیو: ڈیوائس سے ایک آڈیو فائل صفحے پر ایمبیڈ کریں۔",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "ویڈیو: ڈیوائس سے ایک ویڈیو فائل صفحے پر ایمبیڈ کریں۔",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "مقام پر ٹیپ کریں اور فائل منتخب کریں۔ علامت پر ٹیپ کرنے سے: چلائیں یا کھولیں، ایکسپورٹ کریں، اسٹائل، حذف کریں۔ فائل “منسلکات” ٹیب میں بھی نظر آتی ہے۔",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "ترجمہ مارکر: پھیرے گئے متن کا فوراً ترجمہ کریں۔",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "شیئر مارکر: پھیرے گئے متن کو کسی ایپ کے ساتھ شیئر کریں۔",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "خلاصہ مارکر: پھیرے گئے متن کا AI اسسٹنٹ سے خلاصہ کریں۔",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "AI سے پوچھیں مارکر: پھیرے گئے متن کے بارے میں AI اسسٹنٹ سے سوال پوچھیں۔",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "مارکر جو پھیرا گیا متن براہِ راست AI ایپ {1} کو بھیجتا ہے۔",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "بلند آواز سے پڑھنے کا مارکر: پھیرے گئے متن سے آگے بلند آواز سے پڑھیں۔",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "کاپی مارکر: پھیرے گئے متن کو کلپ بورڈ میں کاپی کریں۔",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "ویب تلاش مارکر: پھیرے گئے متن کو انٹرنیٹ پر تلاش کریں۔",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "الفاظ مارکر: پھیرے گئے حصے کی ہائی لائٹس کو الفاظ (بنیادی شکل) میں تبدیل کریں؛ ہائی لائٹ نہ ہو تو بنیادی شکل دکھائیں۔",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "فلیٹن مارکر: پھیرے گئے حصے کی ہائی لائٹس کو مستقل طور پر صفحے میں ایمبیڈ کریں۔",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "اسٹائلس کو متن پر پھیریں – جیسے متن منتخب کرتے ہیں۔ چھوڑتے ہی فنکشن چلتا ہے؛ متن پر کوئی ہائی لائٹ نہیں رہتی۔ کسی لفظ پر ٹیپ کرنے سے وہ لفظ متاثر ہوتا ہے۔ ریڈنگ موڈ اور پیج ویو میں؛ انگلی سے تب، جب “انگلی سے ڈرا کریں” آن ہو۔",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "فنکشن مارکرز کو دوسرے ٹولز کی طرح پسندیدہ میں رکھا جا سکتا ہے یا تین بار ٹیپ کر کے اسکرین پر آزادانہ رکھا جا سکتا ہے۔",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "آواز سے متن داخل کریں",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "آواز سے متن براہِ راست داخل کریں",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "ویڈیو ریکارڈ کریں",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "تصویر لیں",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "PNG ٹکڑا",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "PDF ٹکڑا",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "فنکشن مارکر: ترجمہ کریں",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "فنکشن مارکر: شیئر کریں",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "فنکشن مارکر: خلاصہ کریں (AI)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "فنکشن مارکر: AI سے پوچھیں",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "فنکشن مارکر: ChatGPT سے پوچھیں",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "فنکشن مارکر: Claude سے پوچھیں",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "فنکشن مارکر: Gemini سے پوچھیں",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "فنکشن مارکر: بلند آواز سے پڑھیں",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "فنکشن مارکر: متن کلپ بورڈ میں کاپی کریں",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "فنکشن مارکر: ویب تلاش",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "فنکشن مارکر: نوٹ کو بنیادی شکل میں تبدیل کریں",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "فنکشن مارکر: فلیٹن کریں",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "خودکار",
+"de": "Auto"
+},
+"2454": {
+"t": "مائیکروفون کی اجازت کے بغیر آواز سے داخلہ ممکن نہیں۔",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "اس ڈیوائس پر آواز کی شناخت دستیاب نہیں – براہِ کرم ٹائپ کریں۔",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "آواز سے داخل کرنے کی زبان",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "مکمل – متن پہچانیں",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "بولیں …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "آواز سے داخلہ",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "پہچانا جا رہا ہے …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "کوئی ریکارڈنگ نہیں – کچھ بولا نہیں؟",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "کچھ نہیں پہچانا گیا – متن ٹائپ کیا جا سکتا ہے۔",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "ترتیبات میں وضاحتیں دکھائیں",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "ترتیبات کے نیچے مختصر وضاحتی متن دکھائیں۔",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "محفوظ کرنے کا مقام",
+"de": "Speicherort"
+},
+"2466": {
+"t": "محفوظ کرنے کا مقام منتخب کریں",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "ریڈنگ موڈ کے ڈیٹا کا مقام",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "ریڈنگ موڈ کے ڈیٹا کا مقام ری سیٹ کریں",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "صفحہ جائزہ کے مینو",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "صفحہ جائزہ کا “⋮” مینو حسب ضرورت بنائیں …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "صفحہ لیبلز تبدیل کریں، صفحات نکالیں، PDF تقسیم کریں، باب سے صفحات حذف کریں: دکھائیں، چھپائیں، ترتیب بدلیں۔",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "صفحات میں ترمیم کے دوران “⋮” مینو حسب ضرورت بنائیں …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "ڈپلیکیٹ کریں، گھمائیں، منتقل کریں، کراپ کریں، نکالیں، نکالیں اور حذف کریں، لیبلز، انتخاب: دکھائیں، چھپائیں، ترتیب بدلیں۔",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "آن ہونے پر ٹیب بار ویور میں نظر آتی ہے۔ ورنہ ٹیبز اوپر دائیں جانب نمبر والے خانے سے کھلتے ہیں۔ جگہ کم ہو تو لمبے فائل نام مختصر کر دیے جاتے ہیں (کم از کم 6 حروف)، فائل ایکسٹینشن کبھی نہیں دکھائی جاتی۔",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "“فائل کا نام پوچھیں”: ضم کرنے سے پہلے نام میں ترمیم کے لیے ظاہر ہوتا ہے۔ اگر محفوظ کرنے کا مقام ہر بار ویسے ہی پوچھتا ہے تو فائل چننے والی اسکرین نام دکھاتی ہے۔",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "محفوظ کرنے کے مقامات طے کریں",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "نئی فائلیں",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "ہائی لائٹس ایکسپورٹ کریں",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "ریڈنگ موڈ کا ڈیٹا",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "ٹولز کی فائلیں (تبدیل کریں)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "“نئی فائلوں کی طرح” “نئی فائلیں” کے مقام کی پیروی کرتا ہے۔ “گیلری” تصاویر کو تصاویر میں اور ویڈیوز کو فلمیں میں محفوظ کرتی ہے (ایپ کا فولڈر)۔",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "ترجمہ اور بلند آواز سے پڑھنا",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "فائل کا نام پوچھیں",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "فوراً ضم کریں",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "محفوظ کرنے کا مقام – ترتیبات › محفوظ کرنے کے مقامات طے کریں (ڈیفالٹ: فلمیں/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "فنکشن مارکرز",
+"de": "Funktionsmarker"
 }
 }

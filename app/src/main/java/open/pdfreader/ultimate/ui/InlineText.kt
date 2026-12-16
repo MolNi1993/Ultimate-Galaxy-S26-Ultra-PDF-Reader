@@ -185,19 +185,27 @@ internal class InlineText(private val a: ReaderActivity) {
         placeButton()
     }
 
-    /** Knopf ↖ rechts neben dem Text (wie Xodo); passt er nicht, links daneben. */
+    /**
+     * Knopf ↖ (zur Eingabekarte). V49 (Punkt 5): nicht mehr direkt neben der Schreibstelle, sondern links unterhalb des
+     * Eingabefelds mit 1 cm Abstand; ist links kein Platz, 1 cm über dem Eingabefeld.
+     */
     private fun placeButton() {
         val e = et ?: return
         val b = btn ?: return
-        val l = e.layout
-        val textRight = if (l == null || e.text.isEmpty()) 0f else (0 until l.lineCount).maxOf { l.getLineRight(it) }
         val size = dp(40f)
-        var x = min(e.x + e.totalPaddingLeft + textRight + dp(8f), e.x + max(e.width, dp(24f)) + dp(4f))
-        if (x + size > area.width - dp(4f)) x = e.x - size - dp(6f)
-        if (x < dp(4f)) x = (area.width - size - dp(4f)).toFloat()
-        val lineH = if (e.lineHeight > 0) e.lineHeight else dp(20f)
+        val cm = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_MM, 10f, a.resources.displayMetrics)
+        val h = max(e.height, e.minHeight).toFloat()
+        var x = e.x - cm - size
+        var y = e.y + h + cm
+        if (x < dp(4f)) {
+            // links kein Platz: über dem Eingabefeld (linksbündig)
+            x = e.x.coerceIn(dp(4f).toFloat(), max(dp(4f).toFloat(), area.width - size - dp(4f).toFloat()))
+            y = e.y - cm - size
+            if (y < dp(4f)) y = e.y + h + cm
+        }
+        if (area.height > 0 && y + size > area.height - dp(4f)) y = max(dp(4f).toFloat(), min(e.y - cm - size, area.height - size - dp(4f).toFloat()))
         b.x = x
-        b.y = max(0f, e.y + e.totalPaddingTop + lineH / 2f - size / 2f)
+        b.y = y
     }
 
     /** Eingabefeld über der Tastatur halten. */

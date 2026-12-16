@@ -51,11 +51,17 @@ class SnapshotUi(private val a: ReaderActivity) {
     var images: List<PdfImages.Placed> = emptyList()
         private set
 
-    fun active() = a.activeTool == open.pdfreader.ultimate.ui.Tool.SNAPSHOT
+    fun active() = a.activeTool?.isSnapshot == true
+
+    /** V49 (Punkt 15): Format des aktiven Werkzeugs (JPEG, PNG oder PDF). */
+    private val tool: Tool get() = a.activeTool?.takeIf { it.isSnapshot } ?: Tool.SNAPSHOT
+    /** Zuletzt gespeicherter Dateiname (für Tests). */
+    var lastName: String? = null
+        private set
 
     /** Werkzeug gewählt/abgewählt oder Seite gewechselt: im Modus „Bilder“ die Bilder umranden. */
     fun refreshImages() {
-        if (!active() || mode != IMAGES) { if (images.isNotEmpty() || a.pages.overlayRects.isNotEmpty()) { images = emptyList(); a.pages.overlayRects = emptyList() }; return }
+        if (!active() || mode != IMAGES || !a.pageMode) { if (images.isNotEmpty() || a.pages.overlayRects.isNotEmpty()) { images = emptyList(); a.pages.overlayRects = emptyList() }; return }
         val s = a.session ?: return
         val cur = a.currentPage()
         val range = (cur - 1).coerceAtLeast(0)..(cur + 1).coerceAtMost(s.pageBoxes.size - 1)
@@ -69,17 +75,28 @@ class SnapshotUi(private val a: ReaderActivity) {
     }
 
     /** Rechteck bzw. freier Umriss (Bildschirmkoordinaten der Seitenansicht). */
-    fun capture(rect: RectF, lasso: FloatArray?) {
-        val r = RectF(rect); r.intersect(0f, 0f, a.pages.width.toFloat(), a.pages.height.toFloat())
+    fun capture(rect: RectF, lasso: FloatArray?) = captureFrom(a.pages, rect, lasso)
+
+    /** V49 (Punkt 4): Ausschnitt im Lesemodus (Koordinaten der Leseansicht). Leeres Rechteck = nur angetippt. */
+    fun captureRead(rect: RectF, lasso: FloatArray?) {
+        if (rect.width() < 2f || rect.height() < 2f) { a.readerNotice(a.reader, if (mode == FREE) tr("Umriss um den Bereich zeichnen") else tr("Rahmen um den Bereich aufziehen"), 2200); return }
+        captureFrom(a.reader, rect, lasso)
+    }
+
+    /** Modus für den Lesemodus: „Bilder“ gilt dort als Rechteck. */
+    fun readMode(): Int = if (!active()) -1 else if (mode == FREE) FREE else RECT
+
+    private fun captureFrom(v: android.view.View, rect: RectF, lasso: FloatArray?) {
+        val r = RectF(rect); r.intersect(0f, 0f, v.width.toFloat(), v.height.toFloat())
         if (r.width() < 2f || r.height() < 2f) return
         val keep = a.pages.overlayRects
-        a.pages.overlayRects = emptyList()
+        if (v === a.pages) a.pages.overlayRects = emptyList()
         val bmp = Bitmap.createBitmap(r.width().toInt(), r.height().toInt(), Bitmap.Config.ARGB_8888)
         val c = Canvas(bmp)
         c.drawColor(Color.WHITE)
         c.translate(-r.left, -r.top)
-        a.pages.draw(c)
-        a.pages.overlayRects = keep
+        v.draw(c)
+        if (v === a.pages) a.pages.overlayRects = keep
         if (lasso != null) {
             val path = Path(); path.moveTo(lasso[0] - r.left, lasso[1] - r.top)
             for (k in 2 until lasso.size - 1 step 2) path.lineTo(lasso[k] - r.left, lasso[k + 1] - r.top)
@@ -106,44 +123,53 @@ class SnapshotUi(private val a: ReaderActivity) {
 
     private fun save(bmp: Bitmap, kind: String) {
         val s = a.session
+        val t = tool
+        val ext = when (t) { Tool.SNAPSHOT_PNG -> "png"; Tool.SNAPSHOT_PDF -> "pdf"; else -> "jpg" }
+        val mime = when (t) { Tool.SNAPSHOT_PNG -> "image/png"; Tool.SNAPSHOT_PDF -> "application/pdf"; else -> "image/jpeg" }
         val base = (s?.source?.name ?: "PDF").substringBeforeLast('.').take(40).replace(Regex("[\\\\/:*?\"<>|]"), "_")
-        val name = "${kind}_${base}_S${a.currentPage() + 1}_${SimpleDateFormat("yyyyMMdd_HHmmss", Locale.GERMANY).format(Date())}.jpg"
+        val name = "${kind}_${base}_S${a.currentPage() + 1}_${SimpleDateFormat("yyyyMMdd_HHmmss", Locale.GERMANY).format(Date())}.$ext"
         lastBitmap = bmp
-        a.lifecycleScope.launch {
-            val uri = withContext(Dispatchers.IO) { write(bmp, name) }
-            lastUri = uri
-            if (uri == null) { a.readerNotice(a.pages, tr("Speichern nicht möglich."), 3000); return@launch }
-            DebugLog.i("$kind als JPEG: $name (${bmp.width}×${bmp.height})")
-            a.readerNotice(a.pages, tr("{1} gespeichert: Bilder/PDF Reader ({2}×{3})", kind, bmp.width, bmp.height), 5000) {
-                setAction(tr("Teilen")) {
-                    a.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("image/jpeg").putExtra(Intent.EXTRA_STREAM, uri)
-                        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION), tr("Bild teilen")))
+        lastName = name
+        val anchor: android.view.View = if (a.pageMode) a.pages else a.reader
+        StorePlaces.create(a, t, name, mime) { uri ->
+            a.lifecycleScope.launch {
+                val ok = withContext(Dispatchers.IO) {
+                    try {
+                        a.contentResolver.openOutputStream(uri, "w")?.use { out -> write(bmp, t, out) } ?: throw IllegalStateException(tr("kein Ausgabestrom"))
+                        true
+                    } catch (e: Exception) { DebugLog.e("Ausschnitt speichern", e); false }
+                }
+                lastUri = if (ok) uri else null
+                if (!ok) { a.readerNotice(anchor, tr("Speichern nicht möglich."), 3000); return@launch }
+                if (t == Tool.SNAPSHOT_PDF) try {
+                    open.pdfreader.ultimate.io.FileStore.addProcessed(a, withContext(Dispatchers.IO) { open.pdfreader.ultimate.io.DocSource.from(a, uri) }, tr("Ausschnitt"))
+                } catch (_: Exception) {}
+                DebugLog.i("$kind als ${ext.uppercase()}: $name (${bmp.width}×${bmp.height})")
+                val where = StorePlaces.where(a, t).ifEmpty { name }
+                a.readerNotice(anchor, tr("{1} gespeichert: {2} ({3}×{4})", kind, where, bmp.width, bmp.height), 5000) {
+                    setAction(tr("Teilen")) {
+                        val share = if (uri.scheme == "file") androidx.core.content.FileProvider.getUriForFile(a, "${a.packageName}.files", File(uri.path!!)) else uri
+                        a.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType(mime).putExtra(Intent.EXTRA_STREAM, share)
+                            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION), tr("Teilen")))
+                    }
                 }
             }
         }
     }
 
-    /** In Bilder/PDF Reader speichern; geht das nicht, in den App-Bilderordner. */
-    private fun write(bmp: Bitmap, name: String): Uri? {
-        try {
-            val v = ContentValues().apply {
-                put(MediaStore.Images.Media.DISPLAY_NAME, name)
-                put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg")
-                put(MediaStore.Images.Media.RELATIVE_PATH, Environment.DIRECTORY_PICTURES + "/PDF Reader")
-                put(MediaStore.Images.Media.IS_PENDING, 1)
+    /** Bild als JPEG, PNG oder einseitige PDF (Seite in der Größe des Ausschnitts, 72 dpi ≙ Bildschirmpixel × 0,75). */
+    private fun write(bmp: Bitmap, t: Tool, out: java.io.OutputStream) {
+        when (t) {
+            Tool.SNAPSHOT_PNG -> bmp.compress(Bitmap.CompressFormat.PNG, 100, out)
+            Tool.SNAPSHOT_PDF -> com.tom_roush.pdfbox.pdmodel.PDDocument().use { doc ->
+                val w = bmp.width * 0.75f; val h = bmp.height * 0.75f
+                val page = com.tom_roush.pdfbox.pdmodel.PDPage(com.tom_roush.pdfbox.pdmodel.common.PDRectangle(w, h))
+                doc.addPage(page)
+                val img = com.tom_roush.pdfbox.pdmodel.graphics.image.LosslessFactory.createFromImage(doc, bmp)
+                com.tom_roush.pdfbox.pdmodel.PDPageContentStream(doc, page).use { cs -> cs.drawImage(img, 0f, 0f, w, h) }
+                doc.save(out)
             }
-            val uri = a.contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, v)
-            if (uri != null) {
-                a.contentResolver.openOutputStream(uri)?.use { bmp.compress(Bitmap.CompressFormat.JPEG, 92, it) } ?: throw IllegalStateException(tr("kein Ausgabestrom"))
-                a.contentResolver.update(uri, ContentValues().apply { put(MediaStore.Images.Media.IS_PENDING, 0) }, null, null)
-                return uri
-            }
-        } catch (e: Exception) { DebugLog.w("Bilder/PDF Reader: $e") }
-        return try {
-            val dir = File(a.getExternalFilesDir(Environment.DIRECTORY_PICTURES) ?: a.filesDir, "PDF Reader").apply { mkdirs() }
-            val f = File(dir, name)
-            f.outputStream().use { bmp.compress(Bitmap.CompressFormat.JPEG, 92, it) }
-            androidx.core.content.FileProvider.getUriForFile(a, "${a.packageName}.files", f)
-        } catch (e: Exception) { DebugLog.e("Ausschnitt speichern", e); null }
+            else -> bmp.compress(Bitmap.CompressFormat.JPEG, 92, out)
+        }
     }
 }

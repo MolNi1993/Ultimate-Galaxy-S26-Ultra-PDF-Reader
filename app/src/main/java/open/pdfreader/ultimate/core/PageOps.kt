@@ -557,6 +557,27 @@ object PageOps {
         return nodes
     }
 
+    class Pruned(val nodes: List<ONode>, val removed: Int)
+
+    /**
+     * V49 (Punkt 19b): Gliederungspunkte entfernen, die auf eine der Seiten [gone] zeigen. Ihre Unterpunkte auf erhaltenen
+     * Seiten rücken an ihre Stelle.
+     */
+    fun pruneOutline(nodes: List<ONode>, gone: Set<Int>): Pruned {
+        var removed = 0
+        fun walk(l: List<ONode>): List<ONode> {
+            val out = ArrayList<ONode>()
+            for (n in l) {
+                val kids = walk(n.children)
+                if (n.page in gone) { removed++; out.addAll(kids) }
+                else { n.children.clear(); n.children.addAll(kids); out.add(n) }
+            }
+            return out
+        }
+        val res = walk(nodes)
+        return Pruned(res, removed)
+    }
+
     fun writeOutline(doc: PDDocument, nodes: List<ONode>) {
         if (nodes.isEmpty()) { doc.documentCatalog.documentOutline = null; return }
         val previous = doc.documentCatalog.documentOutline

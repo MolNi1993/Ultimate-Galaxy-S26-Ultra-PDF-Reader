@@ -242,7 +242,10 @@ class ShapeDraw(private val ctx: Context) {
             ShapeKind.ATTACH, ShapeKind.SOUND -> {
                 fill.blendMode = null; stroke.blendMode = null
                 val p = map(m, s.pts[0]); rect.set(min(p[0], p[2]), min(p[1], p[3]), max(p[0], p[2]), max(p[1], p[3]))
-                drawMediaIcon(c, RectF(rect), s.kind == ShapeKind.SOUND, alpha(s.color, s.opacity))
+                // V49: eingebettete Videos mit Filmsymbol, Audiodateien und Spracheingaben mit Lautsprecher
+                val mime = open.pdfreader.ultimate.core.ShapeData.str(s.data, "mime").orEmpty()
+                if (s.kind == ShapeKind.ATTACH && mime.startsWith("video/")) drawVideoIcon(c, RectF(rect), alpha(s.color, s.opacity))
+                else drawMediaIcon(c, RectF(rect), s.kind == ShapeKind.SOUND || mime.startsWith("audio/"), alpha(s.color, s.opacity))
             }
             // V40 (Punkt 10): Audio-Button – abgerundete Fläche, weißes ▶ (beim Abspielen ■), Beschriftung
             ShapeKind.AUDIO_BTN -> {
@@ -290,6 +293,19 @@ class ShapeDraw(private val ctx: Context) {
     }
 
     /** V38: Büroklammer (Anhang) bzw. Lautsprecher (Audio) im Rechteck – wie die Symbole in Xodo. */
+    /** V49: Filmsymbol (Filmstreifen mit ▶) für eingebettete Videos. */
+    fun drawVideoIcon(c: Canvas, r: RectF, color: Int) {
+        val u = min(r.width(), r.height()) / 24f
+        if (u <= 0f) return
+        c.save(); c.translate(r.centerX() - 12f * u, r.centerY() - 12f * u); c.scale(u, u)
+        val sp = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeJoin = Paint.Join.ROUND; strokeWidth = 2f; this.color = color }
+        val fp = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL; this.color = color }
+        c.drawRoundRect(RectF(3f, 4f, 21f, 20f), 2f, 2f, sp)
+        c.drawLine(7f, 4f, 7f, 20f, sp); c.drawLine(17f, 4f, 17f, 20f, sp)
+        val pa = Path(); pa.moveTo(10f, 8.5f); pa.lineTo(15f, 12f); pa.lineTo(10f, 15.5f); pa.close(); c.drawPath(pa, fp)
+        c.restore()
+    }
+
     fun drawMediaIcon(c: Canvas, r: RectF, sound: Boolean, color: Int) {
         val u = min(r.width(), r.height()) / 24f
         if (u <= 0f) return

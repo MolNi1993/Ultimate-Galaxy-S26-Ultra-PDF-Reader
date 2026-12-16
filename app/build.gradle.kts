@@ -1,4 +1,6 @@
 import java.util.Properties
+import java.security.MessageDigest
+import java.net.URI
 
 plugins {
     id("com.android.application")
@@ -30,8 +32,8 @@ android {
         applicationId = ed("applicationId")
         minSdk = 29
         targetSdk = 35
-        versionCode = 48
-        versionName = "48.0.0"
+        versionCode = 49
+        versionName = "49.0.0"
         resValue("string", "app_name", ed("appName"))
         resValue("string", "open_label", ed("openLabel"))
         resValue("string", "open_label_djvu", ed("openLabelDjvu"))
@@ -105,7 +107,33 @@ android {
     packaging {
         resources.excludes += setOf("META-INF/DEPENDENCIES", "META-INF/LICENSE*", "META-INF/NOTICE*")
     }
+    // V49 (Punkt 14): Sprachmodell unkomprimiert (wird beim ersten Gebrauch in den App-Speicher kopiert)
+    androidResources { noCompress += "bin" }
+    sourceSets.getByName("main").assets.srcDir(layout.buildDirectory.dir("generated/whisperAssets"))
 }
+
+// V49 (Punkt 14): Sprachmodell der Spracheingabe (Whisper „base“, mehrsprachig, ggml q5_1, MIT-Lizenz). Es liegt nicht im
+// Quellcode: beim Bauen wird es einmal heruntergeladen (oder aus dem Ordner whisper-model/ neben „app“ übernommen) und
+// über die Prüfsumme kontrolliert.
+val whisperModelName = "ggml-base-q5_1.bin"
+val whisperModelSha = "422f1ae452ade6f30a004d7e5c6a43195e4433bc370bf23fac9cc591f01a8898"
+fun sha256Of(f: File): String = MessageDigest.getInstance("SHA-256").let { md ->
+    f.inputStream().use { i -> val b = ByteArray(1 shl 16); while (true) { val n = i.read(b); if (n < 0) break; md.update(b, 0, n) } }
+    md.digest().joinToString("") { "%02x".format(it) }
+}
+val whisperModel = tasks.register("whisperModel") {
+    val out = layout.buildDirectory.file("generated/whisperAssets/whisper/$whisperModelName").get().asFile
+    outputs.file(out)
+    doLast {
+        if (out.exists() && sha256Of(out) == whisperModelSha) return@doLast
+        out.parentFile.mkdirs()
+        val local = rootProject.file("whisper-model/$whisperModelName")
+        if (local.exists()) local.copyTo(out, overwrite = true)
+        else URI("https://huggingface.co/ggerganov/whisper.cpp/resolve/main/$whisperModelName").toURL().openStream().use { i -> out.outputStream().use { i.copyTo(it) } }
+        check(sha256Of(out) == whisperModelSha) { "Sprachmodell $whisperModelName: Prüfsumme stimmt nicht" }
+    }
+}
+tasks.named("preBuild") { dependsOn(whisperModel) }
 
 dependencies {
     implementation("androidx.core:core-ktx:1.15.0")

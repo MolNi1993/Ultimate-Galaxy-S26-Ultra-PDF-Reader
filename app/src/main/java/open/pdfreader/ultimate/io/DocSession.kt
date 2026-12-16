@@ -1104,6 +1104,9 @@ class DocSession(ctx: Context, val source: DocSource) {
 
     fun clearBookmarks() { bookmarks.clear(); persistSidecarAsync() }
 
+    /** V49 (Punkt 19b): Lesezeichen nach einem Seitenumbau neu setzen (gelöschte Seiten entfallen, die übrigen rücken auf). */
+    fun setBookmarks(l: List<Bookmark>) { bookmarks.clear(); bookmarks.addAll(l.sortedBy { it.page }); persistSidecarAsync() }
+
     fun removeBookmark(b: Bookmark) { bookmarks.remove(b); persistSidecarAsync() }
 
     /** Darstellungskopie erzeugen bzw. nach Ebenen-Änderung neu erzeugen. */

@@ -16,3 +16,6 @@ private/
 *.keystore
 
 __pycache__/
+
+# V49: Sprachmodell der Spracheingabe (wird beim Bauen geladen; optional hier abgelegt)
+whisper-model/

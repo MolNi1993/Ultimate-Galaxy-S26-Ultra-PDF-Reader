@@ -236,7 +236,7 @@ class V38Test {
         shot(a.window.decorView, "v38_04_leiste_redigieren.png")
 
         // Punkt 3: Schwärzung durch Suche
-        views(row).first { it.contentDescription == Tool.REDACT_SEARCH.label }.performClick(); idle(300)
+        views(row).first { it.contentDescription == Tool.REDACT_SEARCH.label }.performClick(); idle(600)   // V49: Werkzeuge mit Dialog wirken nach 0,38 s
         assertNull("bleibt kein Dauerwerkzeug", a.activeTool)
         val rs = RedactSearch.last!!
         assertTrue(RedactSearch.lastDialog!!.isShowing)
@@ -260,7 +260,7 @@ class V38Test {
         idle(600)   // Sprung zur ersten Fundstelle (nachgereicht) abwarten
         a.goToPage(1); idle(300)
         assertTrue("Seite 2 angezeigt: ${a.pageMode} ${a.currentPage()}", waitUntil(10) { a.currentPage() == 1 })
-        views(row).first { it.contentDescription == Tool.REDACT_PAGE.label }.performClick(); idle(300)
+        views(row).first { it.contentDescription == Tool.REDACT_PAGE.label }.performClick(); idle(600)
         val dlg = a.v38.lastDialog!!
         assertTrue(dlg.isShowing)
         val dTexts = views(dlg.window!!.decorView).filterIsInstance<TextView>().map { it.text.toString() }.toList()
@@ -296,8 +296,8 @@ class V38Test {
     @Test fun helpOverviewGroupedAndNotDraggable() {
         val a = open(textPdf("V38_Hilfe.pdf"))
         val groups = ToolHelp.groups(ctx)
-        assertEquals(listOf("Annotieren", "Zeichnen", "Ausfüllen und Unterschreiben", "Formular vorbereiten", "Einfügen", "Messen", "Stifte", "Redigieren"),
-            groups.map { it.first }.take(8))
+        assertEquals(listOf("Annotieren", "Funktionsmarker", "Zeichnen", "Ausfüllen und Unterschreiben", "Formular vorbereiten", "Einfügen", "Messen", "Stifte", "Redigieren"),
+            groups.map { it.first }.take(9))
         assertEquals(Toolbars.byName(ctx, "Redigieren").tools, groups.first { it.first == "Redigieren" }.second)
         for (t in ToolHelp.tools()) assertTrue("${t.label} in einer Gruppe", groups.any { t in it.second })
         val sh = ToolHelp.overview(a); idle(300)

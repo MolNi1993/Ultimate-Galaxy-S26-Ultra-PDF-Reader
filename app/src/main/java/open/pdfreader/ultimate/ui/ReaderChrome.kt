@@ -181,7 +181,7 @@ class ReaderChrome(private val a: ReaderActivity) {
         val navigation = a.findViewById<View>(R.id.readerNavigation)
         // V17: Häkchen, Kreuz und Punkt zeigen wie in Xodo die normale untere Leiste
         a.snapshot.refreshImages()
-        val tool = a.activeTool?.takeIf { it == Tool.SNAPSHOT || a.dialogs.hasToolStyle(it) }?.takeIf { it.fillMark == null }
+        val tool = a.activeTool?.takeIf { it.isSnapshot || a.dialogs.hasToolStyle(it) }?.takeIf { it.fillMark == null }
         row.removeAllViews()
         navigation.visibility = if (tool == null) View.VISIBLE else View.GONE
         row.visibility = if (tool == null) View.GONE else View.VISIBLE
@@ -199,7 +199,7 @@ class ReaderChrome(private val a: ReaderActivity) {
             return iv
         }
 
-        if (tool == Tool.SNAPSHOT) {
+        if (tool?.isSnapshot == true) {
             // V39 (Punkt 7): Auswahlart – Rechteck, Frei, Bilder
             row.removeAllViews()
             val cur = a.snapshot.mode
@@ -305,7 +305,7 @@ class ReaderChrome(private val a: ReaderActivity) {
             @Deprecated("Deprecated in Java") override fun getOpacity() = android.graphics.PixelFormat.TRANSLUCENT
         }
         Tool.NOTE -> ToolGlyph(tool, st.color, Xo.TEXT, a, st.icon)
-        Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXTBOX, Tool.CALLOUT, Tool.COMB, Tool.DATE -> ToolGlyph(tool, st.textColor, Xo.TEXT, a)
+        Tool.TEXT, Tool.TEXT_INLINE, Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE, Tool.TEXTBOX, Tool.CALLOUT, Tool.COMB, Tool.DATE -> ToolGlyph(tool, st.textColor, Xo.TEXT, a)
         else -> ToolGlyph(tool, st.color, Xo.TEXT, a)
     }
 
@@ -339,7 +339,7 @@ class ReaderChrome(private val a: ReaderActivity) {
     private fun iconOfBar(name: String): Ic = when (name) {
         Toolbars.FAVORITES -> Ic.STAR; "Alle" -> Ic.GRID; Toolbars.EXPLAIN -> Ic.INFO; "Annotieren" -> Ic.TEXT_A; "Zeichnen" -> Ic.SHAPES
         "Einfügen" -> Ic.INSERT; "Ausfüllen und Unterschreiben" -> Ic.FILL_SIGN; "Redigieren" -> Ic.REDACT
-        "Formular vorbereiten" -> Ic.FORM; "Messen" -> Ic.RULER; "Stifte" -> Ic.PEN
+        "Formular vorbereiten" -> Ic.FORM; "Messen" -> Ic.RULER; "Stifte" -> Ic.PEN; "Funktionsmarker" -> Ic.HIGHLIGHTER
         else -> Ic.TOOLBOX
     }
 

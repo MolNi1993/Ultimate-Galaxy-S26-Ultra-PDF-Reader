@@ -186,12 +186,25 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
     val askMic = registerForActivityResult(ActivityResultContracts.RequestPermission()) { ok -> val cb = micGranted; micGranted = null; cb?.invoke(ok) }
     /** V38: Audioaufnahme (Leiste unten). */
     internal val recorder by lazy { AudioRecorderUi(this) }
+    /** V49 (Punkt 14): Text per Spracheingabe. */
+    internal val voice by lazy { VoiceTextUi(this) }
+    /** V49 (Punkte 16, 18): Video aufnehmen, Audio und Video einfügen. */
+    internal val mediaInsert by lazy { MediaInsert(this) }
+    /** V49 (Punkt 17): Bildschirmaufnahme. */
+    internal val screenRec by lazy { ScreenRecordUi(this) }
+    /** V49 (Punkt 6): frei platzierte Werkzeuge. */
+    internal val floating by lazy { FloatingTools(this) }
     var imagePicked: ((Uri) -> Unit)? = null
     val pickImages = registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { l -> val cb = imagesPicked; imagesPicked = null; if (l.isNotEmpty()) cb?.invoke(l) }
     var imagesPicked: ((List<Uri>) -> Unit)? = null
     val pickPdfs = registerForActivityResult(ActivityResultContracts.OpenMultipleDocuments()) { l -> val cb = pdfsPicked; pdfsPicked = null; if (l.isNotEmpty()) cb?.invoke(l) }
     var pdfsPicked: ((List<Uri>) -> Unit)? = null
     val pickFolder = registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri -> val cb = folderPicked; folderPicked = null; if (uri != null) cb?.invoke(uri) }
+    // V49 (Punkt 16): Video mit der Kamera-App aufnehmen
+    val captureVideo = registerForActivityResult(ActivityResultContracts.CaptureVideo()) { ok -> mediaInsert.onVideo(ok) }
+    // V49 (Punkt 17): Bildschirmaufnahme – Abfrage des Systems und Benachrichtigungen
+    val screenCapture = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { res -> screenRec.onPermission(res.resultCode, res.data) }
+    val askNotify = registerForActivityResult(ActivityResultContracts.RequestPermission()) { _ -> screenRec.afterNotifyAsk() }
     var folderPicked: ((Uri) -> Unit)? = null
 
     val pickFont = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri -> uri?.let { fontPicked?.invoke(it) }; fontPicked = null }
@@ -262,6 +275,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         loadingText = findViewById(R.id.loadingText)
         findViewById<View>(R.id.prepCancel).setOnClickListener { session?.cancelReflow(); syncPrepBar() }
         tabs = findViewById(R.id.tabs)
+        // V49 (Punkt 10): Namen an die Breite der Tableiste anpassen
+        tabs.addOnLayoutChangeListener { _, l, _, r, _, ol, _, or0, _ -> if (r - l != or0 - ol) tabs.post { fitTabLabels() } }
         toolBar = findViewById(R.id.toolBar)
         toolRow = findViewById(R.id.toolRow)
         toolRow2 = findViewById(R.id.toolRow2)
@@ -860,7 +875,29 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
     /** V5: Menübefehl ausführen (aus dem „⋮“-Blatt, Tastatur oder Tests). */
     fun menuAction(id: Int): Boolean = chrome.onTopMenu(id) || onMenu(id)
 
-    fun updateTabBar() { tabs.visibility = if (docs.size > 1 && prefs.sp.getBoolean("show_tab_bar", false)) View.VISIBLE else View.GONE; if (::chrome.isInitialized) chrome.updateTabs() }
+    fun updateTabBar() {
+        tabs.visibility = if (docs.size > 1 && prefs.sp.getBoolean("show_tab_bar", false)) View.VISIBLE else View.GONE
+        if (::chrome.isInitialized) chrome.updateTabs()
+        tabs.post { fitTabLabels() }
+    }
+
+    /**
+     * V49 (Punkt 10): Dateinamen in der Tableiste nie mit Endung; reicht der Platz nicht, werden die Namen gekürzt –
+     * bis auf die ersten 6 Zeichen, nicht weiter (dann lässt sich die Leiste wie bisher seitlich schieben).
+     */
+    fun fitTabLabels() {
+        if (!::tabs.isInitialized || tabs.tabCount == 0) return
+        val names = (0 until tabs.tabCount).map { i -> (tabs.getTabAt(i)?.tag as? DocSession)?.source?.name?.let { TabLabels.stem(it) } ?: tabs.getTabAt(i)?.text?.toString().orEmpty() }
+        val paint = android.text.TextPaint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply {
+            textSize = 12f * resources.displayMetrics.scaledDensity; typeface = android.graphics.Typeface.create(android.graphics.Typeface.DEFAULT, android.graphics.Typeface.BOLD)
+        }
+        val n = TabLabels.fit(names, (tabs.width - 4 * resources.displayMetrics.density).toInt(), (20 * resources.displayMetrics.density).toInt()) { paint.measureText(it) }
+        for ((i, nm) in names.withIndex()) tabs.getTabAt(i)?.let { t ->
+            val lab = TabLabels.cut(nm, n)
+            if (t.text?.toString() != lab) t.text = lab
+            t.contentDescription = nm
+        }
+    }
 
     fun selectTab(s: DocSession) { for (i in 0 until tabs.tabCount) if (tabs.getTabAt(i)?.tag === s) tabs.getTabAt(i)?.select() }
 
@@ -871,6 +908,7 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         for (d in docs) tabs.addTab(tabs.newTab().setText(d.source.baseName).setTag(d), false)
         cur?.let { selectTab(it) }
         persistTabs()
+        tabs.post { fitTabLabels() }
     }
 
     /** V5: Farbmodus der Seitenansicht aus der Einstellung „Hintergrund“. */
@@ -962,7 +1000,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         // V35: Werkzeuge der Seitenansicht im Lesemodus nicht mehr ausblenden (sonst wirkten Leisten wie „Einfügen“ oder
         // „Formular vorbereiten“ leer und neu hinzugefügte Werkzeuge schienen zu fehlen) – sie erscheinen abgeblendet,
         // Antippen wechselt in die Seitenansicht und wählt das Werkzeug
-        val tools = available.filter { it != Tool.SELECT }
+        // V49 (Punkt 6): frei platzierte Werkzeuge fehlen in der Leiste
+        val tools = available.filter { it != Tool.SELECT && !floating.has(it) }
         val two = prefs.toolbarRows == 2 && !dock.vertical
         toolScroll2.visibility = if (two) View.VISIBLE else View.GONE
         val penTool = if (pageMode) toolOrNull(prefs.defaultPenTool) else textTool(prefs.toolType)
@@ -1011,7 +1050,9 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
             val row = if (i < split) row1 else toolRow2
             val pageOnlyHere = !pageMode && t.pageOnly
             add(row, ToolGlyph(t, styles.get(t).color, tint, this), if (pageOnlyHere) tr("{1} (Seitenansicht)", t.label) else t.label, activeTool == t, t == penTool, {
-                if (t.isAction) runAction(t) else if (activeTool == t) selectHand() else selectTool(t, announce = true)
+                // V49 (Punkt 6): dreimal schnell antippen löst das Werkzeug heraus (frei platzieren)
+                if (floating.countTap(t)) floating.detach(t)
+                else if (t.isAction) floating.delayedAction { runAction(t) } else if (activeTool == t) selectHand() else selectTool(t, announce = true)
             }, if (dialogs.hasToolStyle(t)) ({ dialogs.styleSheet(t) }) else null, dim = pageOnlyHere)
           }
         }
@@ -1026,6 +1067,7 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         for ((row, views) in pending) for ((v, lp) in if (rev) views.asReversed() else views) if (lp != null) row.addView(v, lp) else row.addView(v)
         arrangeToolBar(rev, bar.name)
         if (::chrome.isInitialized) chrome.updateToolOptions()
+        floating.refresh()
     }
 
     private var undoBtn: ImageButton? = null
@@ -1041,6 +1083,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
             Tool.CAMERA -> scan.start()
             Tool.FIELD_DETECT -> fieldDetect.run()
             Tool.TO_WORD, Tool.TO_PPT, Tool.TO_EXCEL, Tool.TO_JPG, Tool.TO_PNG, Tool.TO_PDFA, Tool.TO_HTML -> convert.open(t)
+            // V49 (Punkt 17)
+            Tool.SCREEN_REC -> screenRec.toggle()
             else -> {}
         }
     }
@@ -1097,7 +1141,7 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         if (activeTool != t) clearAllSelections()
         activeTool = t
         handSelected = false
-        if (t.isText) syncTextTool(t) else if (prefs.penToolLast) prefs.defaultPenTool = t.name
+        if (t.isText) syncTextTool(t) else if (prefs.penToolLast && !t.isFunc && !t.isSnapshot) prefs.defaultPenTool = t.name
         buildToolRow(); updateUi(); updatePolyBar()
         if (announce) readerNotice(if (pageMode) pages else reader, when (t) {
             Tool.IMAGE -> tr("Bild: Stelle antippen oder Rahmen aufziehen")
@@ -1121,6 +1165,11 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
             Tool.LINK -> tr("Link: Rechteck aufziehen, dann Website oder Seite wählen")
             Tool.ATTACH -> tr("Anhang: Stelle antippen und Datei wählen")
             Tool.SOUND -> tr("Audio aufnehmen: Stelle antippen")
+            Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE -> tr("{1}: Stelle antippen und sprechen", t.label)
+            Tool.VIDEO_REC -> tr("Video aufnehmen: Stelle antippen")
+            Tool.AUDIO_FILE -> tr("Audio: Stelle antippen und Datei wählen")
+            Tool.VIDEO_FILE -> tr("Video: Stelle antippen und Datei wählen")
+            Tool.SNAPSHOT, Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF -> tr("{1}: Rahmen aufziehen", t.label)
             Tool.AUDIO_BTN -> tr("Audio-Button: Stelle antippen oder Rahmen aufziehen, dann Audio wählen")
             Tool.FIELD_TEXT -> tr("Textfeld: Rahmen aufziehen oder Stelle antippen – Feld antippen zum Bearbeiten")
             else -> tr("{1} aktiv – nochmals antippen zum Abwählen", t.label)
@@ -1375,6 +1424,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
 
     override val penHighlights get() = activeTool?.followsText ?: (!handSelected && prefs.penAuto)
     override val selectingRedaction get() = activeTool == Tool.REDACT
+    /** V49 (Punkt 3): Funktionsmarker mit dem Finger, wenn „Mit dem Finger zeichnen“ an ist. */
+    override val fingerSelectsText get() = prefs.fingerDraw && activeTool?.isFunc == true
     override val penErases get() = activeTool == Tool.ERASER
     override val fingerLongPress get() = prefs.fingerLongPress
     override val penButtonAction get() = prefs.penButton
@@ -1388,7 +1439,7 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
             adapter.preview = s.redactionSpan(anchor, focus)?.let { Triple(it, MarkType.HIGHLIGHT, 0xFF238CE6.toInt()) }
         } else {
             val sp = MarkText.snap(s.rd.text, min(anchor, focus), max(anchor, focus), prefs.snapWords, prefs.includePunct)
-            adapter.preview = if (penButtonText) Triple(sp, MarkType.HIGHLIGHT, 0x6623A6E0) else Triple(sp, penButtonMark?.markType ?: prefs.toolType, prefs.toolColor)
+            adapter.preview = if (penButtonText || (activeTool?.isFunc == true && penButtonMark == null)) Triple(sp, MarkType.HIGHLIGHT, FuncMarkers.PREVIEW) else Triple(sp, penButtonMark?.markType ?: prefs.toolType, prefs.toolColor)
         }
         refreshTransient()
     }
@@ -1574,6 +1625,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
 
     override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
         if (ev.actionMasked == MotionEvent.ACTION_DOWN && stylusButtonDown != 0L) stylusTouchedSincePress = true
+        // V49 (Punkt 6): Antippen außerhalb beendet das Bearbeiten eines frei platzierten Werkzeugs
+        if (ev.actionMasked == MotionEvent.ACTION_DOWN && floating.editing != null) floating.onAnyDown(ev)
         return super.dispatchTouchEvent(ev)
     }
 
@@ -1581,6 +1634,13 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
 
     /** Lesemodus: Stift tippt mit Tastenaktion (Wort oder Markierung unter der Spitze). */
     override fun penTap(offset: Int): Boolean {
+        // V49 (Punkt 3): Funktionsmarker – Antippen wirkt auf Markierung bzw. Wort unter der Spitze
+        if (!penButtonText && penButtonMark == null) activeTool?.takeIf { it.isFunc }?.let { t ->
+            val s = session ?: return true
+            val sp = s.markAt(offset)?.let { Span(it.start, it.end) } ?: actionSpan(offset, offset) ?: return true
+            FuncMarkers.run(this, t, sp, false)
+            return true
+        }
         if (!penButtonText && penButtonMark == null) return false
         val s = session ?: return true
         if (penButtonText) {
@@ -1618,6 +1678,12 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         if (selectingRedaction) {
             refreshTransient()
             s.redactionSpan(anchor, focus)?.let { v4.redactText(it) }
+            return
+        }
+        // V49 (Punkt 3): Funktionsmarker – Funktion statt Markierung
+        activeTool?.takeIf { it.isFunc && !penButtonText && penButtonMark == null }?.let { t ->
+            refreshTransient()
+            FuncMarkers.run(this, t, actionSpan(anchor, focus) ?: return, false)
             return
         }
         // V23: S-Pen-Taste gedrückt (Kopieren, Auswählen, Websuche, Übersetzen …) – keine Markierung
@@ -1835,6 +1901,12 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
 
     override fun onTextTool(tool: Tool, anchor: Int, focus: Int, tap: Boolean, pen: Boolean) {
         val s = session ?: return
+        // V49 (Punkt 3): Funktionsmarker (Seitenansicht)
+        if (tool.isFunc && !penButtonText && penButtonMark == null) {
+            val sp = (if (tap) s.markAt(anchor)?.let { Span(it.start, it.end) } else null) ?: actionSpan(anchor, focus) ?: return
+            FuncMarkers.run(this, tool, sp, true)
+            return
+        }
         if (penButtonText) {
             penButtonText = false; penSelectOnce = false
             val sp = (if (tap) s.markAt(anchor)?.let { Span(it.start, it.end) } else null) ?: actionSpan(anchor, focus) ?: return
@@ -1967,6 +2039,8 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
             setAction(tr("Jetzt anwenden")) { v4.redactApplyDialog() }
         }
         DebugLog.i("Form erstellt: ${open.pdfreader.ultimate.core.ShapeData.label(sh)} S.${sh.page + 1}")
+        // V49 (Punkt 14): Text per Spracheingabe – erst aufnehmen und erkennen, dann wie „Text einfügen“
+        if (tool.isVoice && sh.kind == ShapeKind.FREETEXT) { voice.start(sh, inline = tool == Tool.TEXT_INLINE_VOICE || prefs.textInline); afterCreate(); updatePolyBar(); return }
         // V36: „Text direkt einfügen“ schreibt immer direkt auf der Seite, „Text einfügen“ je nach gemerktem Modus
         if (sh.kind == ShapeKind.FREETEXT || sh.kind == ShapeKind.NOTE || sh.kind == ShapeKind.CARET || tool == Tool.SPOILER)
             dialogs.textDialog(sh, true, inline = when (tool) { Tool.TEXT_INLINE -> true; Tool.TEXT -> prefs.textInline; else -> false }, remember = tool == Tool.TEXT)
@@ -1989,6 +2063,9 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
     override fun snapFieldRect(page: Int, rect: FloatArray): Pair<FloatArray, FloatArray>? = v40.snapFieldRect(page, rect)
     override fun onSnapshot(rect: android.graphics.RectF, lasso: FloatArray?) = snapshot.capture(rect, lasso)
     override fun onSnapshotTap(x: Float, y: Float) = snapshot.tap(x, y)
+    // V49 (Punkt 4): Ausschnitt auch im Lesemodus
+    override fun readSnapshotMode(): Int = if (pageMode) -1 else snapshot.readMode()
+    override fun onReadSnapshot(rect: android.graphics.RectF, lasso: FloatArray?) = snapshot.captureRead(rect, lasso)
 
     /** V39 (Videos 1b, 2): langer Druck wählt Link oder Formularfeld aus – danach verschieben und Größe ändern. */
     override fun onLongPressObject(page: Int, ux: Float, uy: Float): Boolean {
@@ -2062,7 +2139,7 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
         ), bounds)
     }
 
-    override fun onPageChanged(page: Int) { updatePage(true); if (activeTool == Tool.SNAPSHOT) snapshot.refreshImages() }
+    override fun onPageChanged(page: Int) { updatePage(true); if (activeTool?.isSnapshot == true) snapshot.refreshImages() }
     override fun onUserScroll() {
         spoiler.dismiss()
         if (pages.selShapeId != null || pages.textSel != null) clearPageSelection()
@@ -2745,6 +2822,9 @@ class ReaderActivity : AppCompatActivity(), ReaderView.Host, PageView.Host, DocS
     override fun onResume() {
         super.onResume()
         readerForeground = true
+        // V49 (Punkt 17): laufende Bildschirmaufnahme anzeigen; (Punkt 6) frei platzierte Werkzeuge
+        screenRec.onResume()
+        floating.refresh()
         // V27: Modus „Vokabel“ – Wörterbuch im Hintergrund laden, damit neue Markierungen sofort die Grundform bekommen
         if (prefs.vocabMode && open.pdfreader.ultimate.core.Vocab.loaded == null)
             lifecycleScope.launch(Dispatchers.Default) { runCatching { open.pdfreader.ultimate.core.Vocab.dict(applicationContext) } }

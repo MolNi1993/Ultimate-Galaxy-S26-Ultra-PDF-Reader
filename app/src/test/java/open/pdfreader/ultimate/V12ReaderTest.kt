@@ -177,6 +177,8 @@ class V12ReaderTest {
         assertEquals(View.GONE, options.visibility)
         assertEquals(View.VISIBLE, navigation.visibility)
 
+        // V49: drei schnelle Tipps lösen ein Werkzeug heraus – hier vergeht Zeit dazwischen
+        org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofSeconds(1))
         button(root, "Textmarker").performClick()
         button(options, "Werkzeug abwählen").performClick()
         assertNull(a.activeTool)

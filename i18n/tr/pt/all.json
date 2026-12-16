@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "Desfazer pela seta.",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: arraste até o local desejado e toque fora para fixar. Toque duas vezes para editar de novo.",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "Voltar à barra de ferramentas",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "Separar do grupo",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "Redimensionar",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "Nenhum texto na área percorrida.",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} não está instalado – o texto está na área de transferência.",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "Forma básica: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "Nenhum destaque no texto percorrido.",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "Selecionar vários …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "Limpar lista",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "Excluir todos os arquivos …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "Toque nos itens para selecioná-los",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "Limpar lista?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "Todos os itens desaparecerão de “Processados”. Os arquivos em si são mantidos.",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "Excluir 1 arquivo?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "Excluir {1} arquivos?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nEsta ação não pode ser desfeita.",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{1} de {2} excluídos",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "Remover da lista",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "Nenhum app de câmera para vídeos encontrado.",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "Vídeo",
+"de": "Video"
+},
+"2355": {
+"t": "Extrair",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "Extrair e excluir",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "Menu “⋮” da visão geral de páginas",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "Menu “⋮” ao editar páginas",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "Todos os {1} comandos",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{1} de {2} comandos",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "Arraste para reordenar",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "Nome do PDF mesclado",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "Barras: Anotar, Marcadores de função, Desenhar, Preencher e assinar, Preparar formulário, Inserir, Medir, Canetas, Tarjar, Converter, Favoritos, Todos.",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "Marcadores de função: passe a caneta stylus sobre o texto – ao soltar, ele é traduzido, compartilhado, resumido, lido em voz alta, copiado, pesquisado … Nenhum destaque fica no texto.",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "Toque três vezes rapidamente em uma ferramenta para soltá-la da barra: ela flutua livremente sobre o documento. Toque duas vezes: mover, redimensionar ou voltar à barra com ✕.",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "Inserir texto por voz (barra Anotar): fale em vez de digitar – offline em alemão, francês ou inglês; a gravação também é incorporada.",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "“Extrair e excluir” (Visão geral de páginas › Editar › ⋮) salva páginas como um novo PDF e as remove deste PDF, junto com os itens da estrutura de tópicos e os marcadores.",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "Recorte como JPEG, PNG ou PDF (também no modo de leitura) e gravação de tela como vídeo; o local onde os arquivos são salvos fica em Configurações › Definir locais de salvamento.",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "Somente páginas deste documento podem ser extraídas e excluídas.",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "Toque primeiro em “Concluído” e depois extraia e exclua.",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 página extraída e excluída",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1} páginas extraídas e excluídas",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – novo PDF: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: toque em um ponto e fale",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "Gravar vídeo: toque em um ponto",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "Áudio: toque em um ponto e escolha um arquivo",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "Vídeo: toque em um ponto e escolha um arquivo",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: arraste um quadro",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "Gravação de tela indisponível: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "Gravação de tela",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "Gravação de tela em andamento",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "Tocar em “Sair” salva o vídeo.",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "sem permissão",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "A gravação de tela está vazia (muito curta?).",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "Gravar também o microfone",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "O sistema perguntará em seguida se deve gravar a tela inteira ou apenas um app. Para parar: toque no ponto vermelho no alto, toque na ferramenta de novo ou use “Sair” na notificação.",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "Gravação de tela salva: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "Parar gravação de tela",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "Versão {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "Concedida",
+"de": "Erteilt"
+},
+"2391": {
+"t": "Não concedida",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} salvo: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "Como novos arquivos (Geral)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "Ao lado do PDF original",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "Galeria (Filmes/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "Galeria (Imagens/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "Pasta fixa: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "Pasta fixa (ainda não escolhida)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Filmes/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Imagens/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "Tirar foto: fotografe páginas de papel e insira-as após a página atual.",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "Tirar foto: digitalize páginas de papel e insira-as após a página atual.",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "Recorte como PNG: salve uma área da tela como imagem sem perdas.",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "Recorte como PDF: salve uma área da tela como PDF de uma página.",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "Escolha o modo na parte inferior: Retângulo (arraste um quadro), Livre (desenhe um contorno; o que fica fora fica branco) ou Imagens (as imagens incorporadas nas páginas visíveis são contornadas – toque para salvar a imagem na resolução original). Também funciona no modo de leitura (Retângulo ou Livre). O aviso depois oferece “Compartilhar”.",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "Local de salvamento – Configurações › Definir locais de salvamento",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "Gravação de tela: grave a tela como vídeo – como o gravador de tela do sistema.",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "Toque, escolha se o áudio do microfone também será gravado e confirme a solicitação do sistema (tela inteira ou apenas um app). No alto do leitor, um ponto vermelho com o tempo mostra a gravação em andamento; tocar nele ou tocar na ferramenta de novo a encerra. Fora do app, a notificação encerra a gravação.",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "Microfone – selecionável ao iniciar",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "O sistema não grava o som de outros apps, somente o microfone.",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "Como “Inserir texto”, mas o texto vem da entrada por voz.",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "Como “Inserir texto direto”, mas o texto vem da entrada por voz.",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "Toque em um ponto (ou arraste um quadro) e fale; ■ encerra a gravação. O reconhecimento de fala funciona offline no dispositivo (alemão, francês, inglês; escolha o idioma na parte inferior da barra de gravação). O texto reconhecido aparece para revisão como em “Inserir texto”. A própria gravação é incorporada ao PDF como anexo de áudio ao lado do texto.",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "Idioma da entrada por voz – na barra de gravação",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "Permita o microfone na primeira vez. Gravações longas levam alguns segundos para serem reconhecidas.",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "Gravar vídeo: grave um vídeo com a câmera e incorpore-o como anexo na página.",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "Toque em um ponto; o app de câmera grava o vídeo. Depois, um ícone de filme aparece no local – toque nele: Abrir, Exportar, Estilo, Excluir. O vídeo também aparece na aba “Anexos”.",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "Vídeos deixam o PDF grande – gravações curtas são melhores.",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "Áudio: incorpore na página um arquivo de áudio do dispositivo.",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "Vídeo: incorpore na página um arquivo de vídeo do dispositivo.",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "Toque em um ponto e escolha o arquivo. Tocar no ícone: Reproduzir ou Abrir, Exportar, Estilo, Excluir. O arquivo também aparece na aba “Anexos”.",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "Marcador de tradução: traduz na hora o texto percorrido.",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "Marcador de compartilhamento: compartilha o texto percorrido com um app.",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "Marcador de resumo: resume o texto percorrido com o assistente de IA.",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "Marcador de pergunta à IA: faça perguntas ao assistente de IA sobre o texto percorrido.",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "Marcador que envia o texto percorrido diretamente ao app de IA {1}.",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "Marcador de leitura em voz alta: lê em voz alta a partir do texto percorrido.",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "Marcador de cópia: copia o texto percorrido para a área de transferência.",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "Marcador de pesquisa na web: pesquisa o texto percorrido na internet.",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "Marcador de vocabulário: converte os destaques da área percorrida em vocabulário (forma básica); sem destaque, mostra a forma básica.",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "Marcador de achatamento: incorpora definitivamente na página os destaques da área percorrida.",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "Passe a caneta stylus sobre o texto – como ao selecionar texto. A função é executada ao soltar; nenhum destaque fica no texto. Tocar em uma palavra atua sobre ela. No modo de leitura e na visualização de página; com o dedo, se “Desenhar com o dedo” estiver ativado.",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "Como todas as ferramentas, os marcadores de função podem ser adicionados aos Favoritos ou colocados livremente na tela com um toque triplo.",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "Inserir texto por voz",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "Inserir texto direto por voz",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "Gravar vídeo",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "Tirar foto",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "Recorte como PNG",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "Recorte como PDF",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "Marcador de função: Traduzir",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "Marcador de função: Compartilhar",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "Marcador de função: Resumir (IA)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "Marcador de função: Perguntar à IA",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "Marcador de função: Perguntar ao ChatGPT",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "Marcador de função: Perguntar ao Claude",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "Marcador de função: Perguntar ao Gemini",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "Marcador de função: Ler em voz alta",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "Marcador de função: Copiar texto para a área de transferência",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "Marcador de função: Pesquisa na web",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "Marcador de função: Converter nota em forma básica",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "Marcador de função: Achatar",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "Auto",
+"de": "Auto"
+},
+"2454": {
+"t": "Sem permissão de microfone, não há entrada por voz.",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "Reconhecimento de fala indisponível neste dispositivo – digite o texto.",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "Idioma da entrada por voz",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "Concluído – reconhecer texto",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "Fale …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "Entrada por voz",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "Reconhecendo …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "Sem gravação – nada foi dito?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "Nada reconhecido – você pode digitar o texto.",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "Mostrar explicações nas configurações",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "Mostrar textos explicativos curtos abaixo das configurações.",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "Local de salvamento",
+"de": "Speicherort"
+},
+"2466": {
+"t": "Escolher local de salvamento",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "Local dos dados do modo de leitura",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "Redefinir local dos dados do modo de leitura",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "Menus da visão geral de páginas",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "Personalizar menu “⋮” da visão geral de páginas …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "Rótulos de página, Extrair páginas, Dividir PDF, Excluir páginas do capítulo: mostrar, ocultar, reordenar.",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "Personalizar menu “⋮” ao editar páginas …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "Duplicar, Girar, Mover, Recortar, Extrair, Extrair e excluir, Rótulos, Seleção: mostrar, ocultar, reordenar.",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "Quando ativada, a barra de abas aparece no visualizador. Caso contrário, as abas ficam acessíveis pela caixa numerada no canto superior direito. Nomes de arquivo longos são abreviados quando falta espaço (no mínimo 6 caracteres); as extensões nunca são exibidas.",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "“Perguntar o nome do arquivo”: o nome aparece para edição antes de mesclar. Se o local de salvamento já perguntar sempre, o seletor de arquivos mostra o nome.",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "Definir locais de salvamento",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "Novos arquivos",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "Exportar destaques",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "Dados do modo de leitura",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "Arquivos das ferramentas (Converter)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "“Como novos arquivos” segue o local em “Novos arquivos”. “Galeria” salva imagens em Imagens e vídeos em Filmes (pasta do app).",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "Traduzir e ler em voz alta",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "Perguntar o nome do arquivo",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "Mesclar imediatamente",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "Local de salvamento – Configurações › Definir locais de salvamento (padrão: Filmes/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "Marcadores de função",
+"de": "Funktionsmarker"
 }
 }

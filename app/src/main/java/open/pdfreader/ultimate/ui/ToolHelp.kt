@@ -235,20 +235,59 @@ object ToolHelp {
                 tr("Website-Vorlagen – wie beim Link-Werkzeug")),
             tr("In der PDF ein normaler Link über den Textzeilen; andere Programme folgen ihm ebenfalls."))
         Tool.CAMERA -> if (!DocScanner.AVAILABLE) Info(
-            tr("Kamera: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."),
+            tr("Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."),
             tr("Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen."),
             listOf(tr("Keine Einstellungen – Bildqualität wie von der Kamera-App geliefert (JPEG)")),
             tr("Rückgängig über den Pfeil."))
         else Info(
-            tr("Kamera: Papierseiten scannen und hinter der aktuellen Seite einfügen."),
+            tr("Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."),
             tr("Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein."),
             listOf(tr("Keine Einstellungen – Bildqualität wie vom Scanner geliefert (JPEG)")),
             tr("Ohne Play-Dienste öffnet die Kamera-App für ein einzelnes Foto. Rückgängig über den Pfeil."))
-        Tool.SNAPSHOT -> Info(
-            tr("Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern."),
-            tr("Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Gespeichert wird in Bilder/PDF Reader, mit „Teilen“ im Hinweis."),
-            listOf(tr("Modus – Rechteck, Frei oder Bilder (untere Leiste)")),
+        Tool.SNAPSHOT, Tool.SNAPSHOT_PNG, Tool.SNAPSHOT_PDF -> Info(
+            when (t) {
+                Tool.SNAPSHOT_PNG -> tr("Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern.")
+                Tool.SNAPSHOT_PDF -> tr("Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern.")
+                else -> tr("Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern.")
+            },
+            tr("Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."),
+            listOf(tr("Modus – Rechteck, Frei oder Bilder (untere Leiste)"), tr("Speicherort – Einstellungen › Speicherorte festlegen")),
             tr("Rechteck und Frei speichern in Bildschirmauflösung, so wie zu sehen (mit Anmerkungen)."))
+        Tool.SCREEN_REC -> Info(
+            tr("Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."),
+            tr("Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."),
+            listOf(tr("Mikrofon – beim Start wählbar"), tr("Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})", open.pdfreader.ultimate.BuildConfig.FOLDER_NAME)),
+            tr("Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."))
+        Tool.TEXT_VOICE, Tool.TEXT_INLINE_VOICE -> Info(
+            if (t == Tool.TEXT_VOICE) tr("Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe.") else tr("Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."),
+            tr("Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."),
+            textBox + tr("Sprache der Spracheingabe – in der Aufnahmeleiste"),
+            tr("Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."))
+        Tool.VIDEO_REC -> Info(
+            tr("Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."),
+            tr("Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."),
+            listOf(FARBE, DECKKRAFT, VOREINST), tr("Videos machen die PDF groß – kurze Aufnahmen sind besser."))
+        Tool.AUDIO_FILE, Tool.VIDEO_FILE -> Info(
+            if (t == Tool.AUDIO_FILE) tr("Audio: eine Audiodatei vom Gerät auf der Seite einbetten.") else tr("Video: eine Videodatei vom Gerät auf der Seite einbetten."),
+            tr("Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."),
+            listOf(FARBE, DECKKRAFT, VOREINST))
+        Tool.F_TRANSLATE, Tool.F_SHARE, Tool.F_SUMMARY, Tool.F_ASK_KI, Tool.F_CHATGPT, Tool.F_CLAUDE, Tool.F_GEMINI, Tool.F_SPEAK,
+        Tool.F_COPY, Tool.F_WEB, Tool.F_VOCAB, Tool.F_FLATTEN -> Info(
+            when (t) {
+                Tool.F_TRANSLATE -> tr("Übersetzungsmarker: überstrichenen Text sofort übersetzen.")
+                Tool.F_SHARE -> tr("Teilen-Marker: überstrichenen Text an eine App teilen.")
+                Tool.F_SUMMARY -> tr("Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen.")
+                Tool.F_ASK_KI -> tr("KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen.")
+                Tool.F_CHATGPT, Tool.F_CLAUDE, Tool.F_GEMINI -> tr("Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt.", FuncMarkers.appName(t))
+                Tool.F_SPEAK -> tr("Vorlese-Marker: ab dem überstrichenen Text vorlesen.")
+                Tool.F_COPY -> tr("Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren.")
+                Tool.F_WEB -> tr("Websuche-Marker: überstrichenen Text im Internet suchen.")
+                Tool.F_VOCAB -> tr("Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen.")
+                else -> tr("Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten.")
+            },
+            tr("Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."),
+            listOf(tr("Keine")),
+            tr("Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."))
         Tool.FIELD_DETECT -> Info(
             tr("Formularfelder erkennen: macht ein nicht ausfüllbares Formular ausfüllbar."),
             tr("Antippen sucht auf allen Seiten Linien zum Beschriften, Unterstriche (____), Punktreihen und kleine Kästchen und schlägt Textfelder und Kontrollkästchen vor. Die Liste zeigt jeden Fund; „Anlegen“ erstellt die gewählten Felder."),

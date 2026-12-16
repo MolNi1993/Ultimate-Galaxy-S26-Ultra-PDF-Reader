@@ -50,6 +50,15 @@ French word-form list (assets/vocab/fr_lemmas.tsv; base forms of French words)
   by Adrien Barbaresi (MIT License). The derived list is made available under
   the Open Database License (ODbL) 1.0.
 
+whisper.cpp and ggml (offline speech recognition for "Text by voice")
+  Copyright (c) 2023-2025 The ggml authors.
+  MIT License. The source code is part of the app's source code (app/src/main/cpp/whisper).
+
+Whisper speech recognition model "base" (OpenAI), ggml format, quantised (q5_1)
+  Copyright (c) 2022 OpenAI. MIT License.
+  Bundled as assets/whisper/ggml-base-q5_1.bin; downloaded at build time from
+  https://huggingface.co/ggerganov/whisper.cpp (SHA-256 checked).
+
 sRGB colour profile (assets/srgb.icc; PDF/A export)
   Generated with Little CMS. No copyright, use freely.
 

@@ -64,7 +64,8 @@ object SelMenu {
     )
     private val textTools = setOf(Tool.HIGHLIGHT, Tool.UNDERLINE, Tool.STRIKEOUT, Tool.SQUIGGLY, Tool.REDACT, Tool.SELECT)
     /** Alle übrigen Werkzeuge der Werkzeugleiste. */
-    private val ALL_TOOLS = Tool.entries.filter { it !in textTools }.map { Act("tool:${it.name}", it.label, null, it) }
+    // V49: Funktionsmarker stehen als Befehle schon in der Liste (Übersetzen, Teilen, …) – nicht noch einmal als Werkzeug
+    private val ALL_TOOLS = Tool.entries.filter { it !in textTools && !it.isFunc && it != Tool.SCREEN_REC }.map { Act("tool:${it.name}", it.label, null, it) }
     /** V48: ohne die Werkzeuge ausgeschalteter Zusatzmodule. */
     val TOOLS: List<Act> get() = if (Modules.learn) ALL_TOOLS else ALL_TOOLS.filter { it.tool == null || Modules.visible(it.tool) }
     val ALL = TEXT + ALL_TOOLS

@@ -133,6 +133,42 @@ class SettingsActivity : AppCompatActivity(), PreferenceFragmentCompat.OnPrefere
             }
         }
 
+        // V49 (Punkt 13): fester Ordner für ein Werkzeug
+        private var folderFor: Tool? = null
+        private val pickToolFolder = registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri: Uri? ->
+            val t = folderFor ?: return@registerForActivityResult
+            folderFor = null
+            val ctx = requireContext()
+            if (uri != null) {
+                try { ctx.contentResolver.takePersistableUriPermission(uri, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) } catch (e: Exception) { DebugLog.w("Ordnerrecht: $e") }
+                StorePlaces.setFolder(ctx, t, uri.toString())
+                StorePlaces.set(ctx, t, StorePlaces.FOLDER)
+                DebugLog.i("Speicherort ${t.name}: $uri")
+            }
+            refresh()
+        }
+
+        /** V49: Speicherorte der Werkzeuge, Menüs der Seitenübersicht, Erklärungen ein/aus. */
+        private fun setupV49(ctx: android.content.Context) {
+            for (t in StorePlaces.TOOLS) findPreference<androidx.preference.ListPreference>(StorePlaces.key(t))?.let { lp ->
+                val vals = StorePlaces.values(t)
+                lp.entries = vals.map { StorePlaces.label(it, t) }.toTypedArray()
+                lp.entryValues = vals.toTypedArray()
+                lp.value = StorePlaces.value(ctx, t)
+                lp.setOnPreferenceChangeListener { _, v ->
+                    if (v == StorePlaces.FOLDER) { folderFor = t; pickToolFolder.launch(null); false }
+                    else { StorePlaces.set(ctx, t, v.toString()); view?.post { refresh() }; true }
+                }
+            }
+            findPreference<Preference>("menu_pages_custom")?.setOnPreferenceClickListener { MenuCustom.editor(requireActivity(), MenuCustom.PAGES) { refresh() }; true }
+            findPreference<Preference>("menu_pages_edit_custom")?.setOnPreferenceClickListener { MenuCustom.editor(requireActivity(), MenuCustom.EDIT) { refresh() }; true }
+            findPreference<androidx.preference.SwitchPreferenceCompat>("settings_descriptions")?.setOnPreferenceChangeListener { _, _ ->
+                // neu aufbauen, damit die Erklärungen erscheinen bzw. verschwinden
+                view?.post { activity?.recreate() }; true
+            }
+            if (!SettingsLook.descriptions(ctx)) SettingsLook.hideDescriptions(preferenceScreen)
+        }
+
         /** V48: Sprache der Oberfläche, Zusatzmodule, Hilfe und Einführung. */
         private fun setupV48(ctx: android.content.Context) {
             findPreference<Preference>("version")?.title = open.pdfreader.ultimate.BuildConfig.APP_NAME
@@ -183,11 +219,13 @@ class SettingsActivity : AppCompatActivity(), PreferenceFragmentCompat.OnPrefere
             setPreferencesFromResource(R.xml.settings, rootKey)
             I18n.apply(preferenceScreen)
             val ctx = requireContext()
-            mapOf("s_general" to Ic.GEAR, "s_custom" to Ic.PALETTE, "s_view" to Ic.FILES, "s_tabs" to Ic.COPY, "s_annot" to Ic.PEN, "s_pen" to Ic.PEN_SET, "s_share" to Ic.SHARE,
-                "s_translate" to Ic.TRANSLATE, "s_tts" to Ic.SPEAKER, "s_debug" to Ic.BUG, "s_outline" to Ic.LIST, "s_ki" to Ic.GPT).forEach { (k, ic) ->
-                findPreference<Preference>(k)?.icon = LineIcon(ctx, ic, Xo.TEXT, 26f)
+            mapOf("s_general" to Ic.GEAR, "s_custom" to Ic.PALETTE, "s_view" to Ic.FILES, "s_annot" to Ic.PEN, "s_pen" to Ic.PEN_SET, "s_share" to Ic.SHARE,
+                "s_translate" to Ic.TRANSLATE, "s_debug" to Ic.BUG, "s_outline" to Ic.LIST, "s_ki" to Ic.GPT,
+                "s_merge" to Ic.MERGE, "s_storage" to Ic.FOLDER).forEach { (k, ic) ->
+                findPreference<Preference>(k)?.icon = LineIcon(ctx, ic, Xo.TEXT, 24f)
             }
             setupV48(ctx)
+            setupV49(ctx)
             findPreference<Preference>("export_folder_pick")?.setOnPreferenceClickListener { pickFolder.launch(null); true }
             // V46: KI-Assistent – Fragenverlauf aller Dokumente löschen
             findPreference<Preference>("ki_history_clear")?.setOnPreferenceClickListener {
@@ -267,7 +305,8 @@ class SettingsActivity : AppCompatActivity(), PreferenceFragmentCompat.OnPrefere
                 Prefs(requireContext()).reflowFolder = null; refresh()
                 Toast.makeText(requireContext(), tr("Lesemodus-Daten werden wieder im App-Speicher abgelegt"), Toast.LENGTH_SHORT).show(); true
             }
-            findPreference<Preference>("version")?.summary = tr("Version {1} ({2}) · arbeitet offline (Internet nur für „Übersetzen“, Wiktionary und den KI-Assistenten) · liest PDF und DjVu · Markierungen als PDF-Anmerkungen (Highlight/Underline/StrikeOut) mit Notiz = markierter Text, wie Xodo. Markiermodus Anfasser oder Strich.", BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE)
+            if (!SettingsLook.descriptions(ctx)) findPreference<Preference>("version")?.summary = tr("Version {1} ({2})", BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE)
+            else findPreference<Preference>("version")?.summary = tr("Version {1} ({2}) · arbeitet offline (Internet nur für „Übersetzen“, Wiktionary und den KI-Assistenten) · liest PDF und DjVu · Markierungen als PDF-Anmerkungen (Highlight/Underline/StrikeOut) mit Notiz = markierter Text, wie Xodo. Markiermodus Anfasser oder Strich.", BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE)
         }
 
         override fun onResume() {
@@ -278,13 +317,16 @@ class SettingsActivity : AppCompatActivity(), PreferenceFragmentCompat.OnPrefere
         override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
             super.onViewCreated(view, savedInstanceState)
             view.setBackgroundColor(Xo.BG)
+            // V49 (Punkt 8): kompakter – weniger Leerraum je Zeile
+            SettingsLook.compact(listView)
             setDivider(android.graphics.drawable.ColorDrawable(Xo.SEL)); setDividerHeight(Xo.dp(requireContext(), 1f))
             arguments?.getString("scroll")?.let { k -> view.post { scrollToPreference(k) } }
         }
 
         private fun refresh() {
             val ctx = requireContext()
-            findPreference<Preference>("all_files")?.summary = if (DocSource.hasAllFiles())
+            findPreference<Preference>("all_files")?.summary = if (!SettingsLook.descriptions(ctx)) (if (DocSource.hasAllFiles()) tr("Erteilt") else tr("Nicht erteilt"))
+            else if (DocSource.hasAllFiles())
                 tr("Erteilt – „Öffnen mit“ aus „Eigene Dateien“ speichert direkt in die Datei; Export „neben der Original-PDF“ möglich.")
             else tr("Nicht erteilt. Empfohlen, wenn PDFs über „Öffnen mit“ geöffnet werden – sonst muss die Datei ggf. einmal bestätigt werden.")
             val f = Prefs(ctx).exportFolder
@@ -313,6 +355,10 @@ class SettingsActivity : AppCompatActivity(), PreferenceFragmentCompat.OnPrefere
                 lp.entryValues = all.map { it.id }.toTypedArray()
                 lp.value = OutlineTitles.selected(ctx).id
             }
+            // V49
+            for (t in StorePlaces.TOOLS) findPreference<androidx.preference.ListPreference>(StorePlaces.key(t))?.let { lp -> lp.value = StorePlaces.value(ctx, t); lp.summary = StorePlaces.summary(ctx, t) }
+            findPreference<Preference>("menu_pages_custom")?.summary = MenuCustom.summary(ctx, MenuCustom.PAGES)
+            findPreference<Preference>("menu_pages_edit_custom")?.summary = MenuCustom.summary(ctx, MenuCustom.EDIT)
             findPreference<Preference>("outline_templates_edit")?.summary = OutlineTitles.custom(ctx).size.let { n ->
                 when (n) { 0 -> tr("Eigene Vorlagen erstellen, ändern oder löschen"); 1 -> tr("1 eigene Vorlage"); else -> tr("{1} eigene Vorlagen", n) } }
         }

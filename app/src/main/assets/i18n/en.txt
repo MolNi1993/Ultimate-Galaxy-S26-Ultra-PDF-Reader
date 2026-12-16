@@ -773,7 +773,6 @@ Move
 {1} moved
 {1} duplicated
 ★ Favorite
-Merged.pdf
 Merged
 “{1}” created
 Merge failed: {1}
@@ -896,7 +895,6 @@ Rotate 180°
 Move forward
 Move backward
 Crop …
-Extract (new PDF) …
 Change page labels …
 Select all
  (copy)
@@ -1374,8 +1372,6 @@ Draw an outline around the area
 Tap an outlined image.
 The image could not be read.
 Saving not possible.
-{1} saved: Pictures/PDF Reader ({2}×{3})
-Share image
 no output stream
 Answer
 Edit hidden answer
@@ -1551,12 +1547,10 @@ Colors – Settings › Annotations › “Link colors” (default blue and purp
 Color of a single link – quick menu › Color
 Website templates – as with the link tool
 In the PDF, a normal link over the text lines; other programs follow it too.
-Camera: scan paper pages and insert them after the current page.
 Tapping opens the document scanner (Google Play services): hold the page in the frame – “Auto capture” triggers by itself, “Manual” with the shutter button. Then crop, rotate, filter, clean up; add more pages with +. “Continue” shows the pages for review (Rotate left, Rotate right, Delete), “SAVE” inserts them.
 No settings – image quality as delivered by the scanner (JPEG)
 Without Play services, the camera app opens for a single photo. Undo via the arrow.
 Snapshot as JPEG: save an area of the screen as an image.
-Choose the mode at the bottom: Rectangle (drag a frame), Free (draw an outline, everything outside turns white) or Images (embedded images on the visible pages are outlined – tapping saves the image at its original resolution). Saved to Pictures/PDF Reader, with “Share” in the notice.
 Mode – Rectangle, Free or Images (bottom toolbar)
 Rectangle and Free save at screen resolution, as you see it (with annotations).
 Detect form fields: makes a non-fillable form fillable.
@@ -1680,7 +1674,6 @@ Area redaction
 Page redaction
 Redact by search
 Record audio
-Camera
 Snip as JPEG
 PDF to Word
 PDF to PowerPoint
@@ -1861,7 +1854,6 @@ Slash
 No color
 Add current color to favorites
 Hex color value
-Toolbar on/off, keyboard shortcuts, full screen, screen lock, save location for new files, reading mode data
 Single-row toolbar
 Tools in one row (off: two rows).
 Full screen mode
@@ -1879,13 +1871,9 @@ Scrollbar in reading mode
 Also show the round scroll handle on the right edge in reading mode (default up to V22).
 Overview for a connected keyboard (in the reader also with Ctrl + /).
 Save location for new files
-Default location
-Choose folder
 Applies to copies, extracted and split pages, merged and new PDFs, “Export annotated pages” and images as PDF. The highlight export has its own location (Annotations › Highlight export).
 All files access
 Prepare reading mode
-Folder for reading mode data
-Store reading mode data in app storage again
 Data already saved in the folder stays there.
 Preparation reads the text of all pages and runs in the background – page view stays usable meanwhile. The result is saved: the next time you open the same PDF (even after restarting the app), reading mode is available instantly. PDFs up to 30 pages are always prepared right when opened.
 Delete reading mode data
@@ -1894,7 +1882,6 @@ Backup copy before first save
 The original PDF is copied to app storage once per session (the last 15 are kept).
 About
 Customization
-Toolbars, selection menus and extended menus (⋮) in page view and reading mode
 Toolbars
 Edit and reorder toolbars, create custom toolbars, single or two rows.
 Reverse toolbar order
@@ -1909,7 +1896,6 @@ Customize reading mode selection menu …
 Buttons of the menu shown when text is selected in reading mode: long-press and drag to reorder, add, remove.
 Customize reading mode extended menu …
 Commands behind “⋮” in the reading mode selection menu.
-Page view mode, page turning, “Attachments” tab, reading mode, background
 Page view mode
 Turn page on touch
 In page-by-page display with toolbars visible, a tap at the edge turns the page. By default, tapping toggles full screen.
@@ -1927,10 +1913,7 @@ Justified text
 Images of the PDF in place within the text. Tap: full screen with zoom (thumbnails: expand).
 Image size
 Image size in percent (for “Adjustable in percent”)
-Tab bar
 Show tab bar
-When enabled, the tab bar appears in the viewer. Otherwise, tabs can be reached via the numbered box at the top right.
-Editing, author, measuring, export
 Continuous editing
 The tool stays active after an annotation. Off: back to “Page turning”.
 Auto-select annotations
@@ -1971,9 +1954,7 @@ Number and type of the annotation with a divider line above the text.
 Off: no page headings, annotations numbered continuously.
 Highlight export
 Save location for “Export highlights”
-Choose export folder
 File name suffix
-Default text for new outline entries, custom templates, expanding, outline when merging
 Default text when creating outline entries
 Custom templates …
 Keep expanded
@@ -1982,7 +1963,6 @@ Colors: each top-level outline entry has its own color (dark in the outline). It
 Outline behavior when merging
 Outline of the merged PDF
 With the options that use top-level entries, each entry jumps to the start of its file; the file’s own outline appears below as child entries.
-Stylus as pen, finger, highlight mode, default stylus tool
 Stylus as pen
 The stylus highlights and draws without holding a button – also in reading mode. The finger scrolls and zooms.
 Draw with finger
@@ -2007,7 +1987,6 @@ Merge overlapping highlights
 Same color: combine into one highlight. Different color: recolor the covered part.
 Finger long-press
 Sharing settings
-Target app (ChatGPT, Claude, Gemini) and texts for “Send to AI app (with prompt)”, “Send to AI app (without prompt)” and “Copy AI prompt only”, templates, apps for selected text
 AI app
 “Send to AI app (with prompt)” goes to
 “Send to AI app (without prompt)” goes to
@@ -2020,7 +1999,6 @@ Manage apps …
 The chosen apps (e.g. “Ask ChatGPT”, “Ask Claude”, “Ask Gemini”, DeepL) appear in the selection menu under “⋮”. Tapping passes the selected text to the app, which opens it directly.
 Text for “Copy AI prompt only”
 The button only copies this text to the clipboard – no app opens and no file is shared. The templates here apply only to this button.
-Target language, provider (DeepL, Mistral, Google Translate)
 Target language
 Provider
 DeepL API key
@@ -2029,7 +2007,6 @@ Free, no credit card: console.mistral.ai → create an account, confirm your pho
 Order: chosen provider, then Mistral, then Google Translate. If a key is missing or a quota is used up, the next one takes over automatically. Mistral translates with AI (usually more natural than Google); on the free plan, Mistral may use the texts to improve its models (can be turned off in your Mistral account). Luxembourgish is always translated by Google.
 Translating requires an internet connection. Only the selected text is transmitted, never the PDF.
 AI assistant
-Questions about the document, summarize as note, automatic outline – provider (Mistral, Gemini), key, model, language
 Same key as for “Translate”. Free, no credit card: console.mistral.ai → create an account, confirm your phone number by SMS → “API Keys” → create a key and paste it here.
 Mistral model
 Free, no credit card: aistudio.google.com → sign in with a Google account → “Get API key” → create a key and paste it here. Gemini answers when Mistral declines (e.g. free quota used up, error 402).
@@ -2048,7 +2025,6 @@ Privacy
 Only text from the PDF is sent (when asking, the chosen range, or the relevant passages for large documents), never the file. On the free Mistral plan, Mistral may by default use requests to improve its models; this can be turned off in the Mistral console under “Privacy”. On the free Gemini plan, Google may use inputs to improve its products; humans may also read them. Both free plans have quotas (Mistral: error 402 when the monthly quota is used up). Claude or ChatGPT subscriptions can’t be used here (their APIs are billed separately); for that there is “Hand over to ChatGPT/Claude”.
 Read-aloud language
 Debug log
-Logging on/off, view logs (troubleshooting)
 Logging
 View logs …
 View, copy or share the app’s activity (troubleshooting)
@@ -2238,7 +2214,6 @@ With the stylus: draw across the text. With a finger: long-press, adjust the sel
 Highlight mode “Handles”: tap a word, then drag the handles. Highlight mode “Stroke”: the stylus stroke highlights at once.
 Tap a highlight to open its menu: color, type, note, copy, translate, delete.
 The list of all annotations is in the sidebar; you can filter and export it there.
-Toolbars: Annotate, Draw, Fill & Sign, Prepare form, Insert, Measure, Pens, Redact, Convert, Favorites, All.
 Tap a tool twice (or long-press it) to open its style: color, opacity, stroke width and four presets.
 “Edit toolbar” at the end of every toolbar adds, removes or reorders tools; you can also create your own toolbars.
 The “Explanation” tab shows what each tool does, how to use it and its settings.
@@ -2279,7 +2254,158 @@ Add-on modules
 Highlighters for vocabulary, quotes and phrases, “Convert note to base form” and the “Hidden answer (spoiler)” tool (a box with a hidden answer). When switched off, they appear in no toolbar and no menu; existing annotations are kept.
 The menu items “Send to AI app (with prompt)”, “Send to AI app (without prompt)” and “Copy AI prompt only” and the “AI app” button in the annotation export. They hand the open PDF to ChatGPT, Claude or Gemini together with a saved text.
 Open-source licenses
-Camera: photograph paper pages and insert them after the current page.
 Tap to open the camera app for one photo. The page then appears for review (Rotate left, Rotate right, Delete); “SAVE” inserts it. Tap the tool again for further pages.
 No settings – image quality as delivered by the camera app (JPEG)
 Undo with the arrow.
+{1}: drag to the desired spot, tap outside to set it. Double-tap to edit again.
+Back to toolbar
+Detach from group
+Resize
+No text in the swept area.
+{1} is not installed – the text is on the clipboard.
+Base form: {1}
+No highlights in the swept text.
+Select multiple …
+Clear list
+Delete all files …
+Tap items to select them
+Clear list?
+All entries will disappear from “Processed”. The files themselves are kept.
+Delete 1 file?
+Delete {1} files?
+\n\nThis can’t be undone.
+{1} of {2} deleted
+Remove from list
+No camera app for videos found.
+Video
+Extract
+Extract & delete
+Page overview “⋮” menu
+“⋮” menu when editing pages
+All {1} commands
+{1} of {2} commands
+Drag to reorder
+Name of the merged PDF
+Toolbars: Annotate, Function markers, Draw, Fill & Sign, Prepare form, Insert, Measure, Pens, Redact, Convert, Favorites, All.
+Function markers: sweep the stylus over text – on release it is translated, shared, summarized, read aloud, copied, searched … No highlight is left on the text.
+Triple-tap a tool to detach it from the toolbar: it floats freely over the document. Double-tap: move, resize, or return it to the toolbar with ✕.
+Insert text by voice (Annotate toolbar): speak instead of typing – offline in German, French or English; the recording is embedded too.
+“Extract & delete” (Page overview › Edit › ⋮) saves pages as a new PDF and removes them, along with their outline entries and bookmarks, from this PDF.
+Snip as JPEG, PNG or PDF (also in reading mode) and screen recording as video; where files are saved is set under Settings › Set save locations.
+Only pages of this document can be extracted and deleted.
+Tap “Done” first, then extract and delete.
+1 page extracted and deleted
+{1} pages extracted and deleted
+{1} – new PDF: {2}
+{1}: tap a spot and speak
+Record video: tap a spot
+Audio: tap a spot and choose a file
+Video: tap a spot and choose a file
+{1}: drag a frame
+Screen recording not possible: {1}
+Screen recording
+Screen recording in progress
+Tapping “Exit” saves the video.
+no permission
+The screen recording is empty (too short?).
+Also record microphone
+The system will ask whether to record the entire screen or just one app. To stop: tap the red dot at the top, tap the tool again, or use “Exit” in the notification.
+Screen recording saved: {1}
+Stop screen recording
+Version {1} ({2})
+Granted
+Not granted
+{1} saved: {2} ({3}×{4})
+Same as new files (General)
+Next to the original PDF
+Gallery (Movies/{1})
+Gallery (Pictures/{1})
+Fixed folder: {1}
+Fixed folder (not chosen yet)
+Movies/{1}
+Pictures/{1}
+Take picture: photograph paper pages and insert them after the current page.
+Take picture: scan paper pages and insert them after the current page.
+Snip as PNG: save an area of the screen as a lossless image.
+Snip as PDF: save an area of the screen as a single-page PDF.
+Choose the mode at the bottom: Rectangle (drag a frame), Free (draw an outline; everything outside turns white) or Images (embedded images on the visible pages are outlined – tap to save the image at original resolution). Also works in reading mode (Rectangle or Free). The message afterwards offers “Share”.
+Save location – Settings › Set save locations
+Screen recording: record the screen as video – like the system’s screen recorder.
+Tap, choose whether to also record microphone audio, and confirm the system prompt (entire screen or just one app). A red dot with the time at the top of the reader shows the recording in progress; tap it or tap the tool again to stop. Outside the app, the notification stops the recording.
+Microphone – selectable at start
+The system does not record the sound of other apps, only the microphone.
+Like “Insert text”, but the text comes from voice input.
+Like “Insert text directly”, but the text comes from voice input.
+Tap a spot (or drag a frame) and speak; ■ stops recording. Speech recognition runs offline on the device (German, French, English; choose the language at the bottom of the recording bar). The recognized text appears for review as with “Insert text”. The recording itself is embedded in the PDF as an audio attachment next to the text.
+Voice input language – in the recording bar
+Allow the microphone the first time. Long recordings take a few seconds to recognize.
+Record video: record a video with the camera and embed it as an attachment on the page.
+Tap a spot; the camera app records the video. A film icon then appears at the spot – tap it: Open, Export, Style, Delete. The video also appears in the “Attachments” tab.
+Videos make the PDF large – short recordings are better.
+Audio: embed an audio file from the device on the page.
+Video: embed a video file from the device on the page.
+Tap a spot and choose the file. Tapping the icon: Play or Open, Export, Style, Delete. The file also appears in the “Attachments” tab.
+Translate marker: instantly translate the swept text.
+Share marker: share the swept text with an app.
+Summarize marker: summarize the swept text with the AI assistant.
+Ask AI marker: ask the AI assistant questions about the swept text.
+Marker that passes the swept text directly to the {1} AI app.
+Read-aloud marker: read aloud starting from the swept text.
+Copy marker: copy the swept text to the clipboard.
+Web search marker: search the web for the swept text.
+Vocabulary marker: convert highlights in the swept area to vocabulary (base form); without a highlight, show the base form.
+Flatten marker: permanently embed highlights in the swept area into the page.
+Sweep the stylus over text – like selecting text. The function runs on release; no highlight is left on the text. Tapping a word acts on that word. In reading mode and page view; with a finger if “Draw with finger” is on.
+Like all tools, function markers can be added to Favorites or placed freely on the screen by triple-tapping.
+Insert text by voice
+Insert text directly by voice
+Record video
+Take picture
+Snip as PNG
+Snip as PDF
+Function marker: Translate
+Function marker: Share
+Function marker: Summarize (AI)
+Function marker: Ask AI
+Function marker: Ask ChatGPT
+Function marker: Ask Claude
+Function marker: Ask Gemini
+Function marker: Read aloud
+Function marker: Copy text to clipboard
+Function marker: Web search
+Function marker: Convert note to base form
+Function marker: Flatten
+Auto
+Voice input needs microphone permission.
+Speech recognition is not available on this device – please type.
+Voice input language
+Done – recognize text
+Speak …
+Voice input
+Recognizing …
+No recording – nothing said?
+Nothing recognized – you can type the text.
+Show explanations in settings
+Show short explanatory texts below the settings.
+Save location
+Choose save location
+Reading mode data location
+Reset reading mode data location
+Page overview menus
+Customize page overview “⋮” menu …
+Page labels, Extract pages, Split PDF, Delete pages from chapter: show, hide, reorder.
+Customize “⋮” menu when editing pages …
+Duplicate, Rotate, Move, Crop, Extract, Extract & delete, Labels, Selection: show, hide, reorder.
+When enabled, the tab bar appears in the viewer. Otherwise tabs are reachable via the numbered box at the top right. Long file names are shortened when space is tight (at least 6 characters); file extensions are never shown.
+“Ask for file name”: the name appears for editing before merging. If the save location asks every time anyway, the file picker shows the name.
+Set save locations
+New files
+Export highlights
+Reading mode data
+Files from tools (Convert)
+“Same as new files” follows the location under “New files”. “Gallery” saves images under Pictures and videos under Movies (app folder).
+Translate & read aloud
+Ask for file name
+Merge immediately
+Save location – Settings › Set save locations (default: Movies/{1})
+Function markers

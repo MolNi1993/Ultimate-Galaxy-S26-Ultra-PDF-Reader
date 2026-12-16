@@ -163,7 +163,7 @@ class ToolbarEditor(private val a: androidx.appcompat.app.AppCompatActivity, pri
             setLineSpacing(0f, 0.95f); setPadding(dp(1f), dp(8f), dp(1f), 0)
             breakStrategy = android.text.Layout.BREAK_STRATEGY_HIGH_QUALITY
             hyphenationFrequency = android.text.Layout.HYPHENATION_FREQUENCY_FULL
-            textLocale = java.util.Locale.GERMAN
+            textLocale = java.util.Locale(open.pdfreader.ultimate.i18n.I18n.lang)
             paint.isFakeBoldText = true
             tag = "label"
         }, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
@@ -284,7 +284,7 @@ class ToolbarEditor(private val a: androidx.appcompat.app.AppCompatActivity, pri
 
     companion object {
         /** V37: Trennstellen (weiches Trennzeichen) für lange Wörter der Werkzeugnamen – schmale Kacheln brechen sauber um. */
-        private val HY = mapOf(
+        private val HY get() = mapOf(
             tr("Intelligenter") to "Intel\u00ADli\u00ADgen\u00ADter", tr("Textmarker") to "Text\u00ADmar\u00ADker",
             tr("Zeichenabstand") to "Zei\u00ADchen\u00ADab\u00ADstand", tr("Unterschriftsfeld") to "Unter\u00ADschrifts\u00ADfeld",
             tr("Unterschrift") to "Unter\u00ADschrift", tr("Kontrollkästchen") to "Kon\u00ADtroll\u00ADkäst\u00ADchen",
@@ -295,9 +295,24 @@ class ToolbarEditor(private val a: androidx.appcompat.app.AppCompatActivity, pri
             tr("Freihand") to "Frei\u00ADhand", tr("Original") to "Ori\u00ADgi\u00ADnal", tr("Vokabel") to "Vo\u00ADka\u00ADbel",
             tr("Auswahl") to "Aus\u00ADwahl", tr("Rechteck") to "Recht\u00ADeck", tr("Schwärzen") to "Schwär\u00ADzen",
             tr("Radierer") to "Ra\u00ADdie\u00ADrer", tr("einfügen") to "ein\u00ADfügen", tr("Einfügen") to "Ein\u00ADfügen",
+            // V49: Namen der neuen Werkzeuge (nur Deutsch, daher ohne Übersetzungsschlüssel)
+            "Funktionsmarker" to "Funk\u00ADtions\u00ADmar\u00ADker", "Zwischenablage" to "Zwi\u00ADschen\u00ADab\u00ADla\u00ADge",
+            "Zusammenfassen" to "Zu\u00ADsam\u00ADmen\u00ADfas\u00ADsen", "Bildschirmaufnahme" to "Bild\u00ADschirm\u00ADauf\u00ADnah\u00ADme",
+            "umwandeln" to "um\u00ADwan\u00ADdeln", "Abflachen" to "Ab\u00ADfla\u00ADchen", "Ausschnitt" to "Aus\u00ADschnitt",
+            "aufnehmen" to "auf\u00ADneh\u00ADmen", "Vorlesen" to "Vor\u00ADle\u00ADsen", "Websuche" to "Web\u00ADsu\u00ADche",
+            "Sprache" to "Spra\u00ADche", "Übersetzen" to "Über\u00ADset\u00ADzen", "kopieren" to "ko\u00ADpie\u00ADren",
         )
         /** Werkzeugname mit Trennstellen; angezeigt wird beim Umbruch ein Trennstrich, sonst der Name unverändert. */
-        fun wrapLabel(label: String) = label.split(" ").joinToString(" ") { w -> w.split("-").joinToString("-") { HY[it] ?: it } }
+        fun wrapLabel(label: String): String {
+            // nur deutsche Namen haben die Trennstellen oben; V49: Satzzeichen am Wort („Funktionsmarker:“) stören nicht mehr
+            if (open.pdfreader.ultimate.i18n.I18n.lang != "de") return label
+            val hy = HY
+            return label.split(" ").joinToString(" ") { w -> w.split("-").joinToString("-") { part ->
+                val core = part.trim('(', ')', ':', ',', '.', '„', '“', '…')
+                val h = if (core.isEmpty()) null else hy[core]
+                if (h == null) part else part.replace(core, h)
+            } }
+        }
 
         /** Xodo: Bereich hinter dem Kasten. */
         const val AREA = 0xFF3A393E.toInt()

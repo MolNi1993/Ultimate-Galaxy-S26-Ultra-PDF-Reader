@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "Annuler via la flèche.",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1} : faites glisser à l'endroit voulu, touchez en dehors pour valider. Double-touchez pour modifier à nouveau.",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "Retour dans la barre d'outils",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "Détacher du groupe",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "Redimensionner",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "Aucun texte dans la zone balayée.",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} n'est pas installé – le texte se trouve dans le presse-papiers.",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "Forme de base : {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "Aucun surlignage dans le texte balayé.",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "Sélectionner plusieurs …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "Vider la liste",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "Supprimer tous les fichiers …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "Touchez des éléments pour les sélectionner",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "Vider la liste ?",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "Toutes les entrées disparaîtront de «Traités». Les fichiers eux-mêmes sont conservés.",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "Supprimer 1 fichier ?",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "Supprimer {1} fichiers ?",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nCette action est irréversible.",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "{1} sur {2} supprimé(s)",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "Retirer de la liste",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "Aucune application d'appareil photo pour les vidéos trouvée.",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "Vidéo",
+"de": "Video"
+},
+"2355": {
+"t": "Extraire",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "Extraire et supprimer",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "Menu «⋮» de l'aperçu des pages",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "Menu «⋮» lors de la modification des pages",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "Les {1} commandes",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{1} commandes sur {2}",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "Faire glisser pour trier",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "Nom du PDF fusionné",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "Barres : Annoter, Marqueurs de fonction, Dessiner, Remplir et signer, Préparer le formulaire, Insérer, Mesurer, Stylos, Caviarder, Convertir, Favoris, Toutes.",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "Marqueurs de fonction : balayez le texte avec le stylet – au relâchement, il est traduit, partagé, résumé, lu à voix haute, copié, recherché … Aucun surlignage ne reste sur le texte.",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "Touchez un outil trois fois rapidement pour le détacher de la barre : il flotte librement au-dessus du document. Double-touchez : déplacer, redimensionner ou le remettre dans la barre avec ✕.",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "Insérer du texte par la voix (barre Annoter) : parlez au lieu de taper – hors ligne en allemand, français ou anglais ; l'enregistrement est également intégré.",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "«Extraire et supprimer» (Aperçu des pages › Modifier › ⋮) enregistre des pages comme nouveau PDF et les retire de ce PDF, avec leurs entrées du plan et leurs signets.",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "Capture en JPEG, PNG ou PDF (aussi en mode lecture) et enregistrement d'écran en vidéo ; l'emplacement d'enregistrement se règle sous Paramètres › Définir les emplacements.",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "Seules les pages de ce document peuvent être extraites et supprimées.",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "Touchez d'abord «Terminé», puis extrayez et supprimez.",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "1 page extraite et supprimée",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "{1} pages extraites et supprimées",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – nouveau PDF : {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1} : touchez un endroit et parlez",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "Enregistrer une vidéo : touchez un endroit",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "Audio : touchez un endroit et choisissez un fichier",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "Vidéo : touchez un endroit et choisissez un fichier",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1} : tracez un cadre",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "Enregistrement d'écran impossible : {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "Enregistrement d'écran",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "Enregistrement d'écran en cours",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "Toucher «Quitter» enregistre la vidéo.",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "pas d'autorisation",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "L'enregistrement d'écran est vide (trop court ?).",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "Enregistrer aussi le microphone",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "Le système va demander si tout l'écran ou une seule application doit être enregistré. Pour arrêter : touchez le point rouge en haut, touchez à nouveau l'outil ou utilisez «Quitter» dans la notification.",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "Enregistrement d'écran enregistré : {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "Arrêter l'enregistrement d'écran",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "Version {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "Accordée",
+"de": "Erteilt"
+},
+"2391": {
+"t": "Non accordée",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "{1} enregistré : {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "Comme les nouveaux fichiers (Général)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "À côté du PDF d'origine",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "Galerie (Films/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "Galerie (Images/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "Dossier fixe : {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "Dossier fixe (pas encore choisi)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "Films/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "Images/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "Prendre une photo : photographier des pages papier et les insérer après la page actuelle.",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "Prendre une photo : numériser des pages papier et les insérer après la page actuelle.",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "Capture en PNG : enregistrer une zone de l'écran comme image sans perte.",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "Capture en PDF : enregistrer une zone de l'écran comme PDF d'une page.",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "Choisissez le mode en bas : Rectangle (tracer un cadre), Libre (dessiner un contour ; tout l'extérieur devient blanc) ou Images (les images intégrées des pages visibles sont encadrées – toucher enregistre l'image en résolution d'origine). Fonctionne aussi en mode lecture (Rectangle ou Libre). Le message qui suit propose «Partager».",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "Emplacement – Paramètres › Définir les emplacements",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "Enregistrement d'écran : enregistrer l'écran en vidéo – comme l'enregistreur d'écran du système.",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "Touchez, choisissez si le son du microphone est aussi enregistré, puis confirmez la demande du système (tout l'écran ou une seule application). En haut du lecteur, un point rouge avec la durée indique l'enregistrement en cours ; le toucher ou toucher à nouveau l'outil l'arrête. En dehors de l'application, la notification arrête l'enregistrement.",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "Microphone – au choix au démarrage",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "Le système n'enregistre pas le son des autres applications, uniquement le microphone.",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "Comme «Insérer du texte», mais le texte provient de la saisie vocale.",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "Comme «Insérer du texte directement», mais le texte provient de la saisie vocale.",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "Touchez un endroit (ou tracez un cadre) et parlez ; ■ arrête l'enregistrement. La reconnaissance vocale fonctionne hors ligne sur l'appareil (allemand, français, anglais ; langue au choix en bas de la barre d'enregistrement). Le texte reconnu s'affiche pour vérification comme avec «Insérer du texte». L'enregistrement lui-même est intégré au PDF comme pièce jointe audio à côté du texte.",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "Langue de la saisie vocale – dans la barre d'enregistrement",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "Autorisez le microphone la première fois. Les longs enregistrements demandent quelques secondes de reconnaissance.",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "Enregistrer une vidéo : filmer avec l'appareil photo et l'intégrer à la page comme pièce jointe.",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "Touchez un endroit ; l'application d'appareil photo enregistre la vidéo. Une icône de film apparaît ensuite à cet endroit – touchez-la : Ouvrir, Exporter, Style, Supprimer. La vidéo figure aussi dans l'onglet «Pièces jointes».",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "Les vidéos alourdissent le PDF – mieux vaut des enregistrements courts.",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "Audio : intégrer à la page un fichier audio de l'appareil.",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "Vidéo : intégrer à la page un fichier vidéo de l'appareil.",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "Touchez un endroit et choisissez le fichier. Toucher l'icône : Lire ou Ouvrir, Exporter, Style, Supprimer. Le fichier figure aussi dans l'onglet «Pièces jointes».",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "Marqueur de traduction : traduire aussitôt le texte balayé.",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "Marqueur de partage : partager le texte balayé avec une application.",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "Marqueur de résumé : résumer le texte balayé avec l'assistant IA.",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "Marqueur Demander à l'IA : poser des questions à l'assistant IA sur le texte balayé.",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "Marqueur qui transmet directement le texte balayé à l'application d'IA {1}.",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "Marqueur de lecture : lire à voix haute à partir du texte balayé.",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "Marqueur de copie : copier le texte balayé dans le presse-papiers.",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "Marqueur de recherche web : rechercher le texte balayé sur Internet.",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "Marqueur de vocabulaire : convertir les surlignages de la zone balayée en vocabulaire (forme de base) ; sans surlignage, afficher la forme de base.",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "Marqueur d'aplatissement : intégrer définitivement à la page les surlignages de la zone balayée.",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "Balayez le texte avec le stylet – comme pour sélectionner du texte. La fonction s'exécute au relâchement ; aucun surlignage ne reste sur le texte. Toucher un mot agit sur ce mot. En mode lecture et en vue page ; avec le doigt si «Dessiner avec le doigt» est activé.",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "Comme tous les outils, les marqueurs de fonction peuvent être ajoutés aux favoris ou placés librement à l'écran en touchant trois fois.",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "Insérer du texte par la voix",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "Insérer du texte directement par la voix",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "Enregistrer une vidéo",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "Prendre une photo",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "Capture en PNG",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "Capture en PDF",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "Marqueur de fonction : Traduire",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "Marqueur de fonction : Partager",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "Marqueur de fonction : Résumer (IA)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "Marqueur de fonction : Demander à l'IA",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "Marqueur de fonction : Demander à ChatGPT",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "Marqueur de fonction : Demander à Claude",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "Marqueur de fonction : Demander à Gemini",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "Marqueur de fonction : Lecture à voix haute",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "Marqueur de fonction : Copier le texte dans le presse-papiers",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "Marqueur de fonction : Recherche web",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "Marqueur de fonction : Convertir la note en forme de base",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "Marqueur de fonction : Aplatir",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "Auto",
+"de": "Auto"
+},
+"2454": {
+"t": "Pas de saisie vocale sans autorisation du microphone.",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "Reconnaissance vocale indisponible sur cet appareil – veuillez saisir le texte.",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "Langue de la saisie vocale",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "Terminé – reconnaître le texte",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "Parlez …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "Saisie vocale",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "Reconnaissance en cours …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "Aucun enregistrement – rien n'a été dit ?",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "Rien n'a été reconnu – vous pouvez saisir le texte.",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "Afficher les explications dans les paramètres",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "Afficher de brefs textes explicatifs sous les paramètres.",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "Emplacement",
+"de": "Speicherort"
+},
+"2466": {
+"t": "Choisir l'emplacement",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "Emplacement des données du mode lecture",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "Réinitialiser l'emplacement des données du mode lecture",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "Menus de l'aperçu des pages",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "Personnaliser le menu «⋮» de l'aperçu des pages …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "Modifier les étiquettes de page, Extraire des pages, Diviser le PDF, Supprimer les pages d'un chapitre : afficher, masquer, trier.",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "Personnaliser le menu «⋮» lors de la modification des pages …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "Dupliquer, Pivoter, Déplacer, Rogner, Extraire, Extraire et supprimer, Étiquettes, Sélection : afficher, masquer, trier.",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "Lorsqu'elle est activée, la barre d'onglets apparaît dans le lecteur. Sinon, les onglets sont accessibles via la case numérotée en haut à droite. Les noms de fichier longs sont raccourcis en cas de manque de place (6 caractères au minimum) ; les extensions ne sont jamais affichées.",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "«Demander le nom du fichier» : le nom s'affiche pour modification avant la fusion. Si l'emplacement demande de toute façon à chaque fois, le sélecteur de fichiers indique le nom.",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "Définir les emplacements",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "Nouveaux fichiers",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "Exporter les surlignages",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "Données du mode lecture",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "Fichiers des outils (Convertir)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "«Comme les nouveaux fichiers» suit l'emplacement défini sous «Nouveaux fichiers». «Galerie» enregistre les images sous Images et les vidéos sous Films (dossier de l'application).",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "Traduire et lire à voix haute",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "Demander le nom du fichier",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "Fusionner immédiatement",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "Emplacement – Paramètres › Définir les emplacements (par défaut : Films/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "Marqueurs de fonction",
+"de": "Funktionsmarker"
 }
 }

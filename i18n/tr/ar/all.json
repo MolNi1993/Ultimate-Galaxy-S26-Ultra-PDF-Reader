@@ -9138,5 +9138,613 @@
 "2333": {
 "t": "التراجع عبر السهم.",
 "de": "Rückgängig über den Pfeil."
+},
+"2334": {
+"t": "{1}: اسحب إلى الموضع المطلوب، ثم انقر خارجه للتثبيت. انقر مرتين للتحرير مجددًا.",
+"de": "{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten."
+},
+"2335": {
+"t": "العودة إلى شريط الأدوات",
+"de": "Zurück in die Werkzeugleiste"
+},
+"2336": {
+"t": "فصل عن المجموعة",
+"de": "Aus der Gruppe lösen"
+},
+"2337": {
+"t": "تغيير الحجم",
+"de": "Größe ändern"
+},
+"2338": {
+"t": "لا يوجد نص في المنطقة التي مرّ عليها القلم.",
+"de": "Kein Text im überstrichenen Bereich."
+},
+"2339": {
+"t": "{1} غير مثبَّت – النص موجود في الحافظة.",
+"de": "{1} ist nicht installiert – der Text liegt in der Zwischenablage."
+},
+"2340": {
+"t": "الصيغة الأساسية: {1}",
+"de": "Grundform: {1}"
+},
+"2341": {
+"t": "لا توجد تمييزات في النص الذي مرّ عليه القلم.",
+"de": "Keine Markierungen im überstrichenen Text."
+},
+"2342": {
+"t": "تحديد عدة عناصر …",
+"de": "Mehrere auswählen …"
+},
+"2343": {
+"t": "مسح القائمة",
+"de": "Liste leeren"
+},
+"2344": {
+"t": "حذف كل الملفات …",
+"de": "Alle Dateien löschen …"
+},
+"2345": {
+"t": "انقر على العناصر لتحديدها",
+"de": "Einträge antippen, um sie auszuwählen"
+},
+"2346": {
+"t": "مسح القائمة؟",
+"de": "Liste leeren?"
+},
+"2347": {
+"t": "ستختفي كل العناصر من «تمت معالجتها». أما الملفات نفسها فتبقى.",
+"de": "Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten."
+},
+"2348": {
+"t": "حذف ملف واحد؟",
+"de": "1 Datei löschen?"
+},
+"2349": {
+"t": "حذف {1} من الملفات؟",
+"de": "{1} Dateien löschen?"
+},
+"2350": {
+"t": "\n\nلا يمكن التراجع عن هذا الإجراء.",
+"de": "\n\nDas lässt sich nicht rückgängig machen."
+},
+"2351": {
+"t": "تم حذف {1} من {2}",
+"de": "{1} von {2} gelöscht"
+},
+"2352": {
+"t": "إزالة من القائمة",
+"de": "Aus Liste entfernen"
+},
+"2353": {
+"t": "لم يتم العثور على تطبيق كاميرا للفيديو.",
+"de": "Keine Kamera-App für Videos gefunden."
+},
+"2354": {
+"t": "فيديو",
+"de": "Video"
+},
+"2355": {
+"t": "استخراج",
+"de": "Extrahieren"
+},
+"2356": {
+"t": "استخراج وحذف",
+"de": "Extrahieren & löschen"
+},
+"2357": {
+"t": "قائمة «⋮» لنظرة عامة على الصفحات",
+"de": "Menü „⋮“ der Seitenübersicht"
+},
+"2358": {
+"t": "قائمة «⋮» عند تحرير الصفحات",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten"
+},
+"2359": {
+"t": "كل الأوامر ({1})",
+"de": "Alle {1} Befehle"
+},
+"2360": {
+"t": "{1} من {2} من الأوامر",
+"de": "{1} von {2} Befehlen"
+},
+"2361": {
+"t": "اسحب للترتيب",
+"de": "Ziehen zum Sortieren"
+},
+"2362": {
+"t": "اسم ملف PDF المدمج",
+"de": "Name der zusammengeführten PDF"
+},
+"2363": {
+"t": "أشرطة الأدوات: التعليق التوضيحي، علامات الوظائف، رسم، تعبئة وتوقيع، تجهيز النموذج، إدراج، القياس، الأقلام، حجب، تحويل، المفضلة، الكل.",
+"de": "Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle."
+},
+"2364": {
+"t": "علامات الوظائف: مرّر القلم الإلكتروني فوق النص – وعند رفعه تتم ترجمته أو مشاركته أو تلخيصه أو قراءته بصوت عالٍ أو نسخه أو البحث عنه … ولا يبقى أي تمييز على النص.",
+"de": "Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung."
+},
+"2365": {
+"t": "انقر على أداة ثلاث مرات بسرعة لفصلها عن الشريط: تطفو بحرية فوق المستند. انقر مرتين: لنقلها أو تغيير حجمها أو إعادتها إلى الشريط بالزر ✕.",
+"de": "Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste."
+},
+"2366": {
+"t": "إدراج نص بالصوت (شريط التعليق التوضيحي): تحدّث بدل الكتابة – دون اتصال بالألمانية أو الفرنسية أو الإنجليزية؛ ويتم تضمين التسجيل أيضًا.",
+"de": "Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet."
+},
+"2367": {
+"t": "«استخراج وحذف» (نظرة عامة على الصفحات › تحرير › ⋮) يحفظ الصفحات كملف PDF جديد ويزيلها من ملف PDF هذا مع بنود المخطط التفصيلي والإشارات المرجعية الخاصة بها.",
+"de": "„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF."
+},
+"2368": {
+"t": "مقتطع بصيغة JPEG أو PNG أو PDF (في وضع القراءة أيضًا) وتسجيل الشاشة كفيديو؛ ويُحدَّد مكان الحفظ ضمن الإعدادات › تحديد مواقع الحفظ.",
+"de": "Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen."
+},
+"2369": {
+"t": "لا يمكن استخراج وحذف إلا صفحات هذا المستند.",
+"de": "Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."
+},
+"2370": {
+"t": "اختر «تم» أولًا، ثم استخرج واحذف.",
+"de": "Erst „Fertig“ tippen, dann extrahieren und löschen."
+},
+"2371": {
+"t": "تم استخراج صفحة واحدة وحذفها",
+"de": "1 Seite extrahiert und gelöscht"
+},
+"2372": {
+"t": "تم استخراج {1} من الصفحات وحذفها",
+"de": "{1} Seiten extrahiert und gelöscht"
+},
+"2373": {
+"t": "{1} – ملف PDF جديد: {2}",
+"de": "{1} – neue PDF: {2}"
+},
+"2374": {
+"t": "{1}: انقر على موضع وتحدّث",
+"de": "{1}: Stelle antippen und sprechen"
+},
+"2375": {
+"t": "تسجيل فيديو: انقر على موضع",
+"de": "Video aufnehmen: Stelle antippen"
+},
+"2376": {
+"t": "صوت: انقر على موضع واختر ملفًا",
+"de": "Audio: Stelle antippen und Datei wählen"
+},
+"2377": {
+"t": "فيديو: انقر على موضع واختر ملفًا",
+"de": "Video: Stelle antippen und Datei wählen"
+},
+"2378": {
+"t": "{1}: ارسم إطارًا",
+"de": "{1}: Rahmen aufziehen"
+},
+"2379": {
+"t": "تعذّر تسجيل الشاشة: {1}",
+"de": "Bildschirmaufnahme nicht möglich: {1}"
+},
+"2380": {
+"t": "تسجيل الشاشة",
+"de": "Bildschirmaufnahme"
+},
+"2381": {
+"t": "جارٍ تسجيل الشاشة",
+"de": "Bildschirmaufnahme läuft"
+},
+"2382": {
+"t": "النقر على «إنهاء» يحفظ الفيديو.",
+"de": "Tippen auf „Beenden“ speichert das Video."
+},
+"2383": {
+"t": "لا يوجد إذن",
+"de": "keine Freigabe"
+},
+"2384": {
+"t": "تسجيل الشاشة فارغ (قصير جدًا؟).",
+"de": "Die Bildschirmaufnahme ist leer (zu kurz?)."
+},
+"2385": {
+"t": "تسجيل الميكروفون أيضًا",
+"de": "Mikrofon mit aufnehmen"
+},
+"2386": {
+"t": "سيسأل النظام الآن هل يتم تسجيل الشاشة كاملة أم تطبيق واحد فقط. للإنهاء: انقر على النقطة الحمراء في الأعلى، أو انقر على الأداة مرة أخرى، أو اختر «إنهاء» في الإشعار.",
+"de": "Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung."
+},
+"2387": {
+"t": "تم حفظ تسجيل الشاشة: {1}",
+"de": "Bildschirmaufnahme gespeichert: {1}"
+},
+"2388": {
+"t": "إنهاء تسجيل الشاشة",
+"de": "Bildschirmaufnahme beenden"
+},
+"2389": {
+"t": "الإصدار {1} ({2})",
+"de": "Version {1} ({2})"
+},
+"2390": {
+"t": "ممنوح",
+"de": "Erteilt"
+},
+"2391": {
+"t": "غير ممنوح",
+"de": "Nicht erteilt"
+},
+"2392": {
+"t": "تم حفظ {1}: {2} ({3}×{4})",
+"de": "{1} gespeichert: {2} ({3}×{4})"
+},
+"2393": {
+"t": "مثل الملفات الجديدة (عام)",
+"de": "Wie neue Dateien (Allgemein)"
+},
+"2394": {
+"t": "بجانب ملف PDF الأصلي",
+"de": "Neben der Original-PDF"
+},
+"2395": {
+"t": "المعرض (الأفلام/{1})",
+"de": "Galerie (Filme/{1})"
+},
+"2396": {
+"t": "المعرض (الصور/{1})",
+"de": "Galerie (Bilder/{1})"
+},
+"2397": {
+"t": "مجلد ثابت: {1}",
+"de": "Fester Ordner: {1}"
+},
+"2398": {
+"t": "مجلد ثابت (لم يتم اختياره بعد)",
+"de": "Fester Ordner (noch nicht gewählt)"
+},
+"2399": {
+"t": "الأفلام/{1}",
+"de": "Filme/{1}"
+},
+"2400": {
+"t": "الصور/{1}",
+"de": "Bilder/{1}"
+},
+"2401": {
+"t": "الكاميرا: تصوير صفحات ورقية وإدراجها بعد الصفحة الحالية.",
+"de": "Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen."
+},
+"2402": {
+"t": "الكاميرا: مسح صفحات ورقية ضوئيًا وإدراجها بعد الصفحة الحالية.",
+"de": "Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen."
+},
+"2403": {
+"t": "مقتطع بصيغة PNG: حفظ منطقة من الشاشة كصورة بلا فقدان في الجودة.",
+"de": "Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern."
+},
+"2404": {
+"t": "مقتطع بصيغة PDF: حفظ منطقة من الشاشة كملف PDF من صفحة واحدة.",
+"de": "Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern."
+},
+"2405": {
+"t": "اختر الوضع في الأسفل: مستطيل (ارسم إطارًا) أو حر (ارسم محيطًا؛ وما خارجه يصبح أبيض) أو صور (تُحاط الصور المضمّنة في الصفحات المرئية بإطار – انقر لحفظ الصورة بدقتها الأصلية). يعمل أيضًا في وضع القراءة (مستطيل أو حر). يتيح الإشعار بعد ذلك «مشاركة».",
+"de": "Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“."
+},
+"2406": {
+"t": "موقع الحفظ – الإعدادات › تحديد مواقع الحفظ",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen"
+},
+"2407": {
+"t": "تسجيل الشاشة: تسجيل الشاشة كفيديو – مثل مسجّل الشاشة في النظام.",
+"de": "Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems."
+},
+"2408": {
+"t": "انقر، واختر هل يُسجَّل صوت الميكروفون أيضًا، ثم أكّد طلب النظام (الشاشة كاملة أو تطبيق واحد فقط). تعرض نقطة حمراء مع الوقت في أعلى القارئ التسجيل الجاري؛ انقر عليها أو على الأداة مرة أخرى لإنهائه. خارج التطبيق يُنهي الإشعار التسجيل.",
+"de": "Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme."
+},
+"2409": {
+"t": "الميكروفون – يمكن اختياره عند البدء",
+"de": "Mikrofon – beim Start wählbar"
+},
+"2411": {
+"t": "لا يسجّل النظام صوت التطبيقات الأخرى، بل صوت الميكروفون فقط.",
+"de": "Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon."
+},
+"2412": {
+"t": "مثل «إدراج نص»، لكن النص يأتي من الإدخال الصوتي.",
+"de": "Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2413": {
+"t": "مثل «إدراج نص مباشرة»، لكن النص يأتي من الإدخال الصوتي.",
+"de": "Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe."
+},
+"2414": {
+"t": "انقر على موضع (أو ارسم إطارًا) وتحدّث؛ ■ ينهي التسجيل. يعمل التعرّف على الكلام دون اتصال على الجهاز (الألمانية والفرنسية والإنجليزية؛ ويمكن اختيار اللغة في أسفل شريط التسجيل). يظهر النص المتعرَّف عليه للمراجعة كما في «إدراج نص». ويُضمَّن التسجيل نفسه في ملف PDF كمرفق صوتي بجانب النص.",
+"de": "Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet."
+},
+"2415": {
+"t": "لغة الإدخال الصوتي – في شريط التسجيل",
+"de": "Sprache der Spracheingabe – in der Aufnahmeleiste"
+},
+"2416": {
+"t": "اسمح بالميكروفون في المرة الأولى. تحتاج التسجيلات الطويلة إلى بضع ثوانٍ للتعرّف عليها.",
+"de": "Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen."
+},
+"2417": {
+"t": "تسجيل فيديو: تسجيل فيديو بالكاميرا وتضمينه كمرفق في الصفحة.",
+"de": "Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten."
+},
+"2418": {
+"t": "انقر على موضع؛ يسجّل تطبيق الكاميرا الفيديو. بعد ذلك يظهر رمز فيلم في الموضع – انقر عليه: فتح، تصدير، النمط، حذف. ويظهر الفيديو أيضًا في تبويب «المرفقات».",
+"de": "Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“."
+},
+"2419": {
+"t": "تجعل مقاطع الفيديو ملف PDF كبيرًا – الأفضل تسجيلات قصيرة.",
+"de": "Videos machen die PDF groß – kurze Aufnahmen sind besser."
+},
+"2420": {
+"t": "صوت: تضمين ملف صوتي من الجهاز في الصفحة.",
+"de": "Audio: eine Audiodatei vom Gerät auf der Seite einbetten."
+},
+"2421": {
+"t": "فيديو: تضمين ملف فيديو من الجهاز في الصفحة.",
+"de": "Video: eine Videodatei vom Gerät auf der Seite einbetten."
+},
+"2422": {
+"t": "انقر على موضع واختر الملف. النقر على الرمز: تشغيل أو فتح، تصدير، النمط، حذف. ويظهر الملف أيضًا في تبويب «المرفقات».",
+"de": "Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“."
+},
+"2423": {
+"t": "علامة الترجمة: ترجمة النص الذي مرّ عليه القلم فورًا.",
+"de": "Übersetzungsmarker: überstrichenen Text sofort übersetzen."
+},
+"2424": {
+"t": "علامة المشاركة: مشاركة النص الذي مرّ عليه القلم مع تطبيق.",
+"de": "Teilen-Marker: überstrichenen Text an eine App teilen."
+},
+"2425": {
+"t": "علامة التلخيص: تلخيص النص الذي مرّ عليه القلم بمساعد الذكاء الاصطناعي.",
+"de": "Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen."
+},
+"2426": {
+"t": "علامة سؤال الذكاء الاصطناعي: طرح أسئلة على مساعد الذكاء الاصطناعي حول النص الذي مرّ عليه القلم.",
+"de": "KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen."
+},
+"2427": {
+"t": "علامة تمرّر النص الذي مرّ عليه القلم مباشرة إلى تطبيق الذكاء الاصطناعي {1}.",
+"de": "Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt."
+},
+"2428": {
+"t": "علامة القراءة بصوت عالٍ: القراءة بصوت عالٍ بدءًا من النص الذي مرّ عليه القلم.",
+"de": "Vorlese-Marker: ab dem überstrichenen Text vorlesen."
+},
+"2429": {
+"t": "علامة النسخ: نسخ النص الذي مرّ عليه القلم إلى الحافظة.",
+"de": "Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren."
+},
+"2430": {
+"t": "علامة البحث على الويب: البحث عن النص الذي مرّ عليه القلم على الإنترنت.",
+"de": "Websuche-Marker: überstrichenen Text im Internet suchen."
+},
+"2431": {
+"t": "علامة المفردات: تحويل التمييزات في المنطقة التي مرّ عليها القلم إلى مفردات (الصيغة الأساسية)؛ وعند عدم وجود تمييز تُعرض الصيغة الأساسية.",
+"de": "Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen."
+},
+"2432": {
+"t": "علامة التسوية: تضمين التمييزات في المنطقة التي مرّ عليها القلم نهائيًا في الصفحة.",
+"de": "Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten."
+},
+"2433": {
+"t": "مرّر القلم الإلكتروني فوق النص – كما عند تحديد النص. عند الرفع تُنفَّذ الوظيفة؛ ولا يبقى أي تمييز على النص. النقر على كلمة يطبّق الوظيفة على هذه الكلمة. يعمل في وضع القراءة وعرض الصفحة؛ وبالإصبع إذا كان «الرسم بالإصبع» مفعّلًا.",
+"de": "Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist."
+},
+"2434": {
+"t": "يمكن إضافة علامات الوظائف إلى المفضلة، كبقية الأدوات، أو وضعها بحرية على الشاشة بالنقر عليها ثلاث مرات.",
+"de": "Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren."
+},
+"2435": {
+"t": "إدراج نص بالصوت",
+"de": "Text per Sprache einfügen"
+},
+"2436": {
+"t": "إدراج نص مباشرة بالصوت",
+"de": "Text per Sprache direkt einfügen"
+},
+"2437": {
+"t": "تسجيل فيديو",
+"de": "Video aufnehmen"
+},
+"2438": {
+"t": "الكاميرا",
+"de": "Bild aufnehmen"
+},
+"2439": {
+"t": "مقتطع بصيغة PNG",
+"de": "Ausschnitt als PNG"
+},
+"2440": {
+"t": "مقتطع بصيغة PDF",
+"de": "Ausschnitt als PDF"
+},
+"2441": {
+"t": "علامة وظيفة: ترجمة",
+"de": "Funktionsmarker: Übersetzen"
+},
+"2442": {
+"t": "علامة وظيفة: مشاركة",
+"de": "Funktionsmarker: Teilen"
+},
+"2443": {
+"t": "علامة وظيفة: تلخيص (الذكاء الاصطناعي)",
+"de": "Funktionsmarker: Zusammenfassen (KI)"
+},
+"2444": {
+"t": "علامة وظيفة: سؤال الذكاء الاصطناعي",
+"de": "Funktionsmarker: KI fragen"
+},
+"2445": {
+"t": "علامة وظيفة: سؤال ChatGPT",
+"de": "Funktionsmarker: ChatGPT fragen"
+},
+"2446": {
+"t": "علامة وظيفة: سؤال Claude",
+"de": "Funktionsmarker: Claude fragen"
+},
+"2447": {
+"t": "علامة وظيفة: سؤال Gemini",
+"de": "Funktionsmarker: Gemini fragen"
+},
+"2448": {
+"t": "علامة وظيفة: قراءة بصوت عالٍ",
+"de": "Funktionsmarker: Vorlesen"
+},
+"2449": {
+"t": "علامة وظيفة: نسخ النص إلى الحافظة",
+"de": "Funktionsmarker: Text in Zwischenablage kopieren"
+},
+"2450": {
+"t": "علامة وظيفة: بحث على الويب",
+"de": "Funktionsmarker: Websuche"
+},
+"2451": {
+"t": "علامة وظيفة: تحويل الملاحظة إلى الصيغة الأساسية",
+"de": "Funktionsmarker: Notiz in Grundform umwandeln"
+},
+"2452": {
+"t": "علامة وظيفة: تسوية",
+"de": "Funktionsmarker: Abflachen"
+},
+"2453": {
+"t": "تلقائي",
+"de": "Auto"
+},
+"2454": {
+"t": "لا إدخال صوتي بدون إذن الميكروفون.",
+"de": "Ohne Mikrofon-Erlaubnis keine Spracheingabe."
+},
+"2455": {
+"t": "التعرّف على الكلام غير متاح على هذا الجهاز – يُرجى الكتابة.",
+"de": "Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen."
+},
+"2456": {
+"t": "لغة الإدخال الصوتي",
+"de": "Sprache der Spracheingabe"
+},
+"2457": {
+"t": "تم – التعرّف على النص",
+"de": "Fertig – Text erkennen"
+},
+"2458": {
+"t": "تحدّث …",
+"de": "Sprechen …"
+},
+"2459": {
+"t": "الإدخال الصوتي",
+"de": "Spracheingabe"
+},
+"2460": {
+"t": "جارٍ التعرّف …",
+"de": "Wird erkannt …"
+},
+"2461": {
+"t": "لا يوجد تسجيل – ألم يتم التحدث؟",
+"de": "Keine Aufnahme – nichts gesprochen?"
+},
+"2462": {
+"t": "لم يتم التعرّف على شيء – يمكن كتابة النص.",
+"de": "Nichts erkannt – der Text kann getippt werden."
+},
+"2463": {
+"t": "عرض الشروح في الإعدادات",
+"de": "Erklärungen in den Einstellungen anzeigen"
+},
+"2464": {
+"t": "عرض نصوص شرح قصيرة أسفل الإعدادات.",
+"de": "Unter den Einstellungen kurze Erklärungstexte zeigen."
+},
+"2465": {
+"t": "موقع الحفظ",
+"de": "Speicherort"
+},
+"2466": {
+"t": "اختيار موقع الحفظ",
+"de": "Speicherort wählen"
+},
+"2467": {
+"t": "موقع حفظ بيانات وضع القراءة",
+"de": "Speicherort der Lesemodus-Daten"
+},
+"2468": {
+"t": "إعادة تعيين موقع حفظ بيانات وضع القراءة",
+"de": "Speicherort der Lesemodus-Daten zurücksetzen"
+},
+"2469": {
+"t": "قوائم نظرة عامة على الصفحات",
+"de": "Menüs der Seitenübersicht"
+},
+"2470": {
+"t": "تخصيص قائمة «⋮» لنظرة عامة على الصفحات …",
+"de": "Menü „⋮“ der Seitenübersicht anpassen …"
+},
+"2471": {
+"t": "تغيير تسميات الصفحات، استخراج الصفحات، تقسيم PDF، حذف صفحات من فصل: إظهار وإخفاء وترتيب.",
+"de": "Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren."
+},
+"2472": {
+"t": "تخصيص قائمة «⋮» عند تحرير الصفحات …",
+"de": "Menü „⋮“ beim Bearbeiten der Seiten anpassen …"
+},
+"2473": {
+"t": "تكرار، تدوير، نقل، قص، استخراج، استخراج وحذف، التسميات، التحديد: إظهار وإخفاء وترتيب.",
+"de": "Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren."
+},
+"2474": {
+"t": "عند التفعيل يظهر شريط علامات التبويب في العارض. وإلا يمكن الوصول إلى علامات التبويب عبر المربع المرقّم في أعلى اليمين. تُقصَّر أسماء الملفات الطويلة عند ضيق المساحة (6 أحرف على الأقل)، ولا تُعرض امتدادات الملفات أبدًا.",
+"de": "Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt."
+},
+"2475": {
+"t": "«السؤال عن اسم الملف»: يظهر الاسم للتعديل قبل الدمج. وإذا كان موقع الحفظ يسأل في كل مرة على أي حال، فإن أداة اختيار الملفات تعرض الاسم.",
+"de": "„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen."
+},
+"2476": {
+"t": "تحديد مواقع الحفظ",
+"de": "Speicherorte festlegen"
+},
+"2477": {
+"t": "الملفات الجديدة",
+"de": "Neue Dateien"
+},
+"2478": {
+"t": "تصدير التمييزات",
+"de": "Markierungen exportieren"
+},
+"2479": {
+"t": "بيانات وضع القراءة",
+"de": "Lesemodus-Daten"
+},
+"2480": {
+"t": "ملفات الأدوات (تحويل)",
+"de": "Dateien aus Werkzeugen (Konvertieren)"
+},
+"2481": {
+"t": "«مثل الملفات الجديدة» يتبع الموقع المحدد ضمن «الملفات الجديدة». ويحفظ «المعرض» الصور ضمن الصور ومقاطع الفيديو ضمن الأفلام (مجلد التطبيق).",
+"de": "„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App)."
+},
+"2482": {
+"t": "ترجمة وقراءة بصوت عالٍ",
+"de": "Übersetzen & Vorlesen"
+},
+"2483": {
+"t": "السؤال عن اسم الملف",
+"de": "Nach Dateinamen fragen"
+},
+"2484": {
+"t": "الدمج فورًا",
+"de": "Sofort zusammenführen"
+},
+"2485": {
+"t": "موقع الحفظ – الإعدادات › تحديد مواقع الحفظ (الافتراضي: الأفلام/{1})",
+"de": "Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})"
+},
+"2486": {
+"t": "علامات الوظائف",
+"de": "Funktionsmarker"
 }
 }

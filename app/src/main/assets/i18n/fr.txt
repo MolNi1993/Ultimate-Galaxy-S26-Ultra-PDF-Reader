@@ -773,7 +773,6 @@ Déplacer
 {1} déplacé(s)
 {1} dupliqué(s)
 ★ Favori
-Fusionne.pdf
 Fusionné
 «{1}» créé
 Échec de la fusion : {1}
@@ -896,7 +895,6 @@ Pivoter de 180°
 Avancer
 Reculer
 Rogner …
-Extraire (nouveau PDF) …
 Modifier les étiquettes de page …
 Tout sélectionner
  (copie)
@@ -1374,8 +1372,6 @@ Dessinez un contour autour de la zone
 Touchez une image encadrée.
 Impossible de lire l'image.
 Enregistrement impossible.
-{1} enregistré : Images/PDF Reader ({2}×{3})
-Partager l'image
 aucun flux de sortie
 Solution
 Modifier la solution masquée
@@ -1551,12 +1547,10 @@ Couleurs – Paramètres › Annotations › «Couleurs des liens» (bleu et vio
 Couleur d'un lien individuel – menu rapide › Couleur
 Modèles de sites web – comme pour l'outil de lien
 Dans le PDF, un lien normal au-dessus des lignes de texte ; d'autres programmes le suivent aussi.
-Appareil photo : numériser des pages papier et les insérer après la page actuelle.
 Toucher ouvre le scanner de documents (services Google Play) : placez la page dans le cadre – «Capture automatique» se déclenche seule, «Manuelle» avec le déclencheur. Ensuite, recadrez, faites pivoter, filtrez, nettoyez ; ajoutez d'autres pages avec +. «Continuer» affiche les pages pour vérification (Pivoter à gauche, Pivoter à droite, Supprimer), «ENREGISTRER» les insère.
 Aucun réglage – qualité d'image telle que fournie par le scanner (JPEG)
 Sans les services Play, l'application d'appareil photo s'ouvre pour une seule photo. Annuler via la flèche.
 Capture en JPEG : enregistrer une zone de l'écran comme image.
-Choisissez le mode en bas : Rectangle (tracez un cadre), Libre (dessinez un contour, l'extérieur devient blanc) ou Images (les images intégrées des pages visibles sont entourées – toucher enregistre l'image en résolution d'origine). L'enregistrement se fait dans Images/PDF Reader, avec «Partager» dans la notification.
 Mode – Rectangle, Libre ou Images (barre du bas)
 Rectangle et Libre enregistrent à la résolution de l'écran, tel qu'affiché (avec les annotations).
 Détecter les champs de formulaire : rend un formulaire non remplissable remplissable.
@@ -1680,7 +1674,6 @@ Caviardage de zone
 Caviardage de page
 Caviardage par recherche
 Enregistrer un audio
-Appareil photo
 Capture en JPEG
 PDF vers Word
 PDF vers PowerPoint
@@ -1861,7 +1854,6 @@ Barre oblique
 Aucune couleur
 Ajouter la couleur actuelle aux favoris
 Valeur de couleur hexadécimale
-Barre d'outils activée/désactivée, raccourcis clavier, plein écran, maintien de l'écran allumé, emplacement des nouveaux fichiers, données du mode lecture
 Barre d'outils sur une ligne
 Outils sur une seule ligne (désactivé : deux lignes).
 Mode plein écran
@@ -1879,13 +1871,9 @@ Barre de défilement en mode lecture
 Afficher aussi la poignée de défilement ronde sur le bord droit en mode lecture (par défaut jusqu'à V22).
 Aperçu pour un clavier connecté (dans le lecteur aussi avec Ctrl + /).
 Emplacement des nouveaux fichiers
-Emplacement par défaut
-Choisir un dossier
 S'applique aux copies, aux pages extraites et séparées, aux PDF fusionnés et nouveaux, à «Exporter les pages annotées» et aux images en PDF. L'export des surlignages a son propre emplacement (Annotations › Export des surlignages).
 Accès à tous les fichiers
 Préparer le mode lecture
-Dossier des données du mode lecture
-Stocker de nouveau les données du mode lecture dans le stockage de l'application
 Les données déjà enregistrées dans le dossier y restent.
 La préparation lit le texte de toutes les pages et s'exécute en arrière-plan – la vue page reste utilisable entre-temps. Le résultat est enregistré : à la prochaine ouverture du même PDF (même après un redémarrage de l'application), le mode lecture est disponible immédiatement. Les PDF jusqu'à 30 pages sont toujours préparés dès l'ouverture.
 Supprimer les données du mode lecture
@@ -1894,7 +1882,6 @@ Copie de sauvegarde avant le premier enregistrement
 Le PDF d'origine est copié une fois par session dans le stockage de l'application (les 15 dernières sont conservées).
 À propos
 Personnalisation
-Barres d'outils, menus de sélection et menus étendus (⋮) en vue page et en mode lecture
 Barres d'outils
 Modifier et trier les barres, créer des barres personnalisées, sur une ou deux lignes.
 Inverser l'ordre de la barre d'outils
@@ -1909,7 +1896,6 @@ Personnaliser le menu de sélection du mode lecture …
 Boutons du menu affiché lorsque du texte est sélectionné en mode lecture : appui long et glissement pour trier, ajouter, retirer.
 Personnaliser le menu étendu du mode lecture …
 Commandes derrière «⋮» dans le menu de sélection du mode lecture.
-Mode de la vue page, tourner les pages, onglet «Pièces jointes», mode lecture, arrière-plan
 Mode de la vue page
 Tourner la page au toucher
 En affichage page par page avec les barres visibles, un toucher sur le bord tourne la page. Par défaut, toucher bascule le plein écran.
@@ -1927,10 +1913,7 @@ Texte justifié
 Images du PDF à leur place dans le texte. Toucher : plein écran avec zoom (miniatures : développer).
 Taille des images
 Taille des images en pourcentage (pour «Réglable en pourcentage»)
-Barre d'onglets
 Afficher la barre d'onglets
-Lorsqu'elle est activée, la barre d'onglets apparaît dans le lecteur. Sinon, les onglets sont accessibles via la case numérotée en haut à droite.
-Édition, auteur, mesure, export
 Édition continue
 L'outil reste actif après une annotation. Désactivé : retour à «Tourner les pages».
 Sélectionner automatiquement les annotations
@@ -1971,9 +1954,7 @@ Numéro et type de l'annotation avec une ligne de séparation au-dessus du texte
 Désactivé : aucun titre de page, annotations numérotées en continu.
 Export des surlignages
 Emplacement pour «Exporter les surlignages»
-Choisir le dossier d'export
 Suffixe du nom de fichier
-Texte par défaut des nouvelles entrées du plan, modèles personnalisés, développement, plan lors de la fusion
 Texte par défaut lors de la création du plan
 Modèles personnalisés …
 Laisser développé
@@ -1982,7 +1963,6 @@ Couleurs : chaque entrée de premier niveau du plan a sa propre couleur (foncée
 Comportement du plan lors de la fusion
 Plan du PDF fusionné
 Avec les options qui utilisent des entrées de premier niveau, chaque entrée renvoie au début de son fichier ; le plan du fichier figure en dessous comme sous-entrées.
-Stylet comme stylo, doigt, mode de surlignage, outil de stylet par défaut
 Stylet comme stylo
 Le stylet surligne et dessine sans maintenir de bouton – aussi en mode lecture. Le doigt fait défiler et zoomer.
 Dessiner avec le doigt
@@ -2007,7 +1987,6 @@ Fusionner les surlignages qui se chevauchent
 Même couleur : regrouper en un seul surlignage. Autre couleur : recolorier la partie recouverte.
 Appui long du doigt
 Paramètres de partage
-Application cible (ChatGPT, Claude, Gemini) et textes pour «Envoyer à l'application d'IA (avec consigne)», «Envoyer à l'application d'IA (sans consigne)» et «Copier uniquement la consigne IA», modèles, applications pour le texte surligné
 Application d'IA
 «Envoyer à l'application d'IA (avec consigne)» va vers
 «Envoyer à l'application d'IA (sans consigne)» va vers
@@ -2020,7 +1999,6 @@ Gérer les applications …
 Les applications choisies (p. ex. «Demander à ChatGPT», «Demander à Claude», «Demander à Gemini», DeepL) apparaissent dans le menu de sélection sous «⋮». Toucher transmet le texte surligné à l'application, qui l'ouvre directement.
 Texte pour «Copier uniquement la consigne IA»
 Le bouton copie uniquement ce texte dans le presse-papiers – aucune application ne s'ouvre et aucun fichier n'est partagé. Les modèles ici ne valent que pour ce bouton.
-Langue cible, fournisseur (DeepL, Mistral, Google Traduction)
 Langue cible
 Fournisseur
 Clé API DeepL
@@ -2029,7 +2007,6 @@ Gratuit, sans carte bancaire : console.mistral.ai → créer un compte, confirme
 Ordre : fournisseur choisi, puis Mistral, puis Google Traduction. Si une clé manque ou si un quota est épuisé, le suivant prend automatiquement le relais. Mistral traduit avec l'IA (souvent plus naturel que Google) ; avec l'offre gratuite, Mistral peut utiliser les textes pour améliorer ses modèles (désactivable dans votre compte Mistral). Le luxembourgeois est toujours traduit par Google.
 La traduction nécessite une connexion internet. Seul le texte sélectionné est transmis, jamais le PDF.
 Assistant IA
-Questions sur le document, résumé en note, plan automatique – fournisseur (Mistral, Gemini), clé, modèle, langue
 Même clé que pour «Traduire». Gratuit, sans carte bancaire : console.mistral.ai → créer un compte, confirmer le numéro de téléphone par SMS → «API Keys» → créer une clé et la coller ici.
 Modèle Mistral
 Gratuit, sans carte bancaire : aistudio.google.com → se connecter avec un compte Google → «Get API key» → créer une clé et la coller ici. Gemini répond lorsque Mistral refuse (p. ex. quota gratuit épuisé, erreur 402).
@@ -2048,7 +2025,6 @@ Confidentialité
 Seul le texte du PDF est envoyé (lors d'une question, la zone choisie ou, pour les gros documents, les passages pertinents), jamais le fichier. Avec l'offre gratuite de Mistral, Mistral peut par défaut utiliser les requêtes pour améliorer ses modèles ; désactivable dans la console Mistral sous «Privacy». Avec l'offre gratuite de Gemini, Google peut utiliser les saisies pour améliorer ses produits ; des personnes peuvent aussi les lire. Les deux offres gratuites ont des quotas (Mistral : erreur 402 lorsque le quota mensuel est épuisé). Les abonnements Claude ou ChatGPT ne peuvent pas être utilisés ici (leurs interfaces sont facturées séparément) ; pour cela, il y a «Transmettre à ChatGPT/Claude».
 Langue de la lecture à voix haute
 Journal de débogage
-Journalisation activée/désactivée, afficher les journaux (dépannage)
 Journalisation
 Afficher les journaux …
 Afficher, copier ou partager le déroulement de l'application (dépannage)
@@ -2238,7 +2214,6 @@ Avec le stylet : faites-le glisser sur le texte. Avec le doigt : appuyez longuem
 Mode surlignage «Poignées» : touchez un mot, puis faites glisser les poignées. Mode surlignage «Trait» : le trait du stylet surligne immédiatement.
 Toucher un surlignage ouvre son menu : couleur, type, note, copier, traduire, supprimer.
 La liste de toutes les annotations se trouve dans le panneau latéral ; vous pouvez y filtrer et exporter.
-Barres : Annoter, Dessiner, Remplir et signer, Préparer le formulaire, Insérer, Mesurer, Stylos, Caviarder, Convertir, Favoris, Toutes.
 Touchez un outil deux fois (ou appuyez longuement) pour ouvrir son style : couleur, opacité, épaisseur du trait et quatre préréglages.
 «Modifier la barre d'outils» à la fin de chaque barre ajoute, retire ou réordonne des outils ; vous pouvez aussi créer vos propres barres.
 L'onglet «Explication» montre pour chaque outil sa fonction, son utilisation et ses paramètres.
@@ -2279,7 +2254,158 @@ Modules complémentaires
 Surligneurs pour le vocabulaire, les citations et les expressions, «Convertir la note en forme de base» et l'outil «Solution masquée (spoiler)» (case avec solution masquée). Désactivés, ils n'apparaissent dans aucune barre ni aucun menu ; les annotations existantes sont conservées.
 Les éléments de menu «Envoyer à l'application d'IA (avec consigne)», «Envoyer à l'application d'IA (sans consigne)» et «Copier uniquement la consigne IA», ainsi que le bouton «Application d'IA» dans l'exportation des annotations. Ils transmettent le PDF ouvert à ChatGPT, Claude ou Gemini avec un texte enregistré.
 Licences open source
-Appareil photo : photographier des pages papier et les insérer après la page actuelle.
 Toucher ouvre l'application d'appareil photo pour une photo. La page s'affiche ensuite pour vérification (Pivoter à gauche, Pivoter à droite, Supprimer), «ENREGISTRER» l'insère. Pour d'autres pages, touchez à nouveau l'outil.
 Aucun réglage – qualité d'image telle que fournie par l'application d'appareil photo (JPEG)
 Annuler via la flèche.
+{1} : faites glisser à l'endroit voulu, touchez en dehors pour valider. Double-touchez pour modifier à nouveau.
+Retour dans la barre d'outils
+Détacher du groupe
+Redimensionner
+Aucun texte dans la zone balayée.
+{1} n'est pas installé – le texte se trouve dans le presse-papiers.
+Forme de base : {1}
+Aucun surlignage dans le texte balayé.
+Sélectionner plusieurs …
+Vider la liste
+Supprimer tous les fichiers …
+Touchez des éléments pour les sélectionner
+Vider la liste ?
+Toutes les entrées disparaîtront de «Traités». Les fichiers eux-mêmes sont conservés.
+Supprimer 1 fichier ?
+Supprimer {1} fichiers ?
+\n\nCette action est irréversible.
+{1} sur {2} supprimé(s)
+Retirer de la liste
+Aucune application d'appareil photo pour les vidéos trouvée.
+Vidéo
+Extraire
+Extraire et supprimer
+Menu «⋮» de l'aperçu des pages
+Menu «⋮» lors de la modification des pages
+Les {1} commandes
+{1} commandes sur {2}
+Faire glisser pour trier
+Nom du PDF fusionné
+Barres : Annoter, Marqueurs de fonction, Dessiner, Remplir et signer, Préparer le formulaire, Insérer, Mesurer, Stylos, Caviarder, Convertir, Favoris, Toutes.
+Marqueurs de fonction : balayez le texte avec le stylet – au relâchement, il est traduit, partagé, résumé, lu à voix haute, copié, recherché … Aucun surlignage ne reste sur le texte.
+Touchez un outil trois fois rapidement pour le détacher de la barre : il flotte librement au-dessus du document. Double-touchez : déplacer, redimensionner ou le remettre dans la barre avec ✕.
+Insérer du texte par la voix (barre Annoter) : parlez au lieu de taper – hors ligne en allemand, français ou anglais ; l'enregistrement est également intégré.
+«Extraire et supprimer» (Aperçu des pages › Modifier › ⋮) enregistre des pages comme nouveau PDF et les retire de ce PDF, avec leurs entrées du plan et leurs signets.
+Capture en JPEG, PNG ou PDF (aussi en mode lecture) et enregistrement d'écran en vidéo ; l'emplacement d'enregistrement se règle sous Paramètres › Définir les emplacements.
+Seules les pages de ce document peuvent être extraites et supprimées.
+Touchez d'abord «Terminé», puis extrayez et supprimez.
+1 page extraite et supprimée
+{1} pages extraites et supprimées
+{1} – nouveau PDF : {2}
+{1} : touchez un endroit et parlez
+Enregistrer une vidéo : touchez un endroit
+Audio : touchez un endroit et choisissez un fichier
+Vidéo : touchez un endroit et choisissez un fichier
+{1} : tracez un cadre
+Enregistrement d'écran impossible : {1}
+Enregistrement d'écran
+Enregistrement d'écran en cours
+Toucher «Quitter» enregistre la vidéo.
+pas d'autorisation
+L'enregistrement d'écran est vide (trop court ?).
+Enregistrer aussi le microphone
+Le système va demander si tout l'écran ou une seule application doit être enregistré. Pour arrêter : touchez le point rouge en haut, touchez à nouveau l'outil ou utilisez «Quitter» dans la notification.
+Enregistrement d'écran enregistré : {1}
+Arrêter l'enregistrement d'écran
+Version {1} ({2})
+Accordée
+Non accordée
+{1} enregistré : {2} ({3}×{4})
+Comme les nouveaux fichiers (Général)
+À côté du PDF d'origine
+Galerie (Films/{1})
+Galerie (Images/{1})
+Dossier fixe : {1}
+Dossier fixe (pas encore choisi)
+Films/{1}
+Images/{1}
+Prendre une photo : photographier des pages papier et les insérer après la page actuelle.
+Prendre une photo : numériser des pages papier et les insérer après la page actuelle.
+Capture en PNG : enregistrer une zone de l'écran comme image sans perte.
+Capture en PDF : enregistrer une zone de l'écran comme PDF d'une page.
+Choisissez le mode en bas : Rectangle (tracer un cadre), Libre (dessiner un contour ; tout l'extérieur devient blanc) ou Images (les images intégrées des pages visibles sont encadrées – toucher enregistre l'image en résolution d'origine). Fonctionne aussi en mode lecture (Rectangle ou Libre). Le message qui suit propose «Partager».
+Emplacement – Paramètres › Définir les emplacements
+Enregistrement d'écran : enregistrer l'écran en vidéo – comme l'enregistreur d'écran du système.
+Touchez, choisissez si le son du microphone est aussi enregistré, puis confirmez la demande du système (tout l'écran ou une seule application). En haut du lecteur, un point rouge avec la durée indique l'enregistrement en cours ; le toucher ou toucher à nouveau l'outil l'arrête. En dehors de l'application, la notification arrête l'enregistrement.
+Microphone – au choix au démarrage
+Le système n'enregistre pas le son des autres applications, uniquement le microphone.
+Comme «Insérer du texte», mais le texte provient de la saisie vocale.
+Comme «Insérer du texte directement», mais le texte provient de la saisie vocale.
+Touchez un endroit (ou tracez un cadre) et parlez ; ■ arrête l'enregistrement. La reconnaissance vocale fonctionne hors ligne sur l'appareil (allemand, français, anglais ; langue au choix en bas de la barre d'enregistrement). Le texte reconnu s'affiche pour vérification comme avec «Insérer du texte». L'enregistrement lui-même est intégré au PDF comme pièce jointe audio à côté du texte.
+Langue de la saisie vocale – dans la barre d'enregistrement
+Autorisez le microphone la première fois. Les longs enregistrements demandent quelques secondes de reconnaissance.
+Enregistrer une vidéo : filmer avec l'appareil photo et l'intégrer à la page comme pièce jointe.
+Touchez un endroit ; l'application d'appareil photo enregistre la vidéo. Une icône de film apparaît ensuite à cet endroit – touchez-la : Ouvrir, Exporter, Style, Supprimer. La vidéo figure aussi dans l'onglet «Pièces jointes».
+Les vidéos alourdissent le PDF – mieux vaut des enregistrements courts.
+Audio : intégrer à la page un fichier audio de l'appareil.
+Vidéo : intégrer à la page un fichier vidéo de l'appareil.
+Touchez un endroit et choisissez le fichier. Toucher l'icône : Lire ou Ouvrir, Exporter, Style, Supprimer. Le fichier figure aussi dans l'onglet «Pièces jointes».
+Marqueur de traduction : traduire aussitôt le texte balayé.
+Marqueur de partage : partager le texte balayé avec une application.
+Marqueur de résumé : résumer le texte balayé avec l'assistant IA.
+Marqueur Demander à l'IA : poser des questions à l'assistant IA sur le texte balayé.
+Marqueur qui transmet directement le texte balayé à l'application d'IA {1}.
+Marqueur de lecture : lire à voix haute à partir du texte balayé.
+Marqueur de copie : copier le texte balayé dans le presse-papiers.
+Marqueur de recherche web : rechercher le texte balayé sur Internet.
+Marqueur de vocabulaire : convertir les surlignages de la zone balayée en vocabulaire (forme de base) ; sans surlignage, afficher la forme de base.
+Marqueur d'aplatissement : intégrer définitivement à la page les surlignages de la zone balayée.
+Balayez le texte avec le stylet – comme pour sélectionner du texte. La fonction s'exécute au relâchement ; aucun surlignage ne reste sur le texte. Toucher un mot agit sur ce mot. En mode lecture et en vue page ; avec le doigt si «Dessiner avec le doigt» est activé.
+Comme tous les outils, les marqueurs de fonction peuvent être ajoutés aux favoris ou placés librement à l'écran en touchant trois fois.
+Insérer du texte par la voix
+Insérer du texte directement par la voix
+Enregistrer une vidéo
+Prendre une photo
+Capture en PNG
+Capture en PDF
+Marqueur de fonction : Traduire
+Marqueur de fonction : Partager
+Marqueur de fonction : Résumer (IA)
+Marqueur de fonction : Demander à l'IA
+Marqueur de fonction : Demander à ChatGPT
+Marqueur de fonction : Demander à Claude
+Marqueur de fonction : Demander à Gemini
+Marqueur de fonction : Lecture à voix haute
+Marqueur de fonction : Copier le texte dans le presse-papiers
+Marqueur de fonction : Recherche web
+Marqueur de fonction : Convertir la note en forme de base
+Marqueur de fonction : Aplatir
+Auto
+Pas de saisie vocale sans autorisation du microphone.
+Reconnaissance vocale indisponible sur cet appareil – veuillez saisir le texte.
+Langue de la saisie vocale
+Terminé – reconnaître le texte
+Parlez …
+Saisie vocale
+Reconnaissance en cours …
+Aucun enregistrement – rien n'a été dit ?
+Rien n'a été reconnu – vous pouvez saisir le texte.
+Afficher les explications dans les paramètres
+Afficher de brefs textes explicatifs sous les paramètres.
+Emplacement
+Choisir l'emplacement
+Emplacement des données du mode lecture
+Réinitialiser l'emplacement des données du mode lecture
+Menus de l'aperçu des pages
+Personnaliser le menu «⋮» de l'aperçu des pages …
+Modifier les étiquettes de page, Extraire des pages, Diviser le PDF, Supprimer les pages d'un chapitre : afficher, masquer, trier.
+Personnaliser le menu «⋮» lors de la modification des pages …
+Dupliquer, Pivoter, Déplacer, Rogner, Extraire, Extraire et supprimer, Étiquettes, Sélection : afficher, masquer, trier.
+Lorsqu'elle est activée, la barre d'onglets apparaît dans le lecteur. Sinon, les onglets sont accessibles via la case numérotée en haut à droite. Les noms de fichier longs sont raccourcis en cas de manque de place (6 caractères au minimum) ; les extensions ne sont jamais affichées.
+«Demander le nom du fichier» : le nom s'affiche pour modification avant la fusion. Si l'emplacement demande de toute façon à chaque fois, le sélecteur de fichiers indique le nom.
+Définir les emplacements
+Nouveaux fichiers
+Exporter les surlignages
+Données du mode lecture
+Fichiers des outils (Convertir)
+«Comme les nouveaux fichiers» suit l'emplacement défini sous «Nouveaux fichiers». «Galerie» enregistre les images sous Images et les vidéos sous Films (dossier de l'application).
+Traduire et lire à voix haute
+Demander le nom du fichier
+Fusionner immédiatement
+Emplacement – Paramètres › Définir les emplacements (par défaut : Films/{1})
+Marqueurs de fonction

@@ -773,7 +773,6 @@ Verschieben
 {1} verschoben
 {1} dupliziert
 ★ Favorit
-Zusammengefuehrt.pdf
 Zusammengeführt
 „{1}“ erstellt
 Zusammenführen fehlgeschlagen: {1}
@@ -896,7 +895,6 @@ Um 180° drehen
 Nach vorn verschieben
 Nach hinten verschieben
 Zuschneiden …
-Extrahieren (neue PDF) …
 Seitenbeschriftungen ändern …
 Alle auswählen
  (Kopie)
@@ -1374,8 +1372,6 @@ Umriss um den Bereich zeichnen
 Ein umrandetes Bild antippen.
 Das Bild konnte nicht gelesen werden.
 Speichern nicht möglich.
-{1} gespeichert: Bilder/PDF Reader ({2}×{3})
-Bild teilen
 kein Ausgabestrom
 Lösung
 Spoiler bearbeiten
@@ -1551,12 +1547,10 @@ Farben – Einstellungen › Anmerkungen › „Linkfarben“ (Standard Blau und
 Farbe eines einzelnen Links – Schnellmenü › Farbe
 Website-Vorlagen – wie beim Link-Werkzeug
 In der PDF ein normaler Link über den Textzeilen; andere Programme folgen ihm ebenfalls.
-Kamera: Papierseiten scannen und hinter der aktuellen Seite einfügen.
 Antippen öffnet den Dokumentscanner (Google Play-Dienste): Seite in den Rahmen halten – „Automatische Aufnahme“ löst selbst aus, „Manuell“ mit dem Auslöser. Danach zuschneiden, drehen, Filter, Säubern; weitere Seiten mit +. „Weiter“ zeigt die Seiten zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein.
 Keine Einstellungen – Bildqualität wie vom Scanner geliefert (JPEG)
 Ohne Play-Dienste öffnet die Kamera-App für ein einzelnes Foto. Rückgängig über den Pfeil.
 Ausschnitt als JPEG: einen Bereich des Bildschirms als Bild speichern.
-Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Gespeichert wird in Bilder/PDF Reader, mit „Teilen“ im Hinweis.
 Modus – Rechteck, Frei oder Bilder (untere Leiste)
 Rechteck und Frei speichern in Bildschirmauflösung, so wie zu sehen (mit Anmerkungen).
 Formularfelder erkennen: macht ein nicht ausfüllbares Formular ausfüllbar.
@@ -1680,7 +1674,6 @@ Bereichsredaktion
 Seitenredaktion
 Schwärzung durch Suche
 Audio aufnehmen
-Kamera
 Ausschnitt als JPEG
 PDF zu Word
 PDF zu PowerPoint
@@ -1861,7 +1854,6 @@ Schrägstrich
 Keine Farbe
 Aktuelle Farbe zu Favoriten
 Hex-Farbwert
-Werkzeugleiste ein/aus, Tastaturkürzel, Vollbild, Schlafsperre, Speicherort neuer Dateien, Lesemodus-Daten
 Einzeilige Symbolleiste
 Werkzeuge in einer Zeile (aus: zweizeilig).
 Vollbildmodus
@@ -1879,13 +1871,9 @@ Scrollleiste im Lesemodus
 Runden Scroll-Griff am rechten Rand auch im Lesemodus zeigen (bis V22 Standard).
 Übersicht für eine angeschlossene Tastatur (im Leser auch mit Strg + /).
 Speicherort neuer Dateien
-Standardspeicherort
-Ordner wählen
 Gilt für Kopien, extrahierte und aufgeteilte Seiten, zusammengeführte und neue PDFs, „Exportiere annotierte Seiten“ und Bilder als PDF. Der Export der Markierungen hat einen eigenen Speicherort (Anmerkungen › Export der Markierungen).
 Zugriff auf alle Dateien
 Lesemodus vorbereiten
-Ordner für Lesemodus-Daten
-Lesemodus-Daten wieder im App-Speicher ablegen
 Bereits im Ordner gespeicherte Daten bleiben dort liegen.
 Die Vorbereitung liest den Text aller Seiten und läuft im Hintergrund – die Seitenansicht ist währenddessen benutzbar. Das Ergebnis bleibt gespeichert: Beim nächsten Öffnen derselben PDF (auch nach einem Neustart der App) ist der Lesemodus sofort da. PDFs bis 30 Seiten werden immer gleich beim Öffnen vorbereitet.
 Lesemodus-Daten löschen
@@ -1894,7 +1882,6 @@ Sicherungskopie vor dem ersten Speichern
 Die Original-PDF wird je Sitzung einmal in den App-Speicher kopiert (die letzten 15 bleiben).
 Info
 Individuelle Anpassung
-Werkzeugleisten, Auswahlmenüs und erweiterte Menüs (⋮) in Seitenansicht und Lesemodus
 Werkzeugleisten
 Leisten bearbeiten und sortieren, eigene Leisten anlegen, ein- oder zweizeilig.
 Reihenfolge der Werkzeugleiste umkehren
@@ -1909,7 +1896,6 @@ Auswahlmenü Lesemodus anpassen …
 Knöpfe des Menüs bei ausgewähltem Text im Lesemodus: per Halten und Ziehen sortieren, hinzufügen, entfernen.
 Erweitertes Menü Lesemodus anpassen …
 Befehle hinter „⋮“ im Auswahlmenü des Lesemodus.
-Seitenansichtsmodus, Umblättern, Reiter „Anhänge“, Lesemodus, Hintergrund
 Seitenansichtsmodus
 Seite bei Berührung umblättern
 Bei seitenweiser Anzeige mit sichtbaren Leisten blättert ein Tipp am Rand. Standardmäßig schaltet Tippen das Vollbild um.
@@ -1927,10 +1913,7 @@ Blocksatz
 Bilder der PDF an ihrer Stelle im Text. Antippen: Vollbild mit Zoom (Miniaturen: aufklappen).
 Bildgröße
 Bildgröße in Prozent (bei „Regelbar in Prozent“)
-Tableiste
 Tableiste anzeigen
-Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar.
-Bearbeitung, Autor, Messen, Export
 Kontinuierliche Bearbeitung
 Nach einer Anmerkung bleibt das Werkzeug aktiv. Aus: zurück zu „Blättern“.
 Annotationen automatisch auswählen
@@ -1971,9 +1954,7 @@ Nummer und Art der Anmerkung mit Trennlinie über dem Text.
 Aus: keine Seitenüberschriften, Anmerkungen durchgehend nummeriert.
 Export der Markierungen
 Speicherort für „Markierungen exportieren“
-Exportordner wählen
 Zusatz zum Dateinamen
-Standardtext neuer Gliederungspunkte, eigene Vorlagen, Aufklappen, Gliederung beim Zusammenführen
 Standardtext bei Gliederungserstellung
 Eigene Vorlagen …
 Aufgeklappt lassen
@@ -1982,7 +1963,6 @@ Farben: Jeder Gliederungspunkt der obersten Ebene hat eine eigene Farbe (in der 
 Gliederungsverhalten bei Zusammenführen
 Gliederung der zusammengeführten PDF
 Bei den Optionen mit obersten Gliederungspunkten springt jeder Punkt an den Anfang seiner Datei; die Gliederung der Datei steht als Unterpunkte darunter.
-Stift als Stift, Finger, Markiermodus, Standardstiftwerkzeug
 Stift als Stift
 Der S-Pen markiert/zeichnet ohne Gedrückthalten – anders als bei Xodo auch im Lesemodus. Der Finger scrollt und zoomt.
 Mit dem Finger zeichnen
@@ -2007,7 +1987,6 @@ Punkt, Frage-/Ausrufezeichen und Anführungszeichen direkt am Rand werden mitmar
 Gleiche Farbe: zu einer Markierung vereinen. Andere Farbe: überdeckten Teil umfärben.
 Finger lange drücken
 Einstellungen zum Teilen
-Ziel-App (ChatGPT, Claude, Gemini) und Texte für „Zu KI mit Übersetzungsbefehl“, „Mit KI teilen“ und „Nur KI-Vorlagetext kopieren“, Vorlagen, Apps für markierten Text
 KI-App
 „Zu KI mit Übersetzungsbefehl“ geht an
 „Mit KI teilen“ geht an
@@ -2020,7 +1999,6 @@ Apps verwalten …
 Die gewählten Apps (z. B. „ChatGPT fragen“, „Claude fragen“, „Frag Gemini“, DeepL) stehen im Auswahlmenü unter „⋮“. Antippen übergibt den markierten Text an die App, die ihn direkt öffnet.
 Text für „Nur KI-Vorlagetext kopieren“
 Der Knopf kopiert nur diesen Text in die Zwischenablage – es öffnet sich keine App und es wird keine Datei geteilt. Die Vorlagen hier gelten nur für diesen Knopf.
-Zielsprache, Anbieter (DeepL, Mistral, Google Übersetzer)
 Zielsprache
 Anbieter
 DeepL-API-Schlüssel
@@ -2029,7 +2007,6 @@ Kostenlos ohne Kreditkarte: console.mistral.ai → Konto anlegen, Telefonnummer 
 Reihenfolge: gewählter Anbieter, dann Mistral, dann Google Übersetzer. Fehlt ein Schlüssel oder ist ein Kontingent erschöpft, übernimmt automatisch der nächste. Mistral übersetzt mit KI (meist natürlicher als Google); im kostenlosen Plan darf Mistral die Texte zur Verbesserung seiner Modelle nutzen (abschaltbar im Mistral-Konto). Luxemburgisch übersetzt immer Google.
 Übersetzen braucht eine Internetverbindung. Übertragen wird nur der ausgewählte Text, nie die PDF.
 KI-Assistent
-Fragen an das Dokument, Zusammenfassen als Notiz, Gliederung automatisch – Anbieter (Mistral, Gemini), Schlüssel, Modell, Sprache
 Derselbe Schlüssel wie bei „Übersetzen“. Kostenlos ohne Kreditkarte: console.mistral.ai → Konto anlegen, Telefonnummer per SMS bestätigen → „API Keys“ → Schlüssel erstellen und hier einfügen.
 Mistral-Modell
 Kostenlos ohne Kreditkarte: aistudio.google.com → mit Google-Konto anmelden → „Get API key“ → Schlüssel erstellen und hier einfügen. Gemini antwortet, wenn Mistral ablehnt (z. B. kostenloses Kontingent aufgebraucht, Fehler 402).
@@ -2048,7 +2025,6 @@ Datenschutz
 Gesendet wird nur Text aus der PDF (beim Fragen der gewählte Bereich bzw. bei großen Dokumenten die passenden Stellen), nie die Datei. Im kostenlosen Mistral-Tarif darf Mistral Anfragen standardmäßig zur Verbesserung seiner Modelle nutzen; abschaltbar in der Mistral-Konsole unter „Privacy“. Im kostenlosen Gemini-Tarif darf Google Eingaben zur Verbesserung seiner Produkte nutzen; auch Menschen können sie lesen. Beide kostenlosen Tarife haben Kontingente (Mistral: Fehler 402, wenn das Monatskontingent aufgebraucht ist). Claude- oder ChatGPT-Abos lassen sich hier nicht nutzen (deren Schnittstellen werden getrennt abgerechnet); dafür gibt es „An ChatGPT/Claude übergeben“.
 Sprache der Sprachausgabe
 Debug-Protokoll
-Protokollierung ein/aus, Protokolle ansehen (Fehlersuche)
 Protokollierung
 Protokolle ansehen …
 Ablauf der App ansehen, kopieren oder teilen (Fehlersuche)
@@ -2238,7 +2214,6 @@ Mit dem Stift: über den Text ziehen. Mit dem Finger: lange drücken, Auswahl an
 Markiermodus „Anfasser“: Wort antippen, dann die Griffe ziehen. Markiermodus „Strich“: Der Stiftzug markiert sofort.
 Eine Markierung antippen öffnet ihr Menü: Farbe, Art, Notiz, Kopieren, Übersetzen, Löschen.
 Die Liste aller Anmerkungen steht in der Seitenleiste; dort lässt sie sich filtern und exportieren.
-Leisten: Annotieren, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.
 Ein Werkzeug zweimal antippen (oder lange drücken) öffnet seinen Stil: Farbe, Deckkraft, Strichstärke und vier Voreinstellungen.
 „Werkzeugleiste bearbeiten“ am Ende jeder Leiste fügt Werkzeuge hinzu, entfernt oder sortiert sie; eigene Leisten sind möglich.
 Der Reiter „Erklärung“ zeigt zu jedem Werkzeug Funktion, Bedienung und Einstellungen.
@@ -2279,7 +2254,158 @@ Zusatzmodule
 Vokabel-, Original- und Ausdruck-Textmarker, „Zu Vokabel umwandeln“ und das Werkzeug „Spoiler“ (Kästchen mit verdeckter Lösung). Ausgeschaltet erscheinen sie in keiner Leiste und in keinem Menü; vorhandene Anmerkungen bleiben erhalten.
 Die Menüpunkte „Zu KI mit Übersetzungsbefehl“, „Mit KI teilen“ und „Nur KI-Vorlagetext kopieren“ sowie die Taste „GPT“ im Anmerkungsexport. Sie übergeben die geöffnete PDF mit einem gespeicherten Text an ChatGPT, Claude oder Gemini.
 Open-Source-Lizenzen
-Kamera: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.
 Antippen öffnet die Kamera-App für ein Foto. Danach erscheint die Seite zur Kontrolle (Nach links, Nach rechts, Löschen), „SPEICHERN“ fügt sie ein. Für weitere Seiten das Werkzeug erneut antippen.
 Keine Einstellungen – Bildqualität wie von der Kamera-App geliefert (JPEG)
 Rückgängig über den Pfeil.
+{1}: an die gewünschte Stelle ziehen, außerhalb antippen zum Festlegen. Doppelt antippen: wieder bearbeiten.
+Zurück in die Werkzeugleiste
+Aus der Gruppe lösen
+Größe ändern
+Kein Text im überstrichenen Bereich.
+{1} ist nicht installiert – der Text liegt in der Zwischenablage.
+Grundform: {1}
+Keine Markierungen im überstrichenen Text.
+Mehrere auswählen …
+Liste leeren
+Alle Dateien löschen …
+Einträge antippen, um sie auszuwählen
+Liste leeren?
+Alle Einträge verschwinden aus „Verarbeitet“. Die Dateien selbst bleiben erhalten.
+1 Datei löschen?
+{1} Dateien löschen?
+\n\nDas lässt sich nicht rückgängig machen.
+{1} von {2} gelöscht
+Aus Liste entfernen
+Keine Kamera-App für Videos gefunden.
+Video
+Extrahieren
+Extrahieren & löschen
+Menü „⋮“ der Seitenübersicht
+Menü „⋮“ beim Bearbeiten der Seiten
+Alle {1} Befehle
+{1} von {2} Befehlen
+Ziehen zum Sortieren
+Name der zusammengeführten PDF
+Leisten: Annotieren, Funktionsmarker, Zeichnen, Ausfüllen und Unterschreiben, Formular vorbereiten, Einfügen, Messen, Stifte, Redigieren, Konvertieren, Favoriten, Alle.
+Funktionsmarker: Text mit dem Stift überstreichen – beim Loslassen wird er übersetzt, geteilt, zusammengefasst, vorgelesen, kopiert, gesucht … Auf dem Text bleibt keine Markierung.
+Ein Werkzeug dreimal schnell antippen löst es aus der Leiste: Es schwebt frei über dem Dokument. Doppelt antippen: verschieben, Größe ändern oder mit ✕ zurück in die Leiste.
+Text per Sprache einfügen (Leiste Annotieren): sprechen statt tippen – offline auf Deutsch, Französisch oder Englisch; die Aufnahme wird mit eingebettet.
+„Extrahieren & löschen“ (Seitenübersicht › Bearbeiten › ⋮) speichert Seiten als neue PDF und entfernt sie samt Gliederungspunkten und Lesezeichen aus dieser PDF.
+Ausschnitt als JPEG, PNG oder PDF (auch im Lesemodus) und Bildschirmaufnahme als Video; wohin gespeichert wird, steht unter Einstellungen › Speicherorte festlegen.
+Nur Seiten dieses Dokuments lassen sich extrahieren und löschen.
+Erst „Fertig“ tippen, dann extrahieren und löschen.
+1 Seite extrahiert und gelöscht
+{1} Seiten extrahiert und gelöscht
+{1} – neue PDF: {2}
+{1}: Stelle antippen und sprechen
+Video aufnehmen: Stelle antippen
+Audio: Stelle antippen und Datei wählen
+Video: Stelle antippen und Datei wählen
+{1}: Rahmen aufziehen
+Bildschirmaufnahme nicht möglich: {1}
+Bildschirmaufnahme
+Bildschirmaufnahme läuft
+Tippen auf „Beenden“ speichert das Video.
+keine Freigabe
+Die Bildschirmaufnahme ist leer (zu kurz?).
+Mikrofon mit aufnehmen
+Das System fragt gleich, ob der ganze Bildschirm oder nur eine App aufgenommen wird. Beenden: roten Punkt oben antippen, das Werkzeug erneut antippen oder „Beenden“ in der Benachrichtigung.
+Bildschirmaufnahme gespeichert: {1}
+Bildschirmaufnahme beenden
+Version {1} ({2})
+Erteilt
+Nicht erteilt
+{1} gespeichert: {2} ({3}×{4})
+Wie neue Dateien (Allgemein)
+Neben der Original-PDF
+Galerie (Filme/{1})
+Galerie (Bilder/{1})
+Fester Ordner: {1}
+Fester Ordner (noch nicht gewählt)
+Filme/{1}
+Bilder/{1}
+Bild aufnehmen: Papierseiten fotografieren und hinter der aktuellen Seite einfügen.
+Bild aufnehmen: Papierseiten scannen und hinter der aktuellen Seite einfügen.
+Ausschnitt als PNG: einen Bereich des Bildschirms als verlustfreies Bild speichern.
+Ausschnitt als PDF: einen Bereich des Bildschirms als einseitige PDF speichern.
+Unten den Modus wählen: Rechteck (Rahmen aufziehen), Frei (Umriss zeichnen, außerhalb wird weiß) oder Bilder (eingebettete Bilder der sichtbaren Seiten werden umrandet – antippen speichert das Bild in Originalauflösung). Funktioniert auch im Lesemodus (Rechteck oder Frei). Der Hinweis danach bietet „Teilen“.
+Speicherort – Einstellungen › Speicherorte festlegen
+Bildschirmaufnahme: den Bildschirm als Video aufnehmen – wie die Bildschirmaufnahme des Systems.
+Antippen, wählen, ob der Ton des Mikrofons mit aufgenommen wird, und die Abfrage des Systems bestätigen (ganzer Bildschirm oder nur eine App). Oben im Leser zeigt ein roter Punkt mit Zeit die laufende Aufnahme; antippen oder das Werkzeug erneut antippen beendet sie. Außerhalb der App beendet die Benachrichtigung die Aufnahme.
+Mikrofon – beim Start wählbar
+Ton anderer Apps nimmt das System nicht auf, nur das Mikrofon.
+Wie „Text einfügen“, der Text kommt aber aus der Spracheingabe.
+Wie „Text direkt einfügen“, der Text kommt aber aus der Spracheingabe.
+Stelle antippen (oder Rahmen aufziehen) und sprechen; ■ beendet die Aufnahme. Die Spracherkennung läuft offline auf dem Gerät (Deutsch, Französisch, Englisch; Sprache unten in der Aufnahmeleiste wählbar). Der erkannte Text erscheint zum Prüfen wie bei „Text einfügen“. Die Aufnahme selbst wird als Audio-Anhang neben dem Text in die PDF eingebettet.
+Sprache der Spracheingabe – in der Aufnahmeleiste
+Beim ersten Mal das Mikrofon erlauben. Lange Aufnahmen brauchen einige Sekunden zum Erkennen.
+Video aufnehmen: ein Video mit der Kamera aufnehmen und als Anhang auf der Seite einbetten.
+Stelle antippen; die Kamera-App nimmt das Video auf. Danach steht an der Stelle ein Filmsymbol – antippen: Öffnen, Exportieren, Stil, Löschen. Das Video steht auch im Reiter „Anhänge“.
+Videos machen die PDF groß – kurze Aufnahmen sind besser.
+Audio: eine Audiodatei vom Gerät auf der Seite einbetten.
+Video: eine Videodatei vom Gerät auf der Seite einbetten.
+Stelle antippen und die Datei wählen. Antippen des Symbols: Abspielen bzw. Öffnen, Exportieren, Stil, Löschen. Die Datei steht auch im Reiter „Anhänge“.
+Übersetzungsmarker: überstrichenen Text sofort übersetzen.
+Teilen-Marker: überstrichenen Text an eine App teilen.
+Zusammenfassen-Marker: überstrichenen Text mit dem KI-Assistenten zusammenfassen.
+KI-fragen-Marker: Fragen zum überstrichenen Text an den KI-Assistenten stellen.
+Marker, der den überstrichenen Text direkt an die KI-App {1} übergibt.
+Vorlese-Marker: ab dem überstrichenen Text vorlesen.
+Kopier-Marker: überstrichenen Text in die Zwischenablage kopieren.
+Websuche-Marker: überstrichenen Text im Internet suchen.
+Vokabel-Marker: Markierungen im überstrichenen Bereich zu Vokabeln (Grundform) umwandeln; ohne Markierung die Grundform anzeigen.
+Abflachen-Marker: Markierungen im überstrichenen Bereich fest in die Seite einbetten.
+Text mit dem Stift überstreichen – wie beim Auswählen von Text. Beim Loslassen läuft die Funktion; auf dem Text bleibt keine Markierung zurück. Antippen eines Wortes wirkt auf dieses Wort. Im Lesemodus und in der Seitenansicht; mit dem Finger, wenn „Mit dem Finger zeichnen“ eingeschaltet ist.
+Funktionsmarker lassen sich wie alle Werkzeuge in die Favoriten legen oder per dreifachem Antippen frei auf dem Bildschirm platzieren.
+Text per Sprache einfügen
+Text per Sprache direkt einfügen
+Video aufnehmen
+Bild aufnehmen
+Ausschnitt als PNG
+Ausschnitt als PDF
+Funktionsmarker: Übersetzen
+Funktionsmarker: Teilen
+Funktionsmarker: Zusammenfassen (KI)
+Funktionsmarker: KI fragen
+Funktionsmarker: ChatGPT fragen
+Funktionsmarker: Claude fragen
+Funktionsmarker: Gemini fragen
+Funktionsmarker: Vorlesen
+Funktionsmarker: Text in Zwischenablage kopieren
+Funktionsmarker: Websuche
+Funktionsmarker: Zu Vokabel umwandeln
+Funktionsmarker: Abflachen
+Auto
+Ohne Mikrofon-Erlaubnis keine Spracheingabe.
+Spracherkennung auf diesem Gerät nicht verfügbar – bitte tippen.
+Sprache der Spracheingabe
+Fertig – Text erkennen
+Sprechen …
+Spracheingabe
+Wird erkannt …
+Keine Aufnahme – nichts gesprochen?
+Nichts erkannt – der Text kann getippt werden.
+Erklärungen in den Einstellungen anzeigen
+Unter den Einstellungen kurze Erklärungstexte zeigen.
+Speicherort
+Speicherort wählen
+Speicherort der Lesemodus-Daten
+Speicherort der Lesemodus-Daten zurücksetzen
+Menüs der Seitenübersicht
+Menü „⋮“ der Seitenübersicht anpassen …
+Seitenbeschriftungen, Seiten extrahieren, PDF aufteilen, Seiten aus Kapitel löschen: ein- und ausblenden, sortieren.
+Menü „⋮“ beim Bearbeiten der Seiten anpassen …
+Duplizieren, Drehen, Verschieben, Zuschneiden, Extrahieren, Extrahieren & löschen, Beschriftungen, Auswahl: ein- und ausblenden, sortieren.
+Wenn aktiviert, erscheint die Tableiste im Viewer. Andernfalls sind Tabs über das Kästchen mit der Zahl oben rechts erreichbar. Lange Dateinamen werden bei Platzmangel gekürzt (mindestens 6 Zeichen), Dateiendungen nie angezeigt.
+„Nach Dateinamen fragen“: vor dem Zusammenführen erscheint der Name zum Ändern. Fragt der Speicherort ohnehin jedes Mal nach, nennt die Dateiauswahl den Namen.
+Speicherorte festlegen
+Neue Dateien
+Markierungen exportieren
+Lesemodus-Daten
+Dateien aus Werkzeugen (Konvertieren)
+„Wie neue Dateien“ folgt dem Speicherort unter „Neue Dateien“. „Galerie“ speichert Bilder unter Bilder, Videos unter Filme (Ordner der App).
+Übersetzen & Vorlesen
+Nach Dateinamen fragen
+Sofort zusammenführen
+Speicherort – Einstellungen › Speicherorte festlegen (Standard: Filme/{1})
+Funktionsmarker

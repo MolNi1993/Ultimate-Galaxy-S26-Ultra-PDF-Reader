@@ -375,24 +375,34 @@ class Organizer(private val a: ReaderActivity, private val v4: V4Dialogs) {
         }
         fun moreMenu(anchor: View) {
             val pm = androidx.appcompat.widget.PopupMenu(a, anchor)
-            val items = listOf(tr("Duplizieren"), tr("Gegen den Uhrzeigersinn drehen"), tr("Um 180° drehen"), tr("Nach vorn verschieben"), tr("Nach hinten verschieben"), tr("Zuschneiden …"),
-                tr("Extrahieren (neue PDF) …"), tr("Seitenbeschriftungen ändern …"), tr("Alle auswählen"), tr("Auswahl aufheben"))
-            items.forEachIndexed { i, t -> pm.menu.add(0, i, i, t) }
+            // V49 (Punkt 20): Inhalt und Reihenfolge einstellbar (Einstellungen › Individuelle Anpassung)
+            val items = MenuCustom.load(a, MenuCustom.EDIT)
+            items.forEachIndexed { i, it -> pm.menu.add(0, i, i, it.label) }
             pm.setOnMenuItemClickListener { mi ->
-                when (mi.itemId) {
-                    0 -> { val sel = need() ?: return@setOnMenuItemClickListener true; record()
+                when (items.getOrNull(mi.itemId)?.id) {
+                    "dup" -> { val sel = need() ?: return@setOnMenuItemClickListener true; record()
                         for (c in sel.reversed()) { val i = cells.indexOf(c); cells.add(i + 1, Cell(c.item.copy(id = java.util.UUID.randomUUID().toString()), c.title + tr(" (Kopie)"), c.thumb)) }; refreshAll() }
-                    1 -> rotate(-90)
-                    2 -> rotate(180)
-                    3 -> { val sel = need() ?: return@setOnMenuItemClickListener true; record(); for (c in sel) { val i = cells.indexOf(c); if (i > 0 && !cells[i - 1].selected) { cells.removeAt(i); cells.add(i - 1, c) } }; refreshAll() }
-                    4 -> { val sel = need() ?: return@setOnMenuItemClickListener true; record(); for (c in sel.reversed()) { val i = cells.indexOf(c); if (i < cells.size - 1 && !cells[i + 1].selected) { cells.removeAt(i); cells.add(i + 1, c) } }; refreshAll() }
-                    5 -> crop()
-                    6 -> { val sel = need() ?: return@setOnMenuItemClickListener true
+                    "rot_ccw" -> rotate(-90)
+                    "rot_180" -> rotate(180)
+                    "front" -> { val sel = need() ?: return@setOnMenuItemClickListener true; record(); for (c in sel) { val i = cells.indexOf(c); if (i > 0 && !cells[i - 1].selected) { cells.removeAt(i); cells.add(i - 1, c) } }; refreshAll() }
+                    "back" -> { val sel = need() ?: return@setOnMenuItemClickListener true; record(); for (c in sel.reversed()) { val i = cells.indexOf(c); if (i < cells.size - 1 && !cells[i + 1].selected) { cells.removeAt(i); cells.add(i + 1, c) } }; refreshAll() }
+                    "crop" -> crop()
+                    "extract" -> { val sel = need() ?: return@setOnMenuItemClickListener true
                         val idx = sel.mapNotNull { (it.item.src as? PageOps.Src.Own)?.index }
-                        if (idx.isNotEmpty()) extractTo(idx, tr("{1}_Seiten_{2}{3}.pdf", s.source.baseName, idx.first() + 1, if (idx.size > 1) "-" + (idx.last() + 1) else "")) }
-                    7 -> { if (changed) Toast.makeText(a, tr("Erst „Fertig“ tippen, dann Beschriftungen ändern."), Toast.LENGTH_LONG).show() else { dlg.dismiss(); labelsDialog() } }
-                    8 -> { cells.forEach { it.selected = true }; refreshAll() }
-                    9 -> { cells.forEach { it.selected = false }; refreshAll() }
+                        if (idx.isNotEmpty()) extractTo(idx, extractName(idx)) }
+                    // V49 (Punkt 19b): extrahieren und die Seiten samt Gliederungspunkten, Lesezeichen und Anhängen löschen
+                    "extract_delete" -> { val sel = need() ?: return@setOnMenuItemClickListener true
+                        val idx = sel.mapNotNull { (it.item.src as? PageOps.Src.Own)?.index }
+                        when {
+                            idx.isEmpty() -> Toast.makeText(a, tr("Nur Seiten dieses Dokuments lassen sich extrahieren und löschen."), Toast.LENGTH_SHORT).show()
+                            idx.size >= s.pageBoxes.size -> Toast.makeText(a, tr("Mindestens eine Seite muss bleiben."), Toast.LENGTH_SHORT).show()
+                            changed -> Toast.makeText(a, tr("Erst „Fertig“ tippen, dann extrahieren und löschen."), Toast.LENGTH_LONG).show()
+                            else -> { dlg.dismiss(); extractAndDelete(idx.distinct().sorted()) }
+                        }
+                    }
+                    "labels" -> { if (changed) Toast.makeText(a, tr("Erst „Fertig“ tippen, dann Beschriftungen ändern."), Toast.LENGTH_LONG).show() else { dlg.dismiss(); labelsDialog() } }
+                    "select_all" -> { cells.forEach { it.selected = true }; refreshAll() }
+                    "select_none" -> { cells.forEach { it.selected = false }; refreshAll() }
                 }
                 true
             }
@@ -407,11 +417,17 @@ class Organizer(private val a: ReaderActivity, private val v4: V4Dialogs) {
                 top.title.text = tr("Seiten")
                 top.textAction(tr("Bearbeiten")) { editing = true; refreshAll() }
                 top.action(Ic.MORE, tr("Mehr")) { v -> val pm = androidx.appcompat.widget.PopupMenu(a, v)
-                    pm.menu.add(0, 0, 0, tr("Seitenbeschriftungen ändern …")); pm.menu.add(0, 1, 1, tr("Seiten extrahieren …")); pm.menu.add(0, 2, 2, tr("PDF aufteilen …"))
-                    pm.menu.add(0, 3, 3, tr("Seiten aus Kapitel löschen …"))
+                    // V49 (Punkt 20): Inhalt und Reihenfolge einstellbar
+                    val items = MenuCustom.load(a, MenuCustom.PAGES)
+                    items.forEachIndexed { i, it -> pm.menu.add(0, i, i, it.label) }
                     pm.setOnMenuItemClickListener {
-                        if (it.itemId == 3) { chapterDeleteDialog { dlg.dismiss() }; return@setOnMenuItemClickListener true }
-                        dlg.dismiss(); when (it.itemId) { 0 -> labelsDialog(); 1 -> extractDialog(); else -> splitDialog() }; true }; pm.show() }
+                        when (items.getOrNull(it.itemId)?.id) {
+                            "chapter_delete" -> chapterDeleteDialog { dlg.dismiss() }
+                            "labels" -> { dlg.dismiss(); labelsDialog() }
+                            "extract" -> { dlg.dismiss(); extractDialog() }
+                            "split" -> { dlg.dismiss(); splitDialog() }
+                        }
+                        true }; pm.show() }
             } else {
                 val n = selected().size
                 top.nav.setImageDrawable(LineIcon(a, Ic.CLOSE, Xo.TEXT)); top.nav.contentDescription = tr("Bearbeitung beenden")
@@ -703,6 +719,51 @@ class Organizer(private val a: ReaderActivity, private val v4: V4Dialogs) {
             }.setNegativeButton(tr("Abbrechen"), null).show()
     }
 
+    private fun extractName(idx: List<Int>): String {
+        val s = a.session
+        return tr("{1}_Seiten_{2}{3}.pdf", s?.source?.baseName ?: "PDF", idx.first() + 1, if (idx.size > 1) "-" + (idx.last() + 1) else "")
+    }
+
+    /**
+     * V49 (Punkt 19b): „Extrahieren & löschen“ – die Seiten wie bei „Extrahieren“ als neue PDF speichern, danach aus dieser
+     * PDF löschen, samt den Gliederungspunkten, die auf diese Seiten zeigen, den Lesezeichen dieser Seiten und den Anhängen
+     * darauf. Die neue PDF behält Gliederungspunkte und Anhänge der Seiten.
+     */
+    fun extractAndDelete(idx: List<Int>) {
+        val s = a.session ?: return
+        val gone = idx.toHashSet()
+        val n = s.pageBoxes.size
+        if (gone.isEmpty() || gone.size >= n) return
+        a.createDocument(extractName(idx)) { uri ->
+            a.lifecycleScope.launch {
+                try {
+                    val src = s.snapshot(File(File(a.cacheDir, "work").apply { mkdirs() }, "auszug_src.pdf"))
+                    withContext(Dispatchers.IO) { a.contentResolver.openOutputStream(uri, "wt")!!.use { PageOps.extract(src, idx, it) { m -> DebugLog.i(m) } } }
+                    src.delete()
+                    try { FileStore.addProcessed(a, withContext(Dispatchers.IO) { DocSource.from(a, uri) }, tr("Extrahiert")) } catch (_: Exception) {}
+                } catch (e: Exception) { DebugLog.e("Extrahieren", e); snack(tr("Extrahieren fehlgeschlagen: {1}", e.message)).show(); return@launch }
+                // Lesezeichen der übrigen Seiten mit neuer Seitenzahl merken
+                val marks = s.bookmarks.filter { it.page !in gone }.map { b -> b.copy(page = b.page - gone.count { it < b.page }) }
+                val keep = (0 until n).filter { it !in gone }.map { PageOps.Item(PageOps.Src.Own(it)) }
+                val label = if (gone.size == 1) tr("1 Seite extrahiert und gelöscht") else tr("{1} Seiten extrahiert und gelöscht", gone.size)
+                a.pageAfterReload = idx.first().coerceAtMost(n - gone.size - 1)
+                val ok = try {
+                    s.restructure(label) { doc ->
+                        val outline = PageOps.readOutline(doc)
+                        val pruned = PageOps.pruneOutline(outline, gone)
+                        if (pruned.removed > 0) PageOps.writeOutline(doc, pruned.nodes)
+                        PageOps.apply(doc, keep) { DebugLog.i(it) }
+                        DebugLog.i("$label – Gliederungspunkte entfernt: ${pruned.removed}")
+                    }
+                } finally { a.pageAfterReload = null }
+                if (ok) {
+                    s.setBookmarks(marks)
+                    snack(tr("{1} – neue PDF: {2}", label, extractName(idx))).show()
+                } else snack(tr("{1} nicht möglich (Schreibrecht?).", label)).show()
+            }
+        }
+    }
+
     private fun extractTo(idx: List<Int>, name: String) {
         val s = a.session ?: return
         a.createDocument(name) { uri ->
@@ -789,7 +850,8 @@ class Organizer(private val a: ReaderActivity, private val v4: V4Dialogs) {
         MaterialAlertDialogBuilder(a).setTitle(tr("PDFs zusammenführen")).setView(ui.scroll(col))
             .setPositiveButton(tr("Zusammenführen …")) { _, _ ->
                 if (list.size < 2) { snack(tr("Mindestens zwei Dateien wählen.")).show(); return@setPositiveButton }
-                a.createDocument("${(s?.source?.baseName ?: tr("Zusammengefuehrt"))}_zusammengefuehrt.pdf") { out ->
+                // V49 (Punkt 1): erst nach dem Dateinamen fragen (Einstellungen › Zusammenführen)
+                MergeName.ask(a, "${(s?.source?.baseName ?: tr("Zusammengefuehrt"))}_zusammengefuehrt") { base -> a.createDocument("$base.pdf") { out ->
                     a.lifecycleScope.launch {
                         try {
                             val files = list.map { e -> if (e.uri == null) s!!.snapshot(File(File(a.cacheDir, "work").apply { mkdirs() }, "merge_cur.pdf")) else cacheCopy(e.uri, "merge") }
@@ -800,7 +862,7 @@ class Organizer(private val a: ReaderActivity, private val v4: V4Dialogs) {
                             opened(out, tr("Zusammengeführt"))
                         } catch (e: Exception) { DebugLog.e("Zusammenführen", e); snack(tr("Zusammenführen fehlgeschlagen: {1}", e.message)).show() }
                     }
-                }
+                } }
             }.setNegativeButton(tr("Abbrechen"), null).show()
     }
 
